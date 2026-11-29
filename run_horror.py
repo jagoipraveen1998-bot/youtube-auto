@@ -87,6 +87,9 @@ def main():
     shutil.rmtree(out, ignore_errors=True)
     work.mkdir(parents=True)
 
+    force_auto = args.story == "auto"               # dispatch with story=auto: make today's automatic comedy even if scripts are waiting
+    if force_auto:
+        args.story = None
     if args.story and ("script_queue" in args.story or "horror/episodes" in args.story):   # an approved script (word for word): a queued Short, or a series episode
         script = json.loads(Path(args.story).read_text(encoding="utf-8"))
         log(f"Approved script (remake): {script['id']}")
@@ -121,10 +124,20 @@ def main():
             if hcfg.get("three_d_only"):                 # 3D only: a story waits in the queue until its 3D set is built
                 waiting = [s["id"] for s in approved if not (s.get("three_d") and (ROOT / "horror3d" / "stories" / s["three_d"] / "story.js").exists())]
                 approved = [s for s in approved if s["id"] not in waiting]
-                if not approved:
+                if not approved and not hcfg.get("auto3d", {}).get("enabled"):
                     log(f"No approved story has a 3D set yet ({len(waiting)} waiting): skipping this Short (3D only)")
                     return
-            if approved:                                # Praveen's approved scripts, word for word, in order
+            auto = None
+            if (force_auto or not approved) and hcfg.get("auto3d", {}).get("enabled"):   # Praveen, 29 Nov 2026: four dark-comedy Shorts a day, written and staged automatically
+                from autotube.auto3d import write_auto
+                try:
+                    auto = write_auto(cfg, hist["stories"])
+                except Exception as exc:
+                    log(f"Could not write today's comedy ({str(exc)[:200]}): skipping this Short")
+                    return
+            if auto:
+                story = auto
+            elif approved:                                # Praveen's approved scripts, word for word, in order
                 script = approved[0]
                 log(f"Approved script: {script['id']} ({len(approved)} left in the queue)")
                 story = write_story(cfg, hist["stories"], script=script)
@@ -173,7 +186,10 @@ def main():
         if hcfg.get("voice_provider") == "elevenlabs" and os.environ.get("ELEVENLABS_API_KEY"):
             from autotube.eleven import eleven_take           # Praveen, 19 Nov 2026: the ElevenLabs "Jeremy" voice
             work.mkdir(parents=True, exist_ok=True)
-            take = eleven_take([b["line"] for b in story["beats"]], hcfg.get("eleven", {}), work / "take")
+            try:
+                take = eleven_take([b["line"] for b in story["beats"]], hcfg.get("eleven", {}), work / "take")
+            except Exception as exc:                  # e.g. 402: the free plan can't use library voices
+                log(f"ElevenLabs failed ({str(exc)[:160]})"); take = None
             if take is None:
                 log("ElevenLabs not available: falling back to the Gemini storyteller")
         if take is None and os.environ.get("GEMINI_API_KEY"):

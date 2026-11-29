@@ -1,7 +1,7 @@
 {
  "id": "rich-kid-spider",
  "title": "What If The Spider Bit A Rich Kid?",
- "approved": true,
+ "approved": false,
  "release_from": "2026-11-20",
  "three_d": "rich-kid-spider",
  "pace": "brisk",
@@ -91,5 +91,6 @@
    "set": "3d",
    "v": "s13"
   }
- ]
+ ],
+ "hold": "Held 29 Nov 2026: the daily slots are automatic dark comedies in the radio look; post this one by hand if wanted"
 }

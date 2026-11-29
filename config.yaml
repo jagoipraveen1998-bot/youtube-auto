@@ -178,6 +178,8 @@ horror:
     pitch: "-6Hz"
   approved_scripts_only: true        # Shorts use only scripts in horror/script_queue marked approved; none left = no Short
   three_d_only: true                 # every Short is made in 3D; a story without a 3D set waits, nothing drawn is uploaded
+  auto3d:                            # Praveen, 29 Nov 2026: when no hand-built story is waiting, Gemini writes and stages a dark comedy (autotube/auto3d.py)
+    enabled: true
   voice_provider: "elevenlabs"       # Praveen, 19 Nov 2026: Jeremy from ElevenLabs; Gemini (acted_take) is the fallback
   eleven:
     voice: "Jeremy"                  # looked up in the account's voices, else ElevenLabs' premade Jeremy

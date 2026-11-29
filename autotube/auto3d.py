@@ -1,0 +1,199 @@
+"""Four dark-comedy Shorts a day, written AND staged automatically (Praveen, 29 Nov 2026).
+
+Gemini writes a short twist comedy in the Twist Tales voice and stages every line from a fixed vocabulary:
+which place, who stands where, faces, hands, who talks, the camera, a word that pops, an icon, a sound.
+horror3d/stories/auto/story.js turns that plan into the 3D film (grandpa-radio look), sound.py into its sound.
+Everything is checked and forced into the vocabulary here, so the render can never break on a bad answer."""
+import json
+import random
+import re
+import time
+
+from .script_writer import pick_models
+from .util import env, log
+
+PLACES = {
+    "street": "a sunny little town street: cottages, a lamp post, a parked car, a bench",
+    "street_night": "the same town street at night, windows lit, one lamp glowing",
+    "kitchen": "a cosy family kitchen with a table, fridge and window",
+    "living": "a living room with a sofa, a TV and family photos",
+    "bedroom": "a bedroom with a bed, a lamp and a wardrobe (day or night)",
+    "office": "an office with desks, a computer and a water cooler",
+    "shop": "a little corner shop with a counter, shelves and a till",
+    "park": "a park with a bench, trees, a fountain and pigeons",
+    "hospital": "a hospital room with a bed and a beeping heart monitor",
+    "classroom": "a school classroom with desks and a chalkboard",
+    "restaurant": "a fancy restaurant with tables, candles and a waiter's station",
+    "graveyard": "a cheerful old graveyard by day: tombstones, a tree, a gate",
+    "bank": "a bank hall with a counter, a big round vault door and a queue rope",
+}
+EXPRS = ["neutral", "smile", "grin", "laugh", "nervous", "shock", "pained", "stern", "dazed", "relief"]
+POSES = ["hang", "up", "reach", "point", "cheek", "phone"]
+SLOTS = ["left", "center", "right"]
+CAMS = ["wide", "medium", "close", "push"]
+ICONS = ["money", "phone", "cake", "gift", "heart", "coffee", "pizza", "flowers", "letter", "trophy", "ring", "crown", "ghost", "skull", "clock", "key"]
+SFX = ["none", "knock", "ring", "doorbell", "thud", "pop", "crash", "cheer", "laugh", "cash", "whoosh", "sting"]
+COLORS = {"red": "#c8323a", "blue": "#3a6ab8", "green": "#3a8a4a", "yellow": "#e8b830", "purple": "#7a3ab0", "orange": "#e0782a", "pink": "#e85a8a",
+          "teal": "#2a8a8a", "black": "#26262c", "white": "#f2f2ee", "grey": "#8a8e96", "brown": "#7a5236", "navy": "#26346a", "mustard": "#d8a030"}
+HAIRC = {"black": "#1a1414", "brown": "#5a3a1a", "blonde": "#e8c46a", "ginger": "#c8501e", "grey": "#a8a8a8", "white": "#ececec"}
+SKINS = {"light": "#f2c9a6", "pale": "#f6dcc6", "tan": "#e0b090", "brown": "#b47e58", "dark": "#7a5236"}
+KINDS = ["man", "woman", "boy", "girl", "oldman", "oldwoman"]
+HAIRS = ["short", "long", "bun", "pigtails", "bald"]
+EXTRAS = ["glasses", "moustache", "beard", "cap", "bowtie", "tie", "apron", "stout"]
+
+PROMPT = """You write and stage ONE short animated comedy for the YouTube channel "Twist Tales" (original cartoon stories, each ends with a twist).
+Style: DARK HUMOUR. Ironic, deadpan, a little mean, about death, money, bad luck, greedy relatives, karma, ghosts, funerals, wills,
+horrible bosses, lazy heirs. The punchline twist lands in the LAST one or two lines and must be genuinely funny and surprising.
+
+Hard rules (the channel must stay advertiser-friendly):
+- No blood, gore, injuries shown, weapons, killing on screen, drugs, alcohol abuse, sex, nudity, swearing, slurs, suicide or self-harm,
+  no jokes about real tragedies, groups of people, religion or politics. Death is fine as a comic idea (funerals, ghosts, wills, the Grim Reaper).
+- Only our own invented characters with ordinary first names. No real people, celebrities, brands, films, games or copyrighted characters.
+- 9 to 12 lines, 70 to 105 words in total (30 to 40 seconds read aloud). Each line at most 20 words, one clear picture per line.
+- Line 1 starts "One day" and states the strange situation at once. The title starts "What If" or "My"/"I" and is under 70 characters, no hashtags.
+- A quoted line is spoken by the character who says it (put the words in double quotes inside the text).
+- Do not reuse an idea already done: {used}
+
+Stage every line using ONLY these words:
+- place: {places}
+- light: day or night
+- chars: up to 3 characters on screen, each {{"name": cast name, "slot": left|center|right, "expr": {exprs}, "pose": {poses}}}
+- speaker: "narrator" or the name of the character speaking a quoted line (that character must be on screen)
+- cam: wide (the whole place), medium (the characters), close (a face reaction, set "focus" to that name), push (camera pushes in)
+- pop: optional {{"word": a word from the line, "text": up to 2 short words shown big at that moment, e.g. "BANKRUPT!", "color": red|yellow|blue|green|pink|white}}
+- icon: optional {{"kind": {icons}, "near": a character name}} a picture that appears beside them
+- sfx: {sfx}
+- twist: true only on the line where the twist lands
+Use close-ups on the funniest reactions (at least 3), vary the camera, keep most lines in 2 to 4 places so the story is easy to follow.
+
+Cast: 2 to 4 characters, each {{"name": ..., "look": {{"kind": {kinds}, "hair": {hairs}, "hair_color": {hairc}, "skin": {skins},
+"outfit": {colors}, "extras": [any of {extras}]}}}}. Make each character look clearly different.
+
+Answer with JSON only:
+{{"title": "...", "description": "one or two funny lines that end with a question to the viewer", "cta": "Tag a friend who ...",
+"hashtags": ["#three", "#relevant", "#tags"], "cover": ["2 TO 3", "SHORT", "!WORDS"],
+"cast": [...], "lines": [{{"text": "...", "place": "...", "light": "day", "chars": [...], "speaker": "narrator", "cam": "medium", "focus": null,
+"pop": null, "icon": null, "sfx": "none", "twist": false}}]}}
+(cover: the thumbnail text, 2 or 3 rows, a row starting with ! is shown in red.)"""
+
+
+def _pick(v, allowed, default):
+    v = str(v or "").strip().lower()
+    return v if v in allowed else default
+
+
+def check(raw: dict) -> dict:
+    """Force the answer into the vocabulary; raise if the story itself is unusable."""
+    cast = []
+    for c in raw.get("cast") or []:
+        name = re.sub(r"[^A-Za-z' -]", "", str(c.get("name") or "")).strip()[:16]
+        if not name or name.lower() in {x["name"].lower() for x in cast} or name.lower() == "narrator":
+            continue
+        lk = c.get("look") or {}
+        cast.append({"name": name, "look": {"kind": _pick(lk.get("kind"), KINDS, "man"), "hair": _pick(lk.get("hair"), HAIRS, "short"),
+                     "hair_color": _pick(lk.get("hair_color"), HAIRC, "brown"), "skin": _pick(lk.get("skin"), SKINS, "light"),
+                     "outfit": _pick(lk.get("outfit"), COLORS, "blue"), "extras": [e for e in (lk.get("extras") or []) if e in EXTRAS][:3]}})
+    cast = cast[:4]
+    if len(cast) < 1:
+        raise ValueError("no cast")
+    names = {c["name"].lower(): c["name"] for c in cast}
+    lines = []
+    for b in raw.get("lines") or []:
+        text = re.sub(r"\s+", " ", str(b.get("text") or "")).strip()
+        if not text:
+            continue
+        chars, used = [], set()
+        for ch in b.get("chars") or []:
+            n = names.get(str(ch.get("name") or "").lower())
+            slot = _pick(ch.get("slot"), SLOTS, None)
+            if not n or n in [x["name"] for x in chars]:
+                continue
+            if slot in used or slot is None:
+                slot = next(s for s in ["center", "left", "right"] if s not in used) if len(used) < 3 else None
+            if slot is None:
+                continue
+            used.add(slot)
+            chars.append({"name": n, "slot": slot, "expr": _pick(ch.get("expr"), EXPRS, "neutral"), "pose": _pick(ch.get("pose"), POSES, "hang")})
+        sp = names.get(str(b.get("speaker") or "").lower(), "narrator")
+        if sp != "narrator" and sp not in [x["name"] for x in chars]:
+            slot = next((s for s in ["center", "left", "right"] if s not in used), None)
+            if slot:
+                chars.append({"name": sp, "slot": slot, "expr": "grin", "pose": "hang"}); used.add(slot)
+            else:
+                sp = "narrator"
+        cam = _pick(b.get("cam"), CAMS, "medium")
+        focus = names.get(str(b.get("focus") or "").lower())
+        if cam == "close" and focus not in [x["name"] for x in chars]:
+            focus = sp if sp != "narrator" else (chars[0]["name"] if chars else None)
+            if not focus:
+                cam = "wide"
+        pop = b.get("pop") if isinstance(b.get("pop"), dict) else None
+        if pop:
+            w = re.sub(r"[^a-z0-9']", "", str(pop.get("word") or "").lower())
+            t = re.sub(r"[^A-Za-z0-9!?$%' .,-]", "", str(pop.get("text") or "")).strip().upper()[:14]
+            words = [re.sub(r"[^a-z0-9']", "", x.lower()) for x in text.split()]
+            pop = {"word": w, "text": t, "color": _pick(pop.get("color"), {"red", "yellow", "blue", "green", "pink", "white"}, "yellow")} if w in words and t else None
+        icon = b.get("icon") if isinstance(b.get("icon"), dict) else None
+        if icon:
+            kind, near = _pick(icon.get("kind"), ICONS, None), names.get(str(icon.get("near") or "").lower())
+            icon = {"kind": kind, "near": near} if kind and near in [x["name"] for x in chars] else None
+        lines.append({"text": text, "place": _pick(b.get("place"), PLACES, "street"), "light": _pick(b.get("light"), {"day", "night"}, "day"),
+                      "chars": chars, "speaker": sp, "cam": cam, "focus": focus, "pop": pop, "icon": icon,
+                      "sfx": _pick(b.get("sfx"), SFX, "none"), "twist": bool(b.get("twist"))})
+    words = sum(len(l["text"].split()) for l in lines)
+    if not 8 <= len(lines) <= 13 or not 60 <= words <= 125:
+        raise ValueError(f"{len(lines)} lines, {words} words")
+    if not any(l["twist"] for l in lines):
+        lines[-1]["twist"] = True
+    title = re.sub(r"#\S+", "", str(raw.get("title") or "")).strip()[:90]
+    if not title:
+        raise ValueError("no title")
+    tags = [t if t.startswith("#") else "#" + t for t in (re.sub(r"[^#A-Za-z0-9]", "", str(x)) for x in (raw.get("hashtags") or [])) if len(t) > 1][:3]
+    cover = [re.sub(r"[^A-Za-z0-9!?$' -]", "", str(x)).upper()[:12] for x in (raw.get("cover") or [])][:3]
+    return {"title": title, "description": str(raw.get("description") or "").strip()[:400],
+            "cta": str(raw.get("cta") or "").strip()[:80] or None, "hashtags": tags, "cover": [c for c in cover if c.strip("!")] or None,
+            "cast": cast, "lines": lines}
+
+
+def write_auto(cfg: dict, used: list[str]) -> dict:
+    """Write and stage today's comedy; returns a story ready for the 3D 'auto' set."""
+    from google import genai
+    from google.genai import types
+
+    client = genai.Client(api_key=env("GEMINI_API_KEY"), http_options=types.HttpOptions(timeout=240_000))
+    prompt = PROMPT.format(used="; ".join(u.split(": ", 1)[-1][:70] for u in used[-40:]) or "none yet",
+                           places=", ".join(f"{k} ({v})" for k, v in PLACES.items()), exprs="|".join(EXPRS), poses="|".join(POSES),
+                           icons="|".join(ICONS), sfx="|".join(SFX), kinds="|".join(KINDS), hairs="|".join(HAIRS),
+                           hairc="|".join(HAIRC), skins="|".join(SKINS), colors="|".join(COLORS), extras=", ".join(EXTRAS))
+    models = pick_models(client, cfg.get("ai", {}).get("gemini_model", "auto"))
+    models = models + [m for m in ("gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite") if m not in models]
+    dead, last = set(), None
+    for attempt in range(12):
+        alive = [m for m in models if m not in dead]
+        if not alive:
+            break
+        model = alive[attempt % len(alive)]
+        try:
+            resp = client.models.generate_content(model=model, contents=prompt,
+                                                  config=types.GenerateContentConfig(response_mime_type="application/json", temperature=1.0))
+            plan = check(json.loads(resp.text))
+            slug = re.sub(r"[^a-z0-9]+", "-", plan["title"].lower()).strip("-")[:36]
+            story = {"story_id": f"auto-{slug}-{random.randint(100, 999)}", "title": plan["title"], "description": plan["description"],
+                     "beats": [{"line": l["text"], "twist": l["twist"], "speaker": l["speaker"]} for l in plan["lines"]],
+                     "three_d": "auto", "plan": plan, "pace": "brisk", "cta": plan["cta"], "hashtags": plan["hashtags"],
+                     "tags": [t.strip("#") for t in plan["hashtags"]] + ["comedy", "dark humor", "animation", "twist"]}
+            tw = next(i for i, l in enumerate(plan["lines"]) if l["twist"])
+            story["cover_line"], story["cover_offset"] = tw, 8
+            if plan["cover"]:
+                story["cover_text"] = plan["cover"]
+            log(f"Comedy written and staged by {model}: '{plan['title']}' ({len(plan['lines'])} lines, "
+                f"{sum(len(l['text'].split()) for l in plan['lines'])} words, {len({l['place'] for l in plan['lines']})} places)")
+            return story
+        except Exception as exc:
+            last = exc
+            msg = str(exc)
+            if "404" in msg or "limit: 0" in msg or "PerDay" in msg:
+                dead.add(model); continue
+            log(f"Comedy attempt {attempt + 1} ({model}) failed: {msg[:200]}")
+            time.sleep(min(45, 8 * (attempt + 1)))
+    raise RuntimeError(f"no comedy today: {last}")

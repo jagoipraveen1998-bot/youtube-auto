@@ -20,6 +20,7 @@ out = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(tempfile.mkdtemp()) / "st
 out.mkdir(parents=True, exist_ok=True)
 tmp = Path(tempfile.mkdtemp()); web = tmp / "web"; fr = tmp / "frames"
 shutil.copytree(REPO / "horror3d" / "web", web); shutil.copy(src / "story.js", web / "story.js")
+if (src / "plan.js").exists(): shutil.copy(src / "plan.js", web / "plan.js")
 
 shots, words_all, f = [], [], 0
 for line in script["lines"]:

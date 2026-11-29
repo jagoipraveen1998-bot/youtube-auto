@@ -181,6 +181,10 @@ def make_short(story: dict, take: Path | None, work: Path, stage: str = "all"):
     shutil.rmtree(web, ignore_errors=True)
     shutil.copytree(KIT / "web", web)
     shutil.copy(src / "story.js", web / "story.js")
+    if (src / "plan.js").exists():               # an automatic story: the staging plan the set is built from
+        shutil.copy(src / "plan.js", web / "plan.js")
+    if story.get("plan"):
+        (web / "plan.js").write_text(f"export const PLAN = {json.dumps(story['plan'], ensure_ascii=False)};\n", encoding="utf-8")
     (web / "timing.js").write_text(f"export const TIMING = {json.dumps(shots)};\nexport const TOTAL = {total};\n"
                                    f"export const WORDS = {json.dumps([s.get('words', []) for s in shots])};\n"
                                    f"export const VOICE = {json.dumps(_mouth_track(voice, total))};\n", encoding="utf-8")
@@ -198,6 +202,8 @@ def _finish(story, work, src, name, shots, total, voice, frames):
     # sound: the voice on top of the set's own room tone, knocks, creaks and music
     spec = importlib.util.spec_from_file_location("sound3d", src / "sound.py")
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    if story.get("plan"):
+        mod.PLAN = story["plan"]
     n_s = int(total / FPS * ha.SR)
     bed = mod.build(shots, total, FPS, ha.SR)[:n_s]
     v = np.zeros(n_s); v[:min(n_s, len(voice))] = voice[:n_s]

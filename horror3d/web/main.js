@@ -321,7 +321,7 @@ function applyLight(L, f) {
   skyU.cloud.value = L.clouds || 0; skyU.cloudCol.value.set(L.cloudCol || '#f4f6fa'); skyU.cloudDark.value.set(L.cloudDark || '#8a92a6');
   skyU.moonSize.value = L.moonSize || 0; skyU.moonCol.value.set(L.moonCol || '#e8eeff'); skyU.stars.value = L.stars || 0; skyU.t.value = f;
   { const a = rx(L.moonAz ?? 200), e = rx(L.moonEl ?? 30); skyU.moonDir.value.set(Math.cos(e) * Math.cos(a), Math.sin(e), Math.cos(e) * Math.sin(a)); }
-  inkU.sat.value = L.sat; inkU.grade.value = L.grade ?? 1; inkU.gain.value.set(L.gain || '#ffffff'); inkU.lift.value.set(L.lift || '#000000');
+  inkU.sat.value = L.sat; inkU.grade.value = L.grade ?? 0; inkU.gain.value.set(L.gain || '#ffffff'); inkU.lift.value.set(L.lift || '#000000');
   lamp.intensity = L.lamp ?? 0; tvLight.intensity = (L.tv ?? 0) * (0.85 + 0.15 * Math.sin(f * 0.9) * Math.sin(f * 0.37)); porchLight.intensity = L.porch ?? 0; fillLight.intensity = L.fill ?? 0;
   shade.material.color.set(L.lamp ? '#ffe6b0' : '#8a7d68'); screenMat.color.set(L.tv ? (f % 40 < 20 ? '#8fc4ff' : '#a8d4ff') : '#0c0d12');
 }

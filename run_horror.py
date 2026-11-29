@@ -128,7 +128,13 @@ def main():
                     log(f"No approved story has a 3D set yet ({len(waiting)} waiting): skipping this Short (3D only)")
                     return
             auto = None
-            if (force_auto or not approved) and hcfg.get("auto3d", {}).get("enabled"):   # Praveen, 29 Nov 2026: four dark-comedy Shorts a day, written and staged automatically
+            a3 = hcfg.get("auto3d", {})
+            if a3.get("until") and datetime.now(IST).date().isoformat() > str(a3["until"]) and not force_auto:
+                a3 = {}                                 # the 30-day run of automatic comedies is over
+                if not approved:
+                    log(f"Automatic comedies ended on {hcfg['auto3d']['until']}: skipping this Short")
+                    return
+            if (force_auto or not approved) and a3.get("enabled"):   # Praveen, 29 Nov 2026: four dark-comedy Shorts a day, written and staged automatically
                 from autotube.auto3d import write_auto
                 try:
                     auto = write_auto(cfg, hist["stories"])

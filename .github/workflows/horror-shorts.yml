@@ -2,9 +2,8 @@ name: Horror shorts (CreepyCartoonTales)
 
 on:
   schedule:
-    # four a day (Praveen, 29 Nov 2026: daily dark-comedy Shorts); GitHub often starts scheduled runs 10-40 minutes late
+    # three a day for 30 days (Praveen, 30 Nov 2026); GitHub often starts scheduled runs 10-40 minutes late
     - cron: "7 3 * * *"     # 03:07 UTC = 08:37 IST (11:07 am Manila)
-    - cron: "7 8 * * *"     # 08:07 UTC = 13:37 IST (4:07 pm Manila)
     - cron: "7 14 * * *"    # 14:07 UTC = 19:37 IST (9:07 am New York, 10:07 pm Manila)
     - cron: "7 18 * * *"    # 18:07 UTC = 23:37 IST (1:07 pm New York)
   workflow_dispatch:

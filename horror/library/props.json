@@ -325,6 +325,16 @@
    "h": 240,
    "kind": "object",
    "prompt": "A retro mechanical wind-up monkey in a faded red vest, featuring bulging glassy eyes, an unsettling toothy grimace, and two tarnished brass cymbals poised to strike."
+  },
+  "chattering_teeth": {
+   "h": 65,
+   "kind": "object",
+   "prompt": "An oversized wind-up novelty set of plastic teeth with unnervingly realistic gums and a winding key, posed mid-clatter on tiny yellow walking feet."
+  },
+  "aye_aye": {
+   "h": 190,
+   "kind": "animal",
+   "prompt": "A scraggly nocturnal aye-aye lemur with giant unblinking yellow saucer eyes, oversized bat-like ears, and one absurdly long spindly finger pointing inquisitively."
   }
  }
 }

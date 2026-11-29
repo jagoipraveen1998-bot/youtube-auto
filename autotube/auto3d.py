@@ -49,7 +49,7 @@ Hard rules (the channel must stay advertiser-friendly):
 - No blood, gore, injuries shown, weapons, killing on screen, drugs, alcohol abuse, sex, nudity, swearing, slurs, suicide or self-harm,
   no jokes about real tragedies, groups of people, religion or politics. Death is fine as a comic idea (funerals, ghosts, wills, the Grim Reaper).
 - Only our own invented characters with ordinary first names. No real people, celebrities, brands, films, games or copyrighted characters.
-- 9 to 12 lines, 70 to 105 words in total (30 to 40 seconds read aloud). Each line at most 20 words, one clear picture per line.
+- 9 to 11 lines, 65 to 90 words in total (30 to 38 seconds read aloud). Each line at most 16 words, one clear picture per line.
 - Line 1 starts "One day" and states the strange situation at once. The title starts "What If" or "My"/"I" and is under 70 characters, no hashtags.
 - A quoted line is spoken by the character who says it (put the words in double quotes inside the text).
 - Do not reuse an idea already done: {used}
@@ -141,7 +141,7 @@ def check(raw: dict) -> dict:
                       "chars": chars, "speaker": sp, "cam": cam, "focus": focus, "pop": pop, "icon": icon,
                       "sfx": _pick(b.get("sfx"), SFX, "none"), "twist": bool(b.get("twist"))})
     words = sum(len(l["text"].split()) for l in lines)
-    if not 8 <= len(lines) <= 13 or not 60 <= words <= 125:
+    if not 8 <= len(lines) <= 12 or not 55 <= words <= 100:
         raise ValueError(f"{len(lines)} lines, {words} words")
     if not any(l["twist"] for l in lines):
         lines[-1]["twist"] = True

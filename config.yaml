@@ -58,6 +58,7 @@ explainers:
   sections: 8                        # sections per video; about 4 minutes in all
   illustrate:                        # painted shots: a new picture every few seconds
     enabled: true
+    until: "2026-12-29"               # 30 days (30 Nov - 29 Dec 2026, IST); after this the automatic comedies stop
     providers: ["cloudflare", "gemini"]   # tried in order; Cloudflare's daily allowance is free
     cloudflare_model: "@cf/black-forest-labs/flux-1-schnell"   # Apache-2.0, fine for a monetised channel
     cloudflare_steps: 6              # 4-8; ~80 images a day fit in the free allowance at 6

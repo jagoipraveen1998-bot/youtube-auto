@@ -2,8 +2,11 @@ name: Horror shorts (CreepyCartoonTales)
 
 on:
   schedule:
-    # one a day (each Short is a bigger build now); GitHub often starts scheduled runs 10-40 minutes late
-    - cron: "7 14 * * *"    # 14:07 UTC = 19:37 IST (8:07 am New York, 10:07 pm Manila), out by ~20:00
+    # four a day (Praveen, 29 Nov 2026: daily dark-comedy Shorts); GitHub often starts scheduled runs 10-40 minutes late
+    - cron: "7 3 * * *"     # 03:07 UTC = 08:37 IST (11:07 am Manila)
+    - cron: "7 8 * * *"     # 08:07 UTC = 13:37 IST (4:07 pm Manila)
+    - cron: "7 14 * * *"    # 14:07 UTC = 19:37 IST (9:07 am New York, 10:07 pm Manila)
+    - cron: "7 18 * * *"    # 18:07 UTC = 23:37 IST (1:07 pm New York)
   workflow_dispatch:
     inputs:
       mode:
@@ -34,6 +37,8 @@ jobs:
       frames: ${{ steps.make.outputs.frames }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}      # the branch as it is NOW: a run that waited in the queue sees the history the run before it saved
 
       - uses: actions/setup-python@v5
         with:
@@ -75,6 +80,7 @@ jobs:
         timeout-minutes: 170
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_HORROR_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}

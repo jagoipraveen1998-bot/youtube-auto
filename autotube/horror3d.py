@@ -36,6 +36,35 @@ def line_frames(timing: list[dict], tail: float = TAIL) -> tuple[list[dict], int
     return out, total
 
 
+def _word_frames(story: dict, take: Path | None, shots: list[dict], timing: list[dict]):
+    """shots[k]["words"] = [[word, first frame, last frame], ...]: when each word is spoken. Exact when the take came
+    with word timings (ElevenLabs writes take.words.json), otherwise spread over the line by word length."""
+    import re as _re
+    exact = None
+    wj = take.with_suffix(".words.json") if take else None
+    if wj is None or not wj.exists():
+        wj = (take.parent / "take.words.json") if take else None
+    if wj is not None and wj.exists():
+        try:
+            exact = json.loads(wj.read_text(encoding="utf-8"))
+            if len(exact) != len(shots):
+                exact = None
+        except Exception:
+            exact = None
+    sp = float(story.get("speed") or 1.0)
+    for k, s in enumerate(shots):
+        if exact:
+            s["words"] = [[w, int(round(a / sp * FPS)), int(round(b / sp * FPS))] for w, a, b in exact[k]["words"]]
+            continue
+        words = _re.findall(r"[A-Za-z0-9'][A-Za-z0-9'.,!?;:\-]*", story["beats"][k]["line"].replace("*", ""))
+        t0, t1 = timing[k]["start"] * FPS, timing[k]["end"] * FPS
+        wts = [len(w) + 2 for w in words]; tot = sum(wts) or 1; acc = t0; out = []
+        for w, wt in zip(words, wts):
+            d = (t1 - t0) * wt / tot
+            out.append([w, int(round(acc)), int(round(acc + d))]); acc += d
+        s["words"] = out
+
+
 def _captions(frames_dir: Path, lines: list[str], shots: list[dict], total: int, cta: str = ""):
     """Yield every frame as JPEG bytes with the word-by-word caption burned in."""
     from io import BytesIO
@@ -43,6 +72,13 @@ def _captions(frames_dir: Path, lines: list[str], shots: list[dict], total: int,
     fonts = ["/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
              "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"]
     font = ImageFont.truetype(next(f for f in fonts if Path(f).exists()), 64)
+    fpath = next(f for f in fonts if Path(f).exists())
+    big = 128
+    _fc = {}
+    def _font_cap(n):
+        if n not in _fc:
+            _fc[n] = ImageFont.truetype(fpath, n)
+        return _fc[n]
     for f in range(total):
         im = Image.open(frames_dir / f"f{f:05d}.jpg").convert("RGB")
         cx, wrap = im.width / 2, min(920, im.width * 0.7)
@@ -64,30 +100,40 @@ def _captions(frames_dir: Path, lines: list[str], shots: list[dict], total: int,
             d.rounded_rectangle((cx - wmax / 2 - 44, y0 - 26, cx + wmax / 2 + 44, y0 + len(rows) * 84 + 14), 34, fill=(20, 12, 28, 215))
             for i, row in enumerate(rows):
                 d.text((cx - d.textlength(row, font=font) / 2, y0 + i * 84), row, font=font, fill=(255, 225, 74), stroke_width=4, stroke_fill=(20, 12, 28))
-        elif k is not None:
-            d = ImageDraw.Draw(im)
-            words = lines[k].split()
-            said = shots[k].get("said", shots[k]["b"])                      # frame where the line's last word ends
-            shown = min(len(words), int((f - shots[k]["a"]) / max(1, said - shots[k]["a"]) * len(words)) + 1)
-            rows, cur = [], ""
-            for w in words:
-                t = (cur + " " + w).strip()
-                if d.textlength(t, font=font) > wrap and cur:
-                    rows.append(cur); cur = w
-                else:
-                    cur = t
-            rows.append(cur)
-            y, n = base - (len(rows) - 1) * 42, 0
-            for row in rows:
-                x = cx - d.textlength(row, font=font) / 2
-                for w in row.split():
-                    if n < shown:
-                        d.text((x, y), w, font=font, fill=(255, 225, 74) if n == shown - 1 else (255, 255, 255),
-                               stroke_width=9, stroke_fill=(20, 12, 28))
-                    x += d.textlength(w + " ", font=font); n += 1
-                y += 84
+        elif k is not None and shots[k].get("words"):
+            # one word at a time, big, popping in on the word (Rick's Clips / top story Shorts)
+            ws = shots[k]["words"]
+            j = max((i for i, w in enumerate(ws) if w[1] <= f), default=None)
+            if j is not None and f <= max(ws[j][2], (ws[j + 1][1] - 1) if j + 1 < len(ws) else shots[k].get("said", shots[k]["b"])) + 3:
+                d = ImageDraw.Draw(im)
+                word = ws[j][0].strip(".,;:!?\"'")
+                age = f - ws[j][1]
+                size = int(big * (1.18 if age <= 1 else 1.07 if age <= 3 else 1.0))
+                fnt = _font_cap(size)
+                while d.textlength(word, font=fnt) > im.width * 0.86 and size > 50:
+                    size -= 6; fnt = _font_cap(size)
+                col = (255, 225, 74) if (lines[k].strip().startswith("*") or word.isupper() or j == len(ws) - 1) else (255, 255, 255)
+                d.text((cx - d.textlength(word, font=fnt) / 2, base - size * 0.6), word, font=fnt, fill=col,
+                       stroke_width=max(8, size // 9), stroke_fill=(20, 12, 28))
         buf = BytesIO(); im.save(buf, "JPEG", quality=93)
         yield f, im, buf.getvalue()
+
+
+def _mouth_track(voice, total: int) -> str:
+    """Per frame: how open a speaking mouth is (0-9) and its shape (A open, E wide, O round), read from the voice itself,
+    so a character's lips follow the real words. Two characters per frame, e.g. '0A5E7O'."""
+    v = np.asarray(voice, dtype=np.float64); hop = ha.SR / FPS; out = []
+    rms = []; zc = []
+    for f in range(total):
+        a, b = int(f * hop), int((f + 1) * hop); seg = v[a:b] if a < len(v) else np.zeros(1)
+        if len(seg) < 2: seg = np.zeros(2)
+        rms.append(float(np.sqrt(np.mean(seg ** 2)))); zc.append(float(np.mean(np.abs(np.diff(np.sign(seg)))) / 2))
+    rms = np.array(rms); ref = np.percentile(rms[rms > 0], 95) if (rms > 0).any() else 1.0
+    for f in range(total):
+        lv = int(np.clip(rms[f] / max(ref, 1e-9) * 9, 0, 9)); lv = 0 if lv < 2 else lv
+        shape = "E" if zc[f] > 0.16 else ("O" if zc[f] < 0.05 else "A")
+        out.append(f"{lv}{shape}")
+    return "".join(out)
 
 
 def render_frames(web: Path, frames: Path, total: int, machines: int = 1, k: int = 0) -> None:
@@ -128,13 +174,20 @@ def make_short(story: dict, take: Path | None, work: Path, stage: str = "all"):
     shots, total = line_frames(timing, 3.4 if story.get("cta") else TAIL)       # hold longer when an end line is shown
     for s, t in zip(shots, timing):
         s["said"] = int(round(t["end"] * FPS))
+    _word_frames(story, take, shots, timing)
     need = int((src / "LINES").read_text().strip()) if (src / "LINES").exists() else len(shots)
     if len(shots) != need:
         raise ValueError(f"the 3D set '{name}' was built for {need} lines but the script has {len(shots)}")
     shutil.rmtree(web, ignore_errors=True)
     shutil.copytree(KIT / "web", web)
     shutil.copy(src / "story.js", web / "story.js")
-    (web / "timing.js").write_text(f"export const TIMING = {json.dumps(shots)};\nexport const TOTAL = {total};\n", encoding="utf-8")
+    if (src / "plan.js").exists():               # an automatic story: the staging plan the set is built from
+        shutil.copy(src / "plan.js", web / "plan.js")
+    if story.get("plan"):
+        (web / "plan.js").write_text(f"export const PLAN = {json.dumps(story['plan'], ensure_ascii=False)};\n", encoding="utf-8")
+    (web / "timing.js").write_text(f"export const TIMING = {json.dumps(shots)};\nexport const TOTAL = {total};\n"
+                                   f"export const WORDS = {json.dumps([s.get('words', []) for s in shots])};\n"
+                                   f"export const VOICE = {json.dumps(_mouth_track(voice, total))};\n", encoding="utf-8")
     log(f"3D Short '{name}': {len(shots)} shots, {total} frames ({total / FPS:.1f}s)")
     shutil.rmtree(frames, ignore_errors=True)
     if stage == "prepare":
@@ -149,6 +202,8 @@ def _finish(story, work, src, name, shots, total, voice, frames):
     # sound: the voice on top of the set's own room tone, knocks, creaks and music
     spec = importlib.util.spec_from_file_location("sound3d", src / "sound.py")
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    if story.get("plan"):
+        mod.PLAN = story["plan"]
     n_s = int(total / FPS * ha.SR)
     bed = mod.build(shots, total, FPS, ha.SR)[:n_s]
     v = np.zeros(n_s); v[:min(n_s, len(voice))] = voice[:n_s]

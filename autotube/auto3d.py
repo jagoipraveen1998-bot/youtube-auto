@@ -180,7 +180,7 @@ def write_auto(cfg: dict, used: list[str]) -> dict:
             slug = re.sub(r"[^a-z0-9]+", "-", plan["title"].lower()).strip("-")[:36]
             story = {"story_id": f"auto-{slug}-{random.randint(100, 999)}", "title": plan["title"], "description": plan["description"],
                      "beats": [{"line": l["text"], "twist": l["twist"], "speaker": l["speaker"]} for l in plan["lines"]],
-                     "three_d": "auto", "plan": plan, "pace": "brisk", "cta": plan["cta"], "hashtags": plan["hashtags"],
+                     "three_d": "auto", "plan": plan, "pace": "brisk", "part": None, "cta": plan["cta"], "hashtags": plan["hashtags"],
                      "tags": [t.strip("#") for t in plan["hashtags"]] + ["comedy", "dark humor", "animation", "twist"]}
             tw = next(i for i, l in enumerate(plan["lines"]) if l["twist"])
             story["cover_line"], story["cover_offset"] = tw, 8

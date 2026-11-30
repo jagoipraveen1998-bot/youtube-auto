@@ -42,8 +42,16 @@ HAIRS = ["short", "long", "bun", "pigtails", "bald"]
 EXTRAS = ["glasses", "moustache", "beard", "cap", "bowtie", "tie", "apron", "stout"]
 
 PROMPT = """You write and stage ONE short animated comedy for the YouTube channel "Twist Tales" (original cartoon stories, each ends with a twist).
-Style: DARK HUMOUR. Ironic, deadpan, a little mean, about death, money, bad luck, greedy relatives, karma, ghosts, funerals, wills,
-horrible bosses, lazy heirs. The punchline twist lands in the LAST one or two lines and must be genuinely funny and surprising.
+Style: an adult animated sitcom (think rude, fast, absurd American cartoon comedy) with DARK HUMOUR: ironic, deadpan, a little mean,
+about death, money, bad luck, greedy relatives, karma, ghosts, funerals, wills, horrible bosses, lazy heirs, dumb dads, smug neighbours.
+Make it HILARIOUS, not just clever:
+- a joke in EVERY line, rapid-fire; no line only sets up the plot
+- one CUTAWAY GAG in the middle: a line that starts "Like the time..." or "This was worse than the time..." and jumps to a different
+  place for one absurd, unrelated moment (stage it in that other place), then the story carries on as if nothing happened
+- characters are confidently stupid, petty or awkward; say the quiet part out loud; a deadpan narrator who undercuts them
+- escalate: each beat more ridiculous than the last; one awkward silence beat is allowed ("..." and a stare)
+- the twist in the LAST one or two lines is the biggest laugh: surprising, a little cruel, and it makes sense looking back
+Write your own jokes and characters; never borrow lines, names or characters from any real show.
 
 Hard rules (the channel must stay advertiser-friendly):
 - No blood, gore, injuries shown, weapons, killing on screen, drugs, alcohol abuse, sex, nudity, swearing, slurs, suicide or self-harm,
@@ -64,7 +72,7 @@ Stage every line using ONLY these words:
 - icon: optional {{"kind": {icons}, "near": a character name}} a picture that appears beside them
 - sfx: {sfx}
 - twist: true only on the line where the twist lands
-Use close-ups on the funniest reactions (at least 3), vary the camera, keep most lines in 2 to 4 places so the story is easy to follow.
+Use close-ups on the funniest reactions (at least 3), put a pop word on every punchline, vary the camera, keep the main story in 2 to 3 places (plus the cutaway) so it is easy to follow.
 
 Cast: 2 to 4 characters, each {{"name": ..., "look": {{"kind": {kinds}, "hair": {hairs}, "hair_color": {hairc}, "skin": {skins},
 "outfit": {colors}, "extras": [any of {extras}]}}}}. Make each character look clearly different.
@@ -175,7 +183,7 @@ def write_auto(cfg: dict, used: list[str]) -> dict:
         model = alive[attempt % len(alive)]
         try:
             resp = client.models.generate_content(model=model, contents=prompt,
-                                                  config=types.GenerateContentConfig(response_mime_type="application/json", temperature=1.0))
+                                                  config=types.GenerateContentConfig(response_mime_type="application/json", temperature=1.1))
             plan = check(json.loads(resp.text))
             slug = re.sub(r"[^a-z0-9]+", "-", plan["title"].lower()).strip("-")[:36]
             story = {"story_id": f"auto-{slug}-{random.randint(100, 999)}", "title": plan["title"], "description": plan["description"],

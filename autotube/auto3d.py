@@ -149,7 +149,7 @@ def check(raw: dict) -> dict:
                       "chars": chars, "speaker": sp, "cam": cam, "focus": focus, "pop": pop, "icon": icon,
                       "sfx": _pick(b.get("sfx"), SFX, "none"), "twist": bool(b.get("twist"))})
     words = sum(len(l["text"].split()) for l in lines)
-    if not 8 <= len(lines) <= 12 or not 55 <= words <= 100:
+    if not 8 <= len(lines) <= 12 or not 55 <= words <= 118:
         raise ValueError(f"{len(lines)} lines, {words} words")
     if not any(l["twist"] for l in lines):
         lines[-1]["twist"] = True

@@ -62,7 +62,9 @@ Hard rules (the channel must stay advertiser-friendly):
 - 9 to 11 lines, 65 to 90 words in total (30 to 38 seconds read aloud). Each line at most 16 words, one clear picture per line.
 - Line 1 starts "One day" and states the strange situation at once. The title starts "What If" or "My"/"I" and is under 70 characters, no hashtags.
 - A quoted line is spoken by the character who says it (put the words in double quotes inside the text).
-- Do not reuse an idea already done: {used}
+- Every Short must be a NEW idea. These were already posted, so do not write anything with the same situation, relative, prize or twist:
+{used}
+  (for example: if a rich uncle's will or fortune is on that list, pick something else entirely: a job, a date, a neighbour, a holiday, a pet, a school, a wedding...)
 
 Stage every line using ONLY these words:
 - place: {places}
@@ -165,13 +167,31 @@ def check(raw: dict) -> dict:
             "cast": cast, "lines": lines}
 
 
+def _words(t: str) -> set:
+    stop = {"one", "day", "the", "a", "an", "my", "his", "her", "to", "of", "and", "in", "on", "for", "who", "whoever", "was", "is", "it", "at", "with", "what", "if", "i", "me", "us", "first"}
+    return {w for w in re.findall(r"[a-z]+", t.lower()) if w not in stop and len(w) > 2}
+
+
+def _repeat(plan: dict, done: list[str]) -> bool:
+    """True when the new title or opening line shares most of its words with one already posted."""
+    new = [_words(plan["title"]), _words(plan["lines"][0]["text"])]
+    for u in done:
+        old = [_words(u.split(": ", 1)[0][5:].rsplit("-", 1)[0].replace("-", " ")), _words(u.split(": ", 1)[-1])]
+        for a in new:
+            for b in old:
+                if a and b and len(a & b) / min(len(a), len(b)) >= 0.5:
+                    return True
+    return False
+
+
 def write_auto(cfg: dict, used: list[str]) -> dict:
     """Write and stage today's comedy; returns a story ready for the 3D 'auto' set."""
     from google import genai
     from google.genai import types
 
     client = genai.Client(api_key=env("GEMINI_API_KEY"), http_options=types.HttpOptions(timeout=240_000))
-    prompt = PROMPT.format(used="; ".join(u.split(": ", 1)[-1][:70] for u in used[-40:]) or "none yet",
+    done = [u for u in used if u.startswith("auto-")][-60:]
+    prompt = PROMPT.format(used="\n".join("  - " + u.split(": ", 1)[0][5:].rsplit("-", 1)[0].replace("-", " ") + ": " + u.split(": ", 1)[-1][:90] for u in done) or "  none yet",
                            places=", ".join(f"{k} ({v})" for k, v in PLACES.items()), exprs="|".join(EXPRS), poses="|".join(POSES),
                            icons="|".join(ICONS), sfx="|".join(SFX), kinds="|".join(KINDS), hairs="|".join(HAIRS),
                            hairc="|".join(HAIRC), skins="|".join(SKINS), colors="|".join(COLORS), extras=", ".join(EXTRAS))
@@ -188,6 +208,8 @@ def write_auto(cfg: dict, used: list[str]) -> dict:
             resp = client.models.generate_content(model=model, contents=prompt,
                                                   config=types.GenerateContentConfig(response_mime_type="application/json", temperature=1.1))
             plan = check(json.loads(resp.text))
+            if _repeat(plan, done):
+                raise ValueError(f"too close to an earlier Short: {plan['title']}")
             slug = re.sub(r"[^a-z0-9]+", "-", plan["title"].lower()).strip("-")[:36]
             story = {"story_id": f"auto-{slug}-{random.randint(100, 999)}", "title": plan["title"], "description": plan["description"],
                      "beats": [{"line": l["text"], "twist": l["twist"], "speaker": l["speaker"]} for l in plan["lines"]],

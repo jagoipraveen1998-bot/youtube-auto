@@ -90,6 +90,24 @@ def main():
     force_auto = args.story == "auto"               # dispatch with story=auto: make today's automatic comedy even if scripts are waiting
     if force_auto:
         args.story = None
+    a3 = hcfg.get("auto3d", {})
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and a3.get("slots") and a3.get("from"):
+        # GitHub starts scheduled runs late or drops them, so the workflow wakes every hour and makes a Short only when
+        # fewer have gone out since the campaign began than the slots that have passed (one per run, catching up)
+        now = datetime.now(IST); start = datetime.fromisoformat(str(a3["from"])).date()
+        end = datetime.fromisoformat(str(a3.get("until", "2999-12-31"))).date()
+        due, d = 0, start
+        while d <= min(now.date(), end):
+            for hm in a3["slots"]:
+                h, mi = map(int, str(hm).split(":"))
+                if datetime(d.year, d.month, d.day, h, mi, tzinfo=IST) <= now:
+                    due += 1
+            d += timedelta(days=1)
+        done = sum(1 for v in hist["videos"] if str(v.get("date", ""))[:10] >= str(a3["from"]))
+        if done >= due:
+            log(f"On schedule: {done} Shorts out of {due} due since {a3['from']}; nothing to make this hour")
+            return
+        log(f"{due - done} Short(s) behind ({done} of {due} since {a3['from']}): making one now")
     if args.story and ("script_queue" in args.story or "horror/episodes" in args.story):   # an approved script (word for word): a queued Short, or a series episode
         script = json.loads(Path(args.story).read_text(encoding="utf-8"))
         log(f"Approved script (remake): {script['id']}")

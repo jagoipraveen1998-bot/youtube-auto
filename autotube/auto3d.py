@@ -196,6 +196,8 @@ def write_auto(cfg: dict, used: list[str]) -> dict:
                 story["cover_text"] = plan["cover"]
             log(f"Comedy written and staged by {model}: '{plan['title']}' ({len(plan['lines'])} lines, "
                 f"{sum(len(l['text'].split()) for l in plan['lines'])} words, {len({l['place'] for l in plan['lines']})} places)")
+            for k, l in enumerate(plan["lines"], 1):
+                log(f"  {k}. [{l['place']}, {l['cam']}] {l['text']}")
             return story
         except Exception as exc:
             last = exc

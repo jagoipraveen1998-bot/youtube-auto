@@ -87,11 +87,14 @@ def main():
     shutil.rmtree(out, ignore_errors=True)
     work.mkdir(parents=True)
 
+    catch_up = args.story == "catchup"              # the clock workflow's hourly wake-up: same rules as a scheduled run
+    if catch_up:
+        args.story = None
     force_auto = args.story == "auto"               # dispatch with story=auto: make today's automatic comedy even if scripts are waiting
     if force_auto:
         args.story = None
     a3 = hcfg.get("auto3d", {})
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and a3.get("slots") and a3.get("from"):
+    if (catch_up or os.environ.get("GITHUB_EVENT_NAME") == "schedule") and a3.get("slots") and a3.get("from"):
         # GitHub starts scheduled runs late or drops them, so the workflow wakes every hour and makes a Short only when
         # fewer have gone out since the campaign began than the slots that have passed (one per run, catching up)
         now = datetime.now(IST); start = datetime.fromisoformat(str(a3["from"])).date()

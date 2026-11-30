@@ -55,6 +55,7 @@ Write your own jokes and characters; never borrow lines, names or characters fro
 Before answering, quietly draft three completely different stories and send only the one that would make a room of adults laugh hardest.
 
 Hard rules (the channel must stay advertiser-friendly):
+- Never put children, babies, prams or animals in danger, and nobody is pushed into traffic or hurt as a gag.
 - No blood, gore, injuries shown, weapons, killing on screen, drugs, alcohol abuse, sex, nudity, swearing, slurs, suicide or self-harm,
   no jokes about real tragedies, groups of people, religion or politics. Death is fine as a comic idea (funerals, ghosts, wills, the Grim Reaper).
 - Only our own invented characters with ordinary first names. No real people, celebrities, brands, films, games or copyrighted characters.
@@ -175,7 +176,8 @@ def write_auto(cfg: dict, used: list[str]) -> dict:
                            icons="|".join(ICONS), sfx="|".join(SFX), kinds="|".join(KINDS), hairs="|".join(HAIRS),
                            hairc="|".join(HAIRC), skins="|".join(SKINS), colors="|".join(COLORS), extras=", ".join(EXTRAS))
     models = pick_models(client, cfg.get("ai", {}).get("gemini_model", "auto"))
-    models = models + [m for m in ("gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite") if m not in models]
+    models = models + [m for m in ("gemini-2.5-flash", "gemini-flash-latest") if m not in models]
+    models = [m for m in models if "lite" not in m]          # the lite models write weak jokes: if the big ones are busy, wait for the next hour
     dead, last = set(), None
     for attempt in range(12):
         alive = [m for m in models if m not in dead]

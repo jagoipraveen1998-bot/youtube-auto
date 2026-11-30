@@ -1,0 +1,43 @@
+name: Clock (hourly wake-up for the Shorts)
+
+# GitHub's own schedule for this repo starts runs hours late or not at all, so this workflow keeps time itself:
+# one job stays awake for ~5h40m, asks the Shorts workflow to catch up at :07 past every hour (it only makes a Short
+# when we are behind the slots in config.yaml), then starts the next clock before it ends. The cron lines below
+# are only a backup that restarts the clock if the chain ever breaks.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 */6 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: clock
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Wake the Shorts workflow every hour
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          end=$(( $(date +%s) + 340*60 ))
+          while :; do
+            now=$(date +%s); min=$(date -u +%M); sec=$(date -u +%S)
+            wait=$(( ( (67 - 10#$min) % 60 ) * 60 - 10#$sec ))     # until :07 past the hour
+            [ $wait -le 0 ] && wait=$(( wait + 3600 ))
+            [ $(( now + wait )) -gt $end ] && break
+            echo "next wake-up in $(( wait / 60 )) min"; sleep $wait
+            gh workflow run horror-shorts.yml -R "$REPO" --ref main -f mode=full -f story=catchup && echo "woke the Shorts at $(date -u +%H:%M) UTC"
+          done
+      - name: Start the next clock
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run clock.yml -R "${{ github.repository }}" --ref main

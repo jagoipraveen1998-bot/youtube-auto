@@ -52,6 +52,7 @@ Make it HILARIOUS, not just clever:
 - escalate: each beat more ridiculous than the last; one awkward silence beat is allowed ("..." and a stare)
 - the twist in the LAST one or two lines is the biggest laugh: surprising, a little cruel, and it makes sense looking back
 Write your own jokes and characters; never borrow lines, names or characters from any real show.
+Before answering, quietly draft three completely different stories and send only the one that would make a room of adults laugh hardest.
 
 Hard rules (the channel must stay advertiser-friendly):
 - No blood, gore, injuries shown, weapons, killing on screen, drugs, alcohol abuse, sex, nudity, swearing, slurs, suicide or self-harm,
@@ -188,7 +189,7 @@ def write_auto(cfg: dict, used: list[str]) -> dict:
             slug = re.sub(r"[^a-z0-9]+", "-", plan["title"].lower()).strip("-")[:36]
             story = {"story_id": f"auto-{slug}-{random.randint(100, 999)}", "title": plan["title"], "description": plan["description"],
                      "beats": [{"line": l["text"], "twist": l["twist"], "speaker": l["speaker"]} for l in plan["lines"]],
-                     "three_d": "auto", "plan": plan, "pace": "brisk", "part": None, "cta": plan["cta"], "hashtags": plan["hashtags"],
+                     "three_d": "auto", "plan": plan, "pace": "brisk", "speed": 1.1, "part": None, "cta": plan["cta"], "hashtags": plan["hashtags"],
                      "tags": [t.strip("#") for t in plan["hashtags"]] + ["comedy", "dark humor", "animation", "twist"]}
             tw = next(i for i, l in enumerate(plan["lines"]) if l["twist"])
             story["cover_line"], story["cover_offset"] = tw, 8

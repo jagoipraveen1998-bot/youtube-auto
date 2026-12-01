@@ -116,7 +116,7 @@
     "offscreen": false,
     "text": "Rita, I'm fixing the microwave with a fork. What could go wrong?",
     "place": "kitchen",
-    "light": "night",
+    "light": "day",
     "chars": [
      {
       "name": "Doug",
@@ -126,7 +126,7 @@
      }
     ],
     "speaker": "Doug",
-    "cam": "wide",
+    "cam": "medium",
     "focus": null,
     "pop": {
      "word": "fork",
@@ -142,7 +142,7 @@
     "offscreen": false,
     "text": "Mom. Dad's inside the microwave now.",
     "place": "kitchen",
-    "light": "night",
+    "light": "day",
     "chars": [
      {
       "name": "Rita",

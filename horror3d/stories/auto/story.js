@@ -64,7 +64,8 @@ PL.forEach((l, i) => {
   const id = IDS[i], k = l.place, xs = l.chars.map((c) => SLOT[c.slot][0]), cx = xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0;
   const side = (i % 2 ? -1 : 1);
   const wide = OUTDOOR.has(k) ? { pos: at(k)(cx * 0.4 + side * 1.4, 1.9, 5.4), look: at(k)(cx * 0.6, 1.25, -1.6), fov: 54 } : { pos: at(k)(side * 1.9, 2.1, 3.2), look: at(k)(cx * 0.5, 1.15, -1.8), fov: 62 };   // indoors the camera stays inside the room
-  const medium = { pos: at(k)(cx * 0.7 + side * 0.4, 1.5, OUTDOOR.has(k) ? 3.4 : 3.2), look: at(k)(cx, 1.22, -1.4), fov: 48 };
+  const medium = PLAN.dialogue ? { pos: at(k)(cx * 0.8 + side * 0.3, 1.45, OUTDOOR.has(k) ? 2.5 : 2.3), look: at(k)(cx, 1.3, -1.4), fov: 50 }   // sitcom framing: knees up
+    : { pos: at(k)(cx * 0.7 + side * 0.4, 1.5, OUTDOOR.has(k) ? 3.4 : 3.2), look: at(k)(cx, 1.22, -1.4), fov: 48 };
   const base = l.cam === 'wide' ? wide : medium;
   const ks = [base];
   if (l.cam === 'push' || l.cam === 'wide') { const w = l.pop ? l.pop.word : midWord(l), tgt = at(k)(cx, 1.35, -1.45); ks.push({ pos: lerp3(base.pos, tgt, 0.22), look: tgt, fov: base.fov - 4, at: w }); }
@@ -342,7 +343,14 @@ const BUILD = {
   hospital: (ctx, G, night) => { const { THREE, add, box, toon, texM, P } = ctx;
     roomShell(ctx, G, { w: 9, d: 7, h: 3.1, wall: toon({ color: '#cfe8e0' }), floor: texM(P.planks(91), 3, 3, '#b8c4c8'), ceil: toon({ color: '#f4f4f0' }), win: [1.6, 3.8, 1.0, 2.6] });
     windowView(ctx, G, 2.7, 1.8, -3.5, 2.2, 1.6, night);
-    add(box(2.1, 0.5, 1.0), toon({ color: '#c8ccd4' }), -3.0, 0.55, -2.4, G); add(box(2.0, 0.2, 0.95), toon({ color: '#ffffff' }), -3.0, 0.9, -2.4, G); add(box(2.0, 0.12, 0.96), toon({ color: '#8ac0e8' }), -2.8, 1.0, -2.4, G);
+    const bx = -0.6, bz = -2.85;                                       // the bed sits behind the cast, side-on to the camera
+    add(box(2.1, 0.5, 1.0), toon({ color: '#c8ccd4' }), bx, 0.55, bz, G); add(box(2.0, 0.2, 0.95), toon({ color: '#ffffff' }), bx, 0.9, bz, G); add(box(1.4, 0.12, 0.96), toon({ color: '#8ac0e8' }), bx + 0.3, 1.02, bz, G);
+    add(box(0.45, 0.14, 0.7), toon({ color: '#ffffff' }), bx - 0.75, 1.06, bz, G); for (const s of [-1, 1]) add(box(0.06, 0.9, 1.0), toon({ color: '#9aa4b0' }), bx + s * 1.05, 0.75, bz, G);
+    for (const s of [-1, 1]) for (const t of [-1, 1]) add(new THREE.CylinderGeometry(0.06, 0.06, 0.06, 10), toon({ color: '#2a2a30' }), bx + s * 0.9, 0.05, bz + t * 0.4, G);
+    add(new THREE.CylinderGeometry(0.02, 0.02, 1.9, 8), toon({ color: '#c8ccd4' }), bx + 1.4, 0.95, bz, G); add(box(0.22, 0.32, 0.08), new THREE.MeshBasicMaterial({ color: '#d8f0ff', transparent: true, opacity: 0.8 }), bx + 1.4, 1.75, bz, G);
+    add(box(0.05, 0.05, 2.6), toon({ color: '#c8ccd4' }), 3.6, 2.6, -2.2, G); for (let k = 0; k < 7; k++) add(box(0.1, 2.2, 0.32), toon({ color: k % 2 ? '#8ac8c0' : '#9ad4cc' }), 3.6, 1.45, -3.3 + k * 0.32, G);
+    const sg = SETS.canvasPlane(ctx, 1.4, 0.36, 256, G, { lit: true }); sg.draw('billing', sign('BILLING  →', '#c8323a', '#ffffff')); sg.mesh.position.set(-3.0, 2.45, -3.43);
+    plant(ctx, G, -4.0, -3.0, 1.0); chair(ctx, G, 1.9, -2.8, 0, '#6a8ab8');
     const mon = SETS.canvasPlane(ctx, 0.7, 0.5, 256, G, { lit: true }); mon.mesh.position.set(-1.2, 1.9, -3.38); add(box(0.8, 0.6, 0.1), toon({ color: '#1e1e24' }), -1.2, 1.9, -3.45, G);
     mon.draw('m', (g, w, h) => { g.fillStyle = '#04140c'; g.fillRect(0, 0, w, h); g.strokeStyle = '#3aff8a'; g.lineWidth = 5; g.beginPath(); for (let x = 0; x < w; x += 4) { const ph = x % 120; g.lineTo(x, h * 0.55 - (ph > 50 && ph < 60 ? 70 : ph > 60 && ph < 66 ? -30 : 0)); } g.stroke(); }); },
   classroom: (ctx, G, night) => { const { add, box, toon, texM, P } = ctx;
@@ -448,7 +456,7 @@ export const fxAt = (f) => {
   const S = shotAt(f), i = IDS.indexOf(S.id), l = PL[i], out = [];
   const anchor = (name) => { const c = l.chars.find((x) => x.name === name) || l.chars[0]; return c ? [posOf(l.place, c.slot), CAST[c.name].s] : [at(l.place)(0, 0, -1.5), 0.76]; };
   if (l.pop) { const a = K.wordF(S, l.pop.word), [p, s] = anchor(l.speaker !== 'narrator' ? l.speaker : (l.focus || (l.chars[0] || {}).name)), dur = 20;
-    if (f >= a && f < a + dur) out.push(fx('pop' + q(ramp(f, a, a + dur), 1), word(l.pop.text, ramp(f, a, a + dur), POPC[l.pop.color] || '#ffd23f'), [p[0], p[1] + (PLAN.dialogue ? 2.0 * s + 0.1 : 2.35 * s + 0.35), p[2] + 0.3], 0.5, { order: 8 })); }
+    if (f >= a && f < a + dur) out.push(fx('pop' + q(ramp(f, a, a + dur), 1), word(l.pop.text, ramp(f, a, a + dur), POPC[l.pop.color] || '#ffd23f'), [PLAN.dialogue ? p[0] * 0.55 : p[0], p[1] + (PLAN.dialogue ? 2.0 * s + 0.1 : 2.35 * s + 0.35), p[2] + 0.3], 0.5, { order: 8 })); }
   if (l.icon) { const [p, s] = anchor(l.icon.near), a = S.a + 6, t = Math.min(1, (f - a) / 10);
     if (f >= a) out.push(fx('ic' + l.icon.kind + q(t, 1), (pp) => { const g = pp.g; g.save(); g.translate(300, 500); const k = 0.4 + 0.6 * t + Math.sin(f * 0.15) * 0.03; g.scale(k, k); g.translate(-300, -500); ICON[l.icon.kind](g); g.restore(); },
       [p[0] + 0.62 * s * (p[0] > ORIG[l.place][0] ? -1 : 1), p[1] + 1.25 * s, p[2] + 0.25], 0.26, { order: 7 })); }

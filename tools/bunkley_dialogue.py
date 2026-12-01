@@ -19,8 +19,8 @@ DLG = {
 ]),
 "microwave-dad": dict(title="My Dad Fixed The Microwave With A Fork", cta="Tag a friend who fixes everything with a fork",
   description="Doug tried to fix the microwave. Now he IS the microwave, and honestly the family prefers it. Would your family notice?", cover=["DAD IS", "A MICROWAVE"], lines=[
- ("Rita, I'm fixing the microwave with a fork. What could go wrong?", f"kitchen/night; wide; {D}@C=grin,up; say={D}; pop=fork:FORK!:yellow; note=very confident"),
- ("Mom. Dad's inside the microwave now.", f"kitchen/night; medium; {R}@L=shock,hang; {T}@R=dazed,phone; say={T}; pop=now:DING!:white; sfx=crash; note=flat"),
+ ("Rita, I'm fixing the microwave with a fork. What could go wrong?", f"kitchen; medium; {D}@C=grin,up; say={D}; pop=fork:FORK!:yellow; note=very confident"),
+ ("Mom. Dad's inside the microwave now.", f"kitchen; medium; {R}@L=shock,hang; {T}@R=dazed,phone; say={T}; pop=now:DING!:white; sfx=crash; note=flat"),
  ("Finally. Something in this house that turns off.", f"kitchen; close:{R}; {R}@C=relief,cheek; say={R}; pop=off:IT TURNS OFF:green; note=blissful sigh"),
  ("Rita, I can hear you. Please don't make popcorn.", f"kitchen; close:{R}; {R}@C=smug,hang; say={D}; off; note=muffled panic from inside a microwave"),
  ("Too late. A popcorn brand is sponsoring Dad.", f"kitchen; medium; {T}@C=grin,phone; {R}@R=grin,hang; say={T}; icon=money@{T}; pop=sponsoring:SPONSORED:yellow; sfx=cash"),

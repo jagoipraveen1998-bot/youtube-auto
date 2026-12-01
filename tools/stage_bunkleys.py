@@ -23,7 +23,7 @@ EXTRAS = {
     "Officer Mike": {"kind": "man", "hair": "short", "hair_color": "black", "skin": "brown", "outfit": "navy", "extras": ["cap", "moustache"]},
     "Lawyer": {"kind": "oldman", "hair": "bald", "hair_color": "grey", "skin": "pale", "outfit": "black", "extras": ["glasses", "bowtie"]},
     "Grim Reaper": {"kind": "man", "hair": "bald", "hair_color": "white", "skin": "pale", "outfit": "black", "extras": []},
-    "Filmmaker": {"kind": "man", "hair": "short", "hair_color": "grey", "skin": "light", "outfit": "green", "extras": ["glasses", "beard"]},
+    "Filmmaker": {"kind": "man", "hair": "short", "hair_color": "grey", "skin": "light", "outfit": "mustard", "extras": ["glasses", "beard"]},
     "Scientist": {"kind": "oldman", "hair": "short", "hair_color": "white", "skin": "tan", "outfit": "white", "extras": ["glasses"]},
     "Cashier": {"kind": "oldwoman", "hair": "bun", "hair_color": "grey", "skin": "brown", "outfit": "blue", "extras": ["glasses"]},
     "Waiter": {"kind": "man", "hair": "short", "hair_color": "black", "skin": "tan", "outfit": "black", "extras": ["bowtie"]},

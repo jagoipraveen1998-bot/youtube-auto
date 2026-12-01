@@ -72,5 +72,410 @@
    "v": "s9"
   }
  ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Dad Became A Life Coach",
+  "description": "Doug's life coaching worked a little too well. What's the worst advice you've ever paid for?",
+  "cta": "Tag a friend who gives terrible advice",
+  "hashtags": [
+   "#satire",
+   "#lifecoach",
+   "#funny"
+  ],
+  "cover": [
+   "LIFE",
+   "!COACH"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Cashier",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "grey",
+     "skin": "brown",
+     "outfit": "blue",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Fan",
+    "look": {
+     "kind": "woman",
+     "hair": "pigtails",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "pink",
+     "extras": []
+    }
+   }
+  ],
+  "lines": [
+   {
+    "text": "One day, Doug read half a self-help book and became a life coach.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "coach",
+     "text": "LIFE COACH",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "letter",
+     "near": "Doug"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "His first advice: \"If your job makes you sad, simply don't go.\"",
+    "place": "office",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "go",
+     "text": "DON'T GO",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "His second advice: \"If your rent makes you sad, simply don't pay.\"",
+    "place": "office",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "pay",
+     "text": "DON'T PAY",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "People loved it. Hundreds signed up. Doug charged them each fifty dollars.",
+    "place": "office",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Mr Pruitt",
+      "slot": "left",
+      "expr": "smile",
+      "pose": "hang"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "laugh",
+      "pose": "up"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "fifty",
+     "text": "$50",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Doug"
+    },
+    "sfx": "cash",
+    "twist": false
+   },
+   {
+    "text": "Like the time Doug sold \"invisible socks\" at a car boot sale. He made forty dollars.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "reach"
+     },
+     {
+      "name": "Cashier",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "invisible",
+     "text": "SOCKS?",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Within a month, all his clients had quit their jobs and lost their homes.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Fan",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "lost",
+     "text": "HOMELESS",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "They came to Doug for answers.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Fan",
+      "slot": "left",
+      "expr": "stern",
+      "pose": "point"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "point"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "knock",
+    "twist": false
+   },
+   {
+    "text": "Everyone stared at Doug. For a really long time.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Fan",
+      "slot": "left",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "long",
+     "text": "...",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"Simply live with your life coach,\" said Doug.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "live",
+     "text": "MOVE IN",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Now three hundred people live in our house. Rita lives at Grandma's. Grandma charges her rent.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "rent",
+     "text": "RENT",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Grandma Edna"
+    },
+    "sfx": "sting",
+    "twist": true
+   }
+  ]
+ }
 }

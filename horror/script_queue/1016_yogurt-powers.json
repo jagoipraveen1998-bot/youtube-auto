@@ -72,5 +72,388 @@
    "v": "s9"
   }
  ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Dad Got Superpowers From Expired Yogurt",
+  "description": "Doug's superpower is being boring. It works. What would your useless superpower be?",
+  "cta": "Tag your most boring friend (affectionately)",
+  "hashtags": [
+   "#parody",
+   "#superhero",
+   "#funny"
+  ],
+  "cover": [
+   "CAPTAIN",
+   "!BORING"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   },
+   {
+    "name": "Fan",
+    "look": {
+     "kind": "woman",
+     "hair": "pigtails",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "pink",
+     "extras": []
+    }
+   },
+   {
+    "name": "Officer Mike",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "brown",
+     "outfit": "navy",
+     "extras": [
+      "cap",
+      "moustache"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "text": "One day, Doug ate a yogurt that expired in 2019. He got superpowers.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "up"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "superpowers",
+     "text": "POWERS!",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "whoosh",
+    "twist": false
+   },
+   {
+    "text": "His power: anyone who talks to him for ten seconds instantly loses interest in life.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "interest",
+     "text": "BORED",
+     "color": "blue"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "He called himself Captain Boring.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "boring",
+     "text": "CAPTAIN BORING",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "crown",
+     "near": "Doug"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "He fought crime by explaining his fantasy football team to bank robbers. They surrendered.",
+    "place": "bank",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "surrendered",
+     "text": "WE GIVE UP",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Like the time Doug talked a telemarketer into hanging up on him. Twice.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "twice",
+     "text": "CLICK X2",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "The city loved him. Tyler sold Captain Boring T-shirts.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "up"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "sold",
+     "text": "MERCH",
+     "color": "green"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Tyler"
+    },
+    "sfx": "cash",
+    "twist": false
+   },
+   {
+    "text": "Then a supervillain attacked: Mr Pruitt in a cape, with a laser that makes things fun.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "point"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "fun",
+     "text": "FUN LASER",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "text": "Doug started telling him about his tax return.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "tax",
+     "text": "TAXES",
+     "color": "white"
+    },
+    "icon": {
+     "kind": "letter",
+     "near": "Doug"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Mr Pruitt fell asleep mid-evil-laugh.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Mr Pruitt",
+    "pop": {
+     "word": "asleep",
+     "text": "ZZZ",
+     "color": "blue"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Doug got a medal. He gave a speech. The whole city fell asleep. Rita says it was his best day.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "best",
+     "text": "BEST DAY",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "trophy",
+     "near": "Doug"
+    },
+    "sfx": "cheer",
+    "twist": true
+   }
+  ]
+ }
 }

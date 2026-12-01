@@ -72,5 +72,423 @@
    "v": "s9"
   }
  ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "We Entered The Perfect Family Contest",
+  "description": "We tried to be the perfect family on TV. We won the opposite prize. What would your family say on camera?",
+  "cta": "Tag your family's most dramatic member",
+  "hashtags": [
+   "#satire",
+   "#family",
+   "#comedy"
+  ],
+  "cover": [
+   "PERFECT",
+   "!FAMILY?"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   },
+   {
+    "name": "Host",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "tan",
+     "outfit": "pink",
+     "extras": [
+      "tie"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "text": "One day, a TV show offered ten thousand dollars to the Perfect Family.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "hang"
+     },
+     {
+      "name": "Host",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "perfect",
+     "text": "PERFECT?",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Host"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Rita made everyone practise smiling. Doug's smile looked like a hostage video.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "point"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "hostage",
+     "text": "HELP ME",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "On camera, Doug hugged Tyler for the first time ever. Both of them screamed.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "reach"
+     },
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "screamed",
+     "text": "AAAH!",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "text": "Grandma Edna said, \"I love my son,\" then washed her mouth out with soap.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "soap",
+     "text": "SOAP",
+     "color": "blue"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Like the time the family photo had to be taken nine times because Doug kept blinking on purpose.",
+    "place": "park",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "nine",
+     "text": "TAKE 9",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Then the host asked, \"What's your favourite thing about each other?\"",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Host",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "point"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Host",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "favourite",
+     "text": "FAVOURITE?",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Everyone stared at each other. For a really long time.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": {
+     "word": "long",
+     "text": "...",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Tyler finally said, \"Dad's going bald, so there's less of him.\"",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "close",
+    "focus": "Tyler",
+    "pop": {
+     "word": "bald",
+     "text": "LESS DAD",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "They lost the contest. Badly.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Host",
+      "slot": "center",
+      "expr": "laugh",
+      "pose": "up"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "pained",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "badly",
+     "text": "LOSERS",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "text": "But they won a new one: World's Worst Family. The prize is free therapy. The therapist has already quit.",
+    "place": "office",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Host",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "quit",
+     "text": "QUIT",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "trophy",
+     "near": "Doug"
+    },
+    "sfx": "cheer",
+    "twist": true
+   }
+  ]
+ }
 }

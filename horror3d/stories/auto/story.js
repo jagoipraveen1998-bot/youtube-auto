@@ -281,15 +281,27 @@ export const worldAt = () => ({});
 
 // ---------- characters ----------
 export const actorsAt = (f, T) => {
-  const S = shotAt(f), i = IDS.indexOf(S.id), l = PL[i], out = [];
+  const S = shotAt(f), i = IDS.indexOf(S.id), l = PL[i], out = [], prev = i > 0 ? PL[i - 1] : null;
   const popF = l.pop ? K.wordF(S, l.pop.word) : null;
   for (const c of l.chars) {
     const who = CAST[c.name]; if (!who) continue;
-    let expr = c.expr, pose = c.pose;
-    if (l.twist && popF !== null && f >= popF && c.name !== l.speaker && expr !== 'laugh') expr = 'shock';     // everyone else reacts to the twist
-    const talk = c.name === l.speaker ? talkAt(f, 1.15) : null;
+    let expr = c.expr, pose = c.pose, dy = 0;
+    const speaking = c.name === l.speaker, talk = speaking ? talkAt(f, 1.15) : null;
+    if (popF !== null && f >= popF && !speaking) {                                   // everyone reacts on the punchline
+      const k = f - popF; dy = k < 10 ? Math.sin(k / 10 * Math.PI) * 0.08 : 0;
+      if (expr !== 'laugh' && expr !== 'grin') expr = l.twist ? 'shock' : (who.seed % 2 ? 'shock' : 'laugh');
+      if (pose === 'hang' && k < 30) pose = l.twist ? 'cheek' : 'up';
+    }
+    if (talk && pose === 'hang' && Math.floor((f - S.a) / 24) % 2) pose = 'point';     // talkers gesture
+    let pos = posOf(l.place, c.slot);
+    const isNew = !prev || prev.place !== l.place || !prev.chars.some((x) => x.name === c.name);
+    if (isNew && (l.walk ?? true) && i > 0) {                                        // walk in from the side
+      const t = smooth(ramp(f, S.a, S.a + 16)), side = c.slot === 'left' ? -1 : c.slot === 'right' ? 1 : (who.seed % 2 ? 1 : -1);
+      pos = [pos[0] + side * 3.2 * (1 - t), pos[1] + Math.abs(Math.sin(t * Math.PI * 4)) * 0.05 * (1 - t), pos[2]];
+    }
+    pos = [pos[0], pos[1] + dy + Math.abs(Math.sin(f * 0.21 + who.seed)) * 0.012, pos[2]];
     const look = c.slot === 'left' ? 0.45 : c.slot === 'right' ? -0.45 : (l.chars.length > 1 ? 0.15 : 0);
-    out.push(actor(T, who.O, { seed: who.seed, blink: blinkAt(f, who.seed), bold: BOLD, expr, R: pose, look, talk, who: c.name }, posOf(l.place, c.slot), { s: who.s, roll: talk ? 0.025 * talk.open * Math.sin(f * 0.7) : 0 }));
+    out.push(actor(T, who.O, { seed: who.seed, blink: blinkAt(f, who.seed), bold: BOLD, expr, R: pose, look, talk, who: c.name }, pos, { s: who.s, roll: talk ? 0.025 * talk.open * Math.sin(f * 0.7) : 0 }));
   }
   return out;
 };

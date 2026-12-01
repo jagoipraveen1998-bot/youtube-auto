@@ -72,5 +72,404 @@
    "v": "s9"
   }
  ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "Two Surprise Parties In The Same Restaurant",
+  "description": "Two secret surprises, one restaurant, one very petty Grandma. Who in your family forgets birthdays?",
+  "cta": "Tag the friend who always forgets your birthday",
+  "hashtags": [
+   "#farce",
+   "#birthday",
+   "#comedy"
+  ],
+  "cover": [
+   "SURPRISE",
+   "!SURPRISE"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Fan",
+    "look": {
+     "kind": "woman",
+     "hair": "pigtails",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "pink",
+     "extras": []
+    }
+   },
+   {
+    "name": "Officer Mike",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "brown",
+     "outfit": "navy",
+     "extras": [
+      "cap",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Waiter",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "black",
+     "extras": [
+      "bowtie"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "text": "One day, Doug and Rita each planned a secret anniversary dinner for each other. Same restaurant. Same time.",
+    "place": "restaurant",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "same",
+     "text": "SAME TIME",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "heart",
+     "near": "Rita"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Doug hid under table four. Rita hid behind the curtain at table five.",
+    "place": "restaurant",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "cheek"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "nervous",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "curtain",
+     "text": "HIDE!",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"Don't look,\" they each told the waiter, who now had to serve a table and a curtain.",
+    "place": "restaurant",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "point"
+     },
+     {
+      "name": "Waiter",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Waiter",
+    "pop": {
+     "word": "curtain",
+     "text": "A CURTAIN",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Like the time Doug hid from a parking ticket in a wheelie bin for a whole weekend.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "point"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "weekend",
+     "text": "2 DAYS",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Then Grandma Edna walked in with forty friends and a cake.",
+    "place": "restaurant",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "up"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "forty",
+     "text": "40",
+     "color": "pink"
+    },
+    "icon": {
+     "kind": "cake",
+     "near": "Grandma Edna"
+    },
+    "sfx": "cheer",
+    "twist": false
+   },
+   {
+    "text": "\"Happy ninety-fifth birthday to me,\" she announced. \"Nobody in this family remembered.\"",
+    "place": "restaurant",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "remembered",
+     "text": "NOBODY",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Doug and Rita slowly came out of hiding.",
+    "place": "restaurant",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Everyone stared. For a really long time.",
+    "place": "restaurant",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "long",
+     "text": "...",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"Lovely,\" said Grandma. \"You're both already here.\"",
+    "place": "restaurant",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "lovely",
+     "text": "LOVELY",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"So you're paying. For all forty-two of us.\"",
+    "place": "restaurant",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "laugh",
+      "pose": "up"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "paying",
+     "text": "YOU PAY",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Grandma Edna"
+    },
+    "sfx": "sting",
+    "twist": true
+   }
+  ]
+ }
 }

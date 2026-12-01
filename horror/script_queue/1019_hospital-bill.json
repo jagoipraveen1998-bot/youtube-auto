@@ -72,5 +72,359 @@
    "v": "s9"
   }
  ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Dad's Paper Cut Cost A Million Dollars",
+  "description": "Doug got a paper cut and went full VIP. The bill was the real injury. What's the dumbest bill you've paid?",
+  "cta": "Tag a friend who goes to the doctor for everything",
+  "hashtags": [
+   "#darkcomedy",
+   "#hospital",
+   "#satire"
+  ],
+  "cover": [
+   "$1000000",
+   "!PAPER CUT"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Doctor",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "black",
+     "skin": "brown",
+     "outfit": "white",
+     "extras": [
+      "glasses"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "text": "One day, Doug got a paper cut and demanded the hospital's VIP treatment.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "up"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "vip",
+     "text": "VIP!",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Eleven doctors ran to his bed. One of them was crying. Doug wasn't sure why.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doctor",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "cheek"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "crying",
+     "text": "WHY?",
+     "color": "blue"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "They gave him a scan, a second opinion, and a harp player.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doctor",
+      "slot": "left",
+      "expr": "neutral",
+      "pose": "reach"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "relief",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "harp",
+     "text": "HARP",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"I'm a survivor,\" Doug told the nurse. The nurse was Rita. She rolled her eyes.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": {
+     "word": "survivor",
+     "text": "SURVIVOR",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Like the time Doug called an ambulance because his ice cream was too cold.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "cold",
+     "text": "TOO COLD",
+     "color": "blue"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Then the bill arrived. One million dollars.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "million",
+     "text": "$1,000,000",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "letter",
+     "near": "Doug"
+    },
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "text": "Doug fainted.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "fainted",
+     "text": "THUD",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "thud",
+    "twist": false
+   },
+   {
+    "text": "When he woke up, there was a second bill. For the fainting.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Doctor",
+      "slot": "right",
+      "expr": "smile",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "fainting",
+     "text": "$$$",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "letter",
+     "near": "Doctor"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "And a third bill. For the bill.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "cheek"
+     },
+     {
+      "name": "Doctor",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "bill",
+     "text": "BILL X3",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Grandma Edna paid it all in cash. \"Now you work for me, Douglas. Forever.\"",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "forever",
+     "text": "FOREVER",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Grandma Edna"
+    },
+    "sfx": "sting",
+    "twist": true
+   }
+  ]
+ }
 }

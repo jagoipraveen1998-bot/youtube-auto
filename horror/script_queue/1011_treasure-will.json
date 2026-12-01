@@ -72,5 +72,414 @@
    "v": "s9"
   }
  ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "Grandma's Will Was A Treasure Hunt",
+  "description": "Grandma hid her fortune in the house. The family found it the hard way. Would yours wreck the house too?",
+  "cta": "Tag a friend who would tear the house apart for money",
+  "hashtags": [
+   "#darkcomedy",
+   "#inheritance",
+   "#funny"
+  ],
+  "cover": [
+   "THE",
+   "!TREASURE"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   },
+   {
+    "name": "Lawyer",
+    "look": {
+     "kind": "oldman",
+     "hair": "bald",
+     "hair_color": "grey",
+     "skin": "pale",
+     "outfit": "black",
+     "extras": [
+      "glasses",
+      "bowtie"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "text": "One day, Grandma Edna's lawyer read her will. \"My fortune is hidden in this house.\"",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Lawyer",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "reach"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Lawyer",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "hidden",
+     "text": "HIDDEN",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "letter",
+     "near": "Lawyer"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Grandma was standing right next to him. She'd faked her death to see what would happen.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Lawyer",
+      "slot": "left",
+      "expr": "neutral",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "faked",
+     "text": "FAKED",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Doug ripped up the floorboards. Rita smashed the walls. Tyler sold the furniture for content.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "reach"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "smashed",
+     "text": "SMASH!",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "crash",
+    "twist": false
+   },
+   {
+    "text": "By sunset, the house was just a pile of wood and regret.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "dazed",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "regret",
+     "text": "REGRET",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "thud",
+    "twist": false
+   },
+   {
+    "text": "This was worse than the time Doug dug for oil in the bathtub.",
+    "place": "bedroom",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "oil",
+     "text": "OIL?",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Mr Pruitt watched from his garden, eating popcorn.",
+    "place": "park",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "laugh",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Mr Pruitt",
+    "pop": {
+     "word": "popcorn",
+     "text": "POPCORN",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Finally, Doug found a tiny box under the bathtub.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "up"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "box",
+     "text": "FOUND IT",
+     "color": "green"
+    },
+    "icon": {
+     "kind": "gift",
+     "near": "Doug"
+    },
+    "sfx": "pop",
+    "twist": false
+   },
+   {
+    "text": "Inside was a note in Grandma's handwriting.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "note",
+     "text": "A NOTE?",
+     "color": "white"
+    },
+    "icon": {
+     "kind": "letter",
+     "near": "Doug"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"The treasure was the house. It was worth two million. Was.\"",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "cheek"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "million",
+     "text": "WAS!",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "text": "Grandma took the lawyer to lunch. \"Best money I never spent.\"",
+    "place": "restaurant",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "left",
+      "expr": "laugh",
+      "pose": "up"
+     },
+     {
+      "name": "Lawyer",
+      "slot": "right",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "never",
+     "text": "NEVER SPENT",
+     "color": "green"
+    },
+    "icon": {
+     "kind": "cake",
+     "near": "Grandma Edna"
+    },
+    "sfx": "none",
+    "twist": true
+   }
+  ]
+ }
 }

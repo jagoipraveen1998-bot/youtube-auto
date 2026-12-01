@@ -72,5 +72,416 @@
    "v": "s9"
   }
  ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Dad Pretended The Neighbour's Mansion Was Ours",
+  "description": "Doug borrowed the neighbour's mansion to impress his cousin. Nobody was who they said. Who's the biggest liar in your family?",
+  "cta": "Tag a friend who would pretend a mansion is theirs",
+  "hashtags": [
+   "#farce",
+   "#comedy",
+   "#cartoon"
+  ],
+  "cover": [
+   "NOT OUR",
+   "!MANSION"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Cashier",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "grey",
+     "skin": "brown",
+     "outfit": "blue",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Cousin Vince",
+    "look": {
+     "kind": "man",
+     "hair": "long",
+     "hair_color": "black",
+     "skin": "light",
+     "outfit": "orange",
+     "extras": [
+      "glasses"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "text": "One day, Doug's rich cousin came to visit, so Doug pretended Mr Pruitt's mansion was ours.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Cousin Vince",
+      "slot": "right",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "mansion",
+     "text": "OUR HOUSE",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Mr Pruitt was on holiday. Probably. Doug did not check.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "probably",
+     "text": "PROBABLY",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Rita hid the family photos. Grandma Edna hid the silverware in her handbag.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "reach"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "handbag",
+     "text": "YOINK",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Then Mr Pruitt walked in through the front door.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Cousin Vince",
+      "slot": "right",
+      "expr": "neutral",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "door",
+     "text": "UH OH",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "doorbell",
+    "twist": false
+   },
+   {
+    "text": "Everyone stared. For a really long time.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "long",
+     "text": "...",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"This is our butler,\" said Doug. \"Pruitt, make tea.\"",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     },
+     {
+      "name": "Cousin Vince",
+      "slot": "right",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "butler",
+     "text": "BUTLER",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Like the time Doug told the bank he was his own twin brother.",
+    "place": "bank",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Cashier",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "twin",
+     "text": "TWIN?",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Mr Pruitt made tea. He even bowed.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "laugh",
+      "pose": "up"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "bowed",
+     "text": "SIR",
+     "color": "green"
+    },
+    "icon": {
+     "kind": "coffee",
+     "near": "Mr Pruitt"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Then the cousin hugged Mr Pruitt. \"Dad! Nice house. Still lying to everyone?\"",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Cousin Vince",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "reach"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Cousin Vince",
+    "cam": "close",
+    "focus": "Cousin Vince",
+    "pop": {
+     "word": "dad",
+     "text": "DAD?!",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "text": "Turns out Mr Pruitt was broke, and had been living in our garage for a year.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "cheek"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "garage",
+     "text": "OUR GARAGE",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": true
+   }
+  ]
+ }
 }

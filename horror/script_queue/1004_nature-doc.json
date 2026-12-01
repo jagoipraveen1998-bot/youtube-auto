@@ -72,5 +72,407 @@
    "v": "s9"
   }
  ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "A Nature Documentary About My Dad",
+  "description": "We finally filmed the wild Doug in his natural habitat. Which animal is your dad?",
+  "cta": "Tag a friend who is basically a couch animal",
+  "hashtags": [
+   "#parody",
+   "#naturedocumentary",
+   "#comedy"
+  ],
+  "cover": [
+   "WILD",
+   "!DAD"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Filmmaker",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "grey",
+     "skin": "light",
+     "outfit": "green",
+     "extras": [
+      "glasses",
+      "beard"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "text": "One day, a famous nature filmmaker came to film the rarest animal in town: Doug.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Filmmaker",
+      "slot": "left",
+      "expr": "smile",
+      "pose": "phone"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "rarest",
+     "text": "RARE",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"Here we see the male Doug in his natural habitat. The couch.\"",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Filmmaker",
+      "slot": "left",
+      "expr": "neutral",
+      "pose": "phone"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Filmmaker",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "couch",
+     "text": "HABITAT",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"He has not moved in nine hours. Scientists believe he may be fossilising.\"",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Filmmaker",
+      "slot": "left",
+      "expr": "neutral",
+      "pose": "phone"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Filmmaker",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "nine",
+     "text": "9 HOURS",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "clock",
+     "near": "Doug"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"Watch closely. The female approaches with food. He does not say thank you.\"",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Filmmaker",
+      "slot": "left",
+      "expr": "neutral",
+      "pose": "phone"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "reach"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "Filmmaker",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "thank",
+     "text": "NO THANKS",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "pizza",
+     "near": "Rita"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Like the time Doug was mistaken for a sofa cushion and sat on for a whole wedding.",
+    "place": "restaurant",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "cushion",
+     "text": "CUSHION",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"Suddenly, a rival male appears.\" Mr Pruitt waved a remote control.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Filmmaker",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "phone"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Filmmaker",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "rival",
+     "text": "RIVAL!",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "text": "The two males circled. Doug growled. Mr Pruitt changed the channel.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "stern",
+      "pose": "reach"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "growled",
+     "text": "GRRR",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"Nature is cruel,\" whispered the filmmaker.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Filmmaker",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Filmmaker",
+    "cam": "close",
+    "focus": "Filmmaker",
+    "pop": {
+     "word": "cruel",
+     "text": "CRUEL",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Then Grandma Edna walked in and snatched the remote from both of them.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "reach"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "snatched",
+     "text": "YOINK",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "whoosh",
+    "twist": false
+   },
+   {
+    "text": "\"And here,\" said the narrator, \"is the true apex predator.\"",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Filmmaker",
+      "slot": "left",
+      "expr": "relief",
+      "pose": "phone"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Filmmaker",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "predator",
+     "text": "APEX!",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": true
+   }
+  ]
+ }
 }

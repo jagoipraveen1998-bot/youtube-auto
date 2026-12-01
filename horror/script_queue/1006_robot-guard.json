@@ -72,5 +72,387 @@
    "v": "s9"
   }
  ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "A Robot Replaced My Dad At Work",
+  "description": "Doug taught a robot to be lazy. It got promoted. Who's your work's laziest robot?",
+  "cta": "Tag a coworker who would teach the robot to nap",
+  "hashtags": [
+   "#satire",
+   "#robot",
+   "#workhumor"
+  ],
+  "cover": [
+   "ROBOT",
+   "!BOSS"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Boss",
+    "look": {
+     "kind": "man",
+     "hair": "bald",
+     "hair_color": "grey",
+     "skin": "light",
+     "outfit": "grey",
+     "extras": [
+      "tie",
+      "stout"
+     ]
+    }
+   },
+   {
+    "name": "Robot",
+    "look": {
+     "kind": "man",
+     "hair": "bald",
+     "hair_color": "grey",
+     "skin": "pale",
+     "outfit": "grey",
+     "extras": [
+      "glasses"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "text": "One day, the mall replaced Doug with a security robot.",
+    "place": "office",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Boss",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Robot",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "hang"
+     },
+     {
+      "name": "Doug",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "robot",
+     "text": "REPLACED",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "text": "The robot caught forty shoplifters before lunch. Doug's record was one, and it was himself.",
+    "place": "shop",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Robot",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "point"
+     },
+     {
+      "name": "Doug",
+      "slot": "right",
+      "expr": "nervous",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "himself",
+     "text": "HIMSELF",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "So Doug decided to teach the robot how to be lazy.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Robot",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "lazy",
+     "text": "LAZY 101",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "He taught it long naps, fake back pain and blaming the new guy.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Robot",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "naps",
+     "text": "NAP TIME",
+     "color": "pink"
+    },
+    "icon": {
+     "kind": "coffee",
+     "near": "Doug"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Like the time Doug called in sick to his own wedding. Twice.",
+    "place": "restaurant",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "phone"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "twice",
+     "text": "TWICE",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "ring",
+     "near": "Rita"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Within a week, the robot stopped working completely.",
+    "place": "shop",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Robot",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Robot",
+    "pop": {
+     "word": "completely",
+     "text": "ZZZ",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"Excellent,\" said Doug. \"Now they'll need me back.\"",
+    "place": "shop",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "excellent",
+     "text": "GENIUS",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Instead, the mall promoted the robot to manager.",
+    "place": "office",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Boss",
+      "slot": "left",
+      "expr": "laugh",
+      "pose": "up"
+     },
+     {
+      "name": "Robot",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Doug",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "manager",
+     "text": "MANAGER",
+     "color": "green"
+    },
+    "icon": {
+     "kind": "trophy",
+     "near": "Robot"
+    },
+    "sfx": "cheer",
+    "twist": false
+   },
+   {
+    "text": "\"It shows real leadership qualities,\" said the boss.",
+    "place": "office",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Boss",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "point"
+     },
+     {
+      "name": "Robot",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Boss",
+    "cam": "close",
+    "focus": "Boss",
+    "pop": {
+     "word": "leadership",
+     "text": "LEADER",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "The robot's first decision: Doug now works nights as its phone charger.",
+    "place": "office",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Robot",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Doug",
+      "slot": "right",
+      "expr": "pained",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "charger",
+     "text": "CHARGER",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "phone",
+     "near": "Doug"
+    },
+    "sfx": "sting",
+    "twist": true
+   }
+  ]
+ }
 }

@@ -235,13 +235,36 @@ Answer with JSON only:
 "cam": "medium", "focus": null, "pop": null, "icon": null, "sfx": "none", "twist": false}}]}}"""
 
 
+def _story(script: dict, plan: dict, model: str) -> dict:
+    tw = script.get("twist_line")
+    if tw is not None:
+        for k, l in enumerate(plan["lines"]):
+            l["twist"] = k == tw
+    story = {"story_id": script["id"], "title": plan["title"], "description": plan["description"],
+             "beats": [{"line": l["text"], "twist": l["twist"], "speaker": l["speaker"]} for l in plan["lines"]],
+             "three_d": "auto", "plan": plan, "pace": "brisk", "speed": script.get("speed", 1.1), "part": None,
+             "cta": plan["cta"], "hashtags": plan["hashtags"],
+             "tags": [t.strip("#") for t in plan["hashtags"]] + ["comedy", "dark comedy", "animation", "sitcom"]}
+    twi = next(i for i, l in enumerate(plan["lines"]) if l["twist"])
+    story["cover_line"], story["cover_offset"] = twi, 8
+    if script.get("cover_text"):
+        story["cover_text"] = script["cover_text"]
+    log(f"Script '{script['title']}' staged by {model}: {len(plan['lines'])} lines in {len({l['place'] for l in plan['lines']})} places")
+    return story
+
+
 def stage_script(cfg: dict, script: dict) -> dict:
     """Stage one of Praveen's approved, finished scripts word for word (Gemini only does the staging)."""
+    lines = [str(x).lstrip("*").strip() for x in script["lines"]]
+    if script.get("plan"):                                     # staged by hand and checked frame by frame: use it as is
+        raw = dict(script["plan"])
+        if [l["text"] for l in raw["lines"]] != lines:
+            raise ValueError(f"{script['id']}: saved plan does not match the approved lines")
+        return _story(script, check(raw, 150), "hand staging")
     from google import genai
     from google.genai import types
 
     client = genai.Client(api_key=env("GEMINI_API_KEY"), http_options=types.HttpOptions(timeout=240_000))
-    lines = [str(x).lstrip("*").strip() for x in script["lines"]]
     prompt = STAGE.format(n=len(lines), lines="\n".join(f"{k}. {t}" for k, t in enumerate(lines, 1)),
                           family="\n".join(f"- {m['name']}: {m['about']}" for m in FAMILY),
                           places=", ".join(f"{k} ({v})" for k, v in PLACES.items()), exprs="|".join(EXPRS), poses="|".join(POSES),
@@ -265,22 +288,7 @@ def stage_script(cfg: dict, script: dict) -> dict:
                 b["text"] = t
             raw.update({"title": script["title"], "description": script.get("description", ""), "cta": script.get("cta"),
                         "hashtags": script.get("hashtags") or [], "cover": script.get("cover_text")})
-            plan = check(raw, 150)
-            tw = script.get("twist_line")
-            if tw is not None:
-                for k, l in enumerate(plan["lines"]):
-                    l["twist"] = k == tw
-            story = {"story_id": script["id"], "title": plan["title"], "description": plan["description"],
-                     "beats": [{"line": l["text"], "twist": l["twist"], "speaker": l["speaker"]} for l in plan["lines"]],
-                     "three_d": "auto", "plan": plan, "pace": "brisk", "speed": script.get("speed", 1.1), "part": None,
-                     "cta": plan["cta"], "hashtags": plan["hashtags"],
-                     "tags": [t.strip("#") for t in plan["hashtags"]] + ["comedy", "dark comedy", "animation", "sitcom"]}
-            twi = next(i for i, l in enumerate(plan["lines"]) if l["twist"])
-            story["cover_line"], story["cover_offset"] = twi, 8
-            if script.get("cover_text"):
-                story["cover_text"] = script["cover_text"]
-            log(f"Script '{script['title']}' staged by {model}: {len(plan['lines'])} lines in {len({l['place'] for l in plan['lines']})} places")
-            return story
+            return _story(script, check(raw, 150), model)
         except Exception as exc:
             last = exc
             msg = str(exc)

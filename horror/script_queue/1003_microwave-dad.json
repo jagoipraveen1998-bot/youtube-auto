@@ -72,5 +72,374 @@
    "v": "s9"
   }
  ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Dad Swapped Brains With The Microwave",
+  "description": "The microwave turned out to be the best dad Tyler ever had. Would your family swap you back?",
+  "cta": "Tag a friend whose dad is basically an appliance",
+  "hashtags": [
+   "#absurd",
+   "#funny",
+   "#dad"
+  ],
+  "cover": [
+   "DAD IS A",
+   "!MICROWAVE"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   },
+   {
+    "name": "Scientist",
+    "look": {
+     "kind": "oldman",
+     "hair": "short",
+     "hair_color": "white",
+     "skin": "tan",
+     "outfit": "white",
+     "extras": [
+      "glasses"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "text": "One day, lightning hit the kitchen and Doug swapped brains with the microwave.",
+    "place": "kitchen",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "up"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "lightning",
+     "text": "ZAP!",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "crash",
+    "twist": false
+   },
+   {
+    "text": "The microwave was suddenly a wonderful father. It said \"I'm proud of you\" every thirty seconds. Ding.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "relief",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "ding",
+     "text": "DING!",
+     "color": "white"
+    },
+    "icon": {
+     "kind": "heart",
+     "near": "Tyler"
+    },
+    "sfx": "pop",
+    "twist": false
+   },
+   {
+    "text": "Doug, now a microwave, just spun around and hummed. Honestly, no big change.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "change",
+     "text": "NO CHANGE",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Rita had never been happier. \"It cooks, it listens, and it turns off.\"",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "laugh",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": {
+     "word": "off",
+     "text": "IT TURNS OFF",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "This was worse than the time Doug married a lawn chair for the tax break.",
+    "place": "park",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "chair",
+     "text": "I DO",
+     "color": "pink"
+    },
+    "icon": {
+     "kind": "ring",
+     "near": "Doug"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Tyler got the microwave a brand deal with a popcorn company.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "popcorn",
+     "text": "SPONSORED",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Tyler"
+    },
+    "sfx": "cash",
+    "twist": false
+   },
+   {
+    "text": "Grandma Edna asked the microwave to adopt her.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "adopt",
+     "text": "ADOPT ME",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Then the scientist arrived to swap them back.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Scientist",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "doorbell",
+    "twist": false
+   },
+   {
+    "text": "Everyone stared at the scientist. For a really long time.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Scientist",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Scientist",
+    "pop": {
+     "word": "long",
+     "text": "...",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"Doug who?\" said Rita, and plugged the scientist's car into the toaster.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "dazed",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Scientist",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "who",
+     "text": "DOUG WHO?",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": true
+   }
+  ]
+ }
 }

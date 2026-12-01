@@ -72,5 +72,387 @@
    "v": "s9"
   }
  ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Son Sold Our House For Likes",
+  "description": "Tyler let his followers run the family. It went exactly as well as you think. What would your chat make you sell?",
+  "cta": "Tag a friend who would sell anything for views",
+  "hashtags": [
+   "#satire",
+   "#influencer",
+   "#comedy"
+  ],
+  "cover": [
+   "SOLD FOR",
+   "!LIKES"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "text": "One day, Tyler's followers voted on what the family should do next.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "voted",
+     "text": "VOTE!",
+     "color": "pink"
+    },
+    "icon": {
+     "kind": "phone",
+     "near": "Tyler"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "\"Chat says sell the house,\" said Tyler. \"Chat has never been wrong.\"",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "close",
+    "focus": "Tyler",
+    "pop": {
+     "word": "sell",
+     "text": "SELL IT",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Doug agreed instantly. He thought \"going viral\" was a holiday.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "holiday",
+     "text": "HOLIDAY?",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "By lunch, they were living in a cardboard box on the pavement.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "dazed",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "box",
+     "text": "HOME!",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "thud",
+    "twist": false
+   },
+   {
+    "text": "\"Smash that like button,\" Tyler told a pigeon. The pigeon did not.",
+    "place": "park",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "close",
+    "focus": "Tyler",
+    "pop": {
+     "word": "not",
+     "text": "NOPE",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Like the time Tyler livestreamed his own birthday and nobody came. Including him.",
+    "place": "living",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "nobody",
+     "text": "0 VIEWERS",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "cake",
+     "near": "Tyler"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Grandma Edna loved the box. \"Finally, a house with no stairs and no Douglas.\"",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "laugh",
+      "pose": "up"
+     },
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "douglas",
+     "text": "NO DOUG",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "text": "Then the video hit ten million views.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "phone"
+     },
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "up"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "million",
+     "text": "10M VIEWS",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "cheer",
+    "twist": false
+   },
+   {
+    "text": "Mr Pruitt bought the box for a million dollars. \"Iconic internet history.\"",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "reach"
+     },
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Mr Pruitt",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": {
+     "kind": "money",
+     "near": "Mr Pruitt"
+    },
+    "sfx": "cash",
+    "twist": false
+   },
+   {
+    "text": "Now the Bunkleys rent their own cardboard box from Mr Pruitt. Weekly.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "up"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "weekly",
+     "text": "WEEKLY",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": true
+   }
+  ]
+ }
 }

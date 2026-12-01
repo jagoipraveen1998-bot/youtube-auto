@@ -166,6 +166,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Doug read half a self-help book and became a life coach.",
     "place": "living",
     "light": "day",
@@ -193,6 +195,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "His first advice: \"If your job makes you sad, simply don't go.\"",
     "place": "office",
     "light": "day",
@@ -223,6 +227,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "His second advice: \"If your rent makes you sad, simply don't pay.\"",
     "place": "office",
     "light": "day",
@@ -253,6 +259,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "People loved it. Hundreds signed up. Doug charged them each fifty dollars.",
     "place": "office",
     "light": "day",
@@ -292,6 +300,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Doug sold \"invisible socks\" at a car boot sale. He made forty dollars.",
     "place": "street",
     "light": "day",
@@ -322,6 +332,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Within a month, all his clients had quit their jobs and lost their homes.",
     "place": "street",
     "light": "day",
@@ -352,6 +364,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "They came to Doug for answers.",
     "place": "living",
     "light": "day",
@@ -384,6 +398,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Everyone stared at Doug. For a really long time.",
     "place": "living",
     "light": "day",
@@ -420,6 +436,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Simply live with your life coach,\" said Doug.",
     "place": "living",
     "light": "day",
@@ -444,6 +462,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Now three hundred people live in our house. Rita lives at Grandma's. Grandma charges her rent.",
     "place": "kitchen",
     "light": "day",
@@ -476,6 +496,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

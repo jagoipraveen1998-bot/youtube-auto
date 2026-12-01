@@ -169,6 +169,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Grandma Edna's lawyer read her will. \"My fortune is hidden in this house.\"",
     "place": "living",
     "light": "day",
@@ -208,6 +210,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Grandma was standing right next to him. She'd faked her death to see what would happen.",
     "place": "living",
     "light": "day",
@@ -238,6 +242,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug ripped up the floorboards. Rita smashed the walls. Tyler sold the furniture for content.",
     "place": "living",
     "light": "day",
@@ -274,6 +280,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "By sunset, the house was just a pile of wood and regret.",
     "place": "street",
     "light": "day",
@@ -310,6 +318,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "This was worse than the time Doug dug for oil in the bathtub.",
     "place": "bedroom",
     "light": "day",
@@ -334,6 +344,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Mr Pruitt watched from his garden, eating popcorn.",
     "place": "park",
     "light": "day",
@@ -358,6 +370,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Finally, Doug found a tiny box under the bathtub.",
     "place": "street",
     "light": "day",
@@ -391,6 +405,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Inside was a note in Grandma's handwriting.",
     "place": "street",
     "light": "day",
@@ -418,6 +434,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"The treasure was the house. It was worth two million. Was.\"",
     "place": "street",
     "light": "day",
@@ -448,6 +466,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Grandma took the lawyer to lunch. \"Best money I never spent.\"",
     "place": "restaurant",
     "light": "day",
@@ -480,6 +500,7 @@
     "sfx": "none",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

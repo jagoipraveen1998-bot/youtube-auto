@@ -154,6 +154,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, lightning hit the kitchen and Doug swapped brains with the microwave.",
     "place": "kitchen",
     "light": "night",
@@ -178,6 +180,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The microwave was suddenly a wonderful father. It said \"I'm proud of you\" every thirty seconds. Ding.",
     "place": "kitchen",
     "light": "day",
@@ -211,6 +215,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug, now a microwave, just spun around and hummed. Honestly, no big change.",
     "place": "kitchen",
     "light": "day",
@@ -235,6 +241,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Rita had never been happier. \"It cooks, it listens, and it turns off.\"",
     "place": "kitchen",
     "light": "day",
@@ -259,6 +267,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "This was worse than the time Doug married a lawn chair for the tax break.",
     "place": "park",
     "light": "day",
@@ -286,6 +296,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Tyler got the microwave a brand deal with a popcorn company.",
     "place": "kitchen",
     "light": "day",
@@ -313,6 +325,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Grandma Edna asked the microwave to adopt her.",
     "place": "kitchen",
     "light": "day",
@@ -337,6 +351,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then the scientist arrived to swap them back.",
     "place": "kitchen",
     "light": "day",
@@ -369,6 +385,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Everyone stared at the scientist. For a really long time.",
     "place": "kitchen",
     "light": "day",
@@ -405,6 +423,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Doug who?\" said Rita, and plugged the scientist's car into the toaster.",
     "place": "kitchen",
     "light": "day",
@@ -440,6 +460,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

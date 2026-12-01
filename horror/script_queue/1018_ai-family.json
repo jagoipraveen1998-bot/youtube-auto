@@ -155,6 +155,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Rita bought an AI family online. Better reviews than her real one.",
     "place": "living",
     "light": "day",
@@ -182,6 +184,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The AI husband said \"you look tired, let me cook.\" Rita cried.",
     "place": "kitchen",
     "light": "day",
@@ -212,6 +216,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The AI son called her every day. He didn't even have a phone. He just did it.",
     "place": "kitchen",
     "light": "day",
@@ -239,6 +245,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The real Doug and Tyler watched through the window like sad raccoons.",
     "place": "street",
     "light": "day",
@@ -269,6 +277,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Doug was replaced on his bowling team by a traffic cone. They won.",
     "place": "park",
     "light": "day",
@@ -296,6 +306,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug tried to compete. He made breakfast. It set off three alarms and a car.",
     "place": "kitchen",
     "light": "day",
@@ -320,6 +332,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then the AI family had a meeting.",
     "place": "living",
     "light": "day",
@@ -346,6 +360,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"We've studied this household,\" said the AI husband. \"We want a different family.\"",
     "place": "living",
     "light": "day",
@@ -370,6 +386,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Everyone stared. For a really long time.",
     "place": "living",
     "light": "day",
@@ -406,6 +424,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The AI family moved in with Mr Pruitt. Rita now has a subscription to her own family. Monthly.",
     "place": "street",
     "light": "day",
@@ -444,6 +464,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

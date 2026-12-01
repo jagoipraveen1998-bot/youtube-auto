@@ -156,6 +156,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Doug decided to scare Mr Pruitt into selling his house cheap.",
     "place": "street",
     "light": "day",
@@ -183,6 +185,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "He put on a bedsheet with two eye holes. Then he walked into a wall.",
     "place": "street",
     "light": "night",
@@ -210,6 +214,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "At midnight, he crept into Mr Pruitt's bedroom. \"Wooo. Sell your house. Wooo.\"",
     "place": "bedroom",
     "light": "night",
@@ -243,6 +249,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Mr Pruitt kept snoring.",
     "place": "bedroom",
     "light": "night",
@@ -267,6 +275,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Doug tried to scare a burglar by pretending to be the burglar.",
     "place": "living",
     "light": "night",
@@ -297,6 +307,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then the lights flickered. A real ghost floated through the wall. Mr Pruitt's grandfather.",
     "place": "bedroom",
     "light": "night",
@@ -330,6 +342,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The ghost and Doug stared at each other. For a really long time.",
     "place": "bedroom",
     "light": "night",
@@ -360,6 +374,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Amateur,\" said the ghost.",
     "place": "bedroom",
     "light": "night",
@@ -384,6 +400,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Now the ghost haunts Doug instead. Every night. For fun.",
     "place": "bedroom",
     "light": "night",
@@ -420,6 +438,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Mr Pruitt sleeps great. He even sends the ghost a thank-you card.",
     "place": "bedroom",
     "light": "day",
@@ -446,6 +466,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

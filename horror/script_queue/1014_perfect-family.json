@@ -154,6 +154,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, a TV show offered ten thousand dollars to the Perfect Family.",
     "place": "living",
     "light": "day",
@@ -193,6 +195,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Rita made everyone practise smiling. Doug's smile looked like a hostage video.",
     "place": "living",
     "light": "day",
@@ -223,6 +227,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "On camera, Doug hugged Tyler for the first time ever. Both of them screamed.",
     "place": "living",
     "light": "day",
@@ -253,6 +259,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Grandma Edna said, \"I love my son,\" then washed her mouth out with soap.",
     "place": "kitchen",
     "light": "day",
@@ -277,6 +285,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time the family photo had to be taken nine times because Doug kept blinking on purpose.",
     "place": "park",
     "light": "day",
@@ -313,6 +323,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then the host asked, \"What's your favourite thing about each other?\"",
     "place": "living",
     "light": "day",
@@ -349,6 +361,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Everyone stared at each other. For a really long time.",
     "place": "living",
     "light": "day",
@@ -385,6 +399,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Tyler finally said, \"Dad's going bald, so there's less of him.\"",
     "place": "living",
     "light": "day",
@@ -415,6 +431,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "They lost the contest. Badly.",
     "place": "living",
     "light": "day",
@@ -451,6 +469,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "But they won a new one: World's Worst Family. The prize is free therapy. The therapist has already quit.",
     "place": "office",
     "light": "day",
@@ -489,6 +509,7 @@
     "sfx": "cheer",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

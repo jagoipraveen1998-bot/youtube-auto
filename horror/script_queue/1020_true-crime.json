@@ -155,6 +155,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, someone ate the family birthday cake. Tyler started a true crime podcast.",
     "place": "kitchen",
     "light": "day",
@@ -182,6 +184,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Episode one: The Crumbs Don't Lie.\" Dramatic music. Very dramatic music.",
     "place": "bedroom",
     "light": "night",
@@ -206,6 +210,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Suspect one: Doug. Frosting on his face. \"Circumstantial,\" he said.",
     "place": "kitchen",
     "light": "day",
@@ -230,6 +236,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Suspect two: Mr Pruitt. Seen near the window. Holding a fork. Smiling.",
     "place": "street",
     "light": "day",
@@ -254,6 +262,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Tyler solved the mystery of the missing remote. It was in his hand.",
     "place": "living",
     "light": "day",
@@ -278,6 +288,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The podcast went to number one. Millions demanded justice for the cake.",
     "place": "bedroom",
     "light": "day",
@@ -311,6 +323,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "In the final episode, Tyler revealed the cake eater: Grandma Edna.",
     "place": "kitchen",
     "light": "day",
@@ -341,6 +355,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Everyone stared at Grandma. For a really long time.",
     "place": "kitchen",
     "light": "day",
@@ -377,6 +393,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Of course it was me,\" she said. \"It was my birthday cake.\"",
     "place": "kitchen",
     "light": "day",
@@ -404,6 +422,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"And I'll do it again next year,\" she said. Season two is already confirmed.",
     "place": "kitchen",
     "light": "day",
@@ -439,6 +459,7 @@
     "sfx": "cheer",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

@@ -141,6 +141,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Doug got a paper cut and demanded the hospital's VIP treatment.",
     "place": "hospital",
     "light": "day",
@@ -165,6 +167,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Eleven doctors ran to his bed. One of them was crying. Doug wasn't sure why.",
     "place": "hospital",
     "light": "day",
@@ -195,6 +199,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "They gave him a scan, a second opinion, and a harp player.",
     "place": "hospital",
     "light": "day",
@@ -225,6 +231,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"I'm a survivor,\" Doug told the nurse. The nurse was Rita. She rolled her eyes.",
     "place": "hospital",
     "light": "day",
@@ -255,6 +263,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Doug called an ambulance because his ice cream was too cold.",
     "place": "street",
     "light": "day",
@@ -279,6 +289,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then the bill arrived. One million dollars.",
     "place": "hospital",
     "light": "day",
@@ -306,6 +318,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug fainted.",
     "place": "hospital",
     "light": "day",
@@ -330,6 +344,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "When he woke up, there was a second bill. For the fainting.",
     "place": "hospital",
     "light": "day",
@@ -363,6 +379,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "And a third bill. For the bill.",
     "place": "hospital",
     "light": "day",
@@ -393,6 +411,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Grandma Edna paid it all in cash. \"Now you work for me, Douglas. Forever.\"",
     "place": "hospital",
     "light": "day",
@@ -425,6 +445,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

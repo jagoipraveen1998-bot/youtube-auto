@@ -166,6 +166,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Doug and Rita each planned a secret anniversary dinner for each other. Same restaurant. Same time.",
     "place": "restaurant",
     "light": "night",
@@ -199,6 +201,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug hid under table four. Rita hid behind the curtain at table five.",
     "place": "restaurant",
     "light": "night",
@@ -229,6 +233,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Don't look,\" they each told the waiter, who now had to serve a table and a curtain.",
     "place": "restaurant",
     "light": "night",
@@ -259,6 +265,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Doug hid from a parking ticket in a wheelie bin for a whole weekend.",
     "place": "street",
     "light": "day",
@@ -289,6 +297,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then Grandma Edna walked in with forty friends and a cake.",
     "place": "restaurant",
     "light": "night",
@@ -322,6 +332,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Happy ninety-fifth birthday to me,\" she announced. \"Nobody in this family remembered.\"",
     "place": "restaurant",
     "light": "night",
@@ -346,6 +358,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug and Rita slowly came out of hiding.",
     "place": "restaurant",
     "light": "night",
@@ -378,6 +392,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Everyone stared. For a really long time.",
     "place": "restaurant",
     "light": "night",
@@ -408,6 +424,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Lovely,\" said Grandma. \"You're both already here.\"",
     "place": "restaurant",
     "light": "night",
@@ -432,6 +450,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"So you're paying. For all forty-two of us.\"",
     "place": "restaurant",
     "light": "night",
@@ -470,6 +490,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

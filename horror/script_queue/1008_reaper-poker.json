@@ -141,6 +141,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, the Grim Reaper knocked on our door. \"Edna Bunkley. It's time.\"",
     "place": "living",
     "light": "night",
@@ -171,6 +173,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Grandma Edna looked him up and down. \"Fancy a game of cards first, skinny?\"",
     "place": "living",
     "light": "night",
@@ -201,6 +205,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "He did. That was his first mistake.",
     "place": "kitchen",
     "light": "night",
@@ -231,6 +237,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "She won his watch. Then his boat. Then his scythe.",
     "place": "kitchen",
     "light": "night",
@@ -264,6 +272,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "This was worse than the time Grandma beat a casino so hard it became a library.",
     "place": "bank",
     "light": "day",
@@ -294,6 +304,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "By midnight, the Grim Reaper was in his underwear, crying into the cheese dip.",
     "place": "kitchen",
     "light": "night",
@@ -324,6 +336,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Fine,\" he sobbed. \"Keep the robe. Keep the job. I quit.\"",
     "place": "kitchen",
     "light": "night",
@@ -354,6 +368,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "So Grandma Edna became the new Grim Reaper.",
     "place": "kitchen",
     "light": "night",
@@ -381,6 +397,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "She opened the appointment book. First name on the list.",
     "place": "kitchen",
     "light": "night",
@@ -408,6 +426,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Douglas,\" she smiled. \"You're overdue.\"",
     "place": "living",
     "light": "night",
@@ -437,6 +457,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

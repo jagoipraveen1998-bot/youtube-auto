@@ -241,8 +241,8 @@ def _story(script: dict, plan: dict, model: str) -> dict:
         for k, l in enumerate(plan["lines"]):
             l["twist"] = k == tw
     story = {"story_id": script["id"], "title": plan["title"], "description": plan["description"],
-             "beats": [{"line": l["text"], "twist": l["twist"], "speaker": l["speaker"]} for l in plan["lines"]],
-             "three_d": "auto", "plan": plan, "pace": "brisk", "speed": script.get("speed", 1.1), "part": None,
+             "beats": [{"line": l["text"], "twist": l["twist"], "speaker": l["speaker"], "note": l.get("note")} for l in plan["lines"]],
+             "dialogue": bool(plan.get("dialogue")), "three_d": "auto", "plan": plan, "pace": "brisk", "speed": script.get("speed", 1.1), "part": None,
              "cta": plan["cta"], "hashtags": plan["hashtags"],
              "tags": [t.strip("#") for t in plan["hashtags"]] + ["comedy", "dark comedy", "animation", "sitcom"]}
     twi = next(i for i, l in enumerate(plan["lines"]) if l["twist"])

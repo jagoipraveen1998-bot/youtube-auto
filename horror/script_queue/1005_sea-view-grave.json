@@ -153,6 +153,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Doug bought himself a grave plot with a sea view. Half price, very early.",
     "place": "graveyard",
     "light": "day",
@@ -180,6 +182,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "He lay in it every weekend. \"Just testing the comfort, Rita.\"",
     "place": "graveyard",
     "light": "day",
@@ -210,6 +214,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The neighbours saw him lying there and assumed the worst.",
     "place": "street",
     "light": "day",
@@ -240,6 +246,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Mr Pruitt threw a party. \"To Doug! He finally did something useful.\"",
     "place": "living",
     "light": "day",
@@ -273,6 +281,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "This was worse than the time Doug tried to return a hotdog because it was \"too hot\".",
     "place": "shop",
     "light": "day",
@@ -303,6 +313,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The town chipped in for a tombstone. It said: Finally.",
     "place": "graveyard",
     "light": "day",
@@ -336,6 +348,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug climbed out of the grave in the middle of the party.",
     "place": "graveyard",
     "light": "day",
@@ -372,6 +386,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Everyone stared. For a really long time.",
     "place": "graveyard",
     "light": "day",
@@ -402,6 +418,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Don't worry,\" said Mr Pruitt. \"We already paid for the tombstone.\"",
     "place": "graveyard",
     "light": "day",
@@ -432,6 +450,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Now Doug has to visit his own grave every Sunday. The flowers are from people who are still disappointed.",
     "place": "graveyard",
     "light": "day",
@@ -458,6 +478,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

@@ -167,6 +167,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Doug ate a yogurt that expired in 2019. He got superpowers.",
     "place": "kitchen",
     "light": "day",
@@ -191,6 +193,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "His power: anyone who talks to him for ten seconds instantly loses interest in life.",
     "place": "street",
     "light": "day",
@@ -221,6 +225,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "He called himself Captain Boring.",
     "place": "street",
     "light": "day",
@@ -248,6 +254,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "He fought crime by explaining his fantasy football team to bank robbers. They surrendered.",
     "place": "bank",
     "light": "day",
@@ -278,6 +286,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Doug talked a telemarketer into hanging up on him. Twice.",
     "place": "living",
     "light": "day",
@@ -302,6 +312,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The city loved him. Tyler sold Captain Boring T-shirts.",
     "place": "street",
     "light": "day",
@@ -335,6 +347,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then a supervillain attacked: Mr Pruitt in a cape, with a laser that makes things fun.",
     "place": "street",
     "light": "day",
@@ -365,6 +379,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug started telling him about his tax return.",
     "place": "street",
     "light": "day",
@@ -398,6 +414,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Mr Pruitt fell asleep mid-evil-laugh.",
     "place": "street",
     "light": "day",
@@ -422,6 +440,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug got a medal. He gave a speech. The whole city fell asleep. Rita says it was his best day.",
     "place": "street",
     "light": "day",
@@ -454,6 +474,7 @@
     "sfx": "cheer",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

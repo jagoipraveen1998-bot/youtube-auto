@@ -155,6 +155,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Doug put on Grandma Edna's wig and dress and went to the bank to collect her pension.",
     "place": "bank",
     "light": "day",
@@ -185,6 +187,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Good morning, young man,\" said Doug in a squeaky voice. The cashier was sixty-four.",
     "place": "bank",
     "light": "day",
@@ -215,6 +219,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then Officer Mike walked in to cash a cheque.",
     "place": "bank",
     "light": "day",
@@ -251,6 +257,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug pretended to be very, very interested in a pen.",
     "place": "bank",
     "light": "day",
@@ -275,6 +283,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Doug wore a fake moustache to avoid his own birthday party.",
     "place": "living",
     "light": "day",
@@ -308,6 +318,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then the doors opened again. It was Grandma Edna. Dressed as Doug.",
     "place": "bank",
     "light": "day",
@@ -338,6 +350,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "She was there to empty Doug's savings account.",
     "place": "bank",
     "light": "day",
@@ -365,6 +379,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The two Bunkleys stared at each other. For a really long time.",
     "place": "bank",
     "light": "day",
@@ -401,6 +417,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The officer looked at them both and sighed. \"I'm arresting whoever's uglier.\"",
     "place": "bank",
     "light": "day",
@@ -425,6 +443,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "He arrested Doug. Grandma took both accounts and tipped the cashier.",
     "place": "bank",
     "light": "day",
@@ -463,6 +483,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

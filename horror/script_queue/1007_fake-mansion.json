@@ -168,6 +168,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Doug's rich cousin came to visit, so Doug pretended Mr Pruitt's mansion was ours.",
     "place": "street",
     "light": "day",
@@ -198,6 +200,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Mr Pruitt was on holiday. Probably. Doug did not check.",
     "place": "street",
     "light": "day",
@@ -222,6 +226,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Rita hid the family photos. Grandma Edna hid the silverware in her handbag.",
     "place": "living",
     "light": "day",
@@ -252,6 +258,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then Mr Pruitt walked in through the front door.",
     "place": "living",
     "light": "day",
@@ -288,6 +296,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Everyone stared. For a really long time.",
     "place": "living",
     "light": "day",
@@ -318,6 +328,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"This is our butler,\" said Doug. \"Pruitt, make tea.\"",
     "place": "living",
     "light": "day",
@@ -354,6 +366,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Doug told the bank he was his own twin brother.",
     "place": "bank",
     "light": "day",
@@ -384,6 +398,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Mr Pruitt made tea. He even bowed.",
     "place": "living",
     "light": "day",
@@ -417,6 +433,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then the cousin hugged Mr Pruitt. \"Dad! Nice house. Still lying to everyone?\"",
     "place": "living",
     "light": "day",
@@ -447,6 +465,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Turns out Mr Pruitt was broke, and had been living in our garage for a year.",
     "place": "living",
     "light": "day",
@@ -482,6 +502,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

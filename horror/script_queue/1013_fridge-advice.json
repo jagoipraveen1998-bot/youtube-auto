@@ -155,6 +155,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, the family fridge started talking.",
     "place": "kitchen",
     "light": "day",
@@ -185,6 +187,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Douglas,\" it said. \"Put the cake down. We've talked about this.\"",
     "place": "kitchen",
     "light": "day",
@@ -212,6 +216,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "It gave Tyler career advice. It gave Rita marriage advice. It gave Grandma a stock tip.",
     "place": "kitchen",
     "light": "day",
@@ -248,6 +254,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Grandma made eleven thousand dollars before lunch.",
     "place": "kitchen",
     "light": "day",
@@ -275,6 +283,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time the toaster started a podcast and got more listeners than Tyler.",
     "place": "bedroom",
     "light": "day",
@@ -299,6 +309,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug was jealous. \"I'm the head of this family!\"",
     "place": "kitchen",
     "light": "day",
@@ -323,6 +335,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"You're the head of the snack drawer,\" said the fridge.",
     "place": "kitchen",
     "light": "day",
@@ -347,6 +361,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then one night, the fridge packed a small suitcase.",
     "place": "kitchen",
     "light": "night",
@@ -377,6 +393,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"I've met someone,\" it said. \"He respects my boundaries.\"",
     "place": "kitchen",
     "light": "night",
@@ -401,6 +419,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "It moved in with Mr Pruitt. Now Doug keeps his milk in the bath.",
     "place": "street",
     "light": "day",
@@ -433,6 +453,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

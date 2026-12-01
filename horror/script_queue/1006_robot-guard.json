@@ -142,6 +142,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, the mall replaced Doug with a security robot.",
     "place": "office",
     "light": "day",
@@ -178,6 +180,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The robot caught forty shoplifters before lunch. Doug's record was one, and it was himself.",
     "place": "shop",
     "light": "day",
@@ -208,6 +212,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "So Doug decided to teach the robot how to be lazy.",
     "place": "living",
     "light": "day",
@@ -238,6 +244,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "He taught it long naps, fake back pain and blaming the new guy.",
     "place": "living",
     "light": "day",
@@ -271,6 +279,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Doug called in sick to his own wedding. Twice.",
     "place": "restaurant",
     "light": "day",
@@ -304,6 +314,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Within a week, the robot stopped working completely.",
     "place": "shop",
     "light": "day",
@@ -328,6 +340,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Excellent,\" said Doug. \"Now they'll need me back.\"",
     "place": "shop",
     "light": "day",
@@ -352,6 +366,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Instead, the mall promoted the robot to manager.",
     "place": "office",
     "light": "day",
@@ -391,6 +407,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"It shows real leadership qualities,\" said the boss.",
     "place": "office",
     "light": "day",
@@ -421,6 +439,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The robot's first decision: Doug now works nights as its phone charger.",
     "place": "office",
     "light": "night",
@@ -453,6 +473,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

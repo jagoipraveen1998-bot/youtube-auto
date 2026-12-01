@@ -156,6 +156,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, a famous nature filmmaker came to film the rarest animal in town: Doug.",
     "place": "living",
     "light": "day",
@@ -186,6 +188,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Here we see the male Doug in his natural habitat. The couch.\"",
     "place": "living",
     "light": "day",
@@ -216,6 +220,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"He has not moved in nine hours. Scientists believe he may be fossilising.\"",
     "place": "living",
     "light": "day",
@@ -249,6 +255,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Watch closely. The female approaches with food. He does not say thank you.\"",
     "place": "living",
     "light": "day",
@@ -288,6 +296,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Doug was mistaken for a sofa cushion and sat on for a whole wedding.",
     "place": "restaurant",
     "light": "day",
@@ -318,6 +328,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Suddenly, a rival male appears.\" Mr Pruitt waved a remote control.",
     "place": "living",
     "light": "day",
@@ -354,6 +366,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The two males circled. Doug growled. Mr Pruitt changed the channel.",
     "place": "living",
     "light": "day",
@@ -384,6 +398,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Nature is cruel,\" whispered the filmmaker.",
     "place": "living",
     "light": "day",
@@ -408,6 +424,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Then Grandma Edna walked in and snatched the remote from both of them.",
     "place": "living",
     "light": "day",
@@ -444,6 +462,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"And here,\" said the narrator, \"is the true apex predator.\"",
     "place": "living",
     "light": "day",
@@ -473,6 +493,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

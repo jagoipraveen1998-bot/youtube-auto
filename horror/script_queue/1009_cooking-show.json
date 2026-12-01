@@ -167,6 +167,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Doug got his own cooking show. Nobody knows how. Least of all Doug.",
     "place": "kitchen",
     "light": "day",
@@ -197,6 +199,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"Today,\" he announced, \"we make toast.\"",
     "place": "kitchen",
     "light": "day",
@@ -221,6 +225,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Forty minutes later, the toast was on fire and so was his eyebrow. Just one.",
     "place": "kitchen",
     "light": "day",
@@ -245,6 +251,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"The secret ingredient,\" said Doug, \"is confidence.\"",
     "place": "kitchen",
     "light": "day",
@@ -269,6 +277,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Doug tried to microwave a salad because it looked cold.",
     "place": "restaurant",
     "light": "day",
@@ -299,6 +309,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The judge was Grandma Edna. \"I've eaten better food at funerals. My husbands' funerals.\"",
     "place": "kitchen",
     "light": "day",
@@ -323,6 +335,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Tyler filmed the fire brigade arriving. The video got six million views.",
     "place": "street",
     "light": "day",
@@ -356,6 +370,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Meanwhile, Rita quietly ordered pizza.",
     "place": "kitchen",
     "light": "day",
@@ -383,6 +399,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The network called. They loved the show. Huge ratings.",
     "place": "kitchen",
     "light": "day",
@@ -413,6 +431,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "They gave the show to Rita. The new title: Ordering Pizza With Rita.",
     "place": "kitchen",
     "light": "day",
@@ -451,6 +471,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

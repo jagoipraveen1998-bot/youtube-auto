@@ -155,6 +155,8 @@
   ],
   "lines": [
    {
+    "note": null,
+    "offscreen": false,
     "text": "One day, Grandma Edna announced she was getting married. To a floor lamp.",
     "place": "living",
     "light": "day",
@@ -188,6 +190,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "\"He's tall, he's quiet, and he lights up when I walk in. Unlike Douglas.\"",
     "place": "living",
     "light": "day",
@@ -212,6 +216,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug was furious. \"If she marries the lamp, the lamp gets her money!\"",
     "place": "living",
     "light": "day",
@@ -239,6 +245,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "He tried to unplug the lamp. Grandma hit him with her handbag.",
     "place": "living",
     "light": "day",
@@ -269,6 +277,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Like the time Grandma divorced a parrot for being too clingy.",
     "place": "park",
     "light": "day",
@@ -293,6 +303,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The wedding was beautiful. The lamp wore a little bow tie.",
     "place": "restaurant",
     "light": "day",
@@ -332,6 +344,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "The priest asked, \"Does anyone object?\"",
     "place": "restaurant",
     "light": "day",
@@ -356,6 +370,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Doug stood up. Everyone stared. For a really long time. Doug sat back down.",
     "place": "restaurant",
     "light": "day",
@@ -386,6 +402,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Grandma changed her will that night. Everything to her husband.",
     "place": "living",
     "light": "night",
@@ -419,6 +437,8 @@
     "twist": false
    },
    {
+    "note": null,
+    "offscreen": false,
     "text": "Now Doug has to call the lamp Dad. And change its bulb on Sundays.",
     "place": "living",
     "light": "day",
@@ -448,6 +468,7 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
+  ],
+  "dialogue": false
  }
 }

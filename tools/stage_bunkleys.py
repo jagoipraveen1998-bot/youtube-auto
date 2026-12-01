@@ -60,6 +60,10 @@ def parse(text: str, spec: str) -> dict:
             line["sfx"] = p[4:]
         elif p == "twist":
             line["twist"] = True
+        elif p == "off":                                       # the speaker is heard but not seen (e.g. inside a coffin)
+            line["offscreen"] = True
+        elif p.startswith("note="):                            # acting note for the voice actor
+            line["note"] = p[5:].strip()
         else:
             raise ValueError(f"bad token {p!r} in {spec!r}")
     return line
@@ -69,11 +73,11 @@ def plan_for(script: dict, specs: list[str]) -> dict:
     lines = [str(t).lstrip("*").strip() for t in script["lines"]]
     assert len(lines) == len(specs), f"{script['id']}: {len(lines)} lines, {len(specs)} specs"
     staged = [parse(t, s) for t, s in zip(lines, specs)]
-    names = {c["name"] for l in staged for c in l["chars"]}
+    names = {c["name"] for l in staged for c in l["chars"]} | {l["speaker"] for l in staged if l["speaker"] != "narrator"}
     fam = {m["name"]: m["look"] for m in FAMILY}
     cast = [{"name": n, "look": fam.get(n) or EXTRAS[n]} for n in sorted(names, key=lambda n: (n not in fam, n))]
     raw = {"title": script["title"], "description": script.get("description", ""), "cta": script.get("cta"),
-           "hashtags": script.get("hashtags") or [], "cover": script.get("cover_text"), "cast": cast, "lines": staged}
+           "hashtags": script.get("hashtags") or [], "cover": script.get("cover_text"), "cast": cast, "lines": staged, "dialogue": bool(script.get("dialogue"))}
     plan = check(raw, 150)
     for a, b in zip(staged, plan["lines"]):                    # nothing may be dropped by the checker
         assert [c["name"] for c in a["chars"]] == [c["name"] for c in b["chars"]], (script["id"], a["text"], a["chars"], b["chars"])

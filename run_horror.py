@@ -223,7 +223,7 @@ def main():
         # Praveen's rule: ONLY the storyteller voice. If it can't be had right now, nothing is uploaded:
         # the script stays first in the queue and the next run (03:07 / 08:07 / 14:07 UTC) tries again.
         take = None
-        if hcfg.get("voice_provider") == "elevenlabs" and os.environ.get("ELEVENLABS_API_KEY"):
+        if hcfg.get("voice_provider") == "elevenlabs" and os.environ.get("ELEVENLABS_API_KEY") and not story.get("dialogue"):
             from autotube.eleven import eleven_take           # Praveen, 19 Nov 2026: the ElevenLabs "Jeremy" voice
             work.mkdir(parents=True, exist_ok=True)
             try:
@@ -241,7 +241,12 @@ def main():
                                  "scary words, give quoted characters (and any radio or phone) their own voice; only a short breath "
                                  "between lines, no long dramatic pauses")
                 tcfg["max_pause"] = 0.45
-            take = acted_take([b["line"] for b in story["beats"]], tcfg, work / "take")
+            if story.get("dialogue"):                 # sitcom: every character speaks in their own voice
+                from autotube.voice import cast_take
+                take = cast_take([b["line"] for b in story["beats"]], [b.get("speaker") or "narrator" for b in story["beats"]], tcfg, work / "take",
+                                 [b.get("note") for b in story["beats"]])
+            else:
+                take = acted_take([b["line"] for b in story["beats"]], tcfg, work / "take")
         if take is None:
             log(f"Storyteller voice not available for {story.get('story_id')}: nothing uploaded; the script waits for the next run")
             (out / "WAITING_FOR_VOICE").write_text(story.get("story_id", ""), encoding="utf-8")

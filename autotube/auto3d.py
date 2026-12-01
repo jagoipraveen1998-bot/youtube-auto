@@ -27,8 +27,8 @@ PLACES = {
     "graveyard": "a cheerful old graveyard by day: tombstones, a tree, a gate",
     "bank": "a bank hall with a counter, a big round vault door and a queue rope",
 }
-EXPRS = ["neutral", "smile", "grin", "laugh", "nervous", "shock", "pained", "stern", "dazed", "relief"]
-POSES = ["hang", "up", "reach", "point", "cheek", "phone"]
+EXPRS = ["neutral", "smile", "grin", "laugh", "nervous", "shock", "pained", "stern", "dazed", "relief", "smug", "angry", "cry"]
+POSES = ["hang", "up", "reach", "point", "cheek", "phone", "hips", "fist", "wave", "shrug"]
 SLOTS = ["left", "center", "right"]
 CAMS = ["wide", "medium", "close", "push"]
 ICONS = ["money", "phone", "cake", "gift", "heart", "coffee", "pizza", "flowers", "letter", "trophy", "ring", "crown", "ghost", "skull", "clock", "key"]
@@ -150,7 +150,7 @@ def check(raw: dict, max_words: int = 118) -> dict:
             used.add(slot)
             chars.append({"name": n, "slot": slot, "expr": _pick(ch.get("expr"), EXPRS, "neutral"), "pose": _pick(ch.get("pose"), POSES, "hang")})
         sp = names.get(str(b.get("speaker") or "").lower(), "narrator")
-        if sp != "narrator" and sp not in [x["name"] for x in chars]:
+        if sp != "narrator" and sp not in [x["name"] for x in chars] and not b.get("offscreen"):
             slot = next((s for s in ["center", "left", "right"] if s not in used), None)
             if slot:
                 chars.append({"name": sp, "slot": slot, "expr": "grin", "pose": "hang"}); used.add(slot)
@@ -172,11 +172,11 @@ def check(raw: dict, max_words: int = 118) -> dict:
         if icon:
             kind, near = _pick(icon.get("kind"), ICONS, None), names.get(str(icon.get("near") or "").lower())
             icon = {"kind": kind, "near": near} if kind and near in [x["name"] for x in chars] else None
-        lines.append({"text": text, "place": _pick(b.get("place"), PLACES, "street"), "light": _pick(b.get("light"), {"day", "night"}, "day"),
+        lines.append({"note": str(b.get("note") or "")[:80] or None, "offscreen": bool(b.get("offscreen")), "text": text, "place": _pick(b.get("place"), PLACES, "street"), "light": _pick(b.get("light"), {"day", "night"}, "day"),
                       "chars": chars, "speaker": sp, "cam": cam, "focus": focus, "pop": pop, "icon": icon,
                       "sfx": _pick(b.get("sfx"), SFX, "none"), "twist": bool(b.get("twist"))})
     words = sum(len(l["text"].split()) for l in lines)
-    if not 8 <= len(lines) <= 13 or not 55 <= words <= max_words:
+    if not 8 <= len(lines) <= (20 if raw.get("dialogue") else 13) or not 55 <= words <= max_words:
         raise ValueError(f"{len(lines)} lines, {words} words")
     if not any(l["twist"] for l in lines):
         lines[-1]["twist"] = True
@@ -187,7 +187,7 @@ def check(raw: dict, max_words: int = 118) -> dict:
     cover = [re.sub(r"[^A-Za-z0-9!?$' -]", "", str(x)).upper()[:12] for x in (raw.get("cover") or [])][:3]
     return {"title": title, "description": str(raw.get("description") or "").strip()[:400],
             "cta": str(raw.get("cta") or "").strip()[:80] or None, "hashtags": tags, "cover": [c for c in cover if c.strip("!")] or None,
-            "cast": cast, "lines": lines}
+            "cast": cast, "lines": lines, "dialogue": bool(raw.get("dialogue"))}
 
 
 def _words(t: str) -> set:
@@ -327,7 +327,8 @@ def write_auto(cfg: dict, used: list[str]) -> dict:
                 raise ValueError(f"too close to an earlier Short: {plan['title']}")
             slug = re.sub(r"[^a-z0-9]+", "-", plan["title"].lower()).strip("-")[:36]
             story = {"story_id": f"auto-{slug}-{random.randint(100, 999)}", "title": plan["title"], "description": plan["description"],
-                     "beats": [{"line": l["text"], "twist": l["twist"], "speaker": l["speaker"]} for l in plan["lines"]],
+                     "beats": [{"line": l["text"], "twist": l["twist"], "speaker": l["speaker"], "note": l.get("note")} for l in plan["lines"]],
+                     "dialogue": bool(plan.get("dialogue")),
                      "three_d": "auto", "plan": plan, "pace": "brisk", "speed": 1.1, "part": None, "cta": plan["cta"], "hashtags": plan["hashtags"],
                      "tags": [t.strip("#") for t in plan["hashtags"]] + ["comedy", "dark humor", "animation", "twist"]}
             tw = next(i for i, l in enumerate(plan["lines"]) if l["twist"])

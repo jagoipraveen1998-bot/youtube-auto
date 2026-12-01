@@ -5,18 +5,22 @@
  "three_d": "auto",
  "comedy": "dark farce",
  "lines": [
-  "One day, Doug learned that funerals come with free sandwiches.",
-  "So he told the whole town Grandma Edna was dead. She was upstairs, watching game shows.",
-  "Then Officer Mike arrived. \"Just here to check she's really dead.\"",
-  "He stood by the coffin. And stood. And stood.",
-  "Grandma sneezed. Everyone stared at the officer. For a really long time.",
-  "\"Dead people sneeze,\" said Doug. \"It's science. Bury her! Shovels! Fast!\"",
-  "This was worse than the time Doug tried to sell our house back to us.",
-  "Finally, the officer opened the coffin. It was empty.",
-  "Grandma was at the buffet, covered in dirt. \"I've escaped three husbands, Douglas.\"",
-  "The officer cuffed Doug. \"Fake funeral, real crime. The sandwiches are evidence.\""
+  "Rita! Funerals come with free sandwiches. Unlimited!",
+  "Doug, nobody's dead.",
+  "Yet.",
+  "Sir, someone reported you're burying a woman who's still alive.",
+  "Officer, she's ninety-four. At this point it's not murder, it's tidying.",
+  "ACHOO!",
+  "Echo. Big graveyard.",
+  "I'm standing right here until I'm sure.",
+  "Then I'll be quick!",
+  "This is like the time I sold Grandma's house while she was still in it.",
+  "Rent's due Friday, sweetie.",
+  "Doug. The coffin's empty.",
+  "Please. I've faked my death three times. Once for each husband.",
+  "You're under arrest. And this sandwich is evidence."
  ],
- "twist_line": 9,
+ "twist_line": 13,
  "description": "Doug wanted free funeral sandwiches. Grandma wasn't dead. The cop wasn't leaving. Who would you bury first?",
  "cta": "Tag a friend who would fake a funeral for snacks",
  "hashtags": [
@@ -115,6 +119,20 @@
     }
    },
    {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
     "name": "Rita",
     "look": {
      "kind": "woman",
@@ -123,19 +141,6 @@
      "skin": "light",
      "outfit": "teal",
      "extras": []
-    }
-   },
-   {
-    "name": "Tyler",
-    "look": {
-     "kind": "boy",
-     "hair": "short",
-     "hair_color": "blonde",
-     "skin": "light",
-     "outfit": "red",
-     "extras": [
-      "cap"
-     ]
     }
    },
    {
@@ -155,7 +160,9 @@
   ],
   "lines": [
    {
-    "text": "One day, Doug learned that funerals come with free sandwiches.",
+    "note": "bursting with excitement",
+    "offscreen": false,
+    "text": "Rita! Funerals come with free sandwiches. Unlimited!",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -164,9 +171,15 @@
       "slot": "center",
       "expr": "grin",
       "pose": "up"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "neutral",
+      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "medium",
     "focus": null,
     "pop": {
@@ -174,56 +187,91 @@
      "text": "FREE FOOD!",
      "color": "yellow"
     },
-    "icon": null,
+    "icon": {
+     "kind": "letter",
+     "near": "Doug"
+    },
     "sfx": "none",
     "twist": false
    },
    {
-    "text": "So he told the whole town Grandma Edna was dead. She was upstairs, watching game shows.",
-    "place": "living",
+    "note": "flat, unimpressed",
+    "offscreen": false,
+    "text": "Doug, nobody's dead.",
+    "place": "kitchen",
     "light": "day",
     "chars": [
      {
       "name": "Doug",
       "slot": "left",
       "expr": "grin",
-      "pose": "phone"
+      "pose": "hang"
      },
      {
-      "name": "Grandma Edna",
-      "slot": "right",
-      "expr": "neutral",
-      "pose": "hang"
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hips"
      }
     ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "upstairs",
-     "text": "ALIVE",
-     "color": "green"
-    },
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
-    "text": "Then Officer Mike arrived. \"Just here to check she's really dead.\"",
-    "place": "graveyard",
+    "note": "slow, sinister, after a long look",
+    "offscreen": false,
+    "text": "Yet.",
+    "place": "living",
     "light": "day",
     "chars": [
      {
-      "name": "Officer Mike",
-      "slot": "center",
-      "expr": "stern",
+      "name": "Doug",
+      "slot": "left",
+      "expr": "smug",
       "pose": "hang"
      },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "relief",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "yet",
+     "text": "YET...",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "note": "bored cop drawl",
+    "offscreen": false,
+    "text": "Sir, someone reported you're burying a woman who's still alive.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
      {
       "name": "Doug",
       "slot": "left",
       "expr": "nervous",
       "pose": "hang"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hips"
      }
     ],
     "speaker": "Officer Mike",
@@ -231,50 +279,48 @@
     "focus": null,
     "pop": null,
     "icon": null,
-    "sfx": "thud",
+    "sfx": "none",
     "twist": false
    },
    {
-    "text": "He stood by the coffin. And stood. And stood.",
+    "note": "reasonable, like it's obvious",
+    "offscreen": false,
+    "text": "Officer, she's ninety-four. At this point it's not murder, it's tidying.",
     "place": "graveyard",
     "light": "day",
     "chars": [
      {
-      "name": "Officer Mike",
+      "name": "Doug",
       "slot": "center",
-      "expr": "stern",
-      "pose": "hang"
+      "expr": "smug",
+      "pose": "point"
      },
      {
-      "name": "Doug",
-      "slot": "left",
-      "expr": "nervous",
-      "pose": "cheek"
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
-    "cam": "push",
-    "focus": null,
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
     "pop": {
-     "word": "stood",
-     "text": "STILL HERE",
-     "color": "white"
+     "word": "tidying",
+     "text": "TIDYING",
+     "color": "yellow"
     },
     "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
-    "text": "Grandma sneezed. Everyone stared at the officer. For a really long time.",
+    "note": "a muffled old-lady sneeze from inside a coffin",
+    "offscreen": true,
+    "text": "ACHOO!",
     "place": "graveyard",
     "light": "day",
     "chars": [
-     {
-      "name": "Officer Mike",
-      "slot": "center",
-      "expr": "stern",
-      "pose": "hang"
-     },
      {
       "name": "Doug",
       "slot": "left",
@@ -282,48 +328,106 @@
       "pose": "hang"
      },
      {
-      "name": "Grandma Edna",
+      "name": "Officer Mike",
       "slot": "right",
-      "expr": "dazed",
+      "expr": "shock",
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
-    "cam": "close",
-    "focus": "Officer Mike",
+    "speaker": "Grandma Edna",
+    "cam": "push",
+    "focus": null,
     "pop": {
-     "word": "sneezed",
+     "word": "achoo",
      "text": "ACHOO!",
-     "color": "yellow"
+     "color": "white"
     },
     "icon": null,
     "sfx": "pop",
     "twist": false
    },
    {
-    "text": "\"Dead people sneeze,\" said Doug. \"It's science. Bury her! Shovels! Fast!\"",
+    "note": "fast, guilty",
+    "offscreen": false,
+    "text": "Echo. Big graveyard.",
     "place": "graveyard",
     "light": "day",
     "chars": [
      {
       "name": "Doug",
       "slot": "center",
-      "expr": "shock",
+      "expr": "nervous",
       "pose": "point"
      },
      {
-      "name": "Tyler",
+      "name": "Officer Mike",
       "slot": "right",
-      "expr": "grin",
-      "pose": "phone"
+      "expr": "stern",
+      "pose": "hang"
      }
     ],
     "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "I'm standing right here until I'm sure.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Officer Mike",
     "cam": "medium",
     "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "cheerful panic",
+    "offscreen": false,
+    "text": "Then I'll be quick!",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "fist"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "push",
+    "focus": null,
     "pop": {
-     "word": "fast",
-     "text": "FAST!",
+     "word": "quick",
+     "text": "SHOVEL!",
      "color": "red"
     },
     "icon": null,
@@ -331,8 +435,10 @@
     "twist": false
    },
    {
-    "text": "This was worse than the time Doug tried to sell our house back to us.",
-    "place": "street",
+    "note": "fond memory, chuckling",
+    "offscreen": false,
+    "text": "This is like the time I sold Grandma's house while she was still in it.",
+    "place": "graveyard",
     "light": "day",
     "chars": [
      {
@@ -340,48 +446,72 @@
       "slot": "center",
       "expr": "grin",
       "pose": "point"
-     },
-     {
-      "name": "Rita",
-      "slot": "right",
-      "expr": "stern",
-      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "back",
-     "text": "SOLD!",
-     "color": "red"
-    },
-    "icon": {
-     "kind": "money",
-     "near": "Doug"
-    },
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
-    "text": "Finally, the officer opened the coffin. It was empty.",
-    "place": "graveyard",
+    "note": "sweet but savage",
+    "offscreen": false,
+    "text": "Rent's due Friday, sweetie.",
+    "place": "bedroom",
     "light": "day",
     "chars": [
      {
-      "name": "Officer Mike",
-      "slot": "center",
+      "name": "Mr Pruitt",
+      "slot": "left",
       "expr": "shock",
-      "pose": "reach"
+      "pose": "cheek"
      },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "smug",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "friday",
+     "text": "PAY UP",
+     "color": "green"
+    },
+    "icon": {
+     "kind": "key",
+     "near": "Grandma Edna"
+    },
+    "sfx": "whoosh",
+    "twist": false
+   },
+   {
+    "note": "slow, suspicious",
+    "offscreen": false,
+    "text": "Doug. The coffin's empty.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
      {
       "name": "Doug",
       "slot": "left",
       "expr": "nervous",
       "pose": "hang"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "reach"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Officer Mike",
     "cam": "push",
     "focus": null,
     "pop": {
@@ -394,7 +524,9 @@
     "twist": false
    },
    {
-    "text": "Grandma was at the buffet, covered in dirt. \"I've escaped three husbands, Douglas.\"",
+    "note": "proud, mouth full",
+    "offscreen": false,
+    "text": "Please. I've faked my death three times. Once for each husband.",
     "place": "restaurant",
     "light": "day",
     "chars": [
@@ -409,7 +541,7 @@
     "cam": "close",
     "focus": "Grandma Edna",
     "pop": {
-     "word": "three",
+     "word": "husband",
      "text": "3 HUSBANDS",
      "color": "pink"
     },
@@ -421,7 +553,9 @@
     "twist": false
    },
    {
-    "text": "The officer cuffed Doug. \"Fake funeral, real crime. The sandwiches are evidence.\"",
+    "note": "deadpan, then takes a bite",
+    "offscreen": false,
+    "text": "You're under arrest. And this sandwich is evidence.",
     "place": "restaurant",
     "light": "day",
     "chars": [
@@ -429,7 +563,7 @@
       "name": "Officer Mike",
       "slot": "left",
       "expr": "stern",
-      "pose": "point"
+      "pose": "reach"
      },
      {
       "name": "Doug",
@@ -456,6 +590,8 @@
     "sfx": "sting",
     "twist": true
    }
-  ]
- }
+  ],
+  "dialogue": true
+ },
+ "dialogue": true
 }

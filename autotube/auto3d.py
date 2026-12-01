@@ -41,23 +41,43 @@ KINDS = ["man", "woman", "boy", "girl", "oldman", "oldwoman"]
 HAIRS = ["short", "long", "bun", "pigtails", "bald"]
 EXTRAS = ["glasses", "moustache", "beard", "cap", "bowtie", "tie", "apron", "stout"]
 
+# the show's regular cast: our own dysfunctional family (Praveen, 1 Dec 2026: dark, Family-Guy-style sitcom comedy)
+FAMILY = [
+    {"name": "Doug", "about": "the dad: huge, lazy, dumb and hugely overconfident mall security guard; selfish schemes, proud of being awful",
+     "look": {"kind": "man", "hair": "short", "hair_color": "brown", "skin": "light", "outfit": "mustard", "extras": ["stout", "moustache"]}},
+    {"name": "Rita", "about": "the mom: sarcastic, exhausted night-shift nurse, the only smart one, quietly as evil as the rest",
+     "look": {"kind": "woman", "hair": "bun", "hair_color": "ginger", "skin": "light", "outfit": "teal", "extras": []}},
+    {"name": "Tyler", "about": "the teen son: wannabe influencer who films every disaster for views and has no feelings",
+     "look": {"kind": "boy", "hair": "short", "hair_color": "blonde", "skin": "light", "outfit": "red", "extras": ["cap"]}},
+    {"name": "Grandma Edna", "about": "Doug's mother: savage, gambles, has buried three husbands and enjoyed it, insults everyone, refuses to die",
+     "look": {"kind": "oldwoman", "hair": "bun", "hair_color": "white", "skin": "light", "outfit": "purple", "extras": ["glasses"]}},
+    {"name": "Mr Pruitt", "about": "the smug rich neighbour Doug is jealous of; always wins",
+     "look": {"kind": "man", "hair": "short", "hair_color": "black", "skin": "tan", "outfit": "navy", "extras": ["tie", "glasses"]}},
+]
+
 PROMPT = """You write and stage ONE short animated comedy for the YouTube channel "Twist Tales" (original cartoon stories, each ends with a twist).
-Style: an adult animated sitcom (think rude, fast, absurd American cartoon comedy) with DARK HUMOUR: ironic, deadpan, a little mean,
-about death, money, bad luck, greedy relatives, karma, ghosts, funerals, wills, horrible bosses, lazy heirs, dumb dads, smug neighbours.
-Make it HILARIOUS, not just clever:
-- a joke in EVERY line, rapid-fire; no line only sets up the plot
-- one CUTAWAY GAG in the middle: a line that starts "Like the time..." or "This was worse than the time..." and jumps to a different
-  place for one absurd, unrelated moment (stage it in that other place), then the story carries on as if nothing happened
-- characters are confidently stupid, petty or awkward; say the quiet part out loud; a deadpan narrator who undercuts them
-- escalate: each beat more ridiculous than the last; one awkward silence beat is allowed ("..." and a stare)
-- the twist in the LAST one or two lines is the biggest laugh: surprising, a little cruel, and it makes sense looking back
-Write your own jokes and characters; never borrow lines, names or characters from any real show.
+Style: an adult animated sitcom in the spirit of the edgiest American cartoon comedies: REALLY DARK, rude, shocking, fast and absurd.
+The comedy comes from a dysfunctional family whose flaws drive everything (the show's regular cast, use them in every Short):
+{family}
+Up to two extra one-off characters are allowed (a neighbour, a boss, a doctor, a priest, the Grim Reaper...).
+How these shows get laughs, and what you must do:
+- An ordinary sitcom situation (a dinner, a doctor's visit, a job, a funeral, a will, a birthday) that the family's stupidity,
+  greed and selfishness drags into something shocking.
+- A joke in EVERY line, rapid-fire. Mean insults, brutal honesty, characters saying the most horrible thing out loud as if it were normal.
+- One or two CUTAWAY GAGS: a line like "This is worse than the time Doug..." or "Like the time Grandma Edna..." that jumps to a
+  completely unrelated, absurd, dark little moment in another place (stage it there), then the story carries on as if nothing happened.
+- One AWKWARD PAUSE beat: an uncomfortable silence after something horrible is said ("Everyone stared. For a really long time.").
+- Morbid, dark jokes are welcome: death, funerals, wills, terrible diseases as comic ideas, the Grim Reaper, ghosts, family members who
+  hate each other, cheating at a funeral, selling Grandma, a dad who is proud of being awful. Shock the viewer, then make them laugh.
+- Characters never learn a lesson; the narrator is deadpan and undercuts them.
+- The twist in the LAST one or two lines is the biggest, darkest laugh: cruel, surprising, and it makes sense looking back.
+Write your own jokes; never borrow lines, names or characters from any real show.
 Before answering, quietly draft three completely different stories and send only the one that would make a room of adults laugh hardest.
 
-Hard rules (the channel must stay advertiser-friendly):
-- Never put children, babies, prams or animals in danger, and nobody is pushed into traffic or hurt as a gag.
-- No blood, gore, injuries shown, weapons, killing on screen, drugs, alcohol abuse, sex, nudity, swearing, slurs, suicide or self-harm,
-  no jokes about real tragedies, groups of people, religion or politics. Death is fine as a comic idea (funerals, ghosts, wills, the Grim Reaper).
+Hard limits (YouTube must not remove the video):
+- Never put children, babies, prams or animals in danger; nobody is shown hurt, bleeding or killed on screen; no weapons, gore or blood.
+- No sex or nudity, no drugs, no slurs, no jokes about race, religion, gender, disability or real tragedies, no suicide or self-harm.
+- Mild swear words only (damn, hell, crap); nothing stronger.
 - Only our own invented characters with ordinary first names. No real people, celebrities, brands, films, games or copyrighted characters.
 - 9 to 11 lines, 65 to 90 words in total (30 to 38 seconds read aloud). Each line at most 16 words, one clear picture per line.
 - Line 1 starts "One day" and states the strange situation at once. The title starts "What If" or "My"/"I" and is under 70 characters, no hashtags.
@@ -78,7 +98,7 @@ Stage every line using ONLY these words:
 - twist: true only on the line where the twist lands
 Use close-ups on the funniest reactions (at least 3), put a pop word on every punchline, vary the camera, keep the main story in 2 to 3 places (plus the cutaway) so it is easy to follow.
 
-Cast: 2 to 4 characters, each {{"name": ..., "look": {{"kind": {kinds}, "hair": {hairs}, "hair_color": {hairc}, "skin": {skins},
+Cast: the family members you use (with their names exactly as above; their looks are fixed, send any look) plus up to two extras, each {{"name": ..., "look": {{"kind": {kinds}, "hair": {hairs}, "hair_color": {hairc}, "skin": {skins},
 "outfit": {colors}, "extras": [any of {extras}]}}}}. Make each character look clearly different.
 
 Answer with JSON only:
@@ -102,10 +122,13 @@ def check(raw: dict) -> dict:
         if not name or name.lower() in {x["name"].lower() for x in cast} or name.lower() == "narrator":
             continue
         lk = c.get("look") or {}
+        fam = next((m for m in FAMILY if m["name"].lower() == name.lower()), None)
+        if fam:                                           # the regular cast always looks the same
+            lk = fam["look"]; name = fam["name"]
         cast.append({"name": name, "look": {"kind": _pick(lk.get("kind"), KINDS, "man"), "hair": _pick(lk.get("hair"), HAIRS, "short"),
                      "hair_color": _pick(lk.get("hair_color"), HAIRC, "brown"), "skin": _pick(lk.get("skin"), SKINS, "light"),
                      "outfit": _pick(lk.get("outfit"), COLORS, "blue"), "extras": [e for e in (lk.get("extras") or []) if e in EXTRAS][:3]}})
-    cast = cast[:4]
+    cast = cast[:6]
     if len(cast) < 1:
         raise ValueError("no cast")
     names = {c["name"].lower(): c["name"] for c in cast}
@@ -191,7 +214,7 @@ def write_auto(cfg: dict, used: list[str]) -> dict:
 
     client = genai.Client(api_key=env("GEMINI_API_KEY"), http_options=types.HttpOptions(timeout=240_000))
     done = [u for u in used if u.startswith("auto-")][-60:]
-    prompt = PROMPT.format(used="\n".join("  - " + u.split(": ", 1)[0][5:].rsplit("-", 1)[0].replace("-", " ") + ": " + u.split(": ", 1)[-1][:90] for u in done) or "  none yet",
+    prompt = PROMPT.format(family="\n".join(f"- {m['name']}: {m['about']}" for m in FAMILY),used="\n".join("  - " + u.split(": ", 1)[0][5:].rsplit("-", 1)[0].replace("-", " ") + ": " + u.split(": ", 1)[-1][:90] for u in done) or "  none yet",
                            places=", ".join(f"{k} ({v})" for k, v in PLACES.items()), exprs="|".join(EXPRS), poses="|".join(POSES),
                            icons="|".join(ICONS), sfx="|".join(SFX), kinds="|".join(KINDS), hairs="|".join(HAIRS),
                            hairc="|".join(HAIRC), skins="|".join(SKINS), colors="|".join(COLORS), extras=", ".join(EXTRAS))

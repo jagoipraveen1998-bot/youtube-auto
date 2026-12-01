@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-fake-mansion",
+ "title": "My Dad Pretended The Neighbour's Mansion Was Ours",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "farce",
+ "lines": [
+  "One day, Doug's rich cousin came to visit, so Doug pretended Mr Pruitt's mansion was ours.",
+  "Mr Pruitt was on holiday. Probably. Doug did not check.",
+  "Rita hid the family photos. Grandma Edna hid the silverware in her handbag.",
+  "Then Mr Pruitt walked in through the front door.",
+  "Everyone stared. For a really long time.",
+  "\"This is our butler,\" said Doug. \"Pruitt, make tea.\"",
+  "Like the time Doug told the bank he was his own twin brother.",
+  "Mr Pruitt made tea. He even bowed.",
+  "Then the cousin hugged Mr Pruitt. \"Dad! Nice house. Still lying to everyone?\"",
+  "Turns out Mr Pruitt was broke, and had been living in our garage for a year."
+ ],
+ "twist_line": 9,
+ "description": "Doug borrowed the neighbour's mansion to impress his cousin. Nobody was who they said. Who's the biggest liar in your family?",
+ "cta": "Tag a friend who would pretend a mansion is theirs",
+ "hashtags": [
+  "#farce",
+  "#comedy",
+  "#cartoon"
+ ],
+ "cover_text": [
+  "NOT OUR",
+  "!MANSION"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

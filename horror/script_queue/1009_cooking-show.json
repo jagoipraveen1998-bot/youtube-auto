@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-cooking-show",
+ "title": "My Dad Hosted A Cooking Show",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "parody",
+ "lines": [
+  "One day, Doug got his own cooking show. Nobody knows how. Least of all Doug.",
+  "\"Today,\" he announced, \"we make toast.\"",
+  "Forty minutes later, the toast was on fire and so was his eyebrow. Just one.",
+  "\"The secret ingredient,\" said Doug, \"is confidence.\"",
+  "Like the time Doug tried to microwave a salad because it looked cold.",
+  "The judge was Grandma Edna. \"I've eaten better food at funerals. My husbands' funerals.\"",
+  "Tyler filmed the fire brigade arriving. The video got six million views.",
+  "Meanwhile, Rita quietly ordered pizza.",
+  "The network called. They loved the show. Huge ratings.",
+  "They gave the show to Rita. The new title: Ordering Pizza With Rita."
+ ],
+ "twist_line": 9,
+ "description": "Doug's cooking show burned down in one episode. Rita won by ordering pizza. Who's the worst cook you know?",
+ "cta": "Tag the friend who burns toast",
+ "hashtags": [
+  "#parody",
+  "#cookingshow",
+  "#comedy"
+ ],
+ "cover_text": [
+  "DAD'S",
+  "!KITCHEN"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

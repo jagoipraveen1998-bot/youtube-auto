@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-buried-grandma",
+ "title": "We Buried Grandma Before The Cop Could Check",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark farce",
+ "lines": [
+  "One day, Doug learned that funerals come with free sandwiches.",
+  "So he told the whole town Grandma Edna was dead. She was upstairs, watching game shows.",
+  "Then Officer Mike arrived. \"Just here to check she's really dead.\"",
+  "He stood by the coffin. And stood. And stood.",
+  "Grandma sneezed. Everyone stared at the officer. For a really long time.",
+  "\"Dead people sneeze,\" said Doug. \"It's science. Bury her! Shovels! Fast!\"",
+  "This was worse than the time Doug tried to sell our house back to us.",
+  "Finally, the officer opened the coffin. It was empty.",
+  "Grandma was at the buffet, covered in dirt. \"I've escaped three husbands, Douglas.\"",
+  "The officer cuffed Doug. \"Fake funeral, real crime. The sandwiches are evidence.\""
+ ],
+ "twist_line": 9,
+ "description": "Doug wanted free funeral sandwiches. Grandma wasn't dead. The cop wasn't leaving. Who would you bury first?",
+ "cta": "Tag a friend who would fake a funeral for snacks",
+ "hashtags": [
+  "#darkcomedy",
+  "#funny",
+  "#cartoon"
+ ],
+ "cover_text": [
+  "FAKE",
+  "!FUNERAL"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

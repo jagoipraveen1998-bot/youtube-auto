@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-house-for-views",
+ "title": "My Son Sold Our House For Likes",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "satire",
+ "lines": [
+  "One day, Tyler's followers voted on what the family should do next.",
+  "\"Chat says sell the house,\" said Tyler. \"Chat has never been wrong.\"",
+  "Doug agreed instantly. He thought \"going viral\" was a holiday.",
+  "By lunch, they were living in a cardboard box on the pavement.",
+  "\"Smash that like button,\" Tyler told a pigeon. The pigeon did not.",
+  "Like the time Tyler livestreamed his own birthday and nobody came. Including him.",
+  "Grandma Edna loved the box. \"Finally, a house with no stairs and no Douglas.\"",
+  "Then the video hit ten million views.",
+  "Mr Pruitt bought the box for a million dollars. \"Iconic internet history.\"",
+  "Now the Bunkleys rent their own cardboard box from Mr Pruitt. Weekly."
+ ],
+ "twist_line": 9,
+ "description": "Tyler let his followers run the family. It went exactly as well as you think. What would your chat make you sell?",
+ "cta": "Tag a friend who would sell anything for views",
+ "hashtags": [
+  "#satire",
+  "#influencer",
+  "#comedy"
+ ],
+ "cover_text": [
+  "SOLD FOR",
+  "!LIKES"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

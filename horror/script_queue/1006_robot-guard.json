@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-robot-guard",
+ "title": "A Robot Replaced My Dad At Work",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "satire",
+ "lines": [
+  "One day, the mall replaced Doug with a security robot.",
+  "The robot caught forty shoplifters before lunch. Doug's record was one, and it was himself.",
+  "So Doug decided to teach the robot how to be lazy.",
+  "He taught it long naps, fake back pain and blaming the new guy.",
+  "Like the time Doug called in sick to his own wedding. Twice.",
+  "Within a week, the robot stopped working completely.",
+  "\"Excellent,\" said Doug. \"Now they'll need me back.\"",
+  "Instead, the mall promoted the robot to manager.",
+  "\"It shows real leadership qualities,\" said the boss.",
+  "The robot's first decision: Doug now works nights as its phone charger."
+ ],
+ "twist_line": 9,
+ "description": "Doug taught a robot to be lazy. It got promoted. Who's your work's laziest robot?",
+ "cta": "Tag a coworker who would teach the robot to nap",
+ "hashtags": [
+  "#satire",
+  "#robot",
+  "#workhumor"
+ ],
+ "cover_text": [
+  "ROBOT",
+  "!BOSS"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

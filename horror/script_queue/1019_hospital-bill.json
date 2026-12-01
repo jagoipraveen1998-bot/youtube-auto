@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-hospital-bill",
+ "title": "My Dad's Paper Cut Cost A Million Dollars",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark satire",
+ "lines": [
+  "One day, Doug got a paper cut and demanded the hospital's VIP treatment.",
+  "Eleven doctors ran to his bed. One of them was crying. Doug wasn't sure why.",
+  "They gave him a scan, a second opinion, and a harp player.",
+  "\"I'm a survivor,\" Doug told the nurse. The nurse was Rita. She rolled her eyes.",
+  "Like the time Doug called an ambulance because his ice cream was too cold.",
+  "Then the bill arrived. One million dollars.",
+  "Doug fainted.",
+  "When he woke up, there was a second bill. For the fainting.",
+  "And a third bill. For the bill.",
+  "Grandma Edna paid it all in cash. \"Now you work for me, Douglas. Forever.\""
+ ],
+ "twist_line": 9,
+ "description": "Doug got a paper cut and went full VIP. The bill was the real injury. What's the dumbest bill you've paid?",
+ "cta": "Tag a friend who goes to the doctor for everything",
+ "hashtags": [
+  "#darkcomedy",
+  "#hospital",
+  "#satire"
+ ],
+ "cover_text": [
+  "$1,000,000",
+  "!PAPER CUT"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-perfect-family",
+ "title": "We Entered The Perfect Family Contest",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "satire",
+ "lines": [
+  "One day, a TV show offered ten thousand dollars to the Perfect Family.",
+  "Rita made everyone practise smiling. Doug's smile looked like a hostage video.",
+  "On camera, Doug hugged Tyler for the first time ever. Both of them screamed.",
+  "Grandma Edna said, \"I love my son,\" then washed her mouth out with soap.",
+  "Like the time the family photo had to be taken nine times because Doug kept blinking on purpose.",
+  "Then the host asked, \"What's your favourite thing about each other?\"",
+  "Everyone stared at each other. For a really long time.",
+  "Tyler finally said, \"Dad's going bald, so there's less of him.\"",
+  "They lost the contest. Badly.",
+  "But they won a new one: World's Worst Family. The prize is free therapy. The therapist has already quit."
+ ],
+ "twist_line": 9,
+ "description": "We tried to be the perfect family on TV. We won the opposite prize. What would your family say on camera?",
+ "cta": "Tag your family's most dramatic member",
+ "hashtags": [
+  "#satire",
+  "#family",
+  "#comedy"
+ ],
+ "cover_text": [
+  "PERFECT",
+  "!FAMILY?"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

@@ -335,6 +335,16 @@
    "h": 190,
    "kind": "animal",
    "prompt": "A scraggly nocturnal aye-aye lemur with giant unblinking yellow saucer eyes, oversized bat-like ears, and one absurdly long spindly finger pointing inquisitively."
+  },
+  "haunted_karaoke_machine": {
+   "h": 360,
+   "kind": "object",
+   "prompt": "A retro standing karaoke machine with glowing purple neon trims and a microphone styled like a grinning skull."
+  },
+  "sentient_potted_cactus": {
+   "h": 140,
+   "kind": "object",
+   "prompt": "A small potted prickly cactus featuring a suspiciously mischievous face creased directly into its green stem."
   }
  }
 }

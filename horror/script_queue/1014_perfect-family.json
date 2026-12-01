@@ -1,24 +1,24 @@
 {
  "id": "bunkleys-perfect-family",
- "title": "We Entered The Perfect Family Contest",
+ "title": "We Entered A Perfect Family Contest",
  "approved": true,
  "three_d": "auto",
  "comedy": "satire",
  "lines": [
-  "One day, a TV show offered ten thousand dollars to the Perfect Family.",
-  "Rita made everyone practise smiling. Doug's smile looked like a hostage video.",
-  "On camera, Doug hugged Tyler for the first time ever. Both of them screamed.",
-  "Grandma Edna said, \"I love my son,\" then washed her mouth out with soap.",
-  "Like the time the family photo had to be taken nine times because Doug kept blinking on purpose.",
-  "Then the host asked, \"What's your favourite thing about each other?\"",
-  "Everyone stared at each other. For a really long time.",
-  "Tyler finally said, \"Dad's going bald, so there's less of him.\"",
-  "They lost the contest. Badly.",
-  "But they won a new one: World's Worst Family. The prize is free therapy. The therapist has already quit."
+  "Win ten thousand dollars if you're the most perfect family!",
+  "Easy. Only two of our relatives have disappeared.",
+  "Doug. Smile. Pretend we like each other.",
+  "Dad, can you pretend to be a different dad?",
+  "They told me to say I'm happy. Blink twice if you can hear me.",
+  "Final question. Who is your favourite family member?",
+  "The dog.",
+  "We don't have a dog.",
+  "Exactly. Nobody here has ever disappointed me less.",
+  "Worst family we've ever had! Want your own reality show?"
  ],
  "twist_line": 9,
- "description": "We tried to be the perfect family on TV. We won the opposite prize. What would your family say on camera?",
- "cta": "Tag your family's most dramatic member",
+ "description": "Ten thousand dollars for America's most perfect family. The Bunkleys just had to pretend to like each other.",
+ "cta": "Tag the most dysfunctional family you know",
  "hashtags": [
   "#satire",
   "#family",
@@ -26,57 +26,15 @@
  ],
  "cover_text": [
   "PERFECT",
-  "!FAMILY?"
+  "FAMILY?"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
-  "title": "We Entered The Perfect Family Contest",
-  "description": "We tried to be the perfect family on TV. We won the opposite prize. What would your family say on camera?",
-  "cta": "Tag your family's most dramatic member",
+  "title": "We Entered A Perfect Family Contest",
+  "description": "Ten thousand dollars for America's most perfect family. The Bunkleys just had to pretend to like each other.",
+  "cta": "Tag the most dysfunctional family you know",
   "hashtags": [
    "#satire",
    "#family",
@@ -84,7 +42,7 @@
   ],
   "cover": [
    "PERFECT",
-   "!FAMILY?"
+   "FAMILY?"
   ],
   "cast": [
    {
@@ -154,9 +112,9 @@
   ],
   "lines": [
    {
-    "note": null,
+    "note": "cheesy TV host",
     "offscreen": false,
-    "text": "One day, a TV show offered ten thousand dollars to the Perfect Family.",
+    "text": "Win ten thousand dollars if you're the most perfect family!",
     "place": "living",
     "light": "day",
     "chars": [
@@ -179,7 +137,7 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Host",
     "cam": "medium",
     "focus": null,
     "pop": {
@@ -197,7 +155,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Rita made everyone practise smiling. Doug's smile looked like a hostage video.",
+    "text": "Easy. Only two of our relatives have disappeared.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -205,21 +163,15 @@
       "name": "Doug",
       "slot": "center",
       "expr": "grin",
-      "pose": "hang"
-     },
-     {
-      "name": "Rita",
-      "slot": "right",
-      "expr": "stern",
       "pose": "point"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "close",
     "focus": "Doug",
     "pop": {
-     "word": "hostage",
-     "text": "HELP ME",
+     "word": "disappeared",
+     "text": "ONLY TWO",
      "color": "red"
     },
     "icon": null,
@@ -227,41 +179,63 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "through gritted teeth",
     "offscreen": false,
-    "text": "On camera, Doug hugged Tyler for the first time ever. Both of them screamed.",
+    "text": "Doug. Smile. Pretend we like each other.",
     "place": "living",
     "light": "day",
     "chars": [
      {
-      "name": "Doug",
+      "name": "Rita",
       "slot": "left",
-      "expr": "shock",
-      "pose": "reach"
+      "expr": "nervous",
+      "pose": "hang"
      },
      {
       "name": "Tyler",
-      "slot": "center",
-      "expr": "shock",
-      "pose": "cheek"
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "phone"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Rita",
     "cam": "medium",
     "focus": null,
-    "pop": {
-     "word": "screamed",
-     "text": "AAAH!",
-     "color": "red"
-    },
+    "pop": null,
     "icon": null,
-    "sfx": "sting",
+    "sfx": "none",
     "twist": false
    },
    {
     "note": null,
     "offscreen": false,
-    "text": "Grandma Edna said, \"I love my son,\" then washed her mouth out with soap.",
+    "text": "Dad, can you pretend to be a different dad?",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "close",
+    "focus": "Tyler",
+    "pop": {
+     "word": "different",
+     "text": "NEW DAD",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "cheerful, then whispered",
+    "offscreen": false,
+    "text": "They told me to say I'm happy. Blink twice if you can hear me.",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -276,9 +250,9 @@
     "cam": "close",
     "focus": "Grandma Edna",
     "pop": {
-     "word": "soap",
-     "text": "SOAP",
-     "color": "blue"
+     "word": "twice",
+     "text": "BLINK TWICE",
+     "color": "white"
     },
     "icon": null,
     "sfx": "none",
@@ -287,45 +261,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Like the time the family photo had to be taken nine times because Doug kept blinking on purpose.",
-    "place": "park",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "left",
-      "expr": "grin",
-      "pose": "hang"
-     },
-     {
-      "name": "Rita",
-      "slot": "center",
-      "expr": "stern",
-      "pose": "hang"
-     },
-     {
-      "name": "Tyler",
-      "slot": "right",
-      "expr": "dazed",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "nine",
-     "text": "TAKE 9",
-     "color": "yellow"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Then the host asked, \"What's your favourite thing about each other?\"",
+    "text": "Final question. Who is your favourite family member?",
     "place": "living",
     "light": "day",
     "chars": [
@@ -361,39 +297,23 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "after a long awkward pause",
     "offscreen": false,
-    "text": "Everyone stared at each other. For a really long time.",
+    "text": "The dog.",
     "place": "living",
     "light": "day",
     "chars": [
      {
-      "name": "Doug",
-      "slot": "left",
-      "expr": "nervous",
-      "pose": "hang"
-     },
-     {
       "name": "Rita",
       "slot": "center",
-      "expr": "nervous",
-      "pose": "hang"
-     },
-     {
-      "name": "Tyler",
-      "slot": "right",
-      "expr": "nervous",
+      "expr": "neutral",
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Rita",
     "cam": "close",
     "focus": "Rita",
-    "pop": {
-     "word": "long",
-     "text": "...",
-     "color": "white"
-    },
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -401,29 +321,45 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Tyler finally said, \"Dad's going bald, so there's less of him.\"",
+    "text": "We don't have a dog.",
     "place": "living",
     "light": "day",
     "chars": [
      {
       "name": "Doug",
-      "slot": "left",
+      "slot": "center",
       "expr": "pained",
       "pose": "hang"
-     },
-     {
-      "name": "Tyler",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "point"
      }
     ],
-    "speaker": "Tyler",
+    "speaker": "Doug",
     "cam": "close",
-    "focus": "Tyler",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Exactly. Nobody here has ever disappointed me less.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
     "pop": {
-     "word": "bald",
-     "text": "LESS DAD",
+     "word": "less",
+     "text": "NOBODY",
      "color": "red"
     },
     "icon": null,
@@ -433,7 +369,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "They lost the contest. Badly.",
+    "text": "Worst family we've ever had! Want your own reality show?",
     "place": "living",
     "light": "day",
     "chars": [
@@ -452,64 +388,24 @@
      {
       "name": "Rita",
       "slot": "right",
-      "expr": "pained",
-      "pose": "cheek"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
-    "pop": {
-     "word": "badly",
-     "text": "LOSERS",
-     "color": "red"
-    },
-    "icon": null,
-    "sfx": "sting",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "But they won a new one: World's Worst Family. The prize is free therapy. The therapist has already quit.",
-    "place": "office",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "left",
-      "expr": "grin",
-      "pose": "up"
-     },
-     {
-      "name": "Host",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "up"
-     },
-     {
-      "name": "Rita",
-      "slot": "right",
       "expr": "dazed",
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Host",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "quit",
-     "text": "QUIT",
-     "color": "red"
+     "word": "show",
+     "text": "RENEWED",
+     "color": "green"
     },
-    "icon": {
-     "kind": "trophy",
-     "near": "Doug"
-    },
+    "icon": null,
     "sfx": "cheer",
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

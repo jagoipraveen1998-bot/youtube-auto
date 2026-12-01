@@ -1,90 +1,47 @@
 {
  "id": "bunkleys-treasure-will",
- "title": "Grandma's Will Was A Treasure Hunt",
+ "title": "Great-Uncle Morty Hid A Million In Our House",
  "approved": true,
  "three_d": "auto",
  "comedy": "dark comedy",
  "lines": [
-  "One day, Grandma Edna's lawyer read her will. \"My fortune is hidden in this house.\"",
-  "Grandma was standing right next to him. She'd faked her death to see what would happen.",
-  "Doug ripped up the floorboards. Rita smashed the walls. Tyler sold the furniture for content.",
-  "By sunset, the house was just a pile of wood and regret.",
-  "This was worse than the time Doug dug for oil in the bathtub.",
-  "Mr Pruitt watched from his garden, eating popcorn.",
-  "Finally, Doug found a tiny box under the bathtub.",
-  "Inside was a note in Grandma's handwriting.",
-  "\"The treasure was the house. It was worth two million. Was.\"",
-  "Grandma took the lawyer to lunch. \"Best money I never spent.\""
+  "Great-Uncle Morty left a million dollars hidden in this house.",
+  "Morty. Cheapest man alive. Until he wasn't.",
+  "Tear the house apart!",
+  "We found nothing. Also, we live outside now.",
+  "I've been watching for hours. Better than television.",
+  "Wait! The urn! Morty's urn!",
+  "There's a note inside. It says... I spent it, losers.",
+  "So we smashed our house for a dead man's prank.",
+  "Morty and I wrote that note together. On our honeymoon."
  ],
- "twist_line": 9,
- "description": "Grandma hid her fortune in the house. The family found it the hard way. Would yours wreck the house too?",
- "cta": "Tag a friend who would tear the house apart for money",
+ "twist_line": 8,
+ "description": "The will said a million dollars was hidden in the house. The family took the house apart. Morty left a note.",
+ "cta": "Tag a friend who'd smash their house for money",
  "hashtags": [
   "#darkcomedy",
   "#inheritance",
   "#funny"
  ],
  "cover_text": [
-  "THE",
-  "!TREASURE"
+  "$1,000,000",
+  "HIDDEN"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
-  "title": "Grandma's Will Was A Treasure Hunt",
-  "description": "Grandma hid her fortune in the house. The family found it the hard way. Would yours wreck the house too?",
-  "cta": "Tag a friend who would tear the house apart for money",
+  "title": "Great-Uncle Morty Hid A Million In Our House",
+  "description": "The will said a million dollars was hidden in the house. The family took the house apart. Morty left a note.",
+  "cta": "Tag a friend who'd smash their house for money",
   "hashtags": [
    "#darkcomedy",
    "#inheritance",
    "#funny"
   ],
   "cover": [
-   "THE",
-   "!TREASURE"
+   "$1000000",
+   "HIDDEN"
   ],
   "cast": [
    {
@@ -171,7 +128,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "One day, Grandma Edna's lawyer read her will. \"My fortune is hidden in this house.\"",
+    "text": "Great-Uncle Morty left a million dollars hidden in this house.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -198,8 +155,8 @@
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "hidden",
-     "text": "HIDDEN",
+     "word": "million",
+     "text": "$1,000,000",
      "color": "yellow"
     },
     "icon": {
@@ -212,16 +169,10 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Grandma was standing right next to him. She'd faked her death to see what would happen.",
+    "text": "Morty. Cheapest man alive. Until he wasn't.",
     "place": "living",
     "light": "day",
     "chars": [
-     {
-      "name": "Lawyer",
-      "slot": "left",
-      "expr": "neutral",
-      "pose": "hang"
-     },
      {
       "name": "Grandma Edna",
       "slot": "center",
@@ -229,13 +180,13 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "close",
     "focus": "Grandma Edna",
     "pop": {
-     "word": "faked",
-     "text": "FAKED",
-     "color": "pink"
+     "word": "alive",
+     "text": "DEAD",
+     "color": "red"
     },
     "icon": null,
     "sfx": "none",
@@ -244,7 +195,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Doug ripped up the floorboards. Rita smashed the walls. Tyler sold the furniture for content.",
+    "text": "Tear the house apart!",
     "place": "living",
     "light": "day",
     "chars": [
@@ -267,11 +218,11 @@
       "pose": "phone"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "push",
     "focus": null,
     "pop": {
-     "word": "smashed",
+     "word": "apart",
      "text": "SMASH!",
      "color": "red"
     },
@@ -280,9 +231,9 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "flat",
     "offscreen": false,
-    "text": "By sunset, the house was just a pile of wood and regret.",
+    "text": "We found nothing. Also, we live outside now.",
     "place": "street",
     "light": "day",
     "chars": [
@@ -305,12 +256,12 @@
       "pose": "phone"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Tyler",
     "cam": "wide",
     "focus": null,
     "pop": {
-     "word": "regret",
-     "text": "REGRET",
+     "word": "outside",
+     "text": "OUTSIDE",
      "color": "white"
     },
     "icon": null,
@@ -320,33 +271,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "This was worse than the time Doug dug for oil in the bathtub.",
-    "place": "bedroom",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "reach"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "oil",
-     "text": "OIL?",
-     "color": "yellow"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Mr Pruitt watched from his garden, eating popcorn.",
+    "text": "I've been watching for hours. Better than television.",
     "place": "park",
     "light": "day",
     "chars": [
@@ -357,11 +282,11 @@
       "pose": "reach"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mr Pruitt",
     "cam": "close",
     "focus": "Mr Pruitt",
     "pop": {
-     "word": "popcorn",
+     "word": "television",
      "text": "POPCORN",
      "color": "yellow"
     },
@@ -372,7 +297,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Finally, Doug found a tiny box under the bathtub.",
+    "text": "Wait! The urn! Morty's urn!",
     "place": "street",
     "light": "day",
     "chars": [
@@ -389,12 +314,12 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "box",
-     "text": "FOUND IT",
+     "word": "urn",
+     "text": "THE URN",
      "color": "green"
     },
     "icon": {
@@ -407,7 +332,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Inside was a note in Grandma's handwriting.",
+    "text": "There's a note inside. It says... I spent it, losers.",
     "place": "street",
     "light": "day",
     "chars": [
@@ -418,13 +343,13 @@
       "pose": "reach"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "push",
     "focus": null,
     "pop": {
-     "word": "note",
-     "text": "A NOTE?",
-     "color": "white"
+     "word": "losers",
+     "text": "LOSERS",
+     "color": "red"
     },
     "icon": {
      "kind": "letter",
@@ -436,39 +361,29 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"The treasure was the house. It was worth two million. Was.\"",
+    "text": "So we smashed our house for a dead man's prank.",
     "place": "street",
     "light": "day",
     "chars": [
      {
       "name": "Rita",
-      "slot": "left",
+      "slot": "center",
       "expr": "pained",
       "pose": "cheek"
-     },
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "shock",
-      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Rita",
     "cam": "close",
-    "focus": "Doug",
-    "pop": {
-     "word": "million",
-     "text": "WAS!",
-     "color": "red"
-    },
+    "focus": "Rita",
+    "pop": null,
     "icon": null,
-    "sfx": "sting",
+    "sfx": "none",
     "twist": false
    },
    {
     "note": null,
     "offscreen": false,
-    "text": "Grandma took the lawyer to lunch. \"Best money I never spent.\"",
+    "text": "Morty and I wrote that note together. On our honeymoon.",
     "place": "restaurant",
     "light": "day",
     "chars": [
@@ -489,18 +404,19 @@
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "never",
-     "text": "NEVER SPENT",
-     "color": "green"
+     "word": "honeymoon",
+     "text": "HONEYMOON",
+     "color": "pink"
     },
     "icon": {
      "kind": "cake",
      "near": "Grandma Edna"
     },
-    "sfx": "none",
+    "sfx": "sting",
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

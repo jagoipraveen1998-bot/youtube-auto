@@ -5,86 +5,43 @@
  "three_d": "auto",
  "comedy": "farce",
  "lines": [
-  "One day, Doug's rich cousin came to visit, so Doug pretended Mr Pruitt's mansion was ours.",
-  "Mr Pruitt was on holiday. Probably. Doug did not check.",
-  "Rita hid the family photos. Grandma Edna hid the silverware in her handbag.",
-  "Then Mr Pruitt walked in through the front door.",
-  "Everyone stared. For a really long time.",
-  "\"This is our butler,\" said Doug. \"Pruitt, make tea.\"",
-  "Like the time Doug told the bank he was his own twin brother.",
-  "Mr Pruitt made tea. He even bowed.",
-  "Then the cousin hugged Mr Pruitt. \"Dad! Nice house. Still lying to everyone?\"",
-  "Turns out Mr Pruitt was broke, and had been living in our garage for a year."
+  "Vince! Welcome to our mansion. We're rich now.",
+  "Since when?",
+  "Since Grandma's very sudden accident.",
+  "What accident? I'm right here, Douglas.",
+  "And this is our very, very old maid.",
+  "Why are there poor people in my house?",
+  "Ah, Pruitt! Our butler. Fetch the good wine.",
+  "Wait. You're the guy who lives in his garage.",
+  "Yes. The garage. And rent was due Monday."
  ],
- "twist_line": 9,
- "description": "Doug borrowed the neighbour's mansion to impress his cousin. Nobody was who they said. Who's the biggest liar in your family?",
- "cta": "Tag a friend who would pretend a mansion is theirs",
+ "twist_line": 8,
+ "description": "Cousin Vince came to visit, so Doug borrowed a mansion. The owner came home early.",
+ "cta": "Tag the cousin who's always showing off",
  "hashtags": [
   "#farce",
   "#comedy",
   "#cartoon"
  ],
  "cover_text": [
-  "NOT OUR",
-  "!MANSION"
+  "OUR",
+  "MANSION"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
   "title": "My Dad Pretended The Neighbour's Mansion Was Ours",
-  "description": "Doug borrowed the neighbour's mansion to impress his cousin. Nobody was who they said. Who's the biggest liar in your family?",
-  "cta": "Tag a friend who would pretend a mansion is theirs",
+  "description": "Cousin Vince came to visit, so Doug borrowed a mansion. The owner came home early.",
+  "cta": "Tag the cousin who's always showing off",
   "hashtags": [
    "#farce",
    "#comedy",
    "#cartoon"
   ],
   "cover": [
-   "NOT OUR",
-   "!MANSION"
+   "OUR",
+   "MANSION"
   ],
   "cast": [
    {
@@ -129,30 +86,6 @@
     }
    },
    {
-    "name": "Rita",
-    "look": {
-     "kind": "woman",
-     "hair": "bun",
-     "hair_color": "ginger",
-     "skin": "light",
-     "outfit": "teal",
-     "extras": []
-    }
-   },
-   {
-    "name": "Cashier",
-    "look": {
-     "kind": "oldwoman",
-     "hair": "bun",
-     "hair_color": "grey",
-     "skin": "brown",
-     "outfit": "blue",
-     "extras": [
-      "glasses"
-     ]
-    }
-   },
-   {
     "name": "Cousin Vince",
     "look": {
      "kind": "man",
@@ -170,7 +103,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "One day, Doug's rich cousin came to visit, so Doug pretended Mr Pruitt's mansion was ours.",
+    "text": "Vince! Welcome to our mansion. We're rich now.",
     "place": "street",
     "light": "day",
     "chars": [
@@ -187,7 +120,7 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "wide",
     "focus": null,
     "pop": {
@@ -202,7 +135,29 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Mr Pruitt was on holiday. Probably. Doug did not check.",
+    "text": "Since when?",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Cousin Vince",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Cousin Vince",
+    "cam": "close",
+    "focus": "Cousin Vince",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "sad whisper, obviously lying",
+    "offscreen": false,
+    "text": "Since Grandma's very sudden accident.",
     "place": "street",
     "light": "day",
     "chars": [
@@ -213,13 +168,13 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "close",
     "focus": "Doug",
     "pop": {
-     "word": "probably",
-     "text": "PROBABLY",
-     "color": "white"
+     "word": "accident",
+     "text": "SUDDEN",
+     "color": "red"
     },
     "icon": null,
     "sfx": "none",
@@ -228,29 +183,57 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Rita hid the family photos. Grandma Edna hid the silverware in her handbag.",
+    "text": "What accident? I'm right here, Douglas.",
     "place": "living",
     "light": "day",
     "chars": [
      {
-      "name": "Rita",
+      "name": "Doug",
       "slot": "left",
-      "expr": "nervous",
-      "pose": "reach"
+      "expr": "shock",
+      "pose": "hang"
      },
      {
       "name": "Grandma Edna",
       "slot": "right",
-      "expr": "grin",
-      "pose": "reach"
+      "expr": "stern",
+      "pose": "hips"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "medium",
     "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "And this is our very, very old maid.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "angry",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
     "pop": {
-     "word": "handbag",
-     "text": "YOINK",
+     "word": "maid",
+     "text": "MAID?!",
      "color": "pink"
     },
     "icon": null,
@@ -260,14 +243,14 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Then Mr Pruitt walked in through the front door.",
+    "text": "Why are there poor people in my house?",
     "place": "living",
     "light": "day",
     "chars": [
      {
       "name": "Doug",
       "slot": "left",
-      "expr": "shock",
+      "expr": "nervous",
       "pose": "hang"
      },
      {
@@ -283,12 +266,12 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mr Pruitt",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "door",
-     "text": "UH OH",
+     "word": "poor",
+     "text": "POOR PEOPLE",
      "color": "red"
     },
     "icon": null,
@@ -298,64 +281,26 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Everyone stared. For a really long time.",
+    "text": "Ah, Pruitt! Our butler. Fetch the good wine.",
     "place": "living",
     "light": "day",
     "chars": [
      {
       "name": "Doug",
       "slot": "center",
-      "expr": "nervous",
-      "pose": "hang"
-     },
-     {
-      "name": "Mr Pruitt",
-      "slot": "right",
-      "expr": "stern",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "close",
-    "focus": "Doug",
-    "pop": {
-     "word": "long",
-     "text": "...",
-     "color": "white"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "\"This is our butler,\" said Doug. \"Pruitt, make tea.\"",
-    "place": "living",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "left",
       "expr": "grin",
       "pose": "point"
      },
      {
       "name": "Mr Pruitt",
-      "slot": "center",
-      "expr": "dazed",
-      "pose": "hang"
-     },
-     {
-      "name": "Cousin Vince",
       "slot": "right",
-      "expr": "smile",
+      "expr": "dazed",
       "pose": "hang"
      }
     ],
     "speaker": "Doug",
-    "cam": "medium",
-    "focus": null,
+    "cam": "close",
+    "focus": "Doug",
     "pop": {
      "word": "butler",
      "text": "BUTLER",
@@ -368,134 +313,57 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Like the time Doug told the bank he was his own twin brother.",
-    "place": "bank",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "point"
-     },
-     {
-      "name": "Cashier",
-      "slot": "right",
-      "expr": "dazed",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "twin",
-     "text": "TWIN?",
-     "color": "pink"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Mr Pruitt made tea. He even bowed.",
-    "place": "living",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "left",
-      "expr": "laugh",
-      "pose": "up"
-     },
-     {
-      "name": "Mr Pruitt",
-      "slot": "center",
-      "expr": "smile",
-      "pose": "reach"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "push",
-    "focus": null,
-    "pop": {
-     "word": "bowed",
-     "text": "SIR",
-     "color": "green"
-    },
-    "icon": {
-     "kind": "coffee",
-     "near": "Mr Pruitt"
-    },
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Then the cousin hugged Mr Pruitt. \"Dad! Nice house. Still lying to everyone?\"",
+    "text": "Wait. You're the guy who lives in his garage.",
     "place": "living",
     "light": "day",
     "chars": [
      {
       "name": "Cousin Vince",
       "slot": "center",
-      "expr": "grin",
-      "pose": "reach"
-     },
-     {
-      "name": "Mr Pruitt",
-      "slot": "right",
       "expr": "shock",
-      "pose": "hang"
+      "pose": "point"
      }
     ],
     "speaker": "Cousin Vince",
     "cam": "close",
     "focus": "Cousin Vince",
-    "pop": {
-     "word": "dad",
-     "text": "DAD?!",
-     "color": "red"
-    },
+    "pop": null,
     "icon": null,
-    "sfx": "sting",
+    "sfx": "none",
     "twist": false
    },
    {
     "note": null,
     "offscreen": false,
-    "text": "Turns out Mr Pruitt was broke, and had been living in our garage for a year.",
+    "text": "Yes. The garage. And rent was due Monday.",
     "place": "living",
     "light": "day",
     "chars": [
      {
       "name": "Doug",
       "slot": "left",
-      "expr": "shock",
+      "expr": "pained",
       "pose": "hang"
      },
      {
       "name": "Mr Pruitt",
       "slot": "center",
-      "expr": "nervous",
-      "pose": "cheek"
+      "expr": "stern",
+      "pose": "point"
      },
      {
-      "name": "Rita",
+      "name": "Grandma Edna",
       "slot": "right",
-      "expr": "shock",
-      "pose": "hang"
+      "expr": "laugh",
+      "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mr Pruitt",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "garage",
-     "text": "OUR GARAGE",
+     "word": "monday",
+     "text": "EVICTED",
      "color": "red"
     },
     "icon": null,
@@ -503,6 +371,7 @@
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

@@ -5,20 +5,20 @@
  "three_d": "auto",
  "comedy": "absurdist",
  "lines": [
-  "One day, the family fridge started talking.",
-  "\"Douglas,\" it said. \"Put the cake down. We've talked about this.\"",
-  "It gave Tyler career advice. It gave Rita marriage advice. It gave Grandma a stock tip.",
-  "Grandma made eleven thousand dollars before lunch.",
-  "Like the time the toaster started a podcast and got more listeners than Tyler.",
-  "Doug was jealous. \"I'm the head of this family!\"",
-  "\"You're the head of the snack drawer,\" said the fridge.",
-  "Then one night, the fridge packed a small suitcase.",
-  "\"I've met someone,\" it said. \"He respects my boundaries.\"",
-  "It moved in with Mr Pruitt. Now Doug keeps his milk in the bath."
+  "Doug. Put down the cheesecake.",
+  "Who said that?",
+  "Your fridge. I've seen what you eat at night. I'm worried.",
+  "Fridge, any stock tips?",
+  "Sell everything. Buy ice.",
+  "Eleven thousand dollars! Marry me, fridge!",
+  "Rita. Your husband's heart has six years left.",
+  "Only six? Can you make it four?",
+  "I'm standing right here.",
+  "Four it is."
  ],
  "twist_line": 9,
- "description": "Our fridge gave better advice than any of us. Then it left. What would your fridge say about you?",
- "cta": "Tag a friend who talks to their fridge",
+ "description": "The fridge started talking. Grandma made a fortune. Then it told Rita how long Doug has left.",
+ "cta": "Tag a friend who talks to their fridge at 3am",
  "hashtags": [
   "#absurd",
   "#funny",
@@ -26,57 +26,15 @@
  ],
  "cover_text": [
   "THE FRIDGE",
-  "!LEFT US"
+  "TALKS"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
   "title": "Our Fridge Started Giving Life Advice",
-  "description": "Our fridge gave better advice than any of us. Then it left. What would your fridge say about you?",
-  "cta": "Tag a friend who talks to their fridge",
+  "description": "The fridge started talking. Grandma made a fortune. Then it told Rita how long Doug has left.",
+  "cta": "Tag a friend who talks to their fridge at 3am",
   "hashtags": [
    "#absurd",
    "#funny",
@@ -84,7 +42,7 @@
   ],
   "cover": [
    "THE FRIDGE",
-   "!LEFT US"
+   "TALKS"
   ],
   "cast": [
    {
@@ -110,20 +68,6 @@
      "skin": "light",
      "outfit": "purple",
      "extras": [
-      "glasses"
-     ]
-    }
-   },
-   {
-    "name": "Mr Pruitt",
-    "look": {
-     "kind": "man",
-     "hair": "short",
-     "hair_color": "black",
-     "skin": "tan",
-     "outfit": "navy",
-     "extras": [
-      "tie",
       "glasses"
      ]
     }
@@ -155,9 +99,9 @@
   ],
   "lines": [
    {
-    "note": null,
+    "note": "deep, cold fridge voice",
     "offscreen": false,
-    "text": "One day, the family fridge started talking.",
+    "text": "Doug. Put down the cheesecake.",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -178,8 +122,8 @@
     "cam": "wide",
     "focus": null,
     "pop": {
-     "word": "talking",
-     "text": "HELLO",
+     "word": "cheesecake",
+     "text": "THE FRIDGE TAL",
      "color": "blue"
     },
     "icon": null,
@@ -189,7 +133,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"Douglas,\" it said. \"Put the cake down. We've talked about this.\"",
+    "text": "Who said that?",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -200,14 +144,10 @@
       "pose": "reach"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "close",
     "focus": "Doug",
-    "pop": {
-     "word": "down",
-     "text": "PUT IT DOWN",
-     "color": "red"
-    },
+    "pop": null,
     "icon": {
      "kind": "cake",
      "near": "Doug"
@@ -216,9 +156,35 @@
     "twist": false
    },
    {
+    "note": "deep, cold fridge voice",
+    "offscreen": false,
+    "text": "Your fridge. I've seen what you eat at night. I'm worried.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "worried",
+     "text": "WORRIED",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
     "note": null,
     "offscreen": false,
-    "text": "It gave Tyler career advice. It gave Rita marriage advice. It gave Grandma a stock tip.",
+    "text": "Fridge, any stock tips?",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -229,26 +195,38 @@
       "pose": "phone"
      },
      {
-      "name": "Rita",
-      "slot": "center",
-      "expr": "smile",
-      "pose": "hang"
-     },
-     {
       "name": "Grandma Edna",
       "slot": "right",
       "expr": "grin",
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "medium",
     "focus": null,
-    "pop": {
-     "word": "stock",
-     "text": "STOCK TIP",
-     "color": "green"
-    },
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "deep fridge voice",
+    "offscreen": false,
+    "text": "Sell everything. Buy ice.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -256,7 +234,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Grandma made eleven thousand dollars before lunch.",
+    "text": "Eleven thousand dollars! Marry me, fridge!",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -267,13 +245,13 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "close",
     "focus": "Grandma Edna",
     "pop": {
-     "word": "eleven",
-     "text": "$11,000",
-     "color": "green"
+     "word": "marry",
+     "text": "MARRY ME",
+     "color": "pink"
     },
     "icon": {
      "kind": "money",
@@ -283,87 +261,9 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "deep, slow fridge voice",
     "offscreen": false,
-    "text": "Like the time the toaster started a podcast and got more listeners than Tyler.",
-    "place": "bedroom",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Tyler",
-      "slot": "center",
-      "expr": "pained",
-      "pose": "phone"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "podcast",
-     "text": "1 TOASTER",
-     "color": "yellow"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Doug was jealous. \"I'm the head of this family!\"",
-    "place": "kitchen",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "stern",
-      "pose": "point"
-     }
-    ],
-    "speaker": "Doug",
-    "cam": "medium",
-    "focus": null,
-    "pop": {
-     "word": "head",
-     "text": "THE HEAD",
-     "color": "red"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "\"You're the head of the snack drawer,\" said the fridge.",
-    "place": "kitchen",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "pained",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "close",
-    "focus": "Doug",
-    "pop": {
-     "word": "snack",
-     "text": "SNACK DRAWER",
-     "color": "yellow"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Then one night, the fridge packed a small suitcase.",
+    "text": "Rita. Your husband's heart has six years left.",
     "place": "kitchen",
     "light": "night",
     "chars": [
@@ -384,35 +284,35 @@
     "cam": "push",
     "focus": null,
     "pop": {
-     "word": "suitcase",
-     "text": "LEAVING?",
-     "color": "white"
+     "word": "six",
+     "text": "6 YEARS",
+     "color": "red"
     },
     "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
-    "note": null,
+    "note": "hopeful whisper",
     "offscreen": false,
-    "text": "\"I've met someone,\" it said. \"He respects my boundaries.\"",
+    "text": "Only six? Can you make it four?",
     "place": "kitchen",
     "light": "night",
     "chars": [
      {
       "name": "Rita",
       "slot": "center",
-      "expr": "shock",
+      "expr": "grin",
       "pose": "cheek"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Rita",
     "cam": "close",
     "focus": "Rita",
     "pop": {
-     "word": "someone",
-     "text": "SOMEONE",
-     "color": "pink"
+     "word": "four",
+     "text": "FOUR?",
+     "color": "red"
     },
     "icon": null,
     "sfx": "none",
@@ -421,39 +321,59 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "It moved in with Mr Pruitt. Now Doug keeps his milk in the bath.",
-    "place": "street",
-    "light": "day",
+    "text": "I'm standing right here.",
+    "place": "kitchen",
+    "light": "night",
     "chars": [
      {
       "name": "Doug",
-      "slot": "left",
+      "slot": "center",
       "expr": "pained",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "deep fridge voice",
+    "offscreen": false,
+    "text": "Four it is.",
+    "place": "kitchen",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "grin",
       "pose": "hang"
      },
      {
-      "name": "Mr Pruitt",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "up"
+      "name": "Doug",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "cheek"
      }
     ],
     "speaker": "narrator",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "bath",
-     "text": "IN THE BATH",
-     "color": "blue"
+     "word": "four",
+     "text": "DEAL",
+     "color": "red"
     },
-    "icon": {
-     "kind": "heart",
-     "near": "Mr Pruitt"
-    },
+    "icon": null,
     "sfx": "sting",
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

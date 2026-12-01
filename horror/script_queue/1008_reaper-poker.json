@@ -1,24 +1,24 @@
 {
  "id": "bunkleys-reaper-poker",
- "title": "The Grim Reaper Came For Grandma And Lost At Cards",
+ "title": "Death Came For Grandma. She Beat Him At Poker",
  "approved": true,
  "three_d": "auto",
  "comedy": "dark absurdist",
  "lines": [
-  "One day, the Grim Reaper knocked on our door. \"Edna Bunkley. It's time.\"",
-  "Grandma Edna looked him up and down. \"Fancy a game of cards first, skinny?\"",
-  "He did. That was his first mistake.",
-  "She won his watch. Then his boat. Then his scythe.",
-  "This was worse than the time Grandma beat a casino so hard it became a library.",
-  "By midnight, the Grim Reaper was in his underwear, crying into the cheese dip.",
-  "\"Fine,\" he sobbed. \"Keep the robe. Keep the job. I quit.\"",
-  "So Grandma Edna became the new Grim Reaper.",
-  "She opened the appointment book. First name on the list.",
-  "*\"Douglas,\" she smiled. \"You're overdue.\""
+  "Edna Bunkley. Your time is up.",
+  "Says who? You look like a coat rack with anxiety.",
+  "Fine. One game of poker. If I win, you die.",
+  "And if I win, I get your job. And your dental plan.",
+  "Royal flush. Hand over the scythe, bone boy.",
+  "Eternity... and I'm unemployed.",
+  "Now. Who's first on my list?",
+  "Ma? Why are you holding a scythe?",
+  "Douglas. You've owed me forty dollars since 1987.",
+  "Consider it collected."
  ],
  "twist_line": 9,
- "description": "Death came for Grandma. Grandma came for Death's job. Who in your family could beat Death at cards?",
- "cta": "Tag a friend who never loses at cards",
+ "description": "The Grim Reaper came for Grandma Edna. She offered him one game of poker. Now she has his job, and a list.",
+ "cta": "Tag a friend who'd cheat death at cards",
  "hashtags": [
   "#darkcomedy",
   "#grimreaper",
@@ -26,57 +26,15 @@
  ],
  "cover_text": [
   "GRANDMA",
-  "!vs DEATH"
+  "VS DEATH"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
-  "title": "The Grim Reaper Came For Grandma And Lost At Cards",
-  "description": "Death came for Grandma. Grandma came for Death's job. Who in your family could beat Death at cards?",
-  "cta": "Tag a friend who never loses at cards",
+  "title": "Death Came For Grandma. She Beat Him At Poker",
+  "description": "The Grim Reaper came for Grandma Edna. She offered him one game of poker. Now she has his job, and a list.",
+  "cta": "Tag a friend who'd cheat death at cards",
   "hashtags": [
    "#darkcomedy",
    "#grimreaper",
@@ -84,7 +42,7 @@
   ],
   "cover": [
    "GRANDMA",
-   "!VS DEATH"
+   "VS DEATH"
   ],
   "cast": [
    {
@@ -115,19 +73,6 @@
     }
    },
    {
-    "name": "Cashier",
-    "look": {
-     "kind": "oldwoman",
-     "hair": "bun",
-     "hair_color": "grey",
-     "skin": "brown",
-     "outfit": "blue",
-     "extras": [
-      "glasses"
-     ]
-    }
-   },
-   {
     "name": "Grim Reaper",
     "look": {
      "kind": "man",
@@ -141,9 +86,9 @@
   ],
   "lines": [
    {
-    "note": null,
+    "note": "deep, echoing",
     "offscreen": false,
-    "text": "One day, the Grim Reaper knocked on our door. \"Edna Bunkley. It's time.\"",
+    "text": "Edna Bunkley. Your time is up.",
     "place": "living",
     "light": "night",
     "chars": [
@@ -164,8 +109,8 @@
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "time",
-     "text": "IT'S TIME",
+     "word": "up",
+     "text": "TIME'S UP",
      "color": "red"
     },
     "icon": null,
@@ -175,7 +120,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Grandma Edna looked him up and down. \"Fancy a game of cards first, skinny?\"",
+    "text": "Says who? You look like a coat rack with anxiety.",
     "place": "living",
     "light": "night",
     "chars": [
@@ -196,8 +141,8 @@
     "cam": "close",
     "focus": "Grandma Edna",
     "pop": {
-     "word": "skinny",
-     "text": "SKINNY",
+     "word": "anxiety",
+     "text": "ROASTED",
      "color": "yellow"
     },
     "icon": null,
@@ -207,14 +152,14 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "He did. That was his first mistake.",
+    "text": "Fine. One game of poker. If I win, you die.",
     "place": "kitchen",
     "light": "night",
     "chars": [
      {
       "name": "Grim Reaper",
       "slot": "left",
-      "expr": "smile",
+      "expr": "smug",
       "pose": "hang"
      },
      {
@@ -224,13 +169,35 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grim Reaper",
     "cam": "medium",
     "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "And if I win, I get your job. And your dental plan.",
+    "place": "kitchen",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
     "pop": {
-     "word": "mistake",
-     "text": "MISTAKE",
-     "color": "red"
+     "word": "dental",
+     "text": "DENTAL!",
+     "color": "green"
     },
     "icon": null,
     "sfx": "none",
@@ -239,7 +206,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "She won his watch. Then his boat. Then his scythe.",
+    "text": "Royal flush. Hand over the scythe, bone boy.",
     "place": "kitchen",
     "light": "night",
     "chars": [
@@ -256,7 +223,7 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "push",
     "focus": null,
     "pop": {
@@ -272,63 +239,25 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "sobbing",
     "offscreen": false,
-    "text": "This was worse than the time Grandma beat a casino so hard it became a library.",
-    "place": "bank",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Grandma Edna",
-      "slot": "center",
-      "expr": "laugh",
-      "pose": "up"
-     },
-     {
-      "name": "Cashier",
-      "slot": "right",
-      "expr": "shock",
-      "pose": "cheek"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "library",
-     "text": "BANKRUPT",
-     "color": "red"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "By midnight, the Grim Reaper was in his underwear, crying into the cheese dip.",
+    "text": "Eternity... and I'm unemployed.",
     "place": "kitchen",
     "light": "night",
     "chars": [
      {
       "name": "Grim Reaper",
       "slot": "center",
-      "expr": "pained",
+      "expr": "cry",
       "pose": "cheek"
-     },
-     {
-      "name": "Grandma Edna",
-      "slot": "right",
-      "expr": "grin",
-      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grim Reaper",
     "cam": "close",
     "focus": "Grim Reaper",
     "pop": {
-     "word": "crying",
-     "text": "SOB",
+     "word": "unemployed",
+     "text": "UNEMPLOYED",
      "color": "blue"
     },
     "icon": null,
@@ -338,56 +267,24 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"Fine,\" he sobbed. \"Keep the robe. Keep the job. I quit.\"",
-    "place": "kitchen",
-    "light": "night",
-    "chars": [
-     {
-      "name": "Grim Reaper",
-      "slot": "left",
-      "expr": "pained",
-      "pose": "up"
-     },
-     {
-      "name": "Grandma Edna",
-      "slot": "right",
-      "expr": "grin",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "Grim Reaper",
-    "cam": "medium",
-    "focus": null,
-    "pop": {
-     "word": "quit",
-     "text": "I QUIT",
-     "color": "white"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "So Grandma Edna became the new Grim Reaper.",
+    "text": "Now. Who's first on my list?",
     "place": "kitchen",
     "light": "night",
     "chars": [
      {
       "name": "Grandma Edna",
       "slot": "center",
-      "expr": "grin",
+      "expr": "smug",
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "close",
     "focus": "Grandma Edna",
     "pop": {
-     "word": "new",
-     "text": "NEW BOSS",
-     "color": "pink"
+     "word": "list",
+     "text": "THE LIST",
+     "color": "red"
     },
     "icon": {
      "kind": "skull",
@@ -397,38 +294,59 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "sleepy",
     "offscreen": false,
-    "text": "She opened the appointment book. First name on the list.",
-    "place": "kitchen",
+    "text": "Ma? Why are you holding a scythe?",
+    "place": "living",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "sweet",
+    "offscreen": false,
+    "text": "Douglas. You've owed me forty dollars since 1987.",
+    "place": "living",
     "light": "night",
     "chars": [
      {
       "name": "Grandma Edna",
       "slot": "center",
       "expr": "grin",
-      "pose": "reach"
+      "pose": "point"
      }
     ],
-    "speaker": "narrator",
-    "cam": "push",
-    "focus": null,
-    "pop": {
-     "word": "first",
-     "text": "FIRST",
-     "color": "yellow"
-    },
-    "icon": {
-     "kind": "letter",
-     "near": "Grandma Edna"
-    },
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": null,
+    "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
     "note": null,
     "offscreen": false,
-    "text": "\"Douglas,\" she smiled. \"You're overdue.\"",
+    "text": "Consider it collected.",
     "place": "living",
     "light": "night",
     "chars": [
@@ -442,14 +360,14 @@
       "name": "Doug",
       "slot": "center",
       "expr": "shock",
-      "pose": "hang"
+      "pose": "cheek"
      }
     ],
     "speaker": "Grandma Edna",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "overdue",
+     "word": "collected",
      "text": "OVERDUE",
      "color": "red"
     },
@@ -458,6 +376,7 @@
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

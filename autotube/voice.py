@@ -337,7 +337,21 @@ PARTS = {
     "Grandma Edna": ("Her", "Grandma Edna: a raspy, mischievous old lady, sweet tone saying savage things"),
     "Mr Pruitt": ("Him", "Mr Pruitt, the uptight neighbour: thin, prissy, nasal, easily scandalised"),
     "Officer Mike": ("Him", "Officer Mike: deep, slow, bored-cop drawl, completely deadpan"),
-    "narrator": ("Him", "a quick, wry sitcom announcer"),
+    "narrator": ("Him", "a deep, cold, slow voice (a talking fridge or an announcer)"),
+    "Grim Reaper": ("Him", "the Grim Reaper: deep, hollow, theatrical, then pathetic when he loses"),
+    "Robot": ("Him", "a robot: flat, monotone, precise, no emotion even when cruel"),
+    "Ghost": ("Him", "a ghost from 1952: old-timey, offended, prissy"),
+    "Host": ("Him", "a cheesy game-show host: huge fake enthusiasm"),
+    "Boss": ("Him", "a smug corporate boss: loud, pleased with himself"),
+    "Scientist": ("Him", "a nervous scientist: awkward, fast, apologetic"),
+    "Filmmaker": ("Him", "a hushed, reverent nature-documentary narrator"),
+    "Lawyer": ("Him", "a dry, slow, formal lawyer"),
+    "Priest": ("Him", "a gentle, slow priest"),
+    "Cousin Vince": ("Him", "Cousin Vince: smug show-off, sneering"),
+    "Waiter": ("Him", "a snooty waiter"),
+    "Fan": ("Her", "a young woman, bubbly then miserable"),
+    "Cashier": ("Her", "a bored, unimpressed bank cashier"),
+    "Doctor": ("Her", "a cheerful, money-minded doctor: chirpy about terrible news"),
 }
 
 

@@ -40,7 +40,6 @@ for (const c of CASTL) {
 }
 function sitLook(name, L, ex) {
   if (LOOKS[name]) return LOOKS[name];
-  if (/reaper|robot|ghost/i.test(name)) return null;
   const fem = ['woman', 'girl', 'oldwoman'].includes(L.kind), old = L.kind.startsWith('old'), young = L.kind === 'boy' || L.kind === 'girl';
   const col = C[L.outfit] || C.blue, hc = HC[L.hair_color] || (old ? HC.white : HC.brown);
   const hair = L.hair === 'bald' ? 'ring' : old && (L.hair === 'bun' || fem) ? 'curls' : fem ? (L.hair === 'long' || L.hair === 'short' ? 'bob' : 'ponytail') : young ? 'messy' : 'part';

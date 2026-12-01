@@ -5,19 +5,18 @@
  "three_d": "auto",
  "comedy": "satire",
  "lines": [
-  "One day, Doug read half a self-help book and became a life coach.",
-  "His first advice: \"If your job makes you sad, simply don't go.\"",
-  "His second advice: \"If your rent makes you sad, simply don't pay.\"",
-  "People loved it. Hundreds signed up. Doug charged them each fifty dollars.",
-  "Like the time Doug sold \"invisible socks\" at a car boot sale. He made forty dollars.",
-  "Within a month, all his clients had quit their jobs and lost their homes.",
-  "They came to Doug for answers.",
-  "Everyone stared at Doug. For a really long time.",
-  "\"Simply live with your life coach,\" said Doug.",
-  "Now three hundred people live in our house. Rita lives at Grandma's. Grandma charges her rent."
+  "I'm a certified life coach now. The certificate came with a cereal.",
+  "Step one. Stop paying rent. Landlords feed on fear.",
+  "This is brilliant! Fifty dollars well spent!",
+  "We got evicted. I live in a bush now.",
+  "A raccoon took my bed. And my wife.",
+  "Doug. We want our money back.",
+  "Step two. Move in with your life coach.",
+  "Doug, they're sleeping in our bathtub.",
+  "Wonderful. Four more tenants. Rent is due Friday."
  ],
- "twist_line": 9,
- "description": "Doug's life coaching worked a little too well. What's the worst advice you've ever paid for?",
+ "twist_line": 8,
+ "description": "Doug's certificate came free with a cereal. His first advice: stop paying rent. His clients took it.",
  "cta": "Tag a friend who gives terrible advice",
  "hashtags": [
   "#satire",
@@ -25,57 +24,15 @@
   "#funny"
  ],
  "cover_text": [
-  "LIFE",
-  "!COACH"
+  "LIFE COACH",
+  "DOUG"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
   "title": "My Dad Became A Life Coach",
-  "description": "Doug's life coaching worked a little too well. What's the worst advice you've ever paid for?",
+  "description": "Doug's certificate came free with a cereal. His first advice: stop paying rent. His clients took it.",
   "cta": "Tag a friend who gives terrible advice",
   "hashtags": [
    "#satire",
@@ -83,8 +40,8 @@
    "#funny"
   ],
   "cover": [
-   "LIFE",
-   "!COACH"
+   "LIFE COACH",
+   "DOUG"
   ],
   "cast": [
    {
@@ -140,19 +97,6 @@
     }
    },
    {
-    "name": "Cashier",
-    "look": {
-     "kind": "oldwoman",
-     "hair": "bun",
-     "hair_color": "grey",
-     "skin": "brown",
-     "outfit": "blue",
-     "extras": [
-      "glasses"
-     ]
-    }
-   },
-   {
     "name": "Fan",
     "look": {
      "kind": "woman",
@@ -168,7 +112,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "One day, Doug read half a self-help book and became a life coach.",
+    "text": "I'm a certified life coach now. The certificate came with a cereal.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -179,12 +123,12 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "coach",
-     "text": "LIFE COACH",
+     "word": "certified",
+     "text": "CERTIFIED?",
      "color": "yellow"
     },
     "icon": {
@@ -197,7 +141,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "His first advice: \"If your job makes you sad, simply don't go.\"",
+    "text": "Step one. Stop paying rent. Landlords feed on fear.",
     "place": "office",
     "light": "day",
     "chars": [
@@ -218,8 +162,8 @@
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "go",
-     "text": "DON'T GO",
+     "word": "rent",
+     "text": "STOP PAYING",
      "color": "green"
     },
     "icon": null,
@@ -229,47 +173,15 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "His second advice: \"If your rent makes you sad, simply don't pay.\"",
-    "place": "office",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "point"
-     },
-     {
-      "name": "Fan",
-      "slot": "right",
-      "expr": "grin",
-      "pose": "up"
-     }
-    ],
-    "speaker": "Doug",
-    "cam": "push",
-    "focus": null,
-    "pop": {
-     "word": "pay",
-     "text": "DON'T PAY",
-     "color": "green"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "People loved it. Hundreds signed up. Doug charged them each fifty dollars.",
+    "text": "This is brilliant! Fifty dollars well spent!",
     "place": "office",
     "light": "day",
     "chars": [
      {
       "name": "Mr Pruitt",
       "slot": "left",
-      "expr": "smile",
-      "pose": "hang"
+      "expr": "grin",
+      "pose": "up"
      },
      {
       "name": "Doug",
@@ -284,14 +196,10 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
-    "cam": "wide",
+    "speaker": "Mr Pruitt",
+    "cam": "medium",
     "focus": null,
-    "pop": {
-     "word": "fifty",
-     "text": "$50",
-     "color": "yellow"
-    },
+    "pop": null,
     "icon": {
      "kind": "money",
      "near": "Doug"
@@ -302,39 +210,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Like the time Doug sold \"invisible socks\" at a car boot sale. He made forty dollars.",
-    "place": "street",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "reach"
-     },
-     {
-      "name": "Cashier",
-      "slot": "right",
-      "expr": "grin",
-      "pose": "reach"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "invisible",
-     "text": "SOCKS?",
-     "color": "pink"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Within a month, all his clients had quit their jobs and lost their homes.",
+    "text": "We got evicted. I live in a bush now.",
     "place": "street",
     "light": "day",
     "chars": [
@@ -351,13 +227,39 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
-    "cam": "medium",
+    "speaker": "Fan",
+    "cam": "wide",
     "focus": null,
     "pop": {
-     "word": "lost",
-     "text": "HOMELESS",
+     "word": "bush",
+     "text": "A BUSH",
      "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "numb",
+    "offscreen": false,
+    "text": "A raccoon took my bed. And my wife.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Mr Pruitt",
+    "cam": "close",
+    "focus": "Mr Pruitt",
+    "pop": {
+     "word": "wife",
+     "text": "...AND WIFE",
+     "color": "pink"
     },
     "icon": null,
     "sfx": "none",
@@ -366,7 +268,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "They came to Doug for answers.",
+    "text": "Doug. We want our money back.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -389,7 +291,7 @@
       "pose": "point"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mr Pruitt",
     "cam": "medium",
     "focus": null,
     "pop": null,
@@ -398,47 +300,9 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "improvising fast",
     "offscreen": false,
-    "text": "Everyone stared at Doug. For a really long time.",
-    "place": "living",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Fan",
-      "slot": "left",
-      "expr": "stern",
-      "pose": "hang"
-     },
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "nervous",
-      "pose": "hang"
-     },
-     {
-      "name": "Mr Pruitt",
-      "slot": "right",
-      "expr": "stern",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "close",
-    "focus": "Doug",
-    "pop": {
-     "word": "long",
-     "text": "...",
-     "color": "white"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "\"Simply live with your life coach,\" said Doug.",
+    "text": "Step two. Move in with your life coach.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -453,7 +317,7 @@
     "cam": "close",
     "focus": "Doug",
     "pop": {
-     "word": "live",
+     "word": "move",
      "text": "MOVE IN",
      "color": "green"
     },
@@ -464,7 +328,29 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Now three hundred people live in our house. Rita lives at Grandma's. Grandma charges her rent.",
+    "text": "Doug, they're sleeping in our bathtub.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Wonderful. Four more tenants. Rent is due Friday.",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -481,12 +367,12 @@
       "pose": "reach"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "rent",
-     "text": "RENT",
+     "word": "friday",
+     "text": "RENT DUE",
      "color": "red"
     },
     "icon": {
@@ -497,6 +383,7 @@
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

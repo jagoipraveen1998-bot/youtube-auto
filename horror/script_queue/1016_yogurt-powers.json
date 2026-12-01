@@ -1,90 +1,47 @@
 {
  "id": "bunkleys-yogurt-powers",
- "title": "My Dad Got Superpowers From Expired Yogurt",
+ "title": "My Dad Ate Expired Yogurt And Got Superpowers",
  "approved": true,
  "three_d": "auto",
  "comedy": "parody",
  "lines": [
-  "One day, Doug ate a yogurt that expired in 2019. He got superpowers.",
-  "His power: anyone who talks to him for ten seconds instantly loses interest in life.",
-  "He called himself Captain Boring.",
-  "He fought crime by explaining his fantasy football team to bank robbers. They surrendered.",
-  "Like the time Doug talked a telemarketer into hanging up on him. Twice.",
-  "The city loved him. Tyler sold Captain Boring T-shirts.",
-  "Then a supervillain attacked: Mr Pruitt in a cape, with a laser that makes things fun.",
-  "Doug started telling him about his tax return.",
-  "Mr Pruitt fell asleep mid-evil-laugh.",
-  "Doug got a medal. He gave a speech. The whole city fell asleep. Rita says it was his best day."
+  "This yogurt expired in 2019. Let's find out why.",
+  "Rita! I have superpowers!",
+  "Let me tell you about my gutters.",
+  "My power is being boring!",
+  "Freeze! Let me explain my car insurance.",
+  "I'm renting Dad to hospitals as anaesthetic.",
+  "Doug, people always fell asleep when you talked.",
+  "So the yogurt did nothing?",
+  "Oh, it did something. Stay away from the bathroom."
  ],
- "twist_line": 9,
- "description": "Doug's superpower is being boring. It works. What would your useless superpower be?",
- "cta": "Tag your most boring friend (affectionately)",
+ "twist_line": 8,
+ "description": "The yogurt expired in 2019. Doug ate it anyway and discovered his power: boring people unconscious.",
+ "cta": "Tag the most boring person you know",
  "hashtags": [
   "#parody",
   "#superhero",
   "#funny"
  ],
  "cover_text": [
-  "CAPTAIN",
-  "!BORING"
+  "EXPIRED",
+  "POWERS"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
-  "title": "My Dad Got Superpowers From Expired Yogurt",
-  "description": "Doug's superpower is being boring. It works. What would your useless superpower be?",
-  "cta": "Tag your most boring friend (affectionately)",
+  "title": "My Dad Ate Expired Yogurt And Got Superpowers",
+  "description": "The yogurt expired in 2019. Doug ate it anyway and discovered his power: boring people unconscious.",
+  "cta": "Tag the most boring person you know",
   "hashtags": [
    "#parody",
    "#superhero",
    "#funny"
   ],
   "cover": [
-   "CAPTAIN",
-   "!BORING"
+   "EXPIRED",
+   "POWERS"
   ],
   "cast": [
    {
@@ -169,7 +126,33 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "One day, Doug ate a yogurt that expired in 2019. He got superpowers.",
+    "text": "This yogurt expired in 2019. Let's find out why.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "expired",
+     "text": "EXPIRED",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Rita! I have superpowers!",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -180,9 +163,9 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
     "pop": {
      "word": "superpowers",
      "text": "POWERS!",
@@ -195,7 +178,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "His power: anyone who talks to him for ten seconds instantly loses interest in life.",
+    "text": "Let me tell you about my gutters.",
     "place": "street",
     "light": "day",
     "chars": [
@@ -212,12 +195,12 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "interest",
-     "text": "BORED",
+     "word": "gutters",
+     "text": "ZZZ",
      "color": "blue"
     },
     "icon": null,
@@ -227,7 +210,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "He called himself Captain Boring.",
+    "text": "My power is being boring!",
     "place": "street",
     "light": "day",
     "chars": [
@@ -238,7 +221,7 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "close",
     "focus": "Doug",
     "pop": {
@@ -256,7 +239,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "He fought crime by explaining his fantasy football team to bank robbers. They surrendered.",
+    "text": "Freeze! Let me explain my car insurance.",
     "place": "bank",
     "light": "day",
     "chars": [
@@ -273,12 +256,12 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "surrendered",
-     "text": "WE GIVE UP",
+     "word": "insurance",
+     "text": "THEY SURRENDER",
      "color": "white"
     },
     "icon": null,
@@ -288,33 +271,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Like the time Doug talked a telemarketer into hanging up on him. Twice.",
-    "place": "living",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "phone"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "twice",
-     "text": "CLICK X2",
-     "color": "pink"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "The city loved him. Tyler sold Captain Boring T-shirts.",
+    "text": "I'm renting Dad to hospitals as anaesthetic.",
     "place": "street",
     "light": "day",
     "chars": [
@@ -331,12 +288,12 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Tyler",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "sold",
-     "text": "MERCH",
+     "word": "anaesthetic",
+     "text": "CHEAPER",
      "color": "green"
     },
     "icon": {
@@ -349,7 +306,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Then a supervillain attacked: Mr Pruitt in a cape, with a laser that makes things fun.",
+    "text": "Doug, people always fell asleep when you talked.",
     "place": "street",
     "light": "day",
     "chars": [
@@ -366,12 +323,12 @@
       "pose": "point"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mr Pruitt",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "fun",
-     "text": "FUN LASER",
+     "word": "always",
+     "text": "ALWAYS",
      "color": "red"
     },
     "icon": null,
@@ -381,60 +338,21 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Doug started telling him about his tax return.",
+    "text": "So the yogurt did nothing?",
     "place": "street",
     "light": "day",
     "chars": [
      {
       "name": "Doug",
-      "slot": "left",
-      "expr": "grin",
-      "pose": "point"
-     },
-     {
-      "name": "Mr Pruitt",
-      "slot": "right",
-      "expr": "dazed",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "push",
-    "focus": null,
-    "pop": {
-     "word": "tax",
-     "text": "TAXES",
-     "color": "white"
-    },
-    "icon": {
-     "kind": "letter",
-     "near": "Doug"
-    },
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Mr Pruitt fell asleep mid-evil-laugh.",
-    "place": "street",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Mr Pruitt",
       "slot": "center",
-      "expr": "dazed",
+      "expr": "pained",
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "close",
-    "focus": "Mr Pruitt",
-    "pop": {
-     "word": "asleep",
-     "text": "ZZZ",
-     "color": "blue"
-    },
+    "focus": "Doug",
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -442,39 +360,37 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Doug got a medal. He gave a speech. The whole city fell asleep. Rita says it was his best day.",
+    "text": "Oh, it did something. Stay away from the bathroom.",
     "place": "street",
     "light": "day",
     "chars": [
      {
       "name": "Doug",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "up"
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
      },
      {
       "name": "Rita",
-      "slot": "right",
-      "expr": "smile",
-      "pose": "hang"
+      "slot": "center",
+      "expr": "smug",
+      "pose": "point"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Rita",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "best",
-     "text": "BEST DAY",
-     "color": "yellow"
+     "word": "bathroom",
+     "text": "DON'T GO IN",
+     "color": "red"
     },
-    "icon": {
-     "kind": "trophy",
-     "near": "Doug"
-    },
-    "sfx": "cheer",
+    "icon": null,
+    "sfx": "sting",
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

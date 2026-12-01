@@ -1,90 +1,48 @@
 {
  "id": "bunkleys-robot-guard",
- "title": "A Robot Replaced My Dad At Work",
+ "title": "My Dad Trained The Robot That Replaced Him",
  "approved": true,
  "three_d": "auto",
  "comedy": "satire",
  "lines": [
-  "One day, the mall replaced Doug with a security robot.",
-  "The robot caught forty shoplifters before lunch. Doug's record was one, and it was himself.",
-  "So Doug decided to teach the robot how to be lazy.",
-  "He taught it long naps, fake back pain and blaming the new guy.",
-  "Like the time Doug called in sick to his own wedding. Twice.",
-  "Within a week, the robot stopped working completely.",
-  "\"Excellent,\" said Doug. \"Now they'll need me back.\"",
-  "Instead, the mall promoted the robot to manager.",
-  "\"It shows real leadership qualities,\" said the boss.",
-  "The robot's first decision: Doug now works nights as its phone charger."
+  "Doug, meet your replacement. He never sleeps, eats, or asks for a raise.",
+  "I can do that. I already don't sleep.",
+  "Okay, robot. Rule one. The customer is always wrong.",
+  "Understood. The customer is always wrong.",
+  "Rule two. When the boss walks by, look sad.",
+  "I have calculated your life. I am already sad.",
+  "Incredible. The robot is miserable. Just like real staff. Promotion!",
+  "First decision. Doug is fired.",
+  "You can't fire me! I taught you everything!",
+  "Correct. That is how I know you are useless."
  ],
  "twist_line": 9,
- "description": "Doug taught a robot to be lazy. It got promoted. Who's your work's laziest robot?",
- "cta": "Tag a coworker who would teach the robot to nap",
+ "description": "Doug's boss replaced him with a robot. Doug taught it everything he knows. That was the mistake.",
+ "cta": "Tag a friend who'd teach a robot to slack off",
  "hashtags": [
   "#satire",
   "#robot",
   "#workhumor"
  ],
  "cover_text": [
-  "ROBOT",
-  "!BOSS"
+  "REPLACED",
+  "BY A ROBOT"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
-  "title": "A Robot Replaced My Dad At Work",
-  "description": "Doug taught a robot to be lazy. It got promoted. Who's your work's laziest robot?",
-  "cta": "Tag a coworker who would teach the robot to nap",
+  "title": "My Dad Trained The Robot That Replaced Him",
+  "description": "Doug's boss replaced him with a robot. Doug taught it everything he knows. That was the mistake.",
+  "cta": "Tag a friend who'd teach a robot to slack off",
   "hashtags": [
    "#satire",
    "#robot",
    "#workhumor"
   ],
   "cover": [
-   "ROBOT",
-   "!BOSS"
+   "REPLACED",
+   "BY A ROBOT"
   ],
   "cast": [
    {
@@ -99,17 +57,6 @@
       "stout",
       "moustache"
      ]
-    }
-   },
-   {
-    "name": "Rita",
-    "look": {
-     "kind": "woman",
-     "hair": "bun",
-     "hair_color": "ginger",
-     "skin": "light",
-     "outfit": "teal",
-     "extras": []
     }
    },
    {
@@ -144,7 +91,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "One day, the mall replaced Doug with a security robot.",
+    "text": "Doug, meet your replacement. He never sleeps, eats, or asks for a raise.",
     "place": "office",
     "light": "day",
     "chars": [
@@ -167,11 +114,11 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Boss",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "robot",
+     "word": "replacement",
      "text": "REPLACED",
      "color": "red"
     },
@@ -182,31 +129,21 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "The robot caught forty shoplifters before lunch. Doug's record was one, and it was himself.",
-    "place": "shop",
+    "text": "I can do that. I already don't sleep.",
+    "place": "office",
     "light": "day",
     "chars": [
      {
-      "name": "Robot",
-      "slot": "center",
-      "expr": "stern",
-      "pose": "point"
-     },
-     {
       "name": "Doug",
-      "slot": "right",
+      "slot": "center",
       "expr": "nervous",
-      "pose": "cheek"
+      "pose": "shrug"
      }
     ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
-    "pop": {
-     "word": "himself",
-     "text": "HIMSELF",
-     "color": "yellow"
-    },
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -214,8 +151,8 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "So Doug decided to teach the robot how to be lazy.",
-    "place": "living",
+    "text": "Okay, robot. Rule one. The customer is always wrong.",
+    "place": "shop",
     "light": "day",
     "chars": [
      {
@@ -231,13 +168,13 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "lazy",
-     "text": "LAZY 101",
-     "color": "green"
+     "word": "wrong",
+     "text": "RULE 1",
+     "color": "yellow"
     },
     "icon": null,
     "sfx": "none",
@@ -246,8 +183,30 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "He taught it long naps, fake back pain and blaming the new guy.",
-    "place": "living",
+    "text": "Understood. The customer is always wrong.",
+    "place": "shop",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Robot",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Robot",
+    "cam": "push",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Rule two. When the boss walks by, look sad.",
+    "place": "shop",
     "light": "day",
     "chars": [
      {
@@ -260,80 +219,38 @@
       "name": "Robot",
       "slot": "center",
       "expr": "dazed",
-      "pose": "cheek"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "push",
-    "focus": null,
-    "pop": {
-     "word": "naps",
-     "text": "NAP TIME",
-     "color": "pink"
-    },
-    "icon": {
-     "kind": "coffee",
-     "near": "Doug"
-    },
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Like the time Doug called in sick to his own wedding. Twice.",
-    "place": "restaurant",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "nervous",
-      "pose": "phone"
-     },
-     {
-      "name": "Rita",
-      "slot": "right",
-      "expr": "stern",
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
-    "cam": "wide",
+    "speaker": "Doug",
+    "cam": "medium",
     "focus": null,
-    "pop": {
-     "word": "twice",
-     "text": "TWICE",
-     "color": "red"
-    },
-    "icon": {
-     "kind": "ring",
-     "near": "Rita"
-    },
+    "pop": null,
+    "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
     "note": null,
     "offscreen": false,
-    "text": "Within a week, the robot stopped working completely.",
+    "text": "I have calculated your life. I am already sad.",
     "place": "shop",
     "light": "day",
     "chars": [
      {
       "name": "Robot",
       "slot": "center",
-      "expr": "dazed",
+      "expr": "pained",
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Robot",
     "cam": "close",
     "focus": "Robot",
     "pop": {
-     "word": "completely",
-     "text": "ZZZ",
-     "color": "white"
+     "word": "sad",
+     "text": "SAD.EXE",
+     "color": "blue"
     },
     "icon": null,
     "sfx": "none",
@@ -342,33 +259,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"Excellent,\" said Doug. \"Now they'll need me back.\"",
-    "place": "shop",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "point"
-     }
-    ],
-    "speaker": "Doug",
-    "cam": "close",
-    "focus": "Doug",
-    "pop": {
-     "word": "excellent",
-     "text": "GENIUS",
-     "color": "yellow"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Instead, the mall promoted the robot to manager.",
+    "text": "Incredible. The robot is miserable. Just like real staff. Promotion!",
     "place": "office",
     "light": "day",
     "chars": [
@@ -391,11 +282,11 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Boss",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "manager",
+     "word": "promotion",
      "text": "MANAGER",
      "color": "green"
     },
@@ -409,30 +300,24 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"It shows real leadership qualities,\" said the boss.",
+    "text": "First decision. Doug is fired.",
     "place": "office",
     "light": "day",
     "chars": [
      {
-      "name": "Boss",
-      "slot": "center",
-      "expr": "smile",
-      "pose": "point"
-     },
-     {
       "name": "Robot",
-      "slot": "right",
-      "expr": "grin",
-      "pose": "hang"
+      "slot": "center",
+      "expr": "smug",
+      "pose": "point"
      }
     ],
-    "speaker": "Boss",
+    "speaker": "Robot",
     "cam": "close",
-    "focus": "Boss",
+    "focus": "Robot",
     "pop": {
-     "word": "leadership",
-     "text": "LEADER",
-     "color": "yellow"
+     "word": "fired",
+     "text": "FIRED",
+     "color": "red"
     },
     "icon": null,
     "sfx": "none",
@@ -441,7 +326,29 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "The robot's first decision: Doug now works nights as its phone charger.",
+    "text": "You can't fire me! I taught you everything!",
+    "place": "office",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "angry",
+      "pose": "fist"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Correct. That is how I know you are useless.",
     "place": "office",
     "light": "night",
     "chars": [
@@ -458,22 +365,20 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Robot",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "charger",
-     "text": "CHARGER",
+     "word": "useless",
+     "text": "USELESS",
      "color": "red"
     },
-    "icon": {
-     "kind": "phone",
-     "near": "Doug"
-    },
+    "icon": null,
     "sfx": "sting",
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

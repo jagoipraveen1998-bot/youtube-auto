@@ -5,86 +5,43 @@
  "three_d": "auto",
  "comedy": "farce",
  "lines": [
-  "One day, Doug put on Grandma Edna's wig and dress and went to the bank to collect her pension.",
-  "\"Good morning, young man,\" said Doug in a squeaky voice. The cashier was sixty-four.",
-  "Then Officer Mike walked in to cash a cheque.",
-  "Doug pretended to be very, very interested in a pen.",
-  "Like the time Doug wore a fake moustache to avoid his own birthday party.",
-  "Then the doors opened again. It was Grandma Edna. Dressed as Doug.",
-  "She was there to empty Doug's savings account.",
-  "The two Bunkleys stared at each other. For a really long time.",
-  "The officer looked at them both and sighed. \"I'm arresting whoever's uglier.\"",
-  "He arrested Doug. Grandma took both accounts and tipped the cashier."
+  "Hello, dear. I'm Edna Bunkley. I'm here for my pension.",
+  "Mrs Bunkley, you have a moustache.",
+  "Hormones, sweetie.",
+  "Everything alright here?",
+  "Officer, I'm ninety. Arrest me and I might die. Think of the paperwork.",
+  "Douglas? Is that my cardigan?",
+  "I came to empty my account before you could.",
+  "Ma'am, which one of you is the real Edna?",
+  "The one with the money, officer. Arrest the ugly one."
  ],
- "twist_line": 9,
- "description": "Doug dressed as Grandma to rob her pension. Grandma was one step ahead. As always. Who's the sneakiest in your family?",
- "cta": "Tag a friend who would wear a disguise to the bank",
+ "twist_line": 8,
+ "description": "Doug put on Grandma's cardigan and walked into the bank. Grandma had the same idea.",
+ "cta": "Tag a friend who'd wear a wig for money",
  "hashtags": [
   "#farce",
   "#comedy",
   "#grandma"
  ],
  "cover_text": [
-  "DAD IS",
-  "!GRANDMA?"
+  "GRANDMA",
+  "DOUG"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
   "title": "My Dad Dressed As Grandma To Steal Her Pension",
-  "description": "Doug dressed as Grandma to rob her pension. Grandma was one step ahead. As always. Who's the sneakiest in your family?",
-  "cta": "Tag a friend who would wear a disguise to the bank",
+  "description": "Doug put on Grandma's cardigan and walked into the bank. Grandma had the same idea.",
+  "cta": "Tag a friend who'd wear a wig for money",
   "hashtags": [
    "#farce",
    "#comedy",
    "#grandma"
   ],
   "cover": [
-   "DAD IS",
-   "!GRANDMA?"
+   "GRANDMA",
+   "DOUG"
   ],
   "cast": [
    {
@@ -112,17 +69,6 @@
      "extras": [
       "glasses"
      ]
-    }
-   },
-   {
-    "name": "Rita",
-    "look": {
-     "kind": "woman",
-     "hair": "bun",
-     "hair_color": "ginger",
-     "skin": "light",
-     "outfit": "teal",
-     "extras": []
     }
    },
    {
@@ -155,9 +101,9 @@
   ],
   "lines": [
    {
-    "note": null,
+    "note": "terrible old-lady falsetto",
     "offscreen": false,
-    "text": "One day, Doug put on Grandma Edna's wig and dress and went to the bank to collect her pension.",
+    "text": "Hello, dear. I'm Edna Bunkley. I'm here for my pension.",
     "place": "bank",
     "light": "day",
     "chars": [
@@ -174,11 +120,11 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "wide",
     "focus": null,
     "pop": {
-     "word": "wig",
+     "word": "pension",
      "text": "DISGUISE",
      "color": "pink"
     },
@@ -187,9 +133,9 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "bored",
     "offscreen": false,
-    "text": "\"Good morning, young man,\" said Doug in a squeaky voice. The cashier was sixty-four.",
+    "text": "Mrs Bunkley, you have a moustache.",
     "place": "bank",
     "light": "day",
     "chars": [
@@ -206,13 +152,35 @@
       "pose": "hang"
      }
     ],
-    "speaker": "Doug",
+    "speaker": "Cashier",
     "cam": "close",
     "focus": "Cashier",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "falsetto",
+    "offscreen": false,
+    "text": "Hormones, sweetie.",
+    "place": "bank",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
     "pop": {
-     "word": "squeaky",
-     "text": "SQUEAKY",
-     "color": "yellow"
+     "word": "hormones",
+     "text": "...",
+     "color": "white"
     },
     "icon": null,
     "sfx": "none",
@@ -221,7 +189,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Then Officer Mike walked in to cash a cheque.",
+    "text": "Everything alright here?",
     "place": "bank",
     "light": "day",
     "chars": [
@@ -240,26 +208,22 @@
      {
       "name": "Officer Mike",
       "slot": "right",
-      "expr": "neutral",
-      "pose": "hang"
+      "expr": "stern",
+      "pose": "hips"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Officer Mike",
     "cam": "medium",
     "focus": null,
-    "pop": {
-     "word": "cheque",
-     "text": "UH OH",
-     "color": "red"
-    },
+    "pop": null,
     "icon": null,
     "sfx": "doorbell",
     "twist": false
    },
    {
-    "note": null,
+    "note": "falsetto, cracking",
     "offscreen": false,
-    "text": "Doug pretended to be very, very interested in a pen.",
+    "text": "Officer, I'm ninety. Arrest me and I might die. Think of the paperwork.",
     "place": "bank",
     "light": "day",
     "chars": [
@@ -270,13 +234,13 @@
       "pose": "reach"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "close",
     "focus": "Doug",
     "pop": {
-     "word": "pen",
-     "text": "NICE PEN",
-     "color": "white"
+     "word": "paperwork",
+     "text": "PAPERWORK",
+     "color": "yellow"
     },
     "icon": null,
     "sfx": "none",
@@ -285,42 +249,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Like the time Doug wore a fake moustache to avoid his own birthday party.",
-    "place": "living",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "nervous",
-      "pose": "hang"
-     },
-     {
-      "name": "Rita",
-      "slot": "right",
-      "expr": "stern",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "moustache",
-     "text": "FAKE",
-     "color": "pink"
-    },
-    "icon": {
-     "kind": "cake",
-     "near": "Rita"
-    },
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Then the doors opened again. It was Grandma Edna. Dressed as Doug.",
+    "text": "Douglas? Is that my cardigan?",
     "place": "bank",
     "light": "day",
     "chars": [
@@ -333,26 +262,26 @@
      {
       "name": "Grandma Edna",
       "slot": "right",
-      "expr": "grin",
-      "pose": "hang"
+      "expr": "stern",
+      "pose": "hips"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "dressed",
-     "text": "DOUG?!",
+     "word": "cardigan",
+     "text": "BUSTED",
      "color": "red"
     },
     "icon": null,
-    "sfx": "doorbell",
+    "sfx": "sting",
     "twist": false
    },
    {
     "note": null,
     "offscreen": false,
-    "text": "She was there to empty Doug's savings account.",
+    "text": "I came to empty my account before you could.",
     "place": "bank",
     "light": "day",
     "chars": [
@@ -363,81 +292,39 @@
       "pose": "reach"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "close",
     "focus": "Grandma Edna",
     "pop": {
-     "word": "savings",
-     "text": "SAVINGS",
+     "word": "account",
+     "text": "WITHDRAWN",
      "color": "green"
     },
     "icon": {
      "kind": "money",
      "near": "Grandma Edna"
     },
-    "sfx": "none",
+    "sfx": "cash",
     "twist": false
    },
    {
     "note": null,
     "offscreen": false,
-    "text": "The two Bunkleys stared at each other. For a really long time.",
+    "text": "Ma'am, which one of you is the real Edna?",
     "place": "bank",
     "light": "day",
     "chars": [
-     {
-      "name": "Doug",
-      "slot": "left",
-      "expr": "shock",
-      "pose": "hang"
-     },
      {
       "name": "Officer Mike",
       "slot": "center",
       "expr": "dazed",
-      "pose": "hang"
-     },
-     {
-      "name": "Grandma Edna",
-      "slot": "right",
-      "expr": "stern",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
-    "pop": {
-     "word": "long",
-     "text": "...",
-     "color": "white"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "The officer looked at them both and sighed. \"I'm arresting whoever's uglier.\"",
-    "place": "bank",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Officer Mike",
-      "slot": "center",
-      "expr": "stern",
       "pose": "point"
      }
     ],
     "speaker": "Officer Mike",
     "cam": "close",
     "focus": "Officer Mike",
-    "pop": {
-     "word": "uglier",
-     "text": "UGLIER",
-     "color": "red"
-    },
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -445,7 +332,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "He arrested Doug. Grandma took both accounts and tipped the cashier.",
+    "text": "The one with the money, officer. Arrest the ugly one.",
     "place": "bank",
     "light": "day",
     "chars": [
@@ -468,22 +355,20 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "tipped",
-     "text": "TIP!",
-     "color": "green"
+     "word": "ugly",
+     "text": "ARRESTED",
+     "color": "red"
     },
-    "icon": {
-     "kind": "money",
-     "near": "Grandma Edna"
-    },
+    "icon": null,
     "sfx": "sting",
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

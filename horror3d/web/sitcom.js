@@ -108,6 +108,17 @@ const HAIR = {
     fillInk(g, P2((p) => { p.moveTo(H.cx - H.w * 0.52, H.top + H.h * 0.42); p.bezierCurveTo(H.cx - H.w * 0.6, H.top - H.h * 0.1, H.cx + H.w * 0.6, H.top - H.h * 0.1, H.cx + H.w * 0.52, H.top + H.h * 0.42); p.quadraticCurveTo(H.cx + H.w * 0.2, H.top + H.h * 0.12, H.cx - H.w * 0.2, H.top + H.h * 0.26); p.closePath(); }), col, 4.5); },
   // police cap covers the hair
   cap: () => {},
+  // a deep hood (Grim Reaper): dark round the face, back half drawn behind the head
+  hood: (g, H, col, back) => {
+    if (back) { fillInk(g, P2((p) => { p.moveTo(H.cx - H.w * 0.66, H.top + H.h * 1.02); p.quadraticCurveTo(H.cx - H.w * 0.78, H.top - H.h * 0.1, H.cx, H.top - H.h * 0.42); p.quadraticCurveTo(H.cx + H.w * 0.78, H.top - H.h * 0.1, H.cx + H.w * 0.66, H.top + H.h * 1.02); p.closePath(); }), col, 5); return; }
+    fillInk(g, P2((p) => { p.moveTo(H.cx - H.w * 0.66, H.top + H.h * 1.0); p.quadraticCurveTo(H.cx - H.w * 0.76, H.top - H.h * 0.08, H.cx, H.top - H.h * 0.4); p.quadraticCurveTo(H.cx + H.w * 0.76, H.top - H.h * 0.08, H.cx + H.w * 0.66, H.top + H.h * 1.0);
+      p.lineTo(H.cx + H.w * 0.5, H.top + H.h * 1.0); p.bezierCurveTo(H.cx + H.w * 0.62, H.top + H.h * 0.16, H.cx + H.w * 0.3, H.top + H.h * 0.02, H.cx, H.top + H.h * 0.04); p.bezierCurveTo(H.cx - H.w * 0.3, H.top + H.h * 0.02, H.cx - H.w * 0.62, H.top + H.h * 0.16, H.cx - H.w * 0.5, H.top + H.h * 1.0); p.closePath(); }), col, 5); },
+  // a robot's antenna and bolts
+  antenna: (g, H, col, back) => { if (back) return; line(g, [[H.cx, H.top + 6], [H.cx, H.top - 46]], 6); fillInk(g, ell(H.cx, H.top - 52, 12, 12), '#ff4a4a', 4);
+    for (const s of [-1, 1]) fillInk(g, ell(H.cx + s * H.w * 0.52, H.top + H.h * 0.52, 12, 12), '#9aa4ae', 4);
+    for (const y of [0.2, 0.3]) line(g, [[H.cx - H.w * 0.3, H.top + H.h * y], [H.cx + H.w * 0.3, H.top + H.h * y]], 3, 'rgba(40,40,60,0.35)'); },
+  // a few wisps of white hair (ghost)
+  wisps: (g, H, col, back) => { if (back) return; for (const s of [-1, 1]) for (let k = 0; k < 3; k++) quad(g, [H.cx + s * H.w * 0.4, H.top + H.h * (0.3 + k * 0.06)], [H.cx + s * H.w * 0.66, H.top + H.h * (0.24 + k * 0.08)], [H.cx + s * H.w * 0.58, H.top + H.h * (0.44 + k * 0.06)], 6, col); },
 };
 
 const SKINS = { light: '#ffd9b8', tan: '#e8b48a', brown: '#b97a52', dark: '#7a4a2e', pale: '#ffe8d4' };
@@ -138,8 +149,8 @@ export const sitcomFront = (p, L, o = {}) => {
     g.fillStyle = 'rgba(255,255,255,0.25)'; g.fill(ell(ax + s * B.lw * 0.45, ay + 4, 10, 4));
   }
   if (L.skirt) {                                                          // skirt / dress hem
-    fillInk(g, P2((pp) => { pp.moveTo(tx(hipY) - B.ww * 0.5, hipY - 30); pp.lineTo(tx(hipY) + B.ww * 0.5, hipY - 30); pp.quadraticCurveTo(cx + B.ww * 0.62, knee - 20, cx + B.ww * 0.66, knee + 14);
-      pp.quadraticCurveTo(cx, knee + 30, cx - B.ww * 0.66, knee + 14); pp.quadraticCurveTo(cx - B.ww * 0.62, knee - 20, tx(hipY) - B.ww * 0.5, hipY - 30); pp.closePath(); }), L.skirt);
+    fillInk(g, P2((pp) => { pp.moveTo(tx(hipY) - B.ww * 0.5, hipY - 30); pp.lineTo(tx(hipY) + B.ww * 0.5, hipY - 30); const hem = L.long ? sole - 10 : knee + 14; pp.quadraticCurveTo(cx + B.ww * 0.62, knee - 20, cx + B.ww * 0.7, hem);
+      pp.quadraticCurveTo(cx, hem + 16, cx - B.ww * 0.7, hem); pp.quadraticCurveTo(cx - B.ww * 0.62, knee - 20, tx(hipY) - B.ww * 0.5, hipY - 30); pp.closePath(); }), L.skirt);
   }
 
   // ---- arms behind the body? (none: every pose is drawn in front, but the far shoulder sits under the torso) ----
@@ -233,6 +244,7 @@ export const sitcomFront = (p, L, o = {}) => {
   const lid = clamp(o.blink || 0, 0, 1), open = E.squint ? 0 : E.eye * (1 - lid);
   const eyR = H.w * 0.15, eyH = H.h * 0.165, ey = top + H.h * 0.43;
   const pupDx = look * eyR * 0.42 + (o.lookX || 0) * eyR * 0.4, pupDy = (o.lookY || 0) * eyH * 0.4;
+  if (L.sockets) for (const s of [-1, 1]) { g.fillStyle = 'rgba(40,20,50,0.55)'; g.fill(ell(fx + s * eyR * 0.98, ey + 4, eyR * 1.25, eyH * 1.3)); }
   for (const s of [-1, 1]) {
     const ex = fx + s * eyR * 0.98;
     if (open > 0.06) {
@@ -336,6 +348,9 @@ export const LOOKS = {
   'Grandma Edna': { build: 'old', skin: 'pale', hair: 'curls', hairColor: '#eceaf2', chin: 'pointy', nose: 'long', glasses: '#b8345a', catEye: true, lipstick: '#c8406a', pearls: true, top: { kind: 'cardigan', color: '#9a5ab8', color2: '#7a3a98' }, skirt: '#5a4a6a', tights: '#e8d4c8', shoes: '#3a2a3a' },
   'Mr Pruitt':    { build: 'slim', skin: 'tan', hair: 'ring', hairColor: '#9a9aa2', chin: 'square', nose: 'long', glasses: '#2a2a2a', top: { kind: 'vest', color: '#f0ece0', color2: '#c8a84a' }, bowtie: '#a82a3a', pants: '#5a5a62', shoes: '#2a2228' },
   'Officer Mike': { build: 'stout', skin: 'brown', hair: 'cap', chin: 'square', nose: 'bulb', moustache: '#1e1612', cap: '#1e2e5a', badge: true, top: { kind: 'uniform', color: '#2e4a8a', collar: '#2e4a8a' }, pants: '#1e2a4a', shoes: '#14141a', belt: '#14141a' },
+  'Grim Reaper':  { build: 'slim', long: true, sockets: true, skin: '#eeeae4', hair: 'hood', hairColor: '#1a1620', chin: 'pointy', nose: 'small', browColor: '#3a3a40', top: { kind: 'robe', color: '#1e1a24', color2: '#3a3444' }, skirt: '#1e1a24', tights: '#eeeae4', shoes: '#1e1a24' },
+  'Robot':        { build: 'avg', skin: '#b8c6d0', hair: 'antenna', chin: 'square', nose: 'small', browColor: '#5a6a7a', mouthW: 1.2, top: { kind: 'uniform', color: '#8a9aaa', collar: '#8a9aaa' }, pants: '#6a7a8a', shoes: '#4a5462', belt: '#4a5462' },
+  'Ghost':        { build: 'old', skin: '#e4eefa', hair: 'wisps', hairColor: '#ffffff', chin: 'pointy', nose: 'long', moustache: '#ffffff', top: { kind: 'cardigan', color: '#c8d8ee', color2: '#a8bcd8' }, pants: '#b8c8e0', shoes: '#a8b8d0' },
   'Lawyer':       { build: 'slim', skin: 'dark', hair: 'part', hairColor: '#141014', chin: 'square', nose: 'small', glasses: '#141418', top: { kind: 'suit', color: '#2a2a3a' }, tie: '#8a1a2a', pants: '#2a2a34', shoes: '#14141a' },
 };
 

@@ -1,24 +1,23 @@
 {
  "id": "bunkleys-grandma-lamp",
- "title": "Grandma Married A Lamp",
+ "title": "My Grandma Is Marrying A Lamp",
  "approved": true,
  "three_d": "auto",
  "comedy": "absurdist",
  "lines": [
-  "One day, Grandma Edna announced she was getting married. To a floor lamp.",
-  "\"He's tall, he's quiet, and he lights up when I walk in. Unlike Douglas.\"",
-  "Doug was furious. \"If she marries the lamp, the lamp gets her money!\"",
-  "He tried to unplug the lamp. Grandma hit him with her handbag.",
-  "Like the time Grandma divorced a parrot for being too clingy.",
-  "The wedding was beautiful. The lamp wore a little bow tie.",
-  "The priest asked, \"Does anyone object?\"",
-  "Doug stood up. Everyone stared. For a really long time. Doug sat back down.",
-  "Grandma changed her will that night. Everything to her husband.",
-  "Now Doug has to call the lamp Dad. And change its bulb on Sundays."
+  "Douglas, I'm getting married. To this lamp.",
+  "Ma, it's a lamp.",
+  "He's bright, he's quiet, and he's never been to prison. Unlike your father.",
+  "You just want to leave your money to a lamp!",
+  "Correct.",
+  "If anyone objects, speak now.",
+  "I object! He's a lamp!",
+  "Sit down, or I'll leave everything to Pruitt.",
+  "Congratulations... Dad."
  ],
- "twist_line": 9,
- "description": "Grandma married a lamp to spite Doug. It worked. What would your grandma marry?",
- "cta": "Tag a friend whose grandma is a legend",
+ "twist_line": 8,
+ "description": "Grandma Edna is getting married. To a lamp. And she's leaving it everything.",
+ "cta": "Tag a friend who'd marry furniture",
  "hashtags": [
   "#absurd",
   "#grandma",
@@ -26,57 +25,15 @@
  ],
  "cover_text": [
   "GRANDMA",
-  "!MARRIED"
+  "+ LAMP"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
-  "title": "Grandma Married A Lamp",
-  "description": "Grandma married a lamp to spite Doug. It worked. What would your grandma marry?",
-  "cta": "Tag a friend whose grandma is a legend",
+  "title": "My Grandma Is Marrying A Lamp",
+  "description": "Grandma Edna is getting married. To a lamp. And she's leaving it everything.",
+  "cta": "Tag a friend who'd marry furniture",
   "hashtags": [
    "#absurd",
    "#grandma",
@@ -84,7 +41,7 @@
   ],
   "cover": [
    "GRANDMA",
-   "!MARRIED"
+   " LAMP"
   ],
   "cast": [
    {
@@ -126,20 +83,6 @@
     }
    },
    {
-    "name": "Lawyer",
-    "look": {
-     "kind": "oldman",
-     "hair": "bald",
-     "hair_color": "grey",
-     "skin": "pale",
-     "outfit": "black",
-     "extras": [
-      "glasses",
-      "bowtie"
-     ]
-    }
-   },
-   {
     "name": "Priest",
     "look": {
      "kind": "oldman",
@@ -157,7 +100,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "One day, Grandma Edna announced she was getting married. To a floor lamp.",
+    "text": "Douglas, I'm getting married. To this lamp.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -174,7 +117,7 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "medium",
     "focus": null,
     "pop": {
@@ -192,7 +135,29 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"He's tall, he's quiet, and he lights up when I walk in. Unlike Douglas.\"",
+    "text": "Ma, it's a lamp.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "He's bright, he's quiet, and he's never been to prison. Unlike your father.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -207,8 +172,8 @@
     "cam": "close",
     "focus": "Grandma Edna",
     "pop": {
-     "word": "douglas",
-     "text": "UNLIKE DOUG",
+     "word": "prison",
+     "text": "BURN",
      "color": "red"
     },
     "icon": null,
@@ -218,25 +183,21 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Doug was furious. \"If she marries the lamp, the lamp gets her money!\"",
+    "text": "You just want to leave your money to a lamp!",
     "place": "living",
     "light": "day",
     "chars": [
      {
       "name": "Doug",
       "slot": "center",
-      "expr": "stern",
+      "expr": "angry",
       "pose": "point"
      }
     ],
     "speaker": "Doug",
     "cam": "close",
     "focus": "Doug",
-    "pop": {
-     "word": "money",
-     "text": "HER MONEY",
-     "color": "green"
-    },
+    "pop": null,
     "icon": {
      "kind": "money",
      "near": "Doug"
@@ -247,7 +208,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "He tried to unplug the lamp. Grandma hit him with her handbag.",
+    "text": "Correct.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -255,7 +216,7 @@
       "name": "Doug",
       "slot": "left",
       "expr": "shock",
-      "pose": "reach"
+      "pose": "hang"
      },
      {
       "name": "Grandma Edna",
@@ -264,12 +225,12 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "handbag",
-     "text": "WHACK",
+     "word": "correct",
+     "text": "CORRECT",
      "color": "red"
     },
     "icon": null,
@@ -279,33 +240,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Like the time Grandma divorced a parrot for being too clingy.",
-    "place": "park",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Grandma Edna",
-      "slot": "center",
-      "expr": "stern",
-      "pose": "point"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "clingy",
-     "text": "CLINGY",
-     "color": "pink"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "The wedding was beautiful. The lamp wore a little bow tie.",
+    "text": "If anyone objects, speak now.",
     "place": "restaurant",
     "light": "day",
     "chars": [
@@ -328,51 +263,25 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Priest",
     "cam": "wide",
     "focus": null,
     "pop": {
-     "word": "bow",
-     "text": "BOW TIE",
-     "color": "pink"
+     "word": "objects",
+     "text": "OBJECT?",
+     "color": "white"
     },
     "icon": {
      "kind": "flowers",
      "near": "Grandma Edna"
     },
-    "sfx": "cheer",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "The priest asked, \"Does anyone object?\"",
-    "place": "restaurant",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Priest",
-      "slot": "center",
-      "expr": "neutral",
-      "pose": "point"
-     }
-    ],
-    "speaker": "Priest",
-    "cam": "close",
-    "focus": "Priest",
-    "pop": {
-     "word": "object",
-     "text": "OBJECT?",
-     "color": "white"
-    },
-    "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
     "note": null,
     "offscreen": false,
-    "text": "Doug stood up. Everyone stared. For a really long time. Doug sat back down.",
+    "text": "I object! He's a lamp!",
     "place": "restaurant",
     "light": "day",
     "chars": [
@@ -381,22 +290,12 @@
       "slot": "center",
       "expr": "nervous",
       "pose": "up"
-     },
-     {
-      "name": "Grandma Edna",
-      "slot": "right",
-      "expr": "stern",
-      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "close",
     "focus": "Doug",
-    "pop": {
-     "word": "down",
-     "text": "SAT DOWN",
-     "color": "white"
-    },
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -404,61 +303,42 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Grandma changed her will that night. Everything to her husband.",
-    "place": "living",
-    "light": "night",
+    "text": "Sit down, or I'll leave everything to Pruitt.",
+    "place": "restaurant",
+    "light": "day",
     "chars": [
-     {
-      "name": "Lawyer",
-      "slot": "left",
-      "expr": "neutral",
-      "pose": "hang"
-     },
      {
       "name": "Grandma Edna",
       "slot": "center",
-      "expr": "grin",
-      "pose": "reach"
+      "expr": "stern",
+      "pose": "point"
      }
     ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
-    "pop": {
-     "word": "everything",
-     "text": "EVERYTHING",
-     "color": "green"
-    },
-    "icon": {
-     "kind": "letter",
-     "near": "Grandma Edna"
-    },
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": null,
+    "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
-    "note": null,
+    "note": "defeated",
     "offscreen": false,
-    "text": "Now Doug has to call the lamp Dad. And change its bulb on Sundays.",
-    "place": "living",
+    "text": "Congratulations... Dad.",
+    "place": "restaurant",
     "light": "day",
     "chars": [
      {
       "name": "Doug",
       "slot": "center",
       "expr": "pained",
-      "pose": "reach"
-     },
-     {
-      "name": "Grandma Edna",
-      "slot": "right",
-      "expr": "laugh",
-      "pose": "up"
+      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
     "pop": {
      "word": "dad",
      "text": "DAD",
@@ -469,6 +349,7 @@
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

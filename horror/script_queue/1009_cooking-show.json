@@ -1,90 +1,48 @@
 {
  "id": "bunkleys-cooking-show",
- "title": "My Dad Hosted A Cooking Show",
+ "title": "My Dad Went On A Cooking Show",
  "approved": true,
  "three_d": "auto",
  "comedy": "parody",
  "lines": [
-  "One day, Doug got his own cooking show. Nobody knows how. Least of all Doug.",
-  "\"Today,\" he announced, \"we make toast.\"",
-  "Forty minutes later, the toast was on fire and so was his eyebrow. Just one.",
-  "\"The secret ingredient,\" said Doug, \"is confidence.\"",
-  "Like the time Doug tried to microwave a salad because it looked cold.",
-  "The judge was Grandma Edna. \"I've eaten better food at funerals. My husbands' funerals.\"",
-  "Tyler filmed the fire brigade arriving. The video got six million views.",
-  "Meanwhile, Rita quietly ordered pizza.",
-  "The network called. They loved the show. Huge ratings.",
-  "They gave the show to Rita. The new title: Ordering Pizza With Rita."
+  "Welcome to Kitchen Disaster! Today, Doug cooks his mother's recipe.",
+  "Her secret ingredient was spite. And lard.",
+  "Is the oil supposed to scream?",
+  "Doug, the fire is spreading!",
+  "That's called flavour, Kevin.",
+  "He cooked like this at his father's funeral. That's why it was a cremation.",
+  "Six million views! Dad, can you burn again but slower?",
+  "While you were on fire, I made frozen pizza.",
+  "And the winner is... Rita!",
+  "Can someone at least put me out?"
  ],
  "twist_line": 9,
- "description": "Doug's cooking show burned down in one episode. Rita won by ordering pizza. Who's the worst cook you know?",
- "cta": "Tag the friend who burns toast",
+ "description": "Doug cooked his mother's secret recipe on live TV. The fire got more views than the food.",
+ "cta": "Tag a friend who burns water",
  "hashtags": [
   "#parody",
   "#cookingshow",
   "#comedy"
  ],
  "cover_text": [
-  "DAD'S",
-  "!KITCHEN"
+  "DAD ON",
+  "FIRE"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
-  "title": "My Dad Hosted A Cooking Show",
-  "description": "Doug's cooking show burned down in one episode. Rita won by ordering pizza. Who's the worst cook you know?",
-  "cta": "Tag the friend who burns toast",
+  "title": "My Dad Went On A Cooking Show",
+  "description": "Doug cooked his mother's secret recipe on live TV. The fire got more views than the food.",
+  "cta": "Tag a friend who burns water",
   "hashtags": [
    "#parody",
    "#cookingshow",
    "#comedy"
   ],
   "cover": [
-   "DAD'S",
-   "!KITCHEN"
+   "DAD ON",
+   "FIRE"
   ],
   "cast": [
    {
@@ -150,34 +108,21 @@
       "tie"
      ]
     }
-   },
-   {
-    "name": "Waiter",
-    "look": {
-     "kind": "man",
-     "hair": "short",
-     "hair_color": "black",
-     "skin": "tan",
-     "outfit": "black",
-     "extras": [
-      "bowtie"
-     ]
-    }
    }
   ],
   "lines": [
    {
-    "note": null,
+    "note": "cheesy TV host",
     "offscreen": false,
-    "text": "One day, Doug got his own cooking show. Nobody knows how. Least of all Doug.",
+    "text": "Welcome to Kitchen Disaster! Today, Doug cooks his mother's recipe.",
     "place": "kitchen",
     "light": "day",
     "chars": [
      {
       "name": "Host",
       "slot": "left",
-      "expr": "smile",
-      "pose": "hang"
+      "expr": "grin",
+      "pose": "wave"
      },
      {
       "name": "Doug",
@@ -186,11 +131,11 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Host",
     "cam": "wide",
     "focus": null,
     "pop": {
-     "word": "show",
+     "word": "disaster",
      "text": "ON AIR",
      "color": "red"
     },
@@ -201,7 +146,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"Today,\" he announced, \"we make toast.\"",
+    "text": "Her secret ingredient was spite. And lard.",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -216,8 +161,8 @@
     "cam": "close",
     "focus": "Doug",
     "pop": {
-     "word": "toast",
-     "text": "TOAST",
+     "word": "lard",
+     "text": "LARD",
      "color": "yellow"
     },
     "icon": null,
@@ -227,7 +172,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Forty minutes later, the toast was on fire and so was his eyebrow. Just one.",
+    "text": "Is the oil supposed to scream?",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -238,11 +183,11 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "push",
     "focus": null,
     "pop": {
-     "word": "fire",
+     "word": "scream",
      "text": "FIRE!",
      "color": "red"
     },
@@ -253,14 +198,36 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"The secret ingredient,\" said Doug, \"is confidence.\"",
+    "text": "Doug, the fire is spreading!",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Host",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Host",
+    "cam": "close",
+    "focus": "Host",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "That's called flavour, Kevin.",
     "place": "kitchen",
     "light": "day",
     "chars": [
      {
       "name": "Doug",
       "slot": "center",
-      "expr": "grin",
+      "expr": "smug",
       "pose": "point"
      }
     ],
@@ -268,8 +235,8 @@
     "cam": "close",
     "focus": "Doug",
     "pop": {
-     "word": "confidence",
-     "text": "CONFIDENCE",
+     "word": "flavour",
+     "text": "FLAVOUR",
      "color": "yellow"
     },
     "icon": null,
@@ -277,41 +244,9 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "matter-of-fact",
     "offscreen": false,
-    "text": "Like the time Doug tried to microwave a salad because it looked cold.",
-    "place": "restaurant",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "reach"
-     },
-     {
-      "name": "Waiter",
-      "slot": "right",
-      "expr": "dazed",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "salad",
-     "text": "COLD SALAD",
-     "color": "blue"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "The judge was Grandma Edna. \"I've eaten better food at funerals. My husbands' funerals.\"",
+    "text": "He cooked like this at his father's funeral. That's why it was a cremation.",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -326,8 +261,8 @@
     "cam": "close",
     "focus": "Grandma Edna",
     "pop": {
-     "word": "funerals",
-     "text": "BURN",
+     "word": "cremation",
+     "text": "CREMATION",
      "color": "red"
     },
     "icon": null,
@@ -337,7 +272,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Tyler filmed the fire brigade arriving. The video got six million views.",
+    "text": "Six million views! Dad, can you burn again but slower?",
     "place": "street",
     "light": "day",
     "chars": [
@@ -354,11 +289,11 @@
       "pose": "phone"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Tyler",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "six",
+     "word": "views",
      "text": "6M VIEWS",
      "color": "yellow"
     },
@@ -372,7 +307,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Meanwhile, Rita quietly ordered pizza.",
+    "text": "While you were on fire, I made frozen pizza.",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -380,10 +315,10 @@
       "name": "Rita",
       "slot": "center",
       "expr": "smile",
-      "pose": "phone"
+      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Rita",
     "cam": "close",
     "focus": "Rita",
     "pop": {
@@ -401,7 +336,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "The network called. They loved the show. Huge ratings.",
+    "text": "And the winner is... Rita!",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -409,69 +344,61 @@
       "name": "Host",
       "slot": "left",
       "expr": "laugh",
-      "pose": "phone"
+      "pose": "up"
      },
      {
       "name": "Doug",
       "slot": "center",
-      "expr": "grin",
-      "pose": "up"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
-    "pop": {
-     "word": "huge",
-     "text": "HUGE!",
-     "color": "yellow"
-    },
-    "icon": null,
-    "sfx": "ring",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "They gave the show to Rita. The new title: Ordering Pizza With Rita.",
-    "place": "kitchen",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "left",
       "expr": "pained",
       "pose": "hang"
      },
      {
       "name": "Rita",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "up"
-     },
-     {
-      "name": "Host",
       "slot": "right",
-      "expr": "smile",
+      "expr": "grin",
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Host",
     "cam": "medium",
     "focus": null,
     "pop": {
      "word": "rita",
-     "text": "RITA!",
+     "text": "RITA WINS",
      "color": "pink"
     },
-    "icon": {
-     "kind": "pizza",
-     "near": "Rita"
+    "icon": null,
+    "sfx": "cheer",
+    "twist": false
+   },
+   {
+    "note": "small and smoky",
+    "offscreen": false,
+    "text": "Can someone at least put me out?",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "out",
+     "text": "STILL ON FIRE",
+     "color": "red"
     },
+    "icon": null,
     "sfx": "sting",
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

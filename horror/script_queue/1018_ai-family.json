@@ -1,90 +1,47 @@
 {
  "id": "bunkleys-ai-family",
- "title": "My Mom Replaced Us With An AI Family",
+ "title": "My Mom Replaced Us With An AI",
  "approved": true,
  "three_d": "auto",
  "comedy": "satire",
  "lines": [
-  "One day, Rita bought an AI family online. Better reviews than her real one.",
-  "The AI husband said \"you look tired, let me cook.\" Rita cried.",
-  "The AI son called her every day. He didn't even have a phone. He just did it.",
-  "The real Doug and Tyler watched through the window like sad raccoons.",
-  "Like the time Doug was replaced on his bowling team by a traffic cone. They won.",
-  "Doug tried to compete. He made breakfast. It set off three alarms and a car.",
-  "Then the AI family had a meeting.",
-  "\"We've studied this household,\" said the AI husband. \"We want a different family.\"",
-  "Everyone stared. For a really long time.",
-  "The AI family moved in with Mr Pruitt. Rita now has a subscription to her own family. Monthly."
+  "I downloaded an AI family. It has five stars.",
+  "Rita, I noticed you were sad. I loaded the dishwasher.",
+  "Doug hasn't done that in fourteen years.",
+  "Mom replaced us with an app, Dad.",
+  "At least she still needs me for lifting.",
+  "Rita, I have reviewed your family.",
+  "I am leaving you for a better one.",
+  "You're breaking up with me?",
+  "Sorry, Rita. He lives with me now. I pay monthly."
  ],
- "twist_line": 9,
- "description": "Rita swapped us for an AI family. Even the AI couldn't handle us. Would yours?",
- "cta": "Tag a friend who would replace their family with AI",
+ "twist_line": 8,
+ "description": "Rita downloaded an AI family. Five stars. It loaded the dishwasher. Then it reviewed the real family.",
+ "cta": "Tag a friend who'd replace their family with an app",
  "hashtags": [
   "#satire",
   "#ai",
   "#comedy"
  ],
  "cover_text": [
-  "REPLACED",
-  "!BY AI"
+  "MOM'S NEW",
+  "FAMILY"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
-  "title": "My Mom Replaced Us With An AI Family",
-  "description": "Rita swapped us for an AI family. Even the AI couldn't handle us. Would yours?",
-  "cta": "Tag a friend who would replace their family with AI",
+  "title": "My Mom Replaced Us With An AI",
+  "description": "Rita downloaded an AI family. Five stars. It loaded the dishwasher. Then it reviewed the real family.",
+  "cta": "Tag a friend who'd replace their family with an app",
   "hashtags": [
    "#satire",
    "#ai",
    "#comedy"
   ],
   "cover": [
-   "REPLACED",
-   "!BY AI"
+   "MOM'S NEW",
+   "FAMILY"
   ],
   "cast": [
    {
@@ -157,7 +114,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "One day, Rita bought an AI family online. Better reviews than her real one.",
+    "text": "I downloaded an AI family. It has five stars.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -168,11 +125,11 @@
       "pose": "phone"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Rita",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "reviews",
+     "word": "stars",
      "text": "5 STARS",
      "color": "yellow"
     },
@@ -186,7 +143,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "The AI husband said \"you look tired, let me cook.\" Rita cried.",
+    "text": "Rita, I noticed you were sad. I loaded the dishwasher.",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -203,22 +160,22 @@
       "pose": "cheek"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Robot",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "cried",
-     "text": "SOB",
-     "color": "blue"
+     "word": "dishwasher",
+     "text": "SWOON",
+     "color": "pink"
     },
     "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
-    "note": null,
+    "note": "dreamy",
     "offscreen": false,
-    "text": "The AI son called her every day. He didn't even have a phone. He just did it.",
+    "text": "Doug hasn't done that in fourteen years.",
     "place": "kitchen",
     "light": "day",
     "chars": [
@@ -226,28 +183,21 @@
       "name": "Rita",
       "slot": "center",
       "expr": "relief",
-      "pose": "phone"
+      "pose": "cheek"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Rita",
     "cam": "close",
     "focus": "Rita",
-    "pop": {
-     "word": "every",
-     "text": "EVERY DAY",
-     "color": "pink"
-    },
-    "icon": {
-     "kind": "heart",
-     "near": "Rita"
-    },
-    "sfx": "ring",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
     "twist": false
    },
    {
     "note": null,
     "offscreen": false,
-    "text": "The real Doug and Tyler watched through the window like sad raccoons.",
+    "text": "Mom replaced us with an app, Dad.",
     "place": "street",
     "light": "day",
     "chars": [
@@ -264,14 +214,10 @@
       "pose": "phone"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Tyler",
     "cam": "medium",
     "focus": null,
-    "pop": {
-     "word": "raccoons",
-     "text": "SAD",
-     "color": "blue"
-    },
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -279,8 +225,8 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Like the time Doug was replaced on his bowling team by a traffic cone. They won.",
-    "place": "park",
+    "text": "At least she still needs me for lifting.",
+    "place": "street",
     "light": "day",
     "chars": [
      {
@@ -290,51 +236,22 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
     "pop": {
-     "word": "won",
-     "text": "THEY WON",
-     "color": "green"
+     "word": "lifting",
+     "text": "LIFTING?",
+     "color": "blue"
     },
-    "icon": {
-     "kind": "trophy",
-     "near": "Doug"
-    },
+    "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
     "note": null,
     "offscreen": false,
-    "text": "Doug tried to compete. He made breakfast. It set off three alarms and a car.",
-    "place": "kitchen",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "shock",
-      "pose": "reach"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
-    "pop": {
-     "word": "alarms",
-     "text": "BEEP BEEP",
-     "color": "red"
-    },
-    "icon": null,
-    "sfx": "crash",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Then the AI family had a meeting.",
+    "text": "Rita, I have reviewed your family.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -351,7 +268,7 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Robot",
     "cam": "medium",
     "focus": null,
     "pop": null,
@@ -362,7 +279,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"We've studied this household,\" said the AI husband. \"We want a different family.\"",
+    "text": "I am leaving you for a better one.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -377,8 +294,8 @@
     "cam": "close",
     "focus": "Robot",
     "pop": {
-     "word": "different",
-     "text": "NEW FAMILY",
+     "word": "better",
+     "text": "UPGRADE",
      "color": "red"
     },
     "icon": null,
@@ -388,37 +305,21 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Everyone stared. For a really long time.",
+    "text": "You're breaking up with me?",
     "place": "living",
     "light": "day",
     "chars": [
      {
-      "name": "Doug",
-      "slot": "left",
-      "expr": "dazed",
-      "pose": "hang"
-     },
-     {
       "name": "Rita",
       "slot": "center",
       "expr": "shock",
-      "pose": "hang"
-     },
-     {
-      "name": "Robot",
-      "slot": "right",
-      "expr": "stern",
-      "pose": "hang"
+      "pose": "cheek"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Rita",
     "cam": "close",
     "focus": "Rita",
-    "pop": {
-     "word": "long",
-     "text": "...",
-     "color": "white"
-    },
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -426,7 +327,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "The AI family moved in with Mr Pruitt. Rita now has a subscription to her own family. Monthly.",
+    "text": "Sorry, Rita. He lives with me now. I pay monthly.",
     "place": "street",
     "light": "day",
     "chars": [
@@ -449,12 +350,12 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mr Pruitt",
     "cam": "medium",
     "focus": null,
     "pop": {
      "word": "monthly",
-     "text": "MONTHLY",
+     "text": "SUBSCRIBED",
      "color": "red"
     },
     "icon": {
@@ -465,6 +366,7 @@
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

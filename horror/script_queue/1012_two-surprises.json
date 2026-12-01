@@ -1,90 +1,47 @@
 {
  "id": "bunkleys-two-surprises",
- "title": "Two Surprise Parties In The Same Restaurant",
+ "title": "My Parents Both Had A Surprise On Their Anniversary",
  "approved": true,
  "three_d": "auto",
  "comedy": "farce",
  "lines": [
-  "One day, Doug and Rita each planned a secret anniversary dinner for each other. Same restaurant. Same time.",
-  "Doug hid under table four. Rita hid behind the curtain at table five.",
-  "\"Don't look,\" they each told the waiter, who now had to serve a table and a curtain.",
-  "Like the time Doug hid from a parking ticket in a wheelie bin for a whole weekend.",
-  "Then Grandma Edna walked in with forty friends and a cake.",
-  "\"Happy ninety-fifth birthday to me,\" she announced. \"Nobody in this family remembered.\"",
-  "Doug and Rita slowly came out of hiding.",
-  "Everyone stared. For a really long time.",
-  "\"Lovely,\" said Grandma. \"You're both already here.\"",
-  "\"So you're paying. For all forty-two of us.\""
+  "Happy anniversary, Rita. I have a surprise.",
+  "Me too. You first.",
+  "I got us life insurance. A big one. On you.",
+  "Funny. I got one on you. Three weeks ago.",
+  "Why do I feel dizzy?",
+  "It's just the wine, sweetie. Drink up.",
+  "Surprise! It's my ninetieth birthday! Nobody remembered!",
+  "You two are planning murders and forgot my cake?",
+  "Fine. I'll take both policies. And you're paying."
  ],
- "twist_line": 9,
- "description": "Two secret surprises, one restaurant, one very petty Grandma. Who in your family forgets birthdays?",
- "cta": "Tag the friend who always forgets your birthday",
+ "twist_line": 8,
+ "description": "Doug and Rita both planned an anniversary surprise. Same surprise. Then Grandma crashed it.",
+ "cta": "Tag a couple who'd do this",
  "hashtags": [
   "#farce",
   "#birthday",
   "#comedy"
  ],
  "cover_text": [
-  "SURPRISE",
-  "!SURPRISE"
+  "HAPPY",
+  "ANNIVERSARY?"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
-  "title": "Two Surprise Parties In The Same Restaurant",
-  "description": "Two secret surprises, one restaurant, one very petty Grandma. Who in your family forgets birthdays?",
-  "cta": "Tag the friend who always forgets your birthday",
+  "title": "My Parents Both Had A Surprise On Their Anniversary",
+  "description": "Doug and Rita both planned an anniversary surprise. Same surprise. Then Grandma crashed it.",
+  "cta": "Tag a couple who'd do this",
   "hashtags": [
    "#farce",
    "#birthday",
    "#comedy"
   ],
   "cover": [
-   "SURPRISE",
-   "!SURPRISE"
+   "HAPPY",
+   "ANNIVERSARY?"
   ],
   "cast": [
    {
@@ -135,40 +92,13 @@
      "outfit": "pink",
      "extras": []
     }
-   },
-   {
-    "name": "Officer Mike",
-    "look": {
-     "kind": "man",
-     "hair": "short",
-     "hair_color": "black",
-     "skin": "brown",
-     "outfit": "navy",
-     "extras": [
-      "cap",
-      "moustache"
-     ]
-    }
-   },
-   {
-    "name": "Waiter",
-    "look": {
-     "kind": "man",
-     "hair": "short",
-     "hair_color": "black",
-     "skin": "tan",
-     "outfit": "black",
-     "extras": [
-      "bowtie"
-     ]
-    }
    }
   ],
   "lines": [
    {
     "note": null,
     "offscreen": false,
-    "text": "One day, Doug and Rita each planned a secret anniversary dinner for each other. Same restaurant. Same time.",
+    "text": "Happy anniversary, Rita. I have a surprise.",
     "place": "restaurant",
     "light": "night",
     "chars": [
@@ -185,14 +115,10 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "wide",
     "focus": null,
-    "pop": {
-     "word": "same",
-     "text": "SAME TIME",
-     "color": "yellow"
-    },
+    "pop": null,
     "icon": {
      "kind": "heart",
      "near": "Rita"
@@ -201,33 +127,23 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "sweet",
     "offscreen": false,
-    "text": "Doug hid under table four. Rita hid behind the curtain at table five.",
+    "text": "Me too. You first.",
     "place": "restaurant",
     "light": "night",
     "chars": [
      {
-      "name": "Doug",
-      "slot": "left",
-      "expr": "nervous",
-      "pose": "cheek"
-     },
-     {
       "name": "Rita",
-      "slot": "right",
-      "expr": "nervous",
-      "pose": "cheek"
+      "slot": "center",
+      "expr": "smile",
+      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
-    "pop": {
-     "word": "curtain",
-     "text": "HIDE!",
-     "color": "pink"
-    },
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -235,30 +151,24 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"Don't look,\" they each told the waiter, who now had to serve a table and a curtain.",
+    "text": "I got us life insurance. A big one. On you.",
     "place": "restaurant",
     "light": "night",
     "chars": [
      {
       "name": "Doug",
-      "slot": "left",
-      "expr": "nervous",
-      "pose": "point"
-     },
-     {
-      "name": "Waiter",
       "slot": "center",
-      "expr": "dazed",
-      "pose": "reach"
+      "expr": "grin",
+      "pose": "point"
      }
     ],
     "speaker": "Doug",
     "cam": "close",
-    "focus": "Waiter",
+    "focus": "Doug",
     "pop": {
-     "word": "curtain",
-     "text": "A CURTAIN",
-     "color": "white"
+     "word": "you",
+     "text": "ON YOU",
+     "color": "red"
     },
     "icon": null,
     "sfx": "none",
@@ -267,31 +177,79 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Like the time Doug hid from a parking ticket in a wheelie bin for a whole weekend.",
-    "place": "street",
-    "light": "day",
+    "text": "Funny. I got one on you. Three weeks ago.",
+    "place": "restaurant",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": {
+     "word": "weeks",
+     "text": "3 WEEKS AGO",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "note": "woozy",
+    "offscreen": false,
+    "text": "Why do I feel dizzy?",
+    "place": "restaurant",
+    "light": "night",
     "chars": [
      {
       "name": "Doug",
-      "slot": "center",
-      "expr": "nervous",
+      "slot": "left",
+      "expr": "dazed",
       "pose": "hang"
      },
      {
-      "name": "Officer Mike",
+      "name": "Rita",
       "slot": "right",
-      "expr": "stern",
-      "pose": "point"
+      "expr": "smile",
+      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
-    "cam": "wide",
+    "speaker": "Doug",
+    "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "weekend",
-     "text": "2 DAYS",
-     "color": "yellow"
+     "word": "dizzy",
+     "text": "THE SOUP?",
+     "color": "green"
     },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "too sweet",
+    "offscreen": false,
+    "text": "It's just the wine, sweetie. Drink up.",
+    "place": "restaurant",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -299,7 +257,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Then Grandma Edna walked in with forty friends and a cake.",
+    "text": "Surprise! It's my ninetieth birthday! Nobody remembered!",
     "place": "restaurant",
     "light": "night",
     "chars": [
@@ -316,12 +274,12 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "forty",
-     "text": "40",
+     "word": "ninetieth",
+     "text": "90!",
      "color": "pink"
     },
     "icon": {
@@ -334,58 +292,20 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"Happy ninety-fifth birthday to me,\" she announced. \"Nobody in this family remembered.\"",
+    "text": "You two are planning murders and forgot my cake?",
     "place": "restaurant",
     "light": "night",
     "chars": [
      {
       "name": "Grandma Edna",
       "slot": "center",
-      "expr": "stern",
+      "expr": "angry",
       "pose": "point"
      }
     ],
     "speaker": "Grandma Edna",
     "cam": "close",
     "focus": "Grandma Edna",
-    "pop": {
-     "word": "remembered",
-     "text": "NOBODY",
-     "color": "red"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Doug and Rita slowly came out of hiding.",
-    "place": "restaurant",
-    "light": "night",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "left",
-      "expr": "nervous",
-      "pose": "hang"
-     },
-     {
-      "name": "Grandma Edna",
-      "slot": "center",
-      "expr": "stern",
-      "pose": "hang"
-     },
-     {
-      "name": "Rita",
-      "slot": "right",
-      "expr": "nervous",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
     "pop": null,
     "icon": null,
     "sfx": "none",
@@ -394,65 +314,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Everyone stared. For a really long time.",
-    "place": "restaurant",
-    "light": "night",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "nervous",
-      "pose": "hang"
-     },
-     {
-      "name": "Grandma Edna",
-      "slot": "right",
-      "expr": "stern",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "close",
-    "focus": "Doug",
-    "pop": {
-     "word": "long",
-     "text": "...",
-     "color": "white"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "\"Lovely,\" said Grandma. \"You're both already here.\"",
-    "place": "restaurant",
-    "light": "night",
-    "chars": [
-     {
-      "name": "Grandma Edna",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "point"
-     }
-    ],
-    "speaker": "Grandma Edna",
-    "cam": "close",
-    "focus": "Grandma Edna",
-    "pop": {
-     "word": "lovely",
-     "text": "LOVELY",
-     "color": "green"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "\"So you're paying. For all forty-two of us.\"",
+    "text": "Fine. I'll take both policies. And you're paying.",
     "place": "restaurant",
     "light": "night",
     "chars": [
@@ -491,6 +353,7 @@
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

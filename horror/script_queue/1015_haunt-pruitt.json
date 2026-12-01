@@ -5,86 +5,42 @@
  "three_d": "auto",
  "comedy": "dark comedy",
  "lines": [
-  "One day, Doug decided to scare Mr Pruitt into selling his house cheap.",
-  "He put on a bedsheet with two eye holes. Then he walked into a wall.",
-  "At midnight, he crept into Mr Pruitt's bedroom. \"Wooo. Sell your house. Wooo.\"",
-  "Mr Pruitt kept snoring.",
-  "Like the time Doug tried to scare a burglar by pretending to be the burglar.",
-  "Then the lights flickered. A real ghost floated through the wall. Mr Pruitt's grandfather.",
-  "The ghost and Doug stared at each other. For a really long time.",
-  "\"Amateur,\" said the ghost.",
-  "Now the ghost haunts Doug instead. Every night. For fun.",
-  "Mr Pruitt sleeps great. He even sends the ghost a thank-you card."
+  "Pruitt won't sell his house. So tonight, I haunt him.",
+  "Wooo. Sell your house, Pruitt. Wooo.",
+  "Doug, I can see your crocs.",
+  "Excuse me. This is my house.",
+  "You're... actually dead?",
+  "Since 1952. I haunt properly. You're an amateur.",
+  "Oh, that's Harold. He does my taxes.",
+  "And Doug, I've seen your cholesterol. You'll be joining me soon."
  ],
- "twist_line": 9,
- "description": "Doug tried to haunt the neighbour. The neighbour had a real ghost. Who would you haunt?",
- "cta": "Tag a friend who would be scared of a bedsheet",
+ "twist_line": 7,
+ "description": "Doug dressed as a ghost to scare Mr Pruitt out of his house. Turns out the house already had one.",
+ "cta": "Tag a friend who'd fake a ghost for a house",
  "hashtags": [
   "#darkcomedy",
   "#ghost",
   "#funny"
  ],
  "cover_text": [
-  "FAKE",
-  "!GHOST"
+  "OPERATION",
+  "BOO"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
   "title": "My Dad Tried To Haunt The Neighbour",
-  "description": "Doug tried to haunt the neighbour. The neighbour had a real ghost. Who would you haunt?",
-  "cta": "Tag a friend who would be scared of a bedsheet",
+  "description": "Doug dressed as a ghost to scare Mr Pruitt out of his house. Turns out the house already had one.",
+  "cta": "Tag a friend who'd fake a ghost for a house",
   "hashtags": [
    "#darkcomedy",
    "#ghost",
    "#funny"
   ],
   "cover": [
-   "FAKE",
-   "!GHOST"
+   "OPERATION",
+   "BOO"
   ],
   "cast": [
    {
@@ -116,17 +72,6 @@
     }
    },
    {
-    "name": "Rita",
-    "look": {
-     "kind": "woman",
-     "hair": "bun",
-     "hair_color": "ginger",
-     "skin": "light",
-     "outfit": "teal",
-     "extras": []
-    }
-   },
-   {
     "name": "Ghost",
     "look": {
      "kind": "oldman",
@@ -138,29 +83,15 @@
       "beard"
      ]
     }
-   },
-   {
-    "name": "Officer Mike",
-    "look": {
-     "kind": "man",
-     "hair": "short",
-     "hair_color": "black",
-     "skin": "brown",
-     "outfit": "navy",
-     "extras": [
-      "cap",
-      "moustache"
-     ]
-    }
    }
   ],
   "lines": [
    {
     "note": null,
     "offscreen": false,
-    "text": "One day, Doug decided to scare Mr Pruitt into selling his house cheap.",
+    "text": "Pruitt won't sell his house. So tonight, I haunt him.",
     "place": "street",
-    "light": "day",
+    "light": "night",
     "chars": [
      {
       "name": "Doug",
@@ -169,12 +100,12 @@
       "pose": "point"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "cheap",
-     "text": "CHEAP",
+     "word": "haunt",
+     "text": "OPERATION BOO",
      "color": "yellow"
     },
     "icon": {
@@ -185,38 +116,9 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "terrible spooky voice",
     "offscreen": false,
-    "text": "He put on a bedsheet with two eye holes. Then he walked into a wall.",
-    "place": "street",
-    "light": "night",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "dazed",
-      "pose": "reach"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
-    "pop": {
-     "word": "wall",
-     "text": "BONK",
-     "color": "red"
-    },
-    "icon": {
-     "kind": "ghost",
-     "near": "Doug"
-    },
-    "sfx": "thud",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "At midnight, he crept into Mr Pruitt's bedroom. \"Wooo. Sell your house. Wooo.\"",
+    "text": "Wooo. Sell your house, Pruitt. Wooo.",
     "place": "bedroom",
     "light": "night",
     "chars": [
@@ -249,9 +151,9 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "half asleep",
     "offscreen": false,
-    "text": "Mr Pruitt kept snoring.",
+    "text": "Doug, I can see your crocs.",
     "place": "bedroom",
     "light": "night",
     "chars": [
@@ -262,54 +164,22 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mr Pruitt",
     "cam": "close",
     "focus": "Mr Pruitt",
     "pop": {
-     "word": "snoring",
-     "text": "ZZZ",
-     "color": "blue"
+     "word": "crocs",
+     "text": "CROCS",
+     "color": "pink"
     },
     "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
-    "note": null,
+    "note": "old-timey, offended",
     "offscreen": false,
-    "text": "Like the time Doug tried to scare a burglar by pretending to be the burglar.",
-    "place": "living",
-    "light": "night",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "reach"
-     },
-     {
-      "name": "Officer Mike",
-      "slot": "right",
-      "expr": "stern",
-      "pose": "point"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "burglar",
-     "text": "BURGLAR?",
-     "color": "yellow"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Then the lights flickered. A real ghost floated through the wall. Mr Pruitt's grandfather.",
+    "text": "Excuse me. This is my house.",
     "place": "bedroom",
     "light": "night",
     "chars": [
@@ -326,11 +196,11 @@
       "pose": "up"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Ghost",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "real",
+     "word": "my",
      "text": "REAL GHOST",
      "color": "green"
     },
@@ -344,7 +214,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "The ghost and Doug stared at each other. For a really long time.",
+    "text": "You're... actually dead?",
     "place": "bedroom",
     "light": "night",
     "chars": [
@@ -353,22 +223,12 @@
       "slot": "center",
       "expr": "shock",
       "pose": "hang"
-     },
-     {
-      "name": "Ghost",
-      "slot": "right",
-      "expr": "stern",
-      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Doug",
     "cam": "close",
     "focus": "Doug",
-    "pop": {
-     "word": "long",
-     "text": "...",
-     "color": "white"
-    },
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -376,7 +236,7 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"Amateur,\" said the ghost.",
+    "text": "Since 1952. I haunt properly. You're an amateur.",
     "place": "bedroom",
     "light": "night",
     "chars": [
@@ -402,36 +262,36 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Now the ghost haunts Doug instead. Every night. For fun.",
+    "text": "Oh, that's Harold. He does my taxes.",
     "place": "bedroom",
     "light": "night",
     "chars": [
      {
-      "name": "Rita",
+      "name": "Mr Pruitt",
       "slot": "left",
-      "expr": "dazed",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Ghost",
+      "slot": "center",
+      "expr": "smile",
       "pose": "hang"
      },
      {
       "name": "Doug",
-      "slot": "center",
-      "expr": "pained",
-      "pose": "cheek"
-     },
-     {
-      "name": "Ghost",
       "slot": "right",
-      "expr": "laugh",
-      "pose": "up"
+      "expr": "pained",
+      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Mr Pruitt",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "fun",
-     "text": "FOR FUN",
-     "color": "pink"
+     "word": "taxes",
+     "text": "ACCOUNTANT",
+     "color": "yellow"
     },
     "icon": null,
     "sfx": "none",
@@ -440,33 +300,37 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "Mr Pruitt sleeps great. He even sends the ghost a thank-you card.",
+    "text": "And Doug, I've seen your cholesterol. You'll be joining me soon.",
     "place": "bedroom",
-    "light": "day",
+    "light": "night",
     "chars": [
      {
-      "name": "Mr Pruitt",
+      "name": "Ghost",
       "slot": "center",
-      "expr": "relief",
-      "pose": "up"
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Doug",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
      }
     ],
-    "speaker": "narrator",
-    "cam": "medium",
-    "focus": null,
+    "speaker": "Ghost",
+    "cam": "close",
+    "focus": "Ghost",
     "pop": {
-     "word": "great",
-     "text": "SLEEPS GREAT",
-     "color": "green"
+     "word": "soon",
+     "text": "SEE YOU SOON",
+     "color": "red"
     },
-    "icon": {
-     "kind": "letter",
-     "near": "Mr Pruitt"
-    },
+    "icon": null,
     "sfx": "sting",
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

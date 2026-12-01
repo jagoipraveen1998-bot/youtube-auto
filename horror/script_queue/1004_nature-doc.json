@@ -1,90 +1,49 @@
 {
  "id": "bunkleys-nature-doc",
- "title": "A Nature Documentary About My Dad",
+ "title": "A Nature Documentary Filmed My Dad",
  "approved": true,
  "three_d": "auto",
  "comedy": "parody",
  "lines": [
-  "One day, a famous nature filmmaker came to film the rarest animal in town: Doug.",
-  "\"Here we see the male Doug in his natural habitat. The couch.\"",
-  "\"He has not moved in nine hours. Scientists believe he may be fossilising.\"",
-  "\"Watch closely. The female approaches with food. He does not say thank you.\"",
-  "Like the time Doug was mistaken for a sofa cushion and sat on for a whole wedding.",
-  "\"Suddenly, a rival male appears.\" Mr Pruitt waved a remote control.",
-  "The two males circled. Doug growled. Mr Pruitt changed the channel.",
-  "\"Nature is cruel,\" whispered the filmmaker.",
-  "Then Grandma Edna walked in and snatched the remote from both of them.",
-  "\"And here,\" said the narrator, \"is the true apex predator.\""
+  "Here we observe the wild father. Very rare. Most of them leave.",
+  "He has not moved in nine hours. The couch is digesting him.",
+  "Doug, the bills are due.",
+  "Shh. I'm being filmed. I'm endangered.",
+  "Wait. A rival male approaches the female.",
+  "Rita. I have a pension, a pulse, and all my teeth.",
+  "Two out of three is more than I have now.",
+  "Rita! I'll get up! I'll... I'm stuck.",
+  "Nature is cruel. We must not interfere.",
+  "I'll interfere.",
+  "Nobody leaves this family. Except in a coffin."
  ],
- "twist_line": 9,
- "description": "We finally filmed the wild Doug in his natural habitat. Which animal is your dad?",
- "cta": "Tag a friend who is basically a couch animal",
+ "twist_line": 10,
+ "description": "A film crew came to study the rarest animal in America: a dad who stayed. Then a rival male showed up.",
+ "cta": "Tag a friend who hasn't left the couch in 9 hours",
  "hashtags": [
   "#parody",
   "#naturedocumentary",
   "#comedy"
  ],
  "cover_text": [
-  "WILD",
-  "!DAD"
+  "RAREST",
+  "ANIMAL"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
  "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
  "plan": {
-  "title": "A Nature Documentary About My Dad",
-  "description": "We finally filmed the wild Doug in his natural habitat. Which animal is your dad?",
-  "cta": "Tag a friend who is basically a couch animal",
+  "title": "A Nature Documentary Filmed My Dad",
+  "description": "A film crew came to study the rarest animal in America: a dad who stayed. Then a rival male showed up.",
+  "cta": "Tag a friend who hasn't left the couch in 9 hours",
   "hashtags": [
    "#parody",
    "#naturedocumentary",
    "#comedy"
   ],
   "cover": [
-   "WILD",
-   "!DAD"
+   "RAREST",
+   "ANIMAL"
   ],
   "cast": [
    {
@@ -156,9 +115,9 @@
   ],
   "lines": [
    {
-    "note": null,
+    "note": "hushed nature-documentary narrator",
     "offscreen": false,
-    "text": "One day, a famous nature filmmaker came to film the rarest animal in town: Doug.",
+    "text": "Here we observe the wild father. Very rare. Most of them leave.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -175,22 +134,22 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Filmmaker",
     "cam": "wide",
     "focus": null,
     "pop": {
-     "word": "rarest",
-     "text": "RARE",
-     "color": "green"
+     "word": "leave",
+     "text": "THEY LEAVE",
+     "color": "red"
     },
     "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
-    "note": null,
+    "note": "hushed",
     "offscreen": false,
-    "text": "\"Here we see the male Doug in his natural habitat. The couch.\"",
+    "text": "He has not moved in nine hours. The couch is digesting him.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -203,52 +162,20 @@
      {
       "name": "Doug",
       "slot": "center",
-      "expr": "dazed",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "Filmmaker",
-    "cam": "close",
-    "focus": "Doug",
-    "pop": {
-     "word": "couch",
-     "text": "HABITAT",
-     "color": "green"
-    },
-    "icon": null,
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "\"He has not moved in nine hours. Scientists believe he may be fossilising.\"",
-    "place": "living",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Filmmaker",
-      "slot": "left",
-      "expr": "neutral",
-      "pose": "phone"
-     },
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "dazed",
-      "pose": "hang"
+      "expr": "grin",
+      "pose": "up"
      }
     ],
     "speaker": "Filmmaker",
     "cam": "push",
     "focus": null,
     "pop": {
-     "word": "nine",
-     "text": "9 HOURS",
-     "color": "yellow"
+     "word": "digesting",
+     "text": "DIGESTING",
+     "color": "green"
     },
     "icon": {
-     "kind": "clock",
+     "kind": "pizza",
      "near": "Doug"
     },
     "sfx": "none",
@@ -257,21 +184,15 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"Watch closely. The female approaches with food. He does not say thank you.\"",
+    "text": "Doug, the bills are due.",
     "place": "living",
     "light": "day",
     "chars": [
      {
-      "name": "Filmmaker",
-      "slot": "left",
-      "expr": "neutral",
-      "pose": "phone"
-     },
-     {
       "name": "Doug",
-      "slot": "center",
-      "expr": "grin",
-      "pose": "reach"
+      "slot": "left",
+      "expr": "dazed",
+      "pose": "hang"
      },
      {
       "name": "Rita",
@@ -280,49 +201,10 @@
       "pose": "reach"
      }
     ],
-    "speaker": "Filmmaker",
+    "speaker": "Rita",
     "cam": "medium",
     "focus": null,
-    "pop": {
-     "word": "thank",
-     "text": "NO THANKS",
-     "color": "red"
-    },
-    "icon": {
-     "kind": "pizza",
-     "near": "Rita"
-    },
-    "sfx": "none",
-    "twist": false
-   },
-   {
-    "note": null,
-    "offscreen": false,
-    "text": "Like the time Doug was mistaken for a sofa cushion and sat on for a whole wedding.",
-    "place": "restaurant",
-    "light": "day",
-    "chars": [
-     {
-      "name": "Doug",
-      "slot": "center",
-      "expr": "pained",
-      "pose": "hang"
-     },
-     {
-      "name": "Grandma Edna",
-      "slot": "right",
-      "expr": "grin",
-      "pose": "hang"
-     }
-    ],
-    "speaker": "narrator",
-    "cam": "wide",
-    "focus": null,
-    "pop": {
-     "word": "cushion",
-     "text": "CUSHION",
-     "color": "pink"
-    },
+    "pop": null,
     "icon": null,
     "sfx": "none",
     "twist": false
@@ -330,7 +212,33 @@
    {
     "note": null,
     "offscreen": false,
-    "text": "\"Suddenly, a rival male appears.\" Mr Pruitt waved a remote control.",
+    "text": "Shh. I'm being filmed. I'm endangered.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "endangered",
+     "text": "ENDANGERED",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "excited whisper",
+    "offscreen": false,
+    "text": "Wait. A rival male approaches the female.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -341,9 +249,9 @@
       "pose": "phone"
      },
      {
-      "name": "Doug",
+      "name": "Rita",
       "slot": "center",
-      "expr": "stern",
+      "expr": "smile",
       "pose": "hang"
      },
      {
@@ -366,57 +274,85 @@
     "twist": false
    },
    {
-    "note": null,
+    "note": "smooth",
     "offscreen": false,
-    "text": "The two males circled. Doug growled. Mr Pruitt changed the channel.",
+    "text": "Rita. I have a pension, a pulse, and all my teeth.",
     "place": "living",
     "light": "day",
     "chars": [
      {
-      "name": "Doug",
+      "name": "Rita",
       "slot": "left",
-      "expr": "stern",
-      "pose": "reach"
+      "expr": "smile",
+      "pose": "hang"
      },
      {
       "name": "Mr Pruitt",
-      "slot": "right",
+      "slot": "center",
       "expr": "grin",
       "pose": "point"
      }
     ],
-    "speaker": "narrator",
-    "cam": "push",
-    "focus": null,
+    "speaker": "Mr Pruitt",
+    "cam": "close",
+    "focus": "Mr Pruitt",
     "pop": {
-     "word": "growled",
-     "text": "GRRR",
-     "color": "yellow"
+     "word": "teeth",
+     "text": "ALL HIS TEETH",
+     "color": "pink"
     },
     "icon": null,
     "sfx": "none",
     "twist": false
    },
    {
-    "note": null,
+    "note": "tempted",
     "offscreen": false,
-    "text": "\"Nature is cruel,\" whispered the filmmaker.",
+    "text": "Two out of three is more than I have now.",
     "place": "living",
     "light": "day",
     "chars": [
      {
-      "name": "Filmmaker",
+      "name": "Rita",
       "slot": "center",
-      "expr": "pained",
+      "expr": "smile",
       "pose": "cheek"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "hang"
      }
     ],
-    "speaker": "Filmmaker",
+    "speaker": "Rita",
     "cam": "close",
-    "focus": "Filmmaker",
+    "focus": "Rita",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "straining, then defeated",
+    "offscreen": false,
+    "text": "Rita! I'll get up! I'll... I'm stuck.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "push",
+    "focus": null,
     "pop": {
-     "word": "cruel",
-     "text": "CRUEL",
+     "word": "stuck",
+     "text": "STUCK",
      "color": "white"
     },
     "icon": null,
@@ -424,9 +360,31 @@
     "twist": false
    },
    {
+    "note": "hushed, sad",
+    "offscreen": false,
+    "text": "Nature is cruel. We must not interfere.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Filmmaker",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Filmmaker",
+    "cam": "close",
+    "focus": "Filmmaker",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
     "note": null,
     "offscreen": false,
-    "text": "Then Grandma Edna walked in and snatched the remote from both of them.",
+    "text": "I'll interfere.",
     "place": "living",
     "light": "day",
     "chars": [
@@ -440,7 +398,7 @@
       "name": "Grandma Edna",
       "slot": "center",
       "expr": "stern",
-      "pose": "reach"
+      "pose": "up"
      },
      {
       "name": "Mr Pruitt",
@@ -449,44 +407,44 @@
       "pose": "hang"
      }
     ],
-    "speaker": "narrator",
+    "speaker": "Grandma Edna",
     "cam": "medium",
     "focus": null,
     "pop": {
-     "word": "snatched",
-     "text": "YOINK",
-     "color": "pink"
+     "word": "interfere",
+     "text": "WHACK!",
+     "color": "red"
     },
     "icon": null,
-    "sfx": "whoosh",
+    "sfx": "thud",
     "twist": false
    },
    {
-    "note": null,
+    "note": "sweet and terrifying",
     "offscreen": false,
-    "text": "\"And here,\" said the narrator, \"is the true apex predator.\"",
+    "text": "Nobody leaves this family. Except in a coffin.",
     "place": "living",
     "light": "day",
     "chars": [
      {
-      "name": "Filmmaker",
-      "slot": "left",
-      "expr": "relief",
-      "pose": "phone"
-     },
-     {
       "name": "Grandma Edna",
       "slot": "center",
       "expr": "grin",
-      "pose": "up"
+      "pose": "point"
+     },
+     {
+      "name": "Filmmaker",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "phone"
      }
     ],
-    "speaker": "Filmmaker",
+    "speaker": "Grandma Edna",
     "cam": "close",
     "focus": "Grandma Edna",
     "pop": {
-     "word": "predator",
-     "text": "APEX!",
+     "word": "coffin",
+     "text": "...",
      "color": "red"
     },
     "icon": null,
@@ -494,6 +452,7 @@
     "twist": true
    }
   ],
-  "dialogue": false
- }
+  "dialogue": true
+ },
+ "dialogue": true
 }

@@ -58,9 +58,6 @@ explainers:
   sections: 8                        # sections per video; about 4 minutes in all
   illustrate:                        # painted shots: a new picture every few seconds
     enabled: true
-    from: "2026-11-30"                # the 30-day campaign: 3 a day (Praveen, 30 Nov 2026)
-    slots: ["08:37", "19:37", "23:37"] # IST; the workflow wakes hourly and catches up any slot GitHub started late or dropped
-    until: "2026-12-29"               # 30 days (30 Nov - 29 Dec 2026, IST); after this the automatic comedies stop
     providers: ["cloudflare", "gemini"]   # tried in order; Cloudflare's daily allowance is free
     cloudflare_model: "@cf/black-forest-labs/flux-1-schnell"   # Apache-2.0, fine for a monetised channel
     cloudflare_steps: 6              # 4-8; ~80 images a day fit in the free allowance at 6
@@ -183,6 +180,9 @@ horror:
   three_d_only: true                 # every Short is made in 3D; a story without a 3D set waits, nothing drawn is uploaded
   auto3d:                            # Praveen, 29 Nov 2026: when no hand-built story is waiting, Gemini writes and stages a dark comedy (autotube/auto3d.py)
     enabled: true
+    from: "2026-11-30"                # the 30-day campaign: 3 a day (Praveen, 30 Nov 2026)
+    slots: ["08:37", "19:37", "23:37"] # IST; the workflow wakes hourly and catches up any slot GitHub started late or dropped
+    until: "2026-12-29"               # 30 days (30 Nov - 29 Dec 2026, IST); after this the automatic comedies stop
   voice_provider: "elevenlabs"       # Praveen, 19 Nov 2026: Jeremy from ElevenLabs; Gemini (acted_take) is the fallback
   eleven:
     voice: "Jeremy"                  # looked up in the account's voices, else ElevenLabs' premade Jeremy

@@ -341,48 +341,85 @@ PARTS = {
 }
 
 
-def cast_take(lines: list[str], speakers: list[str], cfg: dict, out: Path, notes: list[str] | None = None) -> Path | None:
-    """A sitcom scene performed as dialogue: each line by its character's voice actor, one request.
-    Returns a WAV with a short pause between lines (the video cuts on those pauses), or None."""
+# parts with a voice of their own (a third actor), recorded in a second request and spliced into the scene
+SOLO = {"Grandma Edna": ("Gacrux", "a raspy, crackly, mischievous eighty-year-old grandmother: slow, sweet old-lady voice that says savage things, "
+                         "a little wheezy chuckle, clearly elderly")}
+
+
+def _take_request(prompt: str, speech: dict, out: Path, tag: str) -> Path:
     import subprocess
+    mp3 = out.with_suffix(f".{tag}.mp3")
+    _gemini_tts(tag, {"raw_prompt": prompt, "gemini_voice": tag, "speech_config": speech}, mp3)
+    wav = out.with_suffix(f".{tag}.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ar", "48000", "-ac", "1", str(wav)], check=True)
+    return wav
+
+
+def _split(lines: list[str], wav: Path) -> list:
+    """One take -> one audio clip per line (cut at its pauses)."""
+    from autotube import horror_video as hv
+    from autotube import horror_audio as ha
+    audio, timing = hv.voice_from_take({"beats": [{"line": l} for l in lines]}, wav)
+    return [audio[int(t["start"] * ha.SR):int(t["end"] * ha.SR)] for t in timing]
+
+
+def cast_take(lines: list[str], speakers: list[str], cfg: dict, out: Path, notes: list[str] | None = None) -> Path | None:
+    """A sitcom scene performed as dialogue: each line by its character's voice actor.
+    Two actors (a man and a woman) share the main request; parts in SOLO get their own voice in a second request.
+    Returns a WAV with a short pause between lines (the video cuts on those pauses), or None."""
+    import numpy as np
     import soundfile as sf
     clean = [TAG.sub("", l.replace("*", "")).strip() for l in lines]
-    parts, cast_notes = [], []
-    for sp in dict.fromkeys(speakers):
-        actor, desc = PARTS.get(sp) or ("Her" if any(w in sp.lower() for w in ("mrs", "lady", "woman", "nurse", "girl")) else "Him", f"{sp}, a sitcom side character")
-        cast_notes.append(f"- {actor} plays {desc}.")
-    for k, (t, sp) in enumerate(zip(clean, speakers)):
-        actor = (PARTS.get(sp) or ("Him", ""))[0]
-        how = f" ({notes[k]})" if notes and k < len(notes) and notes[k] else ""
-        parts.append((actor, t, f"Line {k + 1} is {sp}{how}."))
-    prompt = ("Perform this scene from an adult animated sitcom, fast and funny, like a prime-time cartoon: real comic timing, big reactions, "
-              "each character clearly different. Two voice actors play all the parts:\n" + "\n".join(cast_notes) + "\n"
-              + "\n".join(p[2] for p in parts)
-              + "\nLeave a short silent pause (about half a second) between lines. Speak exactly the words below, never the names or these notes.\n\n"
-              + "\n".join(f"{a}: {t}" for a, t, _ in parts))
-    vcfg = {"raw_prompt": prompt, "gemini_voice": "multi", "speech_config": {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
-        {"speaker": k, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for k, v in ACTORS.items()]}}}
-    words = sum(len(l.split()) for l in clean)
-    for attempt in range(2):
-        try:
-            mp3 = out.with_suffix(f".{attempt}.mp3")
-            if attempt:
-                vcfg["raw_prompt"] = prompt + "\n"     # a fresh take (new cache key)
-            _gemini_tts("dialogue", vcfg, mp3)
-            wav = out.with_suffix(".wav")
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ar", str(SR), "-ac", "1", str(wav)], check=True)
-            a, sr = sf.read(str(wav), dtype="float32")
-            a = _squeeze_silence(a, sr, longest=float(cfg.get("max_pause", 0.5)))
-            sf.write(str(wav), a, sr)
-            dur = len(a) / sr
-            if not (words / 4.5 < dur < words / 1.4):
-                log(f"Dialogue take {attempt + 1} rejected: {dur:.0f}s for {words} words"); continue
-            log(f"Dialogue take: {len(clean)} lines, {len(set(speakers))} characters, {dur:.1f}s")
-            return wav
-        except Exception as exc:
-            log(f"Dialogue take unavailable ({str(exc)[:160]})")
-            return None
-    return None
+    notes = notes or [None] * len(clean)
+    main = [k for k, sp in enumerate(speakers) if sp not in SOLO]
+    solos = {sp: [k for k, x in enumerate(speakers) if x == sp] for sp in dict.fromkeys(speakers) if sp in SOLO}
+    clips = [None] * len(clean)
+    try:
+        if main:
+            cast_notes, dir_notes = [], []
+            for sp in dict.fromkeys(speakers[k] for k in main):
+                actor, desc = PARTS.get(sp) or ("Her" if any(w in sp.lower() for w in ("mrs", "lady", "woman", "nurse", "girl")) else "Him", f"{sp}, a sitcom side character")
+                cast_notes.append(f"- {actor} plays {desc}.")
+            rows = []
+            for n, k in enumerate(main):
+                actor = (PARTS.get(speakers[k]) or ("Him", ""))[0]
+                dir_notes.append(f"Line {n + 1} is {speakers[k]}" + (f" ({notes[k]})" if notes[k] else "") + ".")
+                rows.append(f"{actor}: {clean[k]}")
+            prompt = ("Perform this scene from an adult animated sitcom, fast and funny, like a prime-time cartoon: real comic timing, big reactions, "
+                      "each character clearly different. Two voice actors play all the parts:\n" + "\n".join(cast_notes) + "\n" + "\n".join(dir_notes)
+                      + "\nLeave a short silent pause (about half a second) between lines. Speak exactly the words below, never the names or these notes.\n\n"
+                      + "\n".join(rows))
+            speech = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [{"speaker": a, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for a, v in ACTORS.items()]}}
+            wav = _take_request(prompt, speech, out, "main")
+            for k, c in zip(main, _split([clean[k] for k in main], wav)):
+                clips[k] = c
+        for sp, ks in solos.items():
+            voice, desc = SOLO[sp]
+            prompt = (f"Voice: {desc}. This is an adult animated sitcom: real comic timing. Perform each line below as its own moment"
+                      + "".join(f" Line {n + 1}: {notes[k]}." for n, k in enumerate(ks) if notes[k])
+                      + " Leave a silent pause of about one second between lines. Speak exactly these words and nothing else:\n"
+                      + "\n".join(clean[k] for k in ks))
+            wav = _take_request(prompt, {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}, out, "solo_" + voice)
+            for k, c in zip(ks, _split([clean[k] for k in ks], wav)):
+                clips[k] = c
+    except Exception as exc:
+        log(f"Dialogue take unavailable ({str(exc)[:160]})")
+        return None
+    if any(c is None or len(c) < 2400 for c in clips):
+        log("Dialogue take: a line came back empty"); return None
+    gap = np.zeros(int(0.42 * 48000), dtype=np.float32)
+    lead = np.zeros(int(0.15 * 48000), dtype=np.float32)
+    parts = [lead]
+    for c in clips:
+        peak = float(np.abs(c).max()) or 1.0
+        parts += [(c / peak * 0.85).astype(np.float32), gap]          # every voice at the same level
+    a = np.concatenate(parts)
+    wav = out.with_suffix(".wav"); sf.write(str(wav), a, 48000)
+    words = sum(len(l.split()) for l in clean); dur = len(a) / 48000
+    if not (words / 4.5 < dur < words / 1.2):
+        log(f"Dialogue take rejected: {dur:.0f}s for {words} words"); return None
+    log(f"Dialogue take: {len(clean)} lines, {len(set(speakers))} characters ({', '.join(solos) or 'no'} solo), {dur:.1f}s")
+    return wav
 
 
 def acted_take(lines: list[str], cfg: dict, out: Path) -> Path | None:

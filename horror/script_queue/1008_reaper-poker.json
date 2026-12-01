@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-reaper-poker",
+ "title": "The Grim Reaper Came For Grandma And Lost At Cards",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark absurdist",
+ "lines": [
+  "One day, the Grim Reaper knocked on our door. \"Edna Bunkley. It's time.\"",
+  "Grandma Edna looked him up and down. \"Fancy a game of cards first, skinny?\"",
+  "He did. That was his first mistake.",
+  "She won his watch. Then his boat. Then his scythe.",
+  "This was worse than the time Grandma beat a casino so hard it became a library.",
+  "By midnight, the Grim Reaper was in his underwear, crying into the cheese dip.",
+  "\"Fine,\" he sobbed. \"Keep the robe. Keep the job. I quit.\"",
+  "So Grandma Edna became the new Grim Reaper.",
+  "She opened the appointment book. First name on the list.",
+  "*\"Douglas,\" she smiled. \"You're overdue.\""
+ ],
+ "twist_line": 9,
+ "description": "Death came for Grandma. Grandma came for Death's job. Who in your family could beat Death at cards?",
+ "cta": "Tag a friend who never loses at cards",
+ "hashtags": [
+  "#darkcomedy",
+  "#grimreaper",
+  "#funny"
+ ],
+ "cover_text": [
+  "GRANDMA",
+  "!vs DEATH"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

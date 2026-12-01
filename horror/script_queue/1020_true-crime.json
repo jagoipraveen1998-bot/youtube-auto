@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-true-crime",
+ "title": "My Son Made A True Crime Podcast About Our Cake",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "parody",
+ "lines": [
+  "One day, someone ate the family birthday cake. Tyler started a true crime podcast.",
+  "\"Episode one: The Crumbs Don't Lie.\" Dramatic music. Very dramatic music.",
+  "Suspect one: Doug. Frosting on his face. \"Circumstantial,\" he said.",
+  "Suspect two: Mr Pruitt. Seen near the window. Holding a fork. Smiling.",
+  "Like the time Tyler solved the mystery of the missing remote. It was in his hand.",
+  "The podcast went to number one. Millions demanded justice for the cake.",
+  "In the final episode, Tyler revealed the cake eater: Grandma Edna.",
+  "Everyone stared at Grandma. For a really long time.",
+  "\"Of course it was me,\" she said. \"It was my birthday cake.\"",
+  "\"And I'll do it again next year,\" she said. Season two is already confirmed."
+ ],
+ "twist_line": 9,
+ "description": "Tyler investigated who ate the cake like a true crime case. The answer was obvious. Who's the cake thief in your house?",
+ "cta": "Tag the friend who always eats the last slice",
+ "hashtags": [
+  "#parody",
+  "#truecrime",
+  "#comedy"
+ ],
+ "cover_text": [
+  "WHO ATE",
+  "!THE CAKE"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

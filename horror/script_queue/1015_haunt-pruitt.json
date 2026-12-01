@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-haunt-pruitt",
+ "title": "My Dad Tried To Haunt The Neighbour",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark comedy",
+ "lines": [
+  "One day, Doug decided to scare Mr Pruitt into selling his house cheap.",
+  "He put on a bedsheet with two eye holes. Then he walked into a wall.",
+  "At midnight, he crept into Mr Pruitt's bedroom. \"Wooo. Sell your house. Wooo.\"",
+  "Mr Pruitt kept snoring.",
+  "Like the time Doug tried to scare a burglar by pretending to be the burglar.",
+  "Then the lights flickered. A real ghost floated through the wall. Mr Pruitt's grandfather.",
+  "The ghost and Doug stared at each other. For a really long time.",
+  "\"Amateur,\" said the ghost.",
+  "Now the ghost haunts Doug instead. Every night. For fun.",
+  "Mr Pruitt sleeps great. He even sends the ghost a thank-you card."
+ ],
+ "twist_line": 9,
+ "description": "Doug tried to haunt the neighbour. The neighbour had a real ghost. Who would you haunt?",
+ "cta": "Tag a friend who would be scared of a bedsheet",
+ "hashtags": [
+  "#darkcomedy",
+  "#ghost",
+  "#funny"
+ ],
+ "cover_text": [
+  "FAKE",
+  "!GHOST"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

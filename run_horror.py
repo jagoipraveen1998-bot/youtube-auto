@@ -114,7 +114,11 @@ def main():
     if args.story and ("script_queue" in args.story or "horror/episodes" in args.story):   # an approved script (word for word): a queued Short, or a series episode
         script = json.loads(Path(args.story).read_text(encoding="utf-8"))
         log(f"Approved script (remake): {script['id']}")
-        story = write_story(cfg, hist["stories"], script=script)
+        if script.get("three_d") == "auto":            # a comedy script for the automatic set: staged, word for word
+            from autotube.auto3d import stage_script
+            story = stage_script(cfg, script)
+        else:
+            story = write_story(cfg, hist["stories"], script=script)
         story["part"] = script.get("part")
         story["script_pair"] = script.get("pair")
         story["three_d"] = script.get("three_d")
@@ -164,6 +168,15 @@ def main():
                     return
             if auto:
                 story = auto
+            elif approved and approved[0].get("three_d") == "auto":   # Praveen's approved comedy script: staged automatically, word for word
+                script = approved[0]
+                log(f"Approved script: {script['id']} ({len(approved)} left in the queue)")
+                from autotube.auto3d import stage_script
+                try:
+                    story = stage_script(cfg, script)
+                except Exception as exc:
+                    log(f"Could not stage {script['id']} ({str(exc)[:200]}): trying again next hour")
+                    return
             elif approved:                                # Praveen's approved scripts, word for word, in order
                 script = approved[0]
                 log(f"Approved script: {script['id']} ({len(approved)} left in the queue)")

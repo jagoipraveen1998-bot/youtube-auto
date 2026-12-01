@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-fridge-advice",
+ "title": "Our Fridge Started Giving Life Advice",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "absurdist",
+ "lines": [
+  "One day, the family fridge started talking.",
+  "\"Douglas,\" it said. \"Put the cake down. We've talked about this.\"",
+  "It gave Tyler career advice. It gave Rita marriage advice. It gave Grandma a stock tip.",
+  "Grandma made eleven thousand dollars before lunch.",
+  "Like the time the toaster started a podcast and got more listeners than Tyler.",
+  "Doug was jealous. \"I'm the head of this family!\"",
+  "\"You're the head of the snack drawer,\" said the fridge.",
+  "Then one night, the fridge packed a small suitcase.",
+  "\"I've met someone,\" it said. \"He respects my boundaries.\"",
+  "It moved in with Mr Pruitt. Now Doug keeps his milk in the bath."
+ ],
+ "twist_line": 9,
+ "description": "Our fridge gave better advice than any of us. Then it left. What would your fridge say about you?",
+ "cta": "Tag a friend who talks to their fridge",
+ "hashtags": [
+  "#absurd",
+  "#funny",
+  "#cartoon"
+ ],
+ "cover_text": [
+  "THE FRIDGE",
+  "!LEFT US"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

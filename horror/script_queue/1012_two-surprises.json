@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-two-surprises",
+ "title": "Two Surprise Parties In The Same Restaurant",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "farce",
+ "lines": [
+  "One day, Doug and Rita each planned a secret anniversary dinner for each other. Same restaurant. Same time.",
+  "Doug hid under table four. Rita hid behind the curtain at table five.",
+  "\"Don't look,\" they each told the waiter, who now had to serve a table and a curtain.",
+  "Like the time Doug hid from a parking ticket in a wheelie bin for a whole weekend.",
+  "Then Grandma Edna walked in with forty friends and a cake.",
+  "\"Happy ninety-fifth birthday to me,\" she announced. \"Nobody in this family remembered.\"",
+  "Doug and Rita slowly came out of hiding.",
+  "Everyone stared. For a really long time.",
+  "\"Lovely,\" said Grandma. \"You're both already here.\"",
+  "\"So you're paying. For all forty-two of us.\""
+ ],
+ "twist_line": 9,
+ "description": "Two secret surprises, one restaurant, one very petty Grandma. Who in your family forgets birthdays?",
+ "cta": "Tag the friend who always forgets your birthday",
+ "hashtags": [
+  "#farce",
+  "#birthday",
+  "#comedy"
+ ],
+ "cover_text": [
+  "SURPRISE",
+  "!SURPRISE"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

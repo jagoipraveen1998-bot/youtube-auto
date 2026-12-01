@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-treasure-will",
+ "title": "Grandma's Will Was A Treasure Hunt",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark comedy",
+ "lines": [
+  "One day, Grandma Edna's lawyer read her will. \"My fortune is hidden in this house.\"",
+  "Grandma was standing right next to him. She'd faked her death to see what would happen.",
+  "Doug ripped up the floorboards. Rita smashed the walls. Tyler sold the furniture for content.",
+  "By sunset, the house was just a pile of wood and regret.",
+  "This was worse than the time Doug dug for oil in the bathtub.",
+  "Mr Pruitt watched from his garden, eating popcorn.",
+  "Finally, Doug found a tiny box under the bathtub.",
+  "Inside was a note in Grandma's handwriting.",
+  "\"The treasure was the house. It was worth two million. Was.\"",
+  "Grandma took the lawyer to lunch. \"Best money I never spent.\""
+ ],
+ "twist_line": 9,
+ "description": "Grandma hid her fortune in the house. The family found it the hard way. Would yours wreck the house too?",
+ "cta": "Tag a friend who would tear the house apart for money",
+ "hashtags": [
+  "#darkcomedy",
+  "#inheritance",
+  "#funny"
+ ],
+ "cover_text": [
+  "THE",
+  "!TREASURE"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

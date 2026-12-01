@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-sea-view-grave",
+ "title": "My Dad Bought His Grave Early... With A Sea View",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark comedy",
+ "lines": [
+  "One day, Doug bought himself a grave plot with a sea view. Half price, very early.",
+  "He lay in it every weekend. \"Just testing the comfort, Rita.\"",
+  "The neighbours saw him lying there and assumed the worst.",
+  "Mr Pruitt threw a party. \"To Doug! He finally did something useful.\"",
+  "This was worse than the time Doug tried to return a hotdog because it was \"too hot\".",
+  "The town chipped in for a tombstone. It said: Finally.",
+  "Doug climbed out of the grave in the middle of the party.",
+  "Everyone stared. For a really long time.",
+  "\"Don't worry,\" said Mr Pruitt. \"We already paid for the tombstone.\"",
+  "Now Doug has to visit his own grave every Sunday. The flowers are from people who are still disappointed."
+ ],
+ "twist_line": 9,
+ "description": "Doug bought his grave early to save money. The town was a bit too happy about it. Would yours throw a party?",
+ "cta": "Tag a friend who plans way too far ahead",
+ "hashtags": [
+  "#darkcomedy",
+  "#dad",
+  "#funny"
+ ],
+ "cover_text": [
+  "HIS OWN",
+  "!GRAVE"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

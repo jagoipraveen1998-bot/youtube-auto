@@ -1,0 +1,76 @@
+{
+ "id": "bunkleys-microwave-dad",
+ "title": "My Dad Swapped Brains With The Microwave",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "absurdist",
+ "lines": [
+  "One day, lightning hit the kitchen and Doug swapped brains with the microwave.",
+  "The microwave was suddenly a wonderful father. It said \"I'm proud of you\" every thirty seconds. Ding.",
+  "Doug, now a microwave, just spun around and hummed. Honestly, no big change.",
+  "Rita had never been happier. \"It cooks, it listens, and it turns off.\"",
+  "This was worse than the time Doug married a lawn chair for the tax break.",
+  "Tyler got the microwave a brand deal with a popcorn company.",
+  "Grandma Edna asked the microwave to adopt her.",
+  "Then the scientist arrived to swap them back.",
+  "Everyone stared at the scientist. For a really long time.",
+  "\"Doug who?\" said Rita, and plugged the scientist's car into the toaster."
+ ],
+ "twist_line": 9,
+ "description": "The microwave turned out to be the best dad Tyler ever had. Would your family swap you back?",
+ "cta": "Tag a friend whose dad is basically an appliance",
+ "hashtags": [
+  "#absurd",
+  "#funny",
+  "#dad"
+ ],
+ "cover_text": [
+  "DAD IS A",
+  "!MICROWAVE"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "shots": [
+  {
+   "set": "3d",
+   "v": "s0"
+  },
+  {
+   "set": "3d",
+   "v": "s1"
+  },
+  {
+   "set": "3d",
+   "v": "s2"
+  },
+  {
+   "set": "3d",
+   "v": "s3"
+  },
+  {
+   "set": "3d",
+   "v": "s4"
+  },
+  {
+   "set": "3d",
+   "v": "s5"
+  },
+  {
+   "set": "3d",
+   "v": "s6"
+  },
+  {
+   "set": "3d",
+   "v": "s7"
+  },
+  {
+   "set": "3d",
+   "v": "s8"
+  },
+  {
+   "set": "3d",
+   "v": "s9"
+  }
+ ],
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+}

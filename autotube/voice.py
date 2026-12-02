@@ -421,7 +421,7 @@ def cast_take(lines: list[str], speakers: list[str], cfg: dict, out: Path, notes
         return None
     if any(c is None or len(c) < 2400 for c in clips):
         log("Dialogue take: a line came back empty"); return None
-    gap = np.zeros(int(0.42 * 48000), dtype=np.float32)
+    gap = np.zeros(int(0.3 * 48000), dtype=np.float32)
     lead = np.zeros(int(0.15 * 48000), dtype=np.float32)
     parts = [lead]
     for c in clips:

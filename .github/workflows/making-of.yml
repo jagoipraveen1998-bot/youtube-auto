@@ -13,7 +13,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "3.11" }
+        with:
+          python-version: "3.11"
       - name: Install
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null
@@ -21,13 +22,52 @@ jobs:
           pip install -q -r requirements.txt || true
       - name: Restore the voice cache
         uses: actions/cache@v4
-        with: { path: voice_cache, key: making-of-voice-${{ github.sha }}, restore-keys: making-of-voice- }
-      - { name: Footage live, uses: actions/download-artifact@v4, with: { name: horror-short-144, path: assets/horror-short-144, run-id: "46838364081", github-token: "${{ secrets.GITHUB_TOKEN }}" } }
-      - { name: Prep live, uses: actions/download-artifact@v4, with: { name: prep3d-46838364081, path: assets/prep3d-46838364081, run-id: "46838364081", github-token: "${{ secrets.GITHUB_TOKEN }}" } }
-      - { name: Footage reaper, uses: actions/download-artifact@v4, with: { name: horror-short-141, path: assets/horror-short-141, run-id: "46814832023", github-token: "${{ secrets.GITHUB_TOKEN }}" } }
-      - { name: Prep reaper, uses: actions/download-artifact@v4, with: { name: prep3d-46814832023, path: assets/prep3d-46814832023, run-id: "46814832023", github-token: "${{ secrets.GITHUB_TOKEN }}" } }
-      - { name: Footage empty room, uses: actions/download-artifact@v4, with: { name: horror-short-130, path: assets/horror-short-130, run-id: "46605404058", github-token: "${{ secrets.GITHUB_TOKEN }}" } }
-      - { name: Footage old style, uses: actions/download-artifact@v4, with: { name: horror-short-119, path: assets/horror-short-119, run-id: "46535614641", github-token: "${{ secrets.GITHUB_TOKEN }}" } }
+        with:
+          path: voice_cache
+          key: making-of-voice-${{ github.sha }}
+          restore-keys: making-of-voice-
+      - name: Footage live
+        uses: actions/download-artifact@v4
+        with:
+          name: horror-short-144
+          path: assets/horror-short-144
+          run-id: "46838364081"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Prep live
+        uses: actions/download-artifact@v4
+        with:
+          name: prep3d-46838364081
+          path: assets/prep3d-46838364081
+          run-id: "46838364081"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Footage reaper
+        uses: actions/download-artifact@v4
+        with:
+          name: horror-short-141
+          path: assets/horror-short-141
+          run-id: "46814832023"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Prep reaper
+        uses: actions/download-artifact@v4
+        with:
+          name: prep3d-46814832023
+          path: assets/prep3d-46814832023
+          run-id: "46814832023"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Footage empty room
+        uses: actions/download-artifact@v4
+        with:
+          name: horror-short-130
+          path: assets/horror-short-130
+          run-id: "46605404058"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Footage old style
+        uses: actions/download-artifact@v4
+        with:
+          name: horror-short-119
+          path: assets/horror-short-119
+          run-id: "46535614641"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Build
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

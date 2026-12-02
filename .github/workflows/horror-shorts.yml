@@ -65,6 +65,7 @@ jobs:
         run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q -r requirements.txt
+          pip install -q faster-whisper || echo "faster-whisper unavailable: captions follow the voice envelope"
           pip install -q omnivoice soundfile || echo "OmniVoice could not be installed; Kokoro will speak"
           python -c "import torchaudio, kokoro" || pip install -q --force-reinstall --no-deps torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           python -c "import torchaudio, kokoro; print('voice libraries OK')"
@@ -216,6 +217,7 @@ jobs:
         run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q -r requirements.txt
+          pip install -q faster-whisper || echo "faster-whisper unavailable: captions follow the voice envelope"
 
       - uses: actions/download-artifact@v4
         with:

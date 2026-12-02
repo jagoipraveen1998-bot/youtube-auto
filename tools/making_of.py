@@ -266,8 +266,8 @@ def still_image(path, label=None, stamp=None):
     d = ImageDraw.Draw(im)
     if label:
         f = font(80); w = d.textlength(label, font=f)
-        d.rounded_rectangle(((W - w) / 2 - 40, 40, (W + w) / 2 + 40, 150), 30, fill=INK)
-        d.text(((W - w) / 2, 52), label, font=f, fill=GOLD)
+        d.rounded_rectangle(((W - w) / 2 - 40, 150, (W + w) / 2 + 40, 260), 30, fill=INK)
+        d.text(((W - w) / 2, 162), label, font=f, fill=GOLD)
     if stamp:
         f = font(190); st = Image.new("RGBA", (1100, 330), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
         sd.rounded_rectangle((10, 10, 1090, 320), 30, outline=(230, 40, 50, 255), width=22)
@@ -322,7 +322,10 @@ def still_diagram(k):
     for i, ((t, s), (x, y)) in enumerate(zip(steps, pos)):
         on = i < k
         d.rounded_rectangle((x, y, x + bw, y + bh), 30, fill=(255, 214, 64) if on else (60, 44, 84), outline=WHITE if on else (90, 74, 120), width=4)
-        ft = font(50 if len(t) < 13 else 42); w = d.textlength(t, font=ft)
+        sz = 50
+        while d.textlength(t, font=font(sz)) > bw - 40:
+            sz -= 2
+        ft = font(sz); w = d.textlength(t, font=ft)
         d.text((x + (bw - w) / 2, y + 36), t, font=ft, fill=INK if on else (140, 124, 170))
         fs = font(38, bold=False); w = d.textlength(s, font=fs)
         d.text((x + (bw - w) / 2, y + 112), s, font=fs, fill=INK if on else (120, 104, 150))
@@ -587,7 +590,8 @@ def render_visual(A: Assets, vis, d, f):
         if kind == "beforeafter":
             old = A.mp4("old"); fr = A.work / "old.jpg"
             if old:
-                run(["ffmpeg", "-y", "-v", "error", "-ss", "4", "-i", str(old), "-frames:v", "1", str(fr)])
+                pr = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(old)], capture_output=True, text=True)
+                run(["ffmpeg", "-y", "-v", "error", "-ss", f"{float(pr.stdout.strip() or 20) * 0.42:.1f}", "-i", str(old), "-frames:v", "1", str(fr)])
             from PIL import ImageDraw
             im = bg(); dd = ImageDraw.Draw(im)
             if fr.exists():
@@ -614,14 +618,18 @@ def make_thumb(A, path, work):
     from PIL import Image, ImageDraw
     live = A.mp4("live"); fr = work / "thumb_src.jpg"
     if live:
-        ls = A.line_start("live", 5)
-        run(["ffmpeg", "-y", "-v", "error", "-ss", f"{(ls[0] + 0.6) if ls else 16:.2f}", "-i", str(live), "-frames:v", "1", str(fr)])
-    im = blurred_back(Image.open(fr if fr.exists() else MEDIA / "new_family_lineup.jpg").convert("RGB"))
+        ls = A.line_start("live", 4)
+        run(["ffmpeg", "-y", "-v", "error", "-ss", f"{(ls[0] + 1.4) if ls else 12:.2f}", "-i", str(live), "-frames:v", "1", str(fr)])
+    im = bg(); d = ImageDraw.Draw(im)
     if fr.exists():
-        src = Image.open(fr).convert("RGB"); s = H / src.height; src = src.resize((int(src.width * s), H)); im.paste(src, (W - src.width - 80, 0))
-    d = ImageDraw.Draw(im); f = font(190)
+        src = Image.open(fr).convert("RGB")
+        src = src.crop((0, int(src.height * 0.12), src.width, int(src.height * 0.12) + src.width))      # square around the face
+        src = src.resize((900, 900), Image.LANCZOS)
+        d.rounded_rectangle((W - 900 - 90 - 14, 90 - 14, W - 90 + 14, 990 + 14), 40, fill=GOLD)
+        im.paste(src, (W - 900 - 90, 90))
+    f = font(170)
     for i, l in enumerate(["AI RUNS", "MY", "CHANNEL"]):
-        d.text((90, 120 + i * 260), l, font=f, fill=GOLD if i != 1 else WHITE, stroke_width=14, stroke_fill=INK)
+        d.text((80, 150 + i * 250), l, font=f, fill=GOLD if i != 1 else WHITE, stroke_width=14, stroke_fill=INK)
     im.save(path, quality=92)
 
 

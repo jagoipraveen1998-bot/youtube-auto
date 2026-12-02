@@ -4,7 +4,7 @@ on:
     branches: [making-of]
     paths: ["tools/making_of.py", ".github/workflows/making-of.yml"]
 permissions:
-  contents: read
+  contents: write
   actions: read
 jobs:
   build:
@@ -74,6 +74,23 @@ jobs:
         run: |
           find assets -maxdepth 3 | head -40
           python tools/making_of.py --assets assets --out out
+      - name: Contact sheet for review
+        run: |
+          mkdir -p preview
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/making_of_part1.mp4)
+          python - <<PY
+          import subprocess
+          d=float("$D"); ts=[d*(i+0.5)/32 for i in range(32)]
+          for i,t in enumerate(ts):
+              subprocess.run(["ffmpeg","-v","error","-y","-ss",f"{t:.2f}","-i","out/making_of_part1.mp4","-frames:v","1","-vf","scale=480:-2",f"preview/f{i:02d}.jpg"],check=True)
+          open("preview/times.txt","w").write("\n".join(f"{i:02d} {int(t)//60}:{int(t)%60:02d}" for i,t in enumerate(ts)))
+          PY
+          ffmpeg -v error -y -i preview/f%02d.jpg -vf tile=4x8 -frames:v 1 preview/sheet.jpg
+          cp out/thumbnail.jpg out/description.txt preview/
+          echo "duration $D" >> preview/times.txt
+          cd preview && git init -q && git checkout -q -b making-of-preview && git add sheet.jpg thumbnail.jpg description.txt times.txt
+          git -c user.name=actions -c user.email=actions@github.com commit -qm "making-of preview"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" making-of-preview
       - uses: actions/upload-artifact@v4
         with:
           name: making-of-part1

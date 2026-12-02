@@ -86,8 +86,24 @@ CHAPTERS = [
         ("Finally, the captions. They used to drift away from the voice. Now a speech-recognition model listens to the finished audio and times every single word.",
          ("clip", "reaper", 1)),
     ]),
+    ("One Short, start to finish", [
+        ("Let me show you one Short, start to finish: We Buried Grandma Before The Cop Could Check.",
+         ("clip", "live", 0)),
+        ("It starts as a script: fourteen lines of dialogue. Doug wants the free funeral sandwiches, Grandma is not actually dead, and Officer Mike refuses to leave until he is sure.",
+         ("clip", "live", 3)),
+        ("Next, every line is staged by hand. In line six, Grandma sneezes from inside the coffin, so she is heard but not seen, and the word ACHOO pops up on screen.",
+         ("clip", "live", 5)),
+        ("Then the voices. One request to the AI gives us a man and a woman playing Doug, Rita and Mike. A second request gives Grandma her own voice. The pieces are cut, tightened and stitched back together: forty-two seconds of dialogue.",
+         ("stats", [("2", "AI requests"), ("4", "characters"), ("42 s", "of dialogue")], "We Buried Grandma Before The Cop Could Check")),
+        ("A speech-recognition model listens to that and times all eighty-nine words, so every caption lands on its word.",
+         ("clip", "live", 9)),
+        ("Then the four render machines take over: twelve hundred and thirty-two frames, each one a 3D scene drawn in a web browser, with lip sync, blinks and reactions.",
+         ("tiles", "live")),
+        ("Finally, captions, sound effects and the tag-a-friend line are added, the title is translated, and just before two in the afternoon it went live on YouTube and Instagram. Nobody pressed a button.",
+         ("clip", "live", 13)),
+    ]),
     ("The machine, and what's next", [
-        ("Here is the whole machine. Every hour, a clock checks whether a video is due. If it is, the next approved script goes in. AI voices perform it. Four free cloud computers render around fourteen hundred frames between them. Captions and sound are added, the titles are translated into thirteen languages, and the video goes out to YouTube and Instagram. Start to finish, about twenty-five minutes, with nobody touching it.",
+        ("Here is the whole machine. Every hour, a clock checks whether a video is due. If it is, the next approved script goes in. AI voices perform it. Four free cloud computers render more than twelve hundred frames between them. Captions and sound are added, the titles are translated into thirteen languages, and the video goes out to YouTube and Instagram. Start to finish, about twenty-five minutes, with nobody touching it.",
          ("diagram",)),
         ("The AI does the work. My job is taste: deciding what is funny, what looks wrong, and when to stop and start again.",
          ("tiles", "live")),
@@ -297,7 +313,7 @@ def still_diagram(k):
     """The machine, revealed one step at a time (k = steps shown)."""
     from PIL import ImageDraw
     steps = [("CLOCK", "every hour"), ("SCRIPT", "next approved"), ("AI VOICES", "Gemini actors"), ("WORD TIMING", "Whisper"),
-             ("4 RENDER PCs", "~1,400 frames"), ("CAPTIONS + SOUND", "13 languages"), ("YOUTUBE + INSTA", "~25 min, no hands")]
+             ("4 RENDER PCs", "1,200+ frames"), ("CAPTIONS + SOUND", "13 languages"), ("YOUTUBE + INSTA", "~25 min, no hands")]
     im = bg(); d = ImageDraw.Draw(im)
     centered(d, 70, "THE MACHINE", font(100), GOLD)
     bw, bh = 420, 190
@@ -369,7 +385,7 @@ def seg_tiles(src, dur, out):
     ins, fc = [], ""
     for i in range(4):
         ins += ["-stream_loop", "-1", "-ss", f"{L * (0.1 + 0.2 * i):.2f}", "-i", str(src)]
-        fc += f"[{i}:v]scale=-2:{H - 160},pad={W//4}:{H}:(ow-iw)/2:80:color=0x1c1030[t{i}];"
+        fc += f"[{i}:v]scale=440:-2,pad={W//4}:{H}:(ow-iw)/2:(oh-ih)/2:color=0x1c1030[t{i}];"
     fc += "[t0][t1][t2][t3]hstack=4,fps=30,format=yuv420p[v]"
     run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "[v]", "-frames:v", str(n),
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), str(out)])
@@ -396,7 +412,7 @@ def narrate(chapters, work: Path, dry: bool):
         _gemini_tts("narration", {"raw_prompt": prompt, "gemini_voice": VOICE,
                                   "speech_config": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}, mp3)
         wav = work / f"ch{ci}.wav"
-        run(["ffmpeg", "-y", "-v", "error", "-i", str(mp3), "-ar", str(SR), "-ac", "1", str(wav)])
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(mp3), "-filter:a", "atempo=0.9", "-ar", str(SR), "-ac", "1", str(wav)])
         audio, timing = hv.voice_from_take({"beats": [{"line": t} for t in texts]}, wav)
         audio = np.asarray(audio, np.float32)
         segs = [(t["start"], t["end"]) for t in timing]
@@ -466,7 +482,7 @@ def main():
     nar = narrate(CHAPTERS, work, a.dry)
 
     segs_v, track, events, chap_at, t = [], [], [], [], 0.0
-    gap = 0.5
+    gap = 1.0
     # cold open: the funniest 7 seconds of the live Short, with its own sound
     live = A.mp4("live")
     if live:

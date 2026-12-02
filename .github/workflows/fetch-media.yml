@@ -1,0 +1,27 @@
+name: Fetch media (one-off)
+on:
+  push:
+    branches: [fetch-blender]
+    paths: [".github/workflows/fetch-media.yml"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q yt-dlp
+          sudo apt-get -qq install -y ffmpeg >/dev/null
+          mkdir -p media/blender
+          yt-dlp -f "bv*[height<=1080]+ba/b" --merge-output-format mp4 -o media/blender/blender_short.mp4 "https://www.youtube.com/shorts/eBM0YoPyHwI" || \
+          yt-dlp --extractor-args "youtube:player_client=android" -o media/blender/blender_short.mp4 "https://www.youtube.com/shorts/eBM0YoPyHwI" || true
+          curl -sfL -o media/blender/thumb.jpg https://i.ytimg.com/vi/eBM0YoPyHwI/maxresdefault.jpg || curl -sfL -o media/blender/thumb.jpg https://i.ytimg.com/vi/eBM0YoPyHwI/hqdefault.jpg || true
+          if [ -f media/blender/blender_short.mp4 ]; then
+            ffprobe -v error -show_entries format=duration:stream=width,height -of default=nw=1 media/blender/blender_short.mp4 | tee media/blender/info.txt
+            ffmpeg -v error -i media/blender/blender_short.mp4 -vf "fps=1/2,scale=360:-2,tile=6x3" -frames:v 1 media/blender/sheet.jpg
+          fi
+          ls -la media/blender
+      - run: |
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add media/blender && git commit -m "Blender Short for the making-of video" && git push || echo nothing

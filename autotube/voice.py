@@ -421,10 +421,11 @@ def cast_take(lines: list[str], speakers: list[str], cfg: dict, out: Path, notes
         return None
     if any(c is None or len(c) < 2400 for c in clips):
         log("Dialogue take: a line came back empty"); return None
-    gap = np.zeros(int(0.3 * 48000), dtype=np.float32)
+    gap = np.zeros(int(0.4 * 48000), dtype=np.float32)          # always longer than any pause inside a line (squeezed below)
     lead = np.zeros(int(0.15 * 48000), dtype=np.float32)
     parts = [lead]
     for c in clips:
+        c = _squeeze_silence(np.asarray(c, dtype=np.float32), 48000, longest=0.22)   # snappy, and the line cuts stay unambiguous
         peak = float(np.abs(c).max()) or 1.0
         parts += [(c / peak * 0.85).astype(np.float32), gap]          # every voice at the same level
     a = np.concatenate(parts)

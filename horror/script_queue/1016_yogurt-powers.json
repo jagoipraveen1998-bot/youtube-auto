@@ -1,76 +1,396 @@
 {
  "id": "bunkleys-yogurt-powers",
- "title": "My Dad Got Superpowers From Expired Yogurt",
+ "title": "My Dad Ate Expired Yogurt And Got Superpowers",
  "approved": true,
  "three_d": "auto",
  "comedy": "parody",
  "lines": [
-  "One day, Doug ate a yogurt that expired in 2019. He got superpowers.",
-  "His power: anyone who talks to him for ten seconds instantly loses interest in life.",
-  "He called himself Captain Boring.",
-  "He fought crime by explaining his fantasy football team to bank robbers. They surrendered.",
-  "Like the time Doug talked a telemarketer into hanging up on him. Twice.",
-  "The city loved him. Tyler sold Captain Boring T-shirts.",
-  "Then a supervillain attacked: Mr Pruitt in a cape, with a laser that makes things fun.",
-  "Doug started telling him about his tax return.",
-  "Mr Pruitt fell asleep mid-evil-laugh.",
-  "Doug got a medal. He gave a speech. The whole city fell asleep. Rita says it was his best day."
+  "This yogurt expired in 2019. Let's find out why.",
+  "Rita! I have superpowers!",
+  "Let me tell you about my gutters.",
+  "My power is being boring!",
+  "Freeze! Let me explain my car insurance.",
+  "I'm renting Dad to hospitals as anaesthetic.",
+  "Doug, people always fell asleep when you talked.",
+  "So the yogurt did nothing?",
+  "Oh, it did something. Stay away from the bathroom."
  ],
- "twist_line": 9,
- "description": "Doug's superpower is being boring. It works. What would your useless superpower be?",
- "cta": "Tag your most boring friend (affectionately)",
+ "twist_line": 8,
+ "description": "The yogurt expired in 2019. Doug ate it anyway and discovered his power: boring people unconscious.",
+ "cta": "Tag the most boring person you know",
  "hashtags": [
   "#parody",
   "#superhero",
   "#funny"
  ],
  "cover_text": [
-  "CAPTAIN",
-  "!BORING"
+  "EXPIRED",
+  "POWERS"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Dad Ate Expired Yogurt And Got Superpowers",
+  "description": "The yogurt expired in 2019. Doug ate it anyway and discovered his power: boring people unconscious.",
+  "cta": "Tag the most boring person you know",
+  "hashtags": [
+   "#parody",
+   "#superhero",
+   "#funny"
+  ],
+  "cover": [
+   "EXPIRED",
+   "POWERS"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   },
+   {
+    "name": "Fan",
+    "look": {
+     "kind": "woman",
+     "hair": "pigtails",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "pink",
+     "extras": []
+    }
+   },
+   {
+    "name": "Officer Mike",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "brown",
+     "outfit": "navy",
+     "extras": [
+      "cap",
+      "moustache"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "This yogurt expired in 2019. Let's find out why.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "expired",
+     "text": "EXPIRED",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Rita! I have superpowers!",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "superpowers",
+     "text": "POWERS!",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "whoosh",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Let me tell you about my gutters.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "gutters",
+     "text": "ZZZ",
+     "color": "blue"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "My power is being boring!",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "boring",
+     "text": "CAPTAIN BORING",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "crown",
+     "near": "Doug"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Freeze! Let me explain my car insurance.",
+    "place": "bank",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "insurance",
+     "text": "THEY SURRENDER",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "I'm renting Dad to hospitals as anaesthetic.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "anaesthetic",
+     "text": "CHEAPER",
+     "color": "green"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Tyler"
+    },
+    "sfx": "cash",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Doug, people always fell asleep when you talked.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Mr Pruitt",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "always",
+     "text": "ALWAYS",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "So the yogurt did nothing?",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Oh, it did something. Stay away from the bathroom.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "bathroom",
+     "text": "DON'T GO IN",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ },
+ "dialogue": true
 }

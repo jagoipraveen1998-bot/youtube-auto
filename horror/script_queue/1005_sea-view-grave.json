@@ -1,76 +1,410 @@
 {
  "id": "bunkleys-sea-view-grave",
- "title": "My Dad Bought His Grave Early... With A Sea View",
+ "title": "My Dad Bought Our Graves On Sale",
  "approved": true,
  "three_d": "auto",
  "comedy": "dark comedy",
  "lines": [
-  "One day, Doug bought himself a grave plot with a sea view. Half price, very early.",
-  "He lay in it every weekend. \"Just testing the comfort, Rita.\"",
-  "The neighbours saw him lying there and assumed the worst.",
-  "Mr Pruitt threw a party. \"To Doug! He finally did something useful.\"",
-  "This was worse than the time Doug tried to return a hotdog because it was \"too hot\".",
-  "The town chipped in for a tombstone. It said: Finally.",
-  "Doug climbed out of the grave in the middle of the party.",
-  "Everyone stared. For a really long time.",
-  "\"Don't worry,\" said Mr Pruitt. \"We already paid for the tombstone.\"",
-  "Now Doug has to visit his own grave every Sunday. The flowers are from people who are still disappointed."
+  "Rita, I bought us graves. Half price. Sea view.",
+  "Doug, we're not dying.",
+  "Not with that attitude.",
+  "Try it. It's comfier than our bed.",
+  "Is that Doug Bunkley? Did he finally die?",
+  "Drinks on me! Free funeral sandwiches!",
+  "Surprise! I was only resting.",
+  "Doug... I already paid the gravedigger.",
+  "Sir, you can't live in a grave.",
+  "Watch me. No property tax."
  ],
  "twist_line": 9,
- "description": "Doug bought his grave early to save money. The town was a bit too happy about it. Would yours throw a party?",
- "cta": "Tag a friend who plans way too far ahead",
+ "description": "Doug found half-price graves with a sea view. Then Mr Pruitt saw him lying in one.",
+ "cta": "Tag a friend who can't resist a discount",
  "hashtags": [
   "#darkcomedy",
   "#dad",
   "#funny"
  ],
  "cover_text": [
-  "HIS OWN",
-  "!GRAVE"
+  "50% OFF",
+  "GRAVES"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Dad Bought Our Graves On Sale",
+  "description": "Doug found half-price graves with a sea view. Then Mr Pruitt saw him lying in one.",
+  "cta": "Tag a friend who can't resist a discount",
+  "hashtags": [
+   "#darkcomedy",
+   "#dad",
+   "#funny"
+  ],
+  "cover": [
+   "50 OFF",
+   "GRAVES"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Fan",
+    "look": {
+     "kind": "woman",
+     "hair": "pigtails",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "pink",
+     "extras": []
+    }
+   },
+   {
+    "name": "Officer Mike",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "brown",
+     "outfit": "navy",
+     "extras": [
+      "cap",
+      "moustache"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Rita, I bought us graves. Half price. Sea view.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "half",
+     "text": "50% OFF",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Doug, we're not dying.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Not with that attitude.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "attitude",
+     "text": "NOT YET",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "sighs with pleasure",
+    "offscreen": false,
+    "text": "Try it. It's comfier than our bed.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "relief",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "comfier",
+     "text": "COMFY",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "gasping, hopeful",
+    "offscreen": false,
+    "text": "Is that Doug Bunkley? Did he finally die?",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Mr Pruitt",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "cheek"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Mr Pruitt",
+    "cam": "push",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Drinks on me! Free funeral sandwiches!",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "laugh",
+      "pose": "up"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Mr Pruitt",
+    "cam": "close",
+    "focus": "Mr Pruitt",
+    "pop": {
+     "word": "drinks",
+     "text": "PARTY!",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "cheer",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Surprise! I was only resting.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Mr Pruitt",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "surprise",
+     "text": "ALIVE",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "whoosh",
+    "twist": false
+   },
+   {
+    "note": "disappointed",
+    "offscreen": false,
+    "text": "Doug... I already paid the gravedigger.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Mr Pruitt",
+    "cam": "close",
+    "focus": "Mr Pruitt",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Sir, you can't live in a grave.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Officer Mike",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Watch me. No property tax.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "point"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "tax",
+     "text": "NO TAX",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ },
+ "dialogue": true
 }

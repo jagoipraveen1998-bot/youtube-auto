@@ -1,24 +1,24 @@
 {
  "id": "bunkleys-perfect-family",
- "title": "We Entered The Perfect Family Contest",
+ "title": "We Entered A Perfect Family Contest",
  "approved": true,
  "three_d": "auto",
  "comedy": "satire",
  "lines": [
-  "One day, a TV show offered ten thousand dollars to the Perfect Family.",
-  "Rita made everyone practise smiling. Doug's smile looked like a hostage video.",
-  "On camera, Doug hugged Tyler for the first time ever. Both of them screamed.",
-  "Grandma Edna said, \"I love my son,\" then washed her mouth out with soap.",
-  "Like the time the family photo had to be taken nine times because Doug kept blinking on purpose.",
-  "Then the host asked, \"What's your favourite thing about each other?\"",
-  "Everyone stared at each other. For a really long time.",
-  "Tyler finally said, \"Dad's going bald, so there's less of him.\"",
-  "They lost the contest. Badly.",
-  "But they won a new one: World's Worst Family. The prize is free therapy. The therapist has already quit."
+  "Win ten thousand dollars if you're the most perfect family!",
+  "Easy. Only two of our relatives have disappeared.",
+  "Doug. Smile. Pretend we like each other.",
+  "Dad, can you pretend to be a different dad?",
+  "They told me to say I'm happy. Blink twice if you can hear me.",
+  "Final question. Who is your favourite family member?",
+  "The dog.",
+  "We don't have a dog.",
+  "Exactly. Nobody here has ever disappointed me less.",
+  "Worst family we've ever had! Want your own reality show?"
  ],
  "twist_line": 9,
- "description": "We tried to be the perfect family on TV. We won the opposite prize. What would your family say on camera?",
- "cta": "Tag your family's most dramatic member",
+ "description": "Ten thousand dollars for America's most perfect family. The Bunkleys just had to pretend to like each other.",
+ "cta": "Tag the most dysfunctional family you know",
  "hashtags": [
   "#satire",
   "#family",
@@ -26,51 +26,386 @@
  ],
  "cover_text": [
   "PERFECT",
-  "!FAMILY?"
+  "FAMILY?"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "We Entered A Perfect Family Contest",
+  "description": "Ten thousand dollars for America's most perfect family. The Bunkleys just had to pretend to like each other.",
+  "cta": "Tag the most dysfunctional family you know",
+  "hashtags": [
+   "#satire",
+   "#family",
+   "#comedy"
+  ],
+  "cover": [
+   "PERFECT",
+   "FAMILY?"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   },
+   {
+    "name": "Host",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "tan",
+     "outfit": "pink",
+     "extras": [
+      "tie"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": "cheesy TV host",
+    "offscreen": false,
+    "text": "Win ten thousand dollars if you're the most perfect family!",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "hang"
+     },
+     {
+      "name": "Host",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Host",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "perfect",
+     "text": "PERFECT?",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Host"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Easy. Only two of our relatives have disappeared.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "disappeared",
+     "text": "ONLY TWO",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "through gritted teeth",
+    "offscreen": false,
+    "text": "Doug. Smile. Pretend we like each other.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Dad, can you pretend to be a different dad?",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "close",
+    "focus": "Tyler",
+    "pop": {
+     "word": "different",
+     "text": "NEW DAD",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "cheerful, then whispered",
+    "offscreen": false,
+    "text": "They told me to say I'm happy. Blink twice if you can hear me.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "twice",
+     "text": "BLINK TWICE",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Final question. Who is your favourite family member?",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Host",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "point"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Host",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "favourite",
+     "text": "FAVOURITE?",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "after a long awkward pause",
+    "offscreen": false,
+    "text": "The dog.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "We don't have a dog.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Exactly. Nobody here has ever disappointed me less.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": {
+     "word": "less",
+     "text": "NOBODY",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Worst family we've ever had! Want your own reality show?",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Host",
+      "slot": "center",
+      "expr": "laugh",
+      "pose": "up"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Host",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "show",
+     "text": "RENEWED",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "cheer",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ },
+ "dialogue": true
 }

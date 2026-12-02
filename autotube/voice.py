@@ -219,7 +219,7 @@ def _gemini_tts(text: str, vcfg: dict, out: Path) -> tuple[float, list[dict]]:
     voice = vcfg.get("gemini_voice", "Charon")
     prompt = (f"Voice: {who}. Delivery: {style}. Perform it like a real person reacting in the moment, "
               f"not like a narrator. Speak exactly these words and nothing else:\n{text}")
-    key = hashlib.sha1(f"{voice}|{prompt}".encode()).hexdigest()[:20]
+    key = hashlib.sha1(f"{voice}|{vcfg.get('raw_prompt') or prompt}|{vcfg.get('speech_config')}".encode()).hexdigest()[:20]
     cached = GEMINI_CACHE / f"{key}.wav"
     wav = out.with_name(out.stem + "_g.wav")
     if cached.exists():
@@ -231,9 +231,11 @@ def _gemini_tts(text: str, vcfg: dict, out: Path) -> tuple[float, list[dict]]:
         log(f"Acted line (cached, {voice}): {text[:50]}")
         return media_duration(out), words
 
+    if vcfg.get("raw_prompt"):                # a ready-made dialogue script (cast_take)
+        prompt = vcfg["raw_prompt"]
+    speech = vcfg.get("speech_config") or {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}
     body = {"contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {
-                "prebuiltVoiceConfig": {"voiceName": voice}}}}}
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech}}
     last = None
     deadline = time.time() + 600            # up to 10 minutes per line before using the backup voice
     attempt = 0
@@ -326,6 +328,115 @@ def speak_words(text: str, voice: str, rate: str, pitch: str, out: Path) -> tupl
 
 
 # ---------------------------------------------------------------- what callers use
+# Sitcom dialogue: two voice actors (a man and a woman) play every part, in ONE Gemini request per Short.
+ACTORS = {"Him": "Fenrir", "Her": "Kore"}
+PARTS = {
+    "Doug": ("Him", "Doug, a loud, dim, overconfident middle-aged dad: nasal, whiny when caught, breaks into a wheezy chuckle at his own ideas"),
+    "Rita": ("Her", "Rita, his sharp, dry, sarcastic wife: deadpan, unimpressed, quick"),
+    "Tyler": ("Him", "Tyler, their teenage son: flat, bored, mumbly, cracks into excitement only about views and money"),
+    "Grandma Edna": ("Her", "Grandma Edna: a raspy, mischievous old lady, sweet tone saying savage things"),
+    "Mr Pruitt": ("Him", "Mr Pruitt, the uptight neighbour: thin, prissy, nasal, easily scandalised"),
+    "Officer Mike": ("Him", "Officer Mike: deep, slow, bored-cop drawl, completely deadpan"),
+    "narrator": ("Him", "a deep, cold, slow voice (a talking fridge or an announcer)"),
+    "Grim Reaper": ("Him", "the Grim Reaper: deep, hollow, theatrical, then pathetic when he loses"),
+    "Robot": ("Him", "a robot: flat, monotone, precise, no emotion even when cruel"),
+    "Ghost": ("Him", "a ghost from 1952: old-timey, offended, prissy"),
+    "Host": ("Him", "a cheesy game-show host: huge fake enthusiasm"),
+    "Boss": ("Him", "a smug corporate boss: loud, pleased with himself"),
+    "Scientist": ("Him", "a nervous scientist: awkward, fast, apologetic"),
+    "Filmmaker": ("Him", "a hushed, reverent nature-documentary narrator"),
+    "Lawyer": ("Him", "a dry, slow, formal lawyer"),
+    "Priest": ("Him", "a gentle, slow priest"),
+    "Cousin Vince": ("Him", "Cousin Vince: smug show-off, sneering"),
+    "Waiter": ("Him", "a snooty waiter"),
+    "Fan": ("Her", "a young woman, bubbly then miserable"),
+    "Cashier": ("Her", "a bored, unimpressed bank cashier"),
+    "Doctor": ("Her", "a cheerful, money-minded doctor: chirpy about terrible news"),
+}
+
+
+# parts with a voice of their own (a third actor), recorded in a second request and spliced into the scene
+SOLO = {"Grandma Edna": ("Gacrux", "a raspy, crackly, mischievous eighty-year-old grandmother: slow, sweet old-lady voice that says savage things, "
+                         "a little wheezy chuckle, clearly elderly")}
+
+
+def _take_request(prompt: str, speech: dict, out: Path, tag: str) -> Path:
+    import subprocess
+    mp3 = out.with_suffix(f".{tag}.mp3")
+    _gemini_tts(tag, {"raw_prompt": prompt, "gemini_voice": tag, "speech_config": speech}, mp3)
+    wav = out.with_suffix(f".{tag}.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ar", "48000", "-ac", "1", str(wav)], check=True)
+    return wav
+
+
+def _split(lines: list[str], wav: Path) -> list:
+    """One take -> one audio clip per line (cut at its pauses)."""
+    from autotube import horror_video as hv
+    from autotube import horror_audio as ha
+    audio, timing = hv.voice_from_take({"beats": [{"line": l} for l in lines]}, wav)
+    return [audio[int(t["start"] * ha.SR):int(t["end"] * ha.SR)] for t in timing]
+
+
+def cast_take(lines: list[str], speakers: list[str], cfg: dict, out: Path, notes: list[str] | None = None) -> Path | None:
+    """A sitcom scene performed as dialogue: each line by its character's voice actor.
+    Two actors (a man and a woman) share the main request; parts in SOLO get their own voice in a second request.
+    Returns a WAV with a short pause between lines (the video cuts on those pauses), or None."""
+    import numpy as np
+    import soundfile as sf
+    clean = [TAG.sub("", l.replace("*", "")).strip() for l in lines]
+    notes = notes or [None] * len(clean)
+    main = [k for k, sp in enumerate(speakers) if sp not in SOLO]
+    solos = {sp: [k for k, x in enumerate(speakers) if x == sp] for sp in dict.fromkeys(speakers) if sp in SOLO}
+    clips = [None] * len(clean)
+    try:
+        if main:
+            cast_notes, dir_notes = [], []
+            for sp in dict.fromkeys(speakers[k] for k in main):
+                actor, desc = PARTS.get(sp) or ("Her" if any(w in sp.lower() for w in ("mrs", "lady", "woman", "nurse", "girl")) else "Him", f"{sp}, a sitcom side character")
+                cast_notes.append(f"- {actor} plays {desc}.")
+            rows = []
+            for n, k in enumerate(main):
+                actor = (PARTS.get(speakers[k]) or ("Him", ""))[0]
+                dir_notes.append(f"Line {n + 1} is {speakers[k]}" + (f" ({notes[k]})" if notes[k] else "") + ".")
+                rows.append(f"{actor}: {clean[k]}")
+            prompt = ("Perform this scene from an adult animated sitcom, fast and funny, like a prime-time cartoon: real comic timing, big reactions, "
+                      "each character clearly different. Two voice actors play all the parts:\n" + "\n".join(cast_notes) + "\n" + "\n".join(dir_notes)
+                      + "\nLeave a short silent pause (about half a second) between lines. Speak exactly the words below, never the names or these notes.\n\n"
+                      + "\n".join(rows))
+            speech = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [{"speaker": a, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for a, v in ACTORS.items()]}}
+            wav = _take_request(prompt, speech, out, "main")
+            for k, c in zip(main, _split([clean[k] for k in main], wav)):
+                clips[k] = c
+        for sp, ks in solos.items():
+            voice, desc = SOLO[sp]
+            prompt = (f"Voice: {desc}. This is an adult animated sitcom: real comic timing. Perform each line below as its own moment"
+                      + "".join(f" Line {n + 1}: {notes[k]}." for n, k in enumerate(ks) if notes[k])
+                      + " Leave a silent pause of about one second between lines. Speak exactly these words and nothing else:\n"
+                      + "\n".join(clean[k] for k in ks))
+            wav = _take_request(prompt, {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}, out, "solo_" + voice)
+            for k, c in zip(ks, _split([clean[k] for k in ks], wav)):
+                clips[k] = c
+    except Exception as exc:
+        log(f"Dialogue take unavailable ({str(exc)[:160]})")
+        return None
+    if any(c is None or len(c) < 2400 for c in clips):
+        log("Dialogue take: a line came back empty"); return None
+    gap = np.zeros(int(0.4 * 48000), dtype=np.float32)          # always longer than any pause inside a line (squeezed below)
+    lead = np.zeros(int(0.15 * 48000), dtype=np.float32)
+    parts = [lead]
+    for c in clips:
+        c = _squeeze_silence(np.asarray(c, dtype=np.float32), 48000, longest=0.22)   # snappy, and the line cuts stay unambiguous
+        peak = float(np.abs(c).max()) or 1.0
+        parts += [(c / peak * 0.85).astype(np.float32), gap]          # every voice at the same level
+    a = np.concatenate(parts)
+    wav = out.with_suffix(".wav"); sf.write(str(wav), a, 48000)
+    words = sum(len(l.split()) for l in clean); dur = len(a) / 48000
+    if not (words / 4.5 < dur < words / 1.2):
+        log(f"Dialogue take rejected: {dur:.0f}s for {words} words"); return None
+    log(f"Dialogue take: {len(clean)} lines, {len(set(speakers))} characters ({', '.join(solos) or 'no'} solo), {dur:.1f}s")
+    return wav
+
+
 def acted_take(lines: list[str], cfg: dict, out: Path) -> Path | None:
     """The whole Short performed in ONE Gemini request (one request per Short fits the free daily limit).
     Returns a WAV of the take, or None if Gemini cannot do it today (the Short then uses the usual voices)."""

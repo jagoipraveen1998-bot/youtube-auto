@@ -36,7 +36,90 @@ def line_frames(timing: list[dict], tail: float = TAIL) -> tuple[list[dict], int
     return out, total
 
 
-def _word_frames(story: dict, take: Path | None, shots: list[dict], timing: list[dict]):
+def _whisper_words(voice, sr: int, script_words: list[str]):
+    """Word start/end times (s) for the script's words, heard from the finished voice with Whisper.
+    Returns a list parallel to script_words (None where a word could not be matched), or None if Whisper is unavailable."""
+    import difflib
+    import numpy as np
+    try:
+        from faster_whisper import WhisperModel
+    except Exception:
+        return None
+    try:
+        a = np.asarray(voice, dtype=np.float32)
+        if a.ndim > 1:
+            a = a.mean(axis=1)
+        if sr != 16000:                                            # Whisper listens at 16 kHz
+            idx = np.arange(0, len(a), sr / 16000.0)
+            a = np.interp(idx, np.arange(len(a)), a).astype(np.float32)
+        model = WhisperModel("base.en", device="cpu", compute_type="int8")
+        segs, _ = model.transcribe(a, language="en", word_timestamps=True, beam_size=5, vad_filter=False,
+                                   initial_prompt=" ".join(script_words)[:800])
+        heard = [(w.word, w.start, w.end) for sg in segs for w in (sg.words or [])]
+    except Exception as exc:
+        log(f"Whisper word timing unavailable ({str(exc)[:120]})")
+        return None
+    norm = lambda w: "".join(ch for ch in w.lower() if ch.isalnum())
+    A, B = [norm(w) for w in script_words], [norm(w) for w, _, _ in heard]
+    out = [None] * len(A)
+    for blk in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks():
+        for i in range(blk.size):
+            out[blk.a + i] = (heard[blk.b + i][1], heard[blk.b + i][2])
+    log(f"Whisper heard {len(heard)} words; {sum(o is not None for o in out)} of {len(A)} script words timed exactly")
+    return out
+
+
+def _voiced_spread(voice, sr: int, t0: float, t1: float, words: list[str]):
+    """Fallback: spread a line's words over the parts of its span where the voice is actually sounding (pauses skipped),
+    weighted by syllables."""
+    import re as _re
+    import numpy as np
+    a = np.abs(np.asarray(voice[int(t0 * sr):int(t1 * sr)], dtype=np.float32))
+    hop = int(0.01 * sr)
+    if len(a) < hop * 3:
+        return None
+    env = np.array([a[i:i + hop].mean() for i in range(0, len(a) - hop, hop)])
+    on = env > max(env.max() * 0.08, 1e-4)
+    if on.sum() < 3:
+        return None
+    # bursts of speech split by pauses of 150 ms or more; if they match the line's phrases (split at . , ! ? ...),
+    # each phrase gets its own burst
+    runs, i = [], 0
+    while i < len(on):
+        if on[i]:
+            j = i
+            while j < len(on) and (on[j] or (j + 15 < len(on) and on[j:j + 15].any())):
+                j += 1
+            runs.append((i, j)); i = j
+        else:
+            i += 1
+    pieces, cur = [], []
+    for w in words:
+        cur.append(w)
+        if w[-1:] in ".,!?;:":
+            pieces.append(cur); cur = []
+    if cur:
+        pieces.append(cur)
+    if len(runs) == len(pieces) > 1:
+        out = []
+        for (r0, r1), pc in zip(runs, pieces):
+            syl = [max(1, len(_re.findall(r"[aeiouy]+", w.lower()))) for w in pc]; tot = sum(syl); acc = 0
+            for wsyl in syl:
+                out.append((t0 + (r0 + (r1 - r0) * acc / tot) * 0.01, t0 + (r0 + (r1 - r0) * (acc + wsyl) / tot) * 0.01)); acc += wsyl
+        return out
+    cum = np.cumsum(on) / on.sum()                                  # share of voiced time reached at each 10 ms step
+    syl = [max(1, len(_re.findall(r"[aeiouy]+", w.lower()))) + (0.6 if w[-1:] in ".,!?;:" else 0) for w in words]
+    tot, acc, out = sum(syl), 0.0, []
+    for wsyl in syl:
+        s0, s1 = acc / tot, (acc + wsyl) / tot; acc += wsyl
+        cand = np.nonzero(on & (cum > s0 + 1e-6))[0]                # first sounding moment after the previous word
+        i0 = int(cand[0]) if len(cand) else len(cum) - 1
+        i1 = int(np.searchsorted(cum, s1 - 1e-6))
+        out.append((t0 + i0 * 0.01, t0 + max(i1, i0 + 1) * 0.01))
+    return out
+
+
+def _word_frames(story: dict, take: Path | None, shots: list[dict], timing: list[dict], voice=None):
     """shots[k]["words"] = [[word, first frame, last frame], ...]: when each word is spoken. Exact when the take came
     with word timings (ElevenLabs writes take.words.json), otherwise spread over the line by word length."""
     import re as _re
@@ -52,11 +135,37 @@ def _word_frames(story: dict, take: Path | None, shots: list[dict], timing: list
         except Exception:
             exact = None
     sp = float(story.get("speed") or 1.0)
+    per_line = [_re.findall(r"[A-Za-z0-9'][A-Za-z0-9'.,!?;:\-]*", story["beats"][k]["line"].replace("*", "")) for k in range(len(shots))]
+    heard = None
+    if not exact and voice is not None:
+        from autotube import horror_audio as ha
+        flat = [w for ws in per_line for w in ws]
+        got = _whisper_words(voice, ha.SR, flat)
+        if got:
+            heard, i = [], 0
+            for ws in per_line:
+                heard.append(got[i:i + len(ws)]); i += len(ws)
     for k, s in enumerate(shots):
+        words = per_line[k]
+        t0s, t1s = timing[k]["start"], timing[k]["end"]
+        if not exact and voice is not None:
+            from autotube import horror_audio as ha
+            times = list(heard[k]) if heard else [None] * len(words)
+            spread = _voiced_spread(voice, ha.SR, t0s, t1s, words) if any(t is None for t in times) else None
+            for j in range(len(words)):                            # keep heard times inside the line, fill gaps from the voiced spread
+                if times[j] is not None and not (t0s - 0.25 <= times[j][0] <= t1s + 0.25):
+                    times[j] = None
+                if times[j] is None and spread:
+                    times[j] = spread[j]
+            if all(t is not None for t in times):
+                fixed = []
+                for j, (a, b) in enumerate(times):                 # never go backwards
+                    a = max(a, fixed[-1][1] if fixed else t0s); fixed.append((a, max(b, a + 0.06)))
+                s["words"] = [[w, int(round(a * FPS)), int(round(b * FPS))] for w, (a, b) in zip(words, fixed)]
+                continue
         if exact:
             s["words"] = [[w, int(round(a / sp * FPS)), int(round(b / sp * FPS))] for w, a, b in exact[k]["words"]]
             continue
-        words = _re.findall(r"[A-Za-z0-9'][A-Za-z0-9'.,!?;:\-]*", story["beats"][k]["line"].replace("*", ""))
         t0, t1 = timing[k]["start"] * FPS, timing[k]["end"] * FPS
         wts = [len(w) + 2 for w in words]; tot = sum(wts) or 1; acc = t0; out = []
         for w, wt in zip(words, wts):
@@ -174,7 +283,7 @@ def make_short(story: dict, take: Path | None, work: Path, stage: str = "all"):
     shots, total = line_frames(timing, 3.4 if story.get("cta") else TAIL)       # hold longer when an end line is shown
     for s, t in zip(shots, timing):
         s["said"] = int(round(t["end"] * FPS))
-    _word_frames(story, take, shots, timing)
+    _word_frames(story, take, shots, timing, voice)
     need = int((src / "LINES").read_text().strip()) if (src / "LINES").exists() else len(shots)
     if len(shots) != need:
         raise ValueError(f"the 3D set '{name}' was built for {need} lines but the script has {len(shots)}")

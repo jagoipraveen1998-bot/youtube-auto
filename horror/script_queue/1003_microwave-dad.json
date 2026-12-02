@@ -1,76 +1,405 @@
 {
  "id": "bunkleys-microwave-dad",
- "title": "My Dad Swapped Brains With The Microwave",
+ "title": "My Dad Fixed The Microwave With A Fork",
  "approved": true,
  "three_d": "auto",
  "comedy": "absurdist",
  "lines": [
-  "One day, lightning hit the kitchen and Doug swapped brains with the microwave.",
-  "The microwave was suddenly a wonderful father. It said \"I'm proud of you\" every thirty seconds. Ding.",
-  "Doug, now a microwave, just spun around and hummed. Honestly, no big change.",
-  "Rita had never been happier. \"It cooks, it listens, and it turns off.\"",
-  "This was worse than the time Doug married a lawn chair for the tax break.",
-  "Tyler got the microwave a brand deal with a popcorn company.",
-  "Grandma Edna asked the microwave to adopt her.",
-  "Then the scientist arrived to swap them back.",
-  "Everyone stared at the scientist. For a really long time.",
-  "\"Doug who?\" said Rita, and plugged the scientist's car into the toaster."
+  "Rita, I'm fixing the microwave with a fork. What could go wrong?",
+  "Mom. Dad's inside the microwave now.",
+  "Finally. Something in this house that turns off.",
+  "Rita, I can hear you. Please don't make popcorn.",
+  "Too late. A popcorn brand is sponsoring Dad.",
+  "I always said he was half-baked.",
+  "Good news. I can get your husband out.",
+  "What's the bad news?",
+  "That was the bad news.",
+  "Doug who? We have a microwave."
  ],
  "twist_line": 9,
- "description": "The microwave turned out to be the best dad Tyler ever had. Would your family swap you back?",
- "cta": "Tag a friend whose dad is basically an appliance",
+ "description": "Doug tried to fix the microwave. Now he IS the microwave, and honestly the family prefers it. Would your family notice?",
+ "cta": "Tag a friend who fixes everything with a fork",
  "hashtags": [
   "#absurd",
   "#funny",
   "#dad"
  ],
  "cover_text": [
-  "DAD IS A",
-  "!MICROWAVE"
+  "DAD IS",
+  "A MICROWAVE"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Dad Fixed The Microwave With A Fork",
+  "description": "Doug tried to fix the microwave. Now he IS the microwave, and honestly the family prefers it. Would your family notice?",
+  "cta": "Tag a friend who fixes everything with a fork",
+  "hashtags": [
+   "#absurd",
+   "#funny",
+   "#dad"
+  ],
+  "cover": [
+   "DAD IS",
+   "A MICROWAVE"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   },
+   {
+    "name": "Scientist",
+    "look": {
+     "kind": "oldman",
+     "hair": "short",
+     "hair_color": "white",
+     "skin": "tan",
+     "outfit": "white",
+     "extras": [
+      "glasses"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": "very confident",
+    "offscreen": false,
+    "text": "Rita, I'm fixing the microwave with a fork. What could go wrong?",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "fork",
+     "text": "FORK!",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "flat",
+    "offscreen": false,
+    "text": "Mom. Dad's inside the microwave now.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "now",
+     "text": "DING!",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "crash",
+    "twist": false
+   },
+   {
+    "note": "blissful sigh",
+    "offscreen": false,
+    "text": "Finally. Something in this house that turns off.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "relief",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": {
+     "word": "off",
+     "text": "IT TURNS OFF",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "muffled panic from inside a microwave",
+    "offscreen": true,
+    "text": "Rita, I can hear you. Please don't make popcorn.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Too late. A popcorn brand is sponsoring Dad.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "phone"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "sponsoring",
+     "text": "SPONSORED",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Tyler"
+    },
+    "sfx": "cash",
+    "twist": false
+   },
+   {
+    "note": "delighted",
+    "offscreen": false,
+    "text": "I always said he was half-baked.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "always",
+     "text": "HALF-BAKED",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Good news. I can get your husband out.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Scientist",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Scientist",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "doorbell",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "What's the bad news?",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hips"
+     },
+     {
+      "name": "Scientist",
+      "slot": "right",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "awkward",
+    "offscreen": false,
+    "text": "That was the bad news.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Scientist",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "shrug"
+     }
+    ],
+    "speaker": "Scientist",
+    "cam": "close",
+    "focus": "Scientist",
+    "pop": {
+     "word": "bad",
+     "text": "BAD NEWS",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Doug who? We have a microwave.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Scientist",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "who",
+     "text": "DOUG WHO?",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ },
+ "dialogue": true
 }

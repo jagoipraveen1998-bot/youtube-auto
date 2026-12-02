@@ -1,76 +1,350 @@
 {
  "id": "bunkleys-true-crime",
- "title": "My Son Made A True Crime Podcast About Our Cake",
+ "title": "My Brother's True Crime Podcast Investigated Grandma",
  "approved": true,
  "three_d": "auto",
  "comedy": "parody",
  "lines": [
-  "One day, someone ate the family birthday cake. Tyler started a true crime podcast.",
-  "\"Episode one: The Crumbs Don't Lie.\" Dramatic music. Very dramatic music.",
-  "Suspect one: Doug. Frosting on his face. \"Circumstantial,\" he said.",
-  "Suspect two: Mr Pruitt. Seen near the window. Holding a fork. Smiling.",
-  "Like the time Tyler solved the mystery of the missing remote. It was in his hand.",
-  "The podcast went to number one. Millions demanded justice for the cake.",
-  "In the final episode, Tyler revealed the cake eater: Grandma Edna.",
-  "Everyone stared at Grandma. For a really long time.",
-  "\"Of course it was me,\" she said. \"It was my birthday cake.\"",
-  "\"And I'll do it again next year,\" she said. Season two is already confirmed."
+  "Welcome to my true crime podcast. Today: who killed Grandpa?",
+  "Tyler, Grandpa slipped on a banana in 1998.",
+  "That's exactly what a killer would say.",
+  "I'd like to confess. I sold him the banana.",
+  "Ten thousand listeners! They want an arrest!",
+  "Grandma. You were the only one who didn't cry.",
+  "Of course not. He had terrible taste in bananas.",
+  "Now, Tyler. Want a season two? Ask about your other grandpa."
  ],
- "twist_line": 9,
- "description": "Tyler investigated who ate the cake like a true crime case. The answer was obvious. Who's the cake thief in your house?",
- "cta": "Tag the friend who always eats the last slice",
+ "twist_line": 7,
+ "description": "Tyler started a true crime podcast about the family. Season one: who killed Grandpa? Grandma has thoughts.",
+ "cta": "Tag the true crime addict in your life",
  "hashtags": [
   "#parody",
   "#truecrime",
   "#comedy"
  ],
  "cover_text": [
-  "WHO ATE",
-  "!THE CAKE"
+  "WHO KILLED",
+  "GRANDPA?"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Brother's True Crime Podcast Investigated Grandma",
+  "description": "Tyler started a true crime podcast about the family. Season one: who killed Grandpa? Grandma has thoughts.",
+  "cta": "Tag the true crime addict in your life",
+  "hashtags": [
+   "#parody",
+   "#truecrime",
+   "#comedy"
+  ],
+  "cover": [
+   "WHO KILLED",
+   "GRANDPA?"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   },
+   {
+    "name": "Fan",
+    "look": {
+     "kind": "woman",
+     "hair": "pigtails",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "pink",
+     "extras": []
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": "dramatic podcast voice",
+    "offscreen": false,
+    "text": "Welcome to my true crime podcast. Today: who killed Grandpa?",
+    "place": "bedroom",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "close",
+    "focus": "Tyler",
+    "pop": {
+     "word": "grandpa",
+     "text": "WHO DID IT?",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Tyler, Grandpa slipped on a banana in 1998.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "That's exactly what a killer would say.",
+    "place": "bedroom",
+    "light": "night",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "close",
+    "focus": "Tyler",
+    "pop": {
+     "word": "killer",
+     "text": "SUSPECT 1",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "I'd like to confess. I sold him the banana.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Mr Pruitt",
+    "cam": "close",
+    "focus": "Mr Pruitt",
+    "pop": {
+     "word": "banana",
+     "text": "SUSPECT 2",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Ten thousand listeners! They want an arrest!",
+    "place": "bedroom",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "arrest",
+     "text": "JUSTICE!",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "trophy",
+     "near": "Tyler"
+    },
+    "sfx": "cheer",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Grandma. You were the only one who didn't cry.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "left",
+      "expr": "stern",
+      "pose": "point"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "push",
+    "focus": null,
+    "pop": {
+     "word": "cry",
+     "text": "GUILTY?",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "note": "sweet, unbothered",
+    "offscreen": false,
+    "text": "Of course not. He had terrible taste in bananas.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Now, Tyler. Want a season two? Ask about your other grandpa.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "dazed",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "laugh",
+      "pose": "up"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "two",
+     "text": "SEASON 2",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ },
+ "dialogue": true
 }

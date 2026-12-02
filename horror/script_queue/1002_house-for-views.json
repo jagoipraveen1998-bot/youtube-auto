@@ -1,24 +1,25 @@
 {
  "id": "bunkleys-house-for-views",
- "title": "My Son Sold Our House For Likes",
+ "title": "My Son Let His Followers Sell Our House",
  "approved": true,
  "three_d": "auto",
  "comedy": "satire",
  "lines": [
-  "One day, Tyler's followers voted on what the family should do next.",
-  "\"Chat says sell the house,\" said Tyler. \"Chat has never been wrong.\"",
-  "Doug agreed instantly. He thought \"going viral\" was a holiday.",
-  "By lunch, they were living in a cardboard box on the pavement.",
-  "\"Smash that like button,\" Tyler told a pigeon. The pigeon did not.",
-  "Like the time Tyler livestreamed his own birthday and nobody came. Including him.",
-  "Grandma Edna loved the box. \"Finally, a house with no stairs and no Douglas.\"",
-  "Then the video hit ten million views.",
-  "Mr Pruitt bought the box for a million dollars. \"Iconic internet history.\"",
-  "Now the Bunkleys rent their own cardboard box from Mr Pruitt. Weekly."
+  "Big news. My followers voted. We're selling the house.",
+  "Tyler, your followers are four bots and your grandmother.",
+  "I voted twice. I want my money before I die.",
+  "So we live in a cardboard box now?",
+  "Relax. Homeless content gets ten times the views.",
+  "Doug, it's minus two degrees.",
+  "Then we huddle for warmth. Grandma's still warm, right?",
+  "I'm fine. I just can't feel my legs since Tuesday.",
+  "Hello, neighbours! I bought your house. Loving the heated floors.",
+  "That's my house, Pruitt.",
+  "And this is my cardboard. Rent is due weekly."
  ],
- "twist_line": 9,
- "description": "Tyler let his followers run the family. It went exactly as well as you think. What would your chat make you sell?",
- "cta": "Tag a friend who would sell anything for views",
+ "twist_line": 10,
+ "description": "Tyler let his followers vote on family decisions. Grandma voted twice. Who in your family would sell you first?",
+ "cta": "Tag a friend who would sell their family for views",
  "hashtags": [
   "#satire",
   "#influencer",
@@ -26,51 +27,440 @@
  ],
  "cover_text": [
   "SOLD FOR",
-  "!LIKES"
+  "VIEWS"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Son Let His Followers Sell Our House",
+  "description": "Tyler let his followers vote on family decisions. Grandma voted twice. Who in your family would sell you first?",
+  "cta": "Tag a friend who would sell their family for views",
+  "hashtags": [
+   "#satire",
+   "#influencer",
+   "#comedy"
+  ],
+  "cover": [
+   "SOLD FOR",
+   "VIEWS"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": "proud, bored teen",
+    "offscreen": false,
+    "text": "Big news. My followers voted. We're selling the house.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "phone"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "selling",
+     "text": "SOLD!",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "phone",
+     "near": "Tyler"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "dry",
+    "offscreen": false,
+    "text": "Tyler, your followers are four bots and your grandmother.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "phone"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "cheerful",
+    "offscreen": false,
+    "text": "I voted twice. I want my money before I die.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "phone"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "die",
+     "text": "CASH NOW",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "So we live in a cardboard box now?",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "dazed",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "box",
+     "text": "HOME SWEET BOX",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "thud",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Relax. Homeless content gets ten times the views.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "close",
+    "focus": "Tyler",
+    "pop": {
+     "word": "views",
+     "text": "10X VIEWS",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Doug, it's minus two degrees.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "hopeful",
+    "offscreen": false,
+    "text": "Then we huddle for warmth. Grandma's still warm, right?",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "warm",
+     "text": "STILL WARM?",
+     "color": "blue"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "sweet and cheerful",
+    "offscreen": false,
+    "text": "I'm fine. I just can't feel my legs since Tuesday.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "tuesday",
+     "text": "SINCE TUESDAY",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "smug and prissy",
+    "offscreen": false,
+    "text": "Hello, neighbours! I bought your house. Loving the heated floors.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "Mr Pruitt",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "floors",
+     "text": "HEATED FLOORS",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "cash",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "That's my house, Pruitt.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "And this is my cardboard. Rent is due weekly.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Mr Pruitt",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "weekly",
+     "text": "WEEKLY RENT",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Mr Pruitt"
+    },
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ },
+ "dialogue": true
 }

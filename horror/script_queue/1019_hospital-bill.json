@@ -1,24 +1,23 @@
 {
  "id": "bunkleys-hospital-bill",
- "title": "My Dad's Paper Cut Cost A Million Dollars",
+ "title": "My Dad Sprained His Ankle. The Bill Was $1,000,000",
  "approved": true,
  "three_d": "auto",
  "comedy": "dark satire",
  "lines": [
-  "One day, Doug got a paper cut and demanded the hospital's VIP treatment.",
-  "Eleven doctors ran to his bed. One of them was crying. Doug wasn't sure why.",
-  "They gave him a scan, a second opinion, and a harp player.",
-  "\"I'm a survivor,\" Doug told the nurse. The nurse was Rita. She rolled her eyes.",
-  "Like the time Doug called an ambulance because his ice cream was too cold.",
-  "Then the bill arrived. One million dollars.",
-  "Doug fainted.",
-  "When he woke up, there was a second bill. For the fainting.",
-  "And a third bill. For the bill.",
-  "Grandma Edna paid it all in cash. \"Now you work for me, Douglas. Forever.\""
+  "I sprained my ankle. Why am I in the VIP wing?",
+  "Good news. You'll live.",
+  "Bad news. You'll live with this bill.",
+  "A million dollars? For an ankle?",
+  "Fainting is extra.",
+  "Can't we just pull the plug?",
+  "Unplugging is premium. Two million.",
+  "So I can't afford to live, and I can't afford to die?",
+  "Don't worry, Douglas. I sold your kidney to pay for it."
  ],
- "twist_line": 9,
- "description": "Doug got a paper cut and went full VIP. The bill was the real injury. What's the dumbest bill you've paid?",
- "cta": "Tag a friend who goes to the doctor for everything",
+ "twist_line": 8,
+ "description": "Doug sprained his ankle. The hospital put him in the VIP wing. Then the bill came.",
+ "cta": "Tag a friend who's scared of hospital bills",
  "hashtags": [
   "#darkcomedy",
   "#hospital",
@@ -26,51 +25,330 @@
  ],
  "cover_text": [
   "$1,000,000",
-  "!PAPER CUT"
+  "ANKLE"
  ],
  "speed": 1.1,
  "pace": "brisk",
- "shots": [
-  {
-   "set": "3d",
-   "v": "s0"
-  },
-  {
-   "set": "3d",
-   "v": "s1"
-  },
-  {
-   "set": "3d",
-   "v": "s2"
-  },
-  {
-   "set": "3d",
-   "v": "s3"
-  },
-  {
-   "set": "3d",
-   "v": "s4"
-  },
-  {
-   "set": "3d",
-   "v": "s5"
-  },
-  {
-   "set": "3d",
-   "v": "s6"
-  },
-  {
-   "set": "3d",
-   "v": "s7"
-  },
-  {
-   "set": "3d",
-   "v": "s8"
-  },
-  {
-   "set": "3d",
-   "v": "s9"
-  }
- ],
- "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)"
+ "written_by": "Claude, 1 Dec 2026 (week 1 of the Bunkleys)",
+ "plan": {
+  "title": "My Dad Sprained His Ankle. The Bill Was $1,000,000",
+  "description": "Doug sprained his ankle. The hospital put him in the VIP wing. Then the bill came.",
+  "cta": "Tag a friend who's scared of hospital bills",
+  "hashtags": [
+   "#darkcomedy",
+   "#hospital",
+   "#satire"
+  ],
+  "cover": [
+   "$1000000",
+   "ANKLE"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Doctor",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "black",
+     "skin": "brown",
+     "outfit": "white",
+     "extras": [
+      "glasses"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "I sprained my ankle. Why am I in the VIP wing?",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "vip",
+     "text": "VIP",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Good news. You'll live.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doctor",
+      "slot": "left",
+      "expr": "smile",
+      "pose": "reach"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "relief",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doctor",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Bad news. You'll live with this bill.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doctor",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "Doctor",
+    "cam": "close",
+    "focus": "Doctor",
+    "pop": {
+     "word": "bill",
+     "text": "$1,000,000",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "letter",
+     "near": "Doctor"
+    },
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "A million dollars? For an ankle?",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "ankle",
+     "text": "THUD",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "thud",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Fainting is extra.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "dazed",
+      "pose": "hang"
+     },
+     {
+      "name": "Doctor",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "Doctor",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "extra",
+     "text": "$5,000",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "helpful",
+    "offscreen": false,
+    "text": "Can't we just pull the plug?",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": {
+     "word": "plug",
+     "text": "PULL IT?",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Unplugging is premium. Two million.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doctor",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Doctor",
+    "cam": "close",
+    "focus": "Doctor",
+    "pop": {
+     "word": "premium",
+     "text": "PREMIUM",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "So I can't afford to live, and I can't afford to die?",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Don't worry, Douglas. I sold your kidney to pay for it.",
+    "place": "hospital",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "kidney",
+     "text": "-1 KIDNEY",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Grandma Edna"
+    },
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ },
+ "dialogue": true
 }

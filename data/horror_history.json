@@ -64,7 +64,8 @@
     "bunkleys-house-for-views: Big news. My followers voted. We're selling the house.",
     "bunkleys-microwave-dad: Rita, I'm fixing the microwave with a fork. What could go wrong?",
     "bunkleys-nature-doc: Here we observe the wild father. Very rare. Most of them leave.",
-    "bunkleys-sea-view-grave: Rita, I bought us graves. Half price. Sea view."
+    "bunkleys-sea-view-grave: Rita, I bought us graves. Half price. Sea view.",
+    "bunkleys-robot-guard: Doug, meet your replacement. He never sleeps, eats, or asks for a raise."
   ],
   "videos": [
     {
@@ -576,6 +577,13 @@
       "video_id": "rd5ELh8h7lo",
       "length": "30s",
       "instagram_id": "18102257609675356"
+    },
+    {
+      "date": "2026-12-04 00:07",
+      "title": "My Dad Trained The Robot That Replaced Him",
+      "video_id": "m4-_95gXtpE",
+      "length": "37s",
+      "instagram_id": "18017358243002790"
     }
   ],
   "long_videos": [

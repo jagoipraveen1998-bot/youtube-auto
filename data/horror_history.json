@@ -67,7 +67,8 @@
     "bunkleys-sea-view-grave: Rita, I bought us graves. Half price. Sea view.",
     "bunkleys-robot-guard: Doug, meet your replacement. He never sleeps, eats, or asks for a raise.",
     "bunkleys-fake-mansion: Vince! Welcome to our mansion. We're rich now.",
-    "bunkleys-reaper-poker: Edna Bunkley. Your time is up."
+    "bunkleys-reaper-poker: Edna Bunkley. Your time is up.",
+    "bunkleys-cooking-show: Welcome to Kitchen Disaster! Today, Doug cooks his mother's recipe."
   ],
   "videos": [
     {
@@ -600,6 +601,13 @@
       "video_id": "Ei795nER0Qo",
       "length": "24s",
       "instagram_id": "17922745890535121"
+    },
+    {
+      "date": "2026-12-04 23:58",
+      "title": "My Dad Went On A Cooking Show",
+      "video_id": "UX8UGmnZTpc",
+      "length": "34s",
+      "instagram_id": "18360195907271935"
     }
   ],
   "long_videos": [

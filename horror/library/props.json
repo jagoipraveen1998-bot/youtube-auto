@@ -345,6 +345,16 @@
    "h": 140,
    "kind": "object",
    "prompt": "A small potted prickly cactus featuring a suspiciously mischievous face creased directly into its green stem."
+  },
+  "cursed_oil_painting": {
+   "h": 260,
+   "kind": "object",
+   "prompt": "An ornate gilded portrait of a scowling Victorian aristocrat whose painted eyes distinctly shift to track movement."
+  },
+  "creepy_tarsier": {
+   "h": 110,
+   "kind": "animal",
+   "prompt": "A tiny nocturnal primate with disproportionately massive glowing amber eyes and a completely unblinking, bewildered expression."
   }
  }
 }

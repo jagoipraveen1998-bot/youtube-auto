@@ -1,0 +1,423 @@
+{
+ "id": "bunkleys-wrong-funeral",
+ "title": "My Dad Gave A Eulogy At The Wrong Funeral",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark",
+ "twist_line": 9,
+ "description": "Doug was late for Uncle Gus's funeral, walked into the wrong one, and kept going. Linda's will noticed.",
+ "cta": "Tag a friend who'd bluff through a eulogy",
+ "hashtags": [
+  "#darkcomedy",
+  "#funeral",
+  "#comedy"
+ ],
+ "cover_text": [
+  "WRONG",
+  "FUNERAL"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "written_by": "Claude, 6 Dec 2026 (batch 2, premises from real-life Q&A threads)",
+ "dialogue": true,
+ "lines": [
+  "We're late for Uncle Gus's funeral! Which one is it?",
+  "Sorry I'm late! Gus was the best man I ever knew!",
+  "This is Linda's funeral.",
+  "And Linda was the best man I ever knew.",
+  "She taught me to fish. To love. To file my taxes late.",
+  "Mom never left the house. How did you know her?",
+  "Through the window, mostly.",
+  "Linda's will leaves everything to the only person who came. You.",
+  "Doug, what about Uncle Gus?",
+  "Gus was buried yesterday, Douglas. Nobody came."
+ ],
+ "plan": {
+  "title": "My Dad Gave A Eulogy At The Wrong Funeral",
+  "description": "Doug was late for Uncle Gus's funeral, walked into the wrong one, and kept going. Linda's will noticed.",
+  "cta": "Tag a friend who'd bluff through a eulogy",
+  "hashtags": [
+   "#darkcomedy",
+   "#funeral",
+   "#comedy"
+  ],
+  "cover": [
+   "WRONG",
+   "FUNERAL"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Fan",
+    "look": {
+     "kind": "woman",
+     "hair": "pigtails",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "pink",
+     "extras": []
+    }
+   },
+   {
+    "name": "Lawyer",
+    "look": {
+     "kind": "oldman",
+     "hair": "bald",
+     "hair_color": "grey",
+     "skin": "pale",
+     "outfit": "black",
+     "extras": [
+      "glasses",
+      "bowtie"
+     ]
+    }
+   },
+   {
+    "name": "Priest",
+    "look": {
+     "kind": "oldman",
+     "hair": "short",
+     "hair_color": "grey",
+     "skin": "brown",
+     "outfit": "black",
+     "extras": [
+      "glasses"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "We're late for Uncle Gus's funeral! Which one is it?",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "phone"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "late",
+     "text": "LATE!",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "loud, sincere",
+    "offscreen": false,
+    "text": "Sorry I'm late! Gus was the best man I ever knew!",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Priest",
+      "slot": "left",
+      "expr": "neutral",
+      "pose": "hang"
+     },
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "cry",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "wide",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "flat",
+    "offscreen": false,
+    "text": "This is Linda's funeral.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Priest",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Priest",
+    "cam": "close",
+    "focus": "Priest",
+    "pop": {
+     "word": "funeral",
+     "text": "LINDA?",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "doubling down",
+    "offscreen": false,
+    "text": "And Linda was the best man I ever knew.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "man",
+     "text": "COMMITTED",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "improvising, tearful",
+    "offscreen": false,
+    "text": "She taught me to fish. To love. To file my taxes late.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "cry",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Mom never left the house. How did you know her?",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Fan",
+      "slot": "center",
+      "expr": "cry",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Fan",
+    "cam": "close",
+    "focus": "Fan",
+    "pop": {
+     "word": "house",
+     "text": "NEVER LEFT",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Through the window, mostly.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "window",
+     "text": "CREEPY",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Linda's will leaves everything to the only person who came. You.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Lawyer",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "reach"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Lawyer",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "everything",
+     "text": "EVERYTHING",
+     "color": "green"
+    },
+    "icon": {
+     "kind": "letter",
+     "near": "Lawyer"
+    },
+    "sfx": "cash",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Doug, what about Uncle Gus?",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Gus was buried yesterday, Douglas. Nobody came.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "yesterday",
+     "text": "YESTERDAY",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ }
+}

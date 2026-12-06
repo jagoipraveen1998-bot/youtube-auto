@@ -1,0 +1,394 @@
+{
+ "id": "bunkleys-pizza-heir",
+ "title": "Grandma Left Everything To The Pizza Guy",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark",
+ "twist_line": 8,
+ "description": "Grandma rewrote her will. Everything goes to Tony, the pizza boy, because he's the only one who rings the doorbell.",
+ "cta": "Tag the friend who only visits for food",
+ "hashtags": [
+  "#darkcomedy",
+  "#inheritance",
+  "#comedy"
+ ],
+ "cover_text": [
+  "EVERYTHING",
+  "TO TONY"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "written_by": "Claude, 6 Dec 2026 (batch 2, premises from real-life Q&A threads)",
+ "dialogue": true,
+ "lines": [
+  "Edna has rewritten her will. Everything goes to Tony.",
+  "Who is Tony?",
+  "The pizza boy. He's the only one who rings the doorbell.",
+  "Ma, I visit you every week!",
+  "You visit the fridge, Douglas.",
+  "Fine. We order forty pizzas. Tony will crack.",
+  "Forty pizzas? Mr Bunkley, that's two hundred dollars.",
+  "Put it on Grandma's account. Your future account.",
+  "Actually, I'm your landlord now. She left me your house too."
+ ],
+ "plan": {
+  "title": "Grandma Left Everything To The Pizza Guy",
+  "description": "Grandma rewrote her will. Everything goes to Tony, the pizza boy, because he's the only one who rings the doorbell.",
+  "cta": "Tag the friend who only visits for food",
+  "hashtags": [
+   "#darkcomedy",
+   "#inheritance",
+   "#comedy"
+  ],
+  "cover": [
+   "EVERYTHING",
+   "TO TONY"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Lawyer",
+    "look": {
+     "kind": "oldman",
+     "hair": "bald",
+     "hair_color": "grey",
+     "skin": "pale",
+     "outfit": "black",
+     "extras": [
+      "glasses",
+      "bowtie"
+     ]
+    }
+   },
+   {
+    "name": "Waiter",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "black",
+     "extras": [
+      "bowtie"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Edna has rewritten her will. Everything goes to Tony.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Lawyer",
+      "slot": "right",
+      "expr": "neutral",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "Lawyer",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "tony",
+     "text": "TONY?",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "letter",
+     "near": "Lawyer"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Who is Tony?",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "The pizza boy. He's the only one who rings the doorbell.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "doorbell",
+     "text": "DING DONG",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Ma, I visit you every week!",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "stern",
+      "pose": "point"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "You visit the fridge, Douglas.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "fridge",
+     "text": "THE FRIDGE",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "scheming",
+    "offscreen": false,
+    "text": "Fine. We order forty pizzas. Tony will crack.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "phone"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "forty",
+     "text": "40 PIZZAS",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "phone",
+     "near": "Doug"
+    },
+    "sfx": "cash",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Forty pizzas? Mr Bunkley, that's two hundred dollars.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "smug",
+      "pose": "hang"
+     },
+     {
+      "name": "Waiter",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "Waiter",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": {
+     "kind": "pizza",
+     "near": "Waiter"
+    },
+    "sfx": "doorbell",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Put it on Grandma's account. Your future account.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": {
+     "word": "account",
+     "text": "HER ACCOUNT",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Actually, I'm your landlord now. She left me your house too.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "pained",
+      "pose": "hang"
+     },
+     {
+      "name": "Waiter",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "point"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Waiter",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "house",
+     "text": "EVICTED",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "key",
+     "near": "Waiter"
+    },
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ }
+}

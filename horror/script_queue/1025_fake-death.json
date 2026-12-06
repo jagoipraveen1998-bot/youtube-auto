@@ -1,0 +1,384 @@
+{
+ "id": "bunkleys-fake-death",
+ "title": "My Dad Faked His Death To See Who Would Cry",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark",
+ "twist_line": 8,
+ "description": "Doug faked his death to see who really loved him. Nobody would give his eulogy, so Grandma did. She killed.",
+ "cta": "Tag the friend who'd roast you at your funeral",
+ "hashtags": [
+  "#darkcomedy",
+  "#funeral",
+  "#comedy"
+ ],
+ "cover_text": [
+  "WHO",
+  "CRIED?"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "written_by": "Claude, 6 Dec 2026 (batch 2, premises from real-life Q&A threads)",
+ "dialogue": true,
+ "lines": [
+  "I'm faking my death to see who really loves me.",
+  "Can you fake it somewhere quieter?",
+  "Who would like to say a few words about Doug?",
+  "Pass. But I'm streaming this.",
+  "I'll just say one word. Finally. Quiet.",
+  "I'll speak. Douglas was born ugly and worked hard to stay that way.",
+  "Encore! Do the bit about his job!",
+  "Mom! I'm alive! And that's not funny!",
+  "Sit down, Douglas. I'm booked for three more funerals."
+ ],
+ "plan": {
+  "title": "My Dad Faked His Death To See Who Would Cry",
+  "description": "Doug faked his death to see who really loved him. Nobody would give his eulogy, so Grandma did. She killed.",
+  "cta": "Tag the friend who'd roast you at your funeral",
+  "hashtags": [
+   "#darkcomedy",
+   "#funeral",
+   "#comedy"
+  ],
+  "cover": [
+   "WHO",
+   "CRIED?"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   },
+   {
+    "name": "Fan",
+    "look": {
+     "kind": "woman",
+     "hair": "pigtails",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "pink",
+     "extras": []
+    }
+   },
+   {
+    "name": "Priest",
+    "look": {
+     "kind": "oldman",
+     "hair": "short",
+     "hair_color": "grey",
+     "skin": "brown",
+     "outfit": "black",
+     "extras": [
+      "glasses"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "I'm faking my death to see who really loves me.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "neutral",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "faking",
+     "text": "FAKE DEATH",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "not looking up",
+    "offscreen": false,
+    "text": "Can you fake it somewhere quieter?",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Who would like to say a few words about Doug?",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "left",
+      "expr": "smile",
+      "pose": "hang"
+     },
+     {
+      "name": "Priest",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "hang"
+     },
+     {
+      "name": "Tyler",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Priest",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "words",
+     "text": "ANYONE?",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Pass. But I'm streaming this.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Tyler",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "phone"
+     }
+    ],
+    "speaker": "Tyler",
+    "cam": "close",
+    "focus": "Tyler",
+    "pop": {
+     "word": "streaming",
+     "text": "LIVE",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "blissful",
+    "offscreen": false,
+    "text": "I'll just say one word. Finally. Quiet.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "relief",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": {
+     "word": "quiet",
+     "text": "PEACE",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "I'll speak. Douglas was born ugly and worked hard to stay that way.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Fan",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "ugly",
+     "text": "ROASTED",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "cheer",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Encore! Do the bit about his job!",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Fan",
+      "slot": "center",
+      "expr": "laugh",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Fan",
+    "cam": "close",
+    "focus": "Fan",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Mom! I'm alive! And that's not funny!",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "up"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "alive",
+     "text": "ALIVE?!",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "whoosh",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Sit down, Douglas. I'm booked for three more funerals.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "booked",
+     "text": "ON TOUR",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ }
+}

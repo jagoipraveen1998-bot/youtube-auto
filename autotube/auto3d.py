@@ -5,6 +5,7 @@ which place, who stands where, faces, hands, who talks, the camera, a word that 
 horror3d/stories/auto/story.js turns that plan into the 3D film (grandpa-radio look), sound.py into its sound.
 Everything is checked and forced into the vocabulary here, so the render can never break on a bad answer."""
 import json
+from pathlib import Path
 import random
 import re
 import time
@@ -299,6 +300,15 @@ def stage_script(cfg: dict, script: dict) -> dict:
     raise RuntimeError(f"could not stage {script['id']}: {last}")
 
 
+def _premise(n: int):
+    """The next premise from horror/ideas/real_life_premises.json, in turn."""
+    try:
+        ps = json.loads((Path(__file__).resolve().parents[1] / "horror" / "ideas" / "real_life_premises.json").read_text())["premises"]
+        return ps[n % len(ps)] if ps else None
+    except Exception:
+        return None
+
+
 def write_auto(cfg: dict, used: list[str]) -> dict:
     """Write and stage today's comedy; returns a story ready for the 3D 'auto' set."""
     from google import genai
@@ -310,6 +320,11 @@ def write_auto(cfg: dict, used: list[str]) -> dict:
                            places=", ".join(f"{k} ({v})" for k, v in PLACES.items()), exprs="|".join(EXPRS), poses="|".join(POSES),
                            icons="|".join(ICONS), sfx="|".join(SFX), kinds="|".join(KINDS), hairs="|".join(HAIRS),
                            hairc="|".join(HAIRC), skins="|".join(SKINS), colors="|".join(COLORS), extras=", ".join(EXTRAS))
+    seed = _premise(len(done))
+    if seed:                                  # a real-life situation (Quora/Reddit-style threads), rewritten for the family
+        prompt += ("\n\nTODAY'S PREMISE (a situation taken from real people's stories online; keep only the situation and write every "
+                   "line fresh for our family, never copying anyone's words): " + seed["premise"])
+        log(f"Premise: {seed['id']}")
     models = pick_models(client, cfg.get("ai", {}).get("gemini_model", "auto"))
     models = models + [m for m in ("gemini-2.5-flash", "gemini-flash-latest") if m not in models]
     models = [m for m in models if "lite" not in m]          # the lite models write weak jokes: if the big ones are busy, wait for the next hour

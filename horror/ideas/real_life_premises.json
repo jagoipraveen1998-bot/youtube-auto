@@ -1,0 +1,25 @@
+{
+  "about": "Premises for Bunkley dark-comedy Shorts, taken from the kinds of real-life questions people answer on Quora and Reddit (weirdest funeral, craziest will, wildest thing a grandparent revealed, dumbest thing a dad did). Only the situation is kept; every line is written fresh for our characters. Never copy anyone's answer, names or details. Collected 6 Dec 2026.",
+  "premises": [
+    {"id": "wrong-body", "theme": "funeral", "premise": "The funeral home puts the wrong man in Grandpa's coffin. Doug gives a tearful eulogy and never notices; Grandma does, and lets him finish."},
+    {"id": "wrong-funeral", "theme": "funeral", "premise": "Running late, Doug walks into the wrong funeral, gives a heartfelt speech about a stranger, and gets named in the stranger's will."},
+    {"id": "own-eulogy", "theme": "funeral", "premise": "Grandpa recorded his own eulogy. At the funeral it plays every family secret out loud, one per person."},
+    {"id": "ashes-stream", "theme": "funeral", "premise": "Tyler livestreams scattering Great-Uncle Morty's ashes. The wind turns. Morty ends up on everyone, and on the stream."},
+    {"id": "grave-fall", "theme": "funeral", "premise": "Officer Mike falls into the open grave mid-service. Doug, in a hurry to get to the buffet, keeps shovelling."},
+    {"id": "no-eulogy", "theme": "funeral", "premise": "Doug fakes his death to see who cries. Nobody will give his eulogy, so Grandma does a roast and it gets a standing ovation."},
+    {"id": "lawnmower-back", "theme": "funeral", "premise": "At Doug's (fake) funeral, Mr Pruitt asks the grieving family to return his lawnmower first."},
+    {"id": "birthday-coffin", "theme": "funeral", "premise": "Tyler's birthday party and Grandma's 'farewell' fall on the same day in the same room. The cake and the coffin get mixed up."},
+    {"id": "manure-will", "theme": "will", "premise": "Great-Uncle Morty's will leaves Rita his mansion and Doug a manure spreader. With a note: 'You know why.'"},
+    {"id": "parrot-clause", "theme": "will", "premise": "Doug inherits a house only for as long as Morty's parrot lives. The parrot is 90, and it is not dying."},
+    {"id": "pizza-heir", "theme": "will", "premise": "Grandma leaves everything to the pizza delivery guy, because he was the only one who ever rang the doorbell."},
+    {"id": "phone-book", "theme": "will", "premise": "Grandma picks her heirs at random from the phone book. The Bunkleys are not in the phone book."},
+    {"id": "shed-clause", "theme": "will", "premise": "Grandpa's will says Doug alone must clean out his shed. Inside: proof Grandpa had a second family, and they are much nicer."},
+    {"id": "chip-tube", "theme": "will", "premise": "Doug wants to be buried in a family-size crisps tube. The family's only argument is which flavour."},
+    {"id": "town-heir", "theme": "will", "premise": "Doug inherits an entire tiny town with three residents. He becomes mayor and immediately taxes himself into poverty."},
+    {"id": "dog-heir", "theme": "will", "premise": "Mr Pruitt's dog inherits two million dollars. Doug tries to get the dog to adopt him."},
+    {"id": "secret-brother", "theme": "secret", "premise": "Grandma's will reveals a secret son. It is Mr Pruitt. He is now Doug's brother, and older, and richer."},
+    {"id": "grandma-heist", "theme": "secret", "premise": "At dinner Grandma casually mentions she robbed a bank in 1971. Officer Mike, at the table, reopens the case."},
+    {"id": "find-my-phone", "theme": "dad", "premise": "Doug calls the police to report his phone stolen, using his phone. Officer Mike stays on the line, enjoying it."},
+    {"id": "raw-salad", "theme": "dad", "premise": "Doug makes potato salad with raw potatoes 'because it's a salad' and enters it in the town cook-off. It wins, out of fear."}
+  ]
+}

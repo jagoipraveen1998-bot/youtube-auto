@@ -71,7 +71,8 @@
     "bunkleys-cooking-show: Welcome to Kitchen Disaster! Today, Doug cooks his mother's recipe.",
     "bunkleys-life-coach: I'm a certified life coach now. The certificate came with a cereal.",
     "bunkleys-treasure-will: Great-Uncle Morty left a million dollars hidden in this house.",
-    "bunkleys-two-surprises: Happy anniversary, Rita. I have a surprise."
+    "bunkleys-two-surprises: Happy anniversary, Rita. I have a surprise.",
+    "bunkleys-fridge-advice: Doug. Put down the cheesecake."
   ],
   "videos": [
     {
@@ -632,6 +633,13 @@
       "video_id": "WefR08aW4Ws",
       "length": "41s",
       "instagram_id": "18441418873195445"
+    },
+    {
+      "date": "2026-12-06 08:57",
+      "title": "Our Fridge Started Giving Life Advice",
+      "video_id": "0VSgDJBgdaU",
+      "length": "33s",
+      "instagram_id": "18126602348320867"
     }
   ],
   "long_videos": [

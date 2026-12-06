@@ -1,0 +1,382 @@
+{
+ "id": "bunkleys-phone-book",
+ "title": "Grandma Picked Her Heirs From The Phone Book",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark",
+ "twist_line": 8,
+ "description": "Grandma is leaving her fortune to fifty strangers from the phone book. Doug has a plan. Grandma has a better one.",
+ "cta": "Tag a friend who'd forge a phone book",
+ "hashtags": [
+  "#darkcomedy",
+  "#inheritance",
+  "#comedy"
+ ],
+ "cover_text": [
+  "50",
+  "STRANGERS"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "written_by": "Claude, 6 Dec 2026 (batch 2, premises from real-life Q&A threads)",
+ "dialogue": true,
+ "lines": [
+  "I'm leaving my fortune to fifty strangers from the phone book.",
+  "We're in the phone book!",
+  "Not since you went unlisted to hide from your creditors.",
+  "Fine. I'll print a new phone book. Only Bunkleys.",
+  "Doug, why are you handing out phone books with only your name in them?",
+  "Community service.",
+  "And the first name drawn is... Douglas Bunkley!",
+  "Ma! I knew you loved me!",
+  "Congratulations. You've inherited Edna's debts. All of them."
+ ],
+ "plan": {
+  "title": "Grandma Picked Her Heirs From The Phone Book",
+  "description": "Grandma is leaving her fortune to fifty strangers from the phone book. Doug has a plan. Grandma has a better one.",
+  "cta": "Tag a friend who'd forge a phone book",
+  "hashtags": [
+   "#darkcomedy",
+   "#inheritance",
+   "#comedy"
+  ],
+  "cover": [
+   "50",
+   "STRANGERS"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Lawyer",
+    "look": {
+     "kind": "oldman",
+     "hair": "bald",
+     "hair_color": "grey",
+     "skin": "pale",
+     "outfit": "black",
+     "extras": [
+      "glasses",
+      "bowtie"
+     ]
+    }
+   },
+   {
+    "name": "Officer Mike",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "brown",
+     "outfit": "navy",
+     "extras": [
+      "cap",
+      "moustache"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "I'm leaving my fortune to fifty strangers from the phone book.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Doug",
+      "slot": "right",
+      "expr": "neutral",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "strangers",
+     "text": "50 STRANGERS",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "letter",
+     "near": "Grandma Edna"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "We're in the phone book!",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Not since you went unlisted to hide from your creditors.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "creditors",
+     "text": "BUSTED",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Fine. I'll print a new phone book. Only Bunkleys.",
+    "place": "kitchen",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "phone"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "print",
+     "text": "FRAUD?",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Doug, why are you handing out phone books with only your name in them?",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Officer Mike",
+    "cam": "wide",
+    "focus": null,
+    "pop": null,
+    "icon": {
+     "kind": "letter",
+     "near": "Doug"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "too quickly",
+    "offscreen": false,
+    "text": "Community service.",
+    "place": "street",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "And the first name drawn is... Douglas Bunkley!",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "point"
+     },
+     {
+      "name": "Lawyer",
+      "slot": "right",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Lawyer",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "douglas",
+     "text": "WINNER?!",
+     "color": "green"
+    },
+    "icon": null,
+    "sfx": "cheer",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Ma! I knew you loved me!",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Congratulations. You've inherited Edna's debts. All of them.",
+    "place": "living",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Lawyer",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "reach"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "right",
+      "expr": "laugh",
+      "pose": "up"
+     }
+    ],
+    "speaker": "Lawyer",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "debts",
+     "text": "DEBTS",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "letter",
+     "near": "Lawyer"
+    },
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ }
+}

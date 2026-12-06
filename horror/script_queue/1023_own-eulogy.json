@@ -1,0 +1,400 @@
+{
+ "id": "bunkleys-own-eulogy",
+ "title": "Grandpa Recorded His Own Eulogy. It Exposed Everyone",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark",
+ "twist_line": 9,
+ "description": "Grandpa Frank recorded his own eulogy. Since he was dead, he decided to be honest. About everyone.",
+ "cta": "Tag the family member with the most secrets",
+ "hashtags": [
+  "#darkcomedy",
+  "#family",
+  "#comedy"
+ ],
+ "cover_text": [
+  "GRANDPA'S",
+  "LAST WORDS"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "written_by": "Claude, 6 Dec 2026 (batch 2, premises from real-life Q&A threads)",
+ "dialogue": true,
+ "lines": [
+  "Frank asked us to play his eulogy. He recorded it himself.",
+  "Hello, family. Since I'm dead, I can finally be honest.",
+  "Douglas, I never lent you money. I paid you to leave.",
+  "That was a loan!",
+  "Rita, I know you married him for his car. He leased it.",
+  "It was leased?",
+  "And Edna, my love. I know about Pruitt.",
+  "That was one dance! In 1979!",
+  "Two dances. And he paid for both.",
+  "Enjoy the sandwiches. I licked all the egg ones."
+ ],
+ "plan": {
+  "title": "Grandpa Recorded His Own Eulogy. It Exposed Everyone",
+  "description": "Grandpa Frank recorded his own eulogy. Since he was dead, he decided to be honest. About everyone.",
+  "cta": "Tag the family member with the most secrets",
+  "hashtags": [
+   "#darkcomedy",
+   "#family",
+   "#comedy"
+  ],
+  "cover": [
+   "GRANDPA'S",
+   "LAST WORDS"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Mr Pruitt",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "tan",
+     "outfit": "navy",
+     "extras": [
+      "tie",
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Priest",
+    "look": {
+     "kind": "oldman",
+     "hair": "short",
+     "hair_color": "grey",
+     "skin": "brown",
+     "outfit": "black",
+     "extras": [
+      "glasses"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Frank asked us to play his eulogy. He recorded it himself.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Priest",
+      "slot": "left",
+      "expr": "neutral",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "neutral",
+      "pose": "hang"
+     },
+     {
+      "name": "Doug",
+      "slot": "right",
+      "expr": "grin",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Priest",
+    "cam": "wide",
+    "focus": null,
+    "pop": {
+     "word": "recorded",
+     "text": "HIT PLAY",
+     "color": "white"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "crackly old man on a recording",
+    "offscreen": false,
+    "text": "Hello, family. Since I'm dead, I can finally be honest.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "honest",
+     "text": "UH OH",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "crackly old man on a recording",
+    "offscreen": false,
+    "text": "Douglas, I never lent you money. I paid you to leave.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "leave",
+     "text": "OUCH",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "That was a loan!",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "pained",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "crackly old man on a recording",
+    "offscreen": false,
+    "text": "Rita, I know you married him for his car. He leased it.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": {
+     "word": "leased",
+     "text": "LEASED",
+     "color": "yellow"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "outraged",
+    "offscreen": false,
+    "text": "It was leased?",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Rita",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Rita",
+    "cam": "close",
+    "focus": "Rita",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "crackly old man on a recording",
+    "offscreen": false,
+    "text": "And Edna, my love. I know about Pruitt.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "pruitt",
+     "text": "PRUITT?!",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "That was one dance! In 1979!",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Mr Pruitt",
+      "slot": "center",
+      "expr": "nervous",
+      "pose": "cheek"
+     }
+    ],
+    "speaker": "Mr Pruitt",
+    "cam": "close",
+    "focus": "Mr Pruitt",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Two dances. And he paid for both.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "smug",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "both",
+     "text": "BOTH",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "crackly old man, delighted",
+    "offscreen": false,
+    "text": "Enjoy the sandwiches. I licked all the egg ones.",
+    "place": "graveyard",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "hang"
+     },
+     {
+      "name": "Mr Pruitt",
+      "slot": "right",
+      "expr": "dazed",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "narrator",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "egg",
+     "text": "DON'T EAT",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "cake",
+     "near": "Doug"
+    },
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ }
+}

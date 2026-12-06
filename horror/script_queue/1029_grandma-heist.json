@@ -1,0 +1,365 @@
+{
+ "id": "bunkleys-grandma-heist",
+ "title": "Grandma Robbed A Bank In 1971. The Cop Was At Dinner",
+ "approved": true,
+ "three_d": "auto",
+ "comedy": "dark",
+ "twist_line": 8,
+ "description": "Over dinner, Grandma casually mentions a bank robbery. Officer Mike is sitting right there. The case is still open.",
+ "cta": "Tag the grandma who's definitely hiding something",
+ "hashtags": [
+  "#darkcomedy",
+  "#grandma",
+  "#comedy"
+ ],
+ "cover_text": [
+  "GRANDMA",
+  "WANTED"
+ ],
+ "speed": 1.1,
+ "pace": "brisk",
+ "written_by": "Claude, 6 Dec 2026 (batch 2, premises from real-life Q&A threads)",
+ "dialogue": true,
+ "lines": [
+  "Pass the gravy. Did I ever tell you I robbed a bank in 1971?",
+  "Which bank, Edna?",
+  "First National. They never caught the woman in the nun costume.",
+  "That case is still open.",
+  "Ma's joking! She thinks she's in a movie!",
+  "Douglas, who do you think paid for your braces?",
+  "Doug, those braces make you an accessory.",
+  "I was four years old!",
+  "Arrest me, Michael. I've been robbing this family for years."
+ ],
+ "plan": {
+  "title": "Grandma Robbed A Bank In 1971. The Cop Was At Dinner",
+  "description": "Over dinner, Grandma casually mentions a bank robbery. Officer Mike is sitting right there. The case is still open.",
+  "cta": "Tag the grandma who's definitely hiding something",
+  "hashtags": [
+   "#darkcomedy",
+   "#grandma",
+   "#comedy"
+  ],
+  "cover": [
+   "GRANDMA",
+   "WANTED"
+  ],
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Rita",
+    "look": {
+     "kind": "woman",
+     "hair": "bun",
+     "hair_color": "ginger",
+     "skin": "light",
+     "outfit": "teal",
+     "extras": []
+    }
+   },
+   {
+    "name": "Officer Mike",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "black",
+     "skin": "brown",
+     "outfit": "navy",
+     "extras": [
+      "cap",
+      "moustache"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Pass the gravy. Did I ever tell you I robbed a bank in 1971?",
+    "place": "restaurant",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "grin",
+      "pose": "hang"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "up"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "neutral",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "robbed",
+     "text": "ROBBED?!",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": "slow, very interested",
+    "offscreen": false,
+    "text": "Which bank, Edna?",
+    "place": "restaurant",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Officer Mike",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Officer Mike",
+    "cam": "close",
+    "focus": "Officer Mike",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "First National. They never caught the woman in the nun costume.",
+    "place": "restaurant",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "smile",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "nun",
+     "text": "THE NUN",
+     "color": "pink"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "That case is still open.",
+    "place": "restaurant",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Officer Mike",
+      "slot": "center",
+      "expr": "stern",
+      "pose": "point"
+     }
+    ],
+    "speaker": "Officer Mike",
+    "cam": "close",
+    "focus": "Officer Mike",
+    "pop": null,
+    "icon": null,
+    "sfx": "sting",
+    "twist": false
+   },
+   {
+    "note": "fast",
+    "offscreen": false,
+    "text": "Ma's joking! She thinks she's in a movie!",
+    "place": "restaurant",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "cheek"
+     },
+     {
+      "name": "Rita",
+      "slot": "right",
+      "expr": "nervous",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "medium",
+    "focus": null,
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Douglas, who do you think paid for your braces?",
+    "place": "restaurant",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "grin",
+      "pose": "reach"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "pop": {
+     "word": "braces",
+     "text": "STOLEN BRACES",
+     "color": "yellow"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Grandma Edna"
+    },
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Doug, those braces make you an accessory.",
+    "place": "bank",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "left",
+      "expr": "nervous",
+      "pose": "hang"
+     },
+     {
+      "name": "Officer Mike",
+      "slot": "right",
+      "expr": "stern",
+      "pose": "hips"
+     }
+    ],
+    "speaker": "Officer Mike",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "accessory",
+     "text": "ACCESSORY",
+     "color": "red"
+    },
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "I was four years old!",
+    "place": "bank",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Doug",
+      "slot": "center",
+      "expr": "shock",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Doug",
+    "cam": "close",
+    "focus": "Doug",
+    "pop": null,
+    "icon": null,
+    "sfx": "none",
+    "twist": false
+   },
+   {
+    "note": null,
+    "offscreen": false,
+    "text": "Arrest me, Michael. I've been robbing this family for years.",
+    "place": "restaurant",
+    "light": "day",
+    "chars": [
+     {
+      "name": "Officer Mike",
+      "slot": "left",
+      "expr": "stern",
+      "pose": "reach"
+     },
+     {
+      "name": "Grandma Edna",
+      "slot": "center",
+      "expr": "laugh",
+      "pose": "up"
+     },
+     {
+      "name": "Doug",
+      "slot": "right",
+      "expr": "pained",
+      "pose": "hang"
+     }
+    ],
+    "speaker": "Grandma Edna",
+    "cam": "medium",
+    "focus": null,
+    "pop": {
+     "word": "years",
+     "text": "STILL ROBBING",
+     "color": "red"
+    },
+    "icon": {
+     "kind": "money",
+     "near": "Grandma Edna"
+    },
+    "sfx": "sting",
+    "twist": true
+   }
+  ],
+  "dialogue": true
+ }
+}

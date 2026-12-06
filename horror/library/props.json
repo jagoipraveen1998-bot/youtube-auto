@@ -355,6 +355,16 @@
    "h": 110,
    "kind": "animal",
    "prompt": "A tiny nocturnal primate with disproportionately massive glowing amber eyes and a completely unblinking, bewildered expression."
+  },
+  "creepy_pug": {
+   "h": 220,
+   "kind": "animal",
+   "prompt": "A stout, wheezing pug with bulging, mismatched eyes that perpetually stares into empty corners with comic dread."
+  },
+  "haunted_typewriter": {
+   "h": 160,
+   "kind": "object",
+   "prompt": "A dusty antique mechanical typewriter whose metallic keys clatter on their own to type nonsensical riddles onto rolled yellowed paper."
   }
  }
 }

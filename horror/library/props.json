@@ -365,6 +365,16 @@
    "h": 160,
    "kind": "object",
    "prompt": "A dusty antique mechanical typewriter whose metallic keys clatter on their own to type nonsensical riddles onto rolled yellowed paper."
+  },
+  "creepy_emu": {
+   "h": 520,
+   "kind": "animal",
+   "prompt": "A shaggy, gangly emu with giant unblinking orange eyes and a perpetually tilted neck that stares silently with unnerving comedic intensity."
+  },
+  "haunted_boombox": {
+   "h": 180,
+   "kind": "object",
+   "prompt": "A chunky silver 1980s dual-cassette boombox with glowing red equalizer bars, twitching radio antennas, and tape decks that randomly click open and shut on their own."
   }
  }
 }

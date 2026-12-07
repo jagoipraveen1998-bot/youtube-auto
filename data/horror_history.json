@@ -76,7 +76,8 @@
     "bunkleys-perfect-family: Win ten thousand dollars if you're the most perfect family!",
     "bunkleys-haunt-pruitt: Pruitt won't sell his house. So tonight, I haunt him.",
     "bunkleys-yogurt-powers: This yogurt expired in 2019. Let's find out why.",
-    "bunkleys-grandma-lamp: Douglas, I'm getting married. To this lamp."
+    "bunkleys-grandma-lamp: Douglas, I'm getting married. To this lamp.",
+    "bunkleys-ai-family: I downloaded an AI family. It has five stars."
   ],
   "videos": [
     {
@@ -672,6 +673,13 @@
       "video_id": "LGjASChHGP8",
       "length": "30s",
       "instagram_id": "17946078504386038"
+    },
+    {
+      "date": "2026-12-07 23:59",
+      "title": "My Mom Replaced Us With An AI",
+      "video_id": "TFzlgLvsOtQ",
+      "length": "30s",
+      "instagram_id": "17915017245309272"
     }
   ],
   "long_videos": [

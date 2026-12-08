@@ -375,6 +375,16 @@
    "h": 180,
    "kind": "object",
    "prompt": "A chunky silver 1980s dual-cassette boombox with glowing red equalizer bars, twitching radio antennas, and tape decks that randomly click open and shut on their own."
+  },
+  "haunted_accordion": {
+   "h": 280,
+   "kind": "object",
+   "prompt": "A dusty black-and-gold antique accordion that hovers in mid-air while squeezing and expanding on its own."
+  },
+  "creepy_chupacabra": {
+   "h": 260,
+   "kind": "animal",
+   "prompt": "A tiny hairless blue-grey creature with giant glowing yellow eyes, floppy bat ears, and a goofy overbite displaying two tiny fangs."
   }
  }
 }

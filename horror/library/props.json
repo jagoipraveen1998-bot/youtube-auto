@@ -385,6 +385,16 @@
    "h": 260,
    "kind": "animal",
    "prompt": "A tiny hairless blue-grey creature with giant glowing yellow eyes, floppy bat ears, and a goofy overbite displaying two tiny fangs."
+  },
+  "haunted_unicycle": {
+   "h": 410,
+   "kind": "vehicle",
+   "prompt": "A rusty vintage unicycle with squeaky chrome pedals that balances and rolls entirely on its own with a faint spectral glow."
+  },
+  "creepy_tarantula": {
+   "h": 130,
+   "kind": "animal",
+   "prompt": "An unnaturally large hairy tarantula with glowing amber eyes wearing a cheerful polka-dot party hat."
   }
  }
 }

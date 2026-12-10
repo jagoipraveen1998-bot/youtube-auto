@@ -395,6 +395,16 @@
    "h": 130,
    "kind": "animal",
    "prompt": "An unnaturally large hairy tarantula with glowing amber eyes wearing a cheerful polka-dot party hat."
+  },
+  "creepy_anteater": {
+   "h": 220,
+   "kind": "animal",
+   "prompt": "A scruffy anteater with a bizarrely elongated curved snout, massive hooked claws, and blank bead-like eyes that face in two slightly different directions."
+  },
+  "haunted_disco_ball": {
+   "h": 160,
+   "kind": "object",
+   "prompt": "A cracked mirrored disco ball hanging from a rusty chain that slowly spins by itself, projecting eerie lilac flecks of light across the room."
   }
  }
 }

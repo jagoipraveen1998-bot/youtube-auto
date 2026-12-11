@@ -405,6 +405,16 @@
    "h": 160,
    "kind": "object",
    "prompt": "A cracked mirrored disco ball hanging from a rusty chain that slowly spins by itself, projecting eerie lilac flecks of light across the room."
+  },
+  "creepy_axolotl": {
+   "h": 120,
+   "kind": "animal",
+   "prompt": "A pale pink aquatic salamander with glowing translucent gills and an unnervingly wide, human-like smile."
+  },
+  "haunted_rotary_phone": {
+   "h": 220,
+   "kind": "object",
+   "prompt": "A vintage heavy black rotary desk telephone with glowing red dial numbers and an eerie floating receiver."
   }
  }
 }

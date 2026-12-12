@@ -415,6 +415,16 @@
    "h": 220,
    "kind": "object",
    "prompt": "A vintage heavy black rotary desk telephone with glowing red dial numbers and an eerie floating receiver."
+  },
+  "haunted_metronome": {
+   "h": 95,
+   "kind": "object",
+   "prompt": "A triangular antique mahogany metronome with a crooked brass pendulum that twitches erratically off-beat while glowing with a faint ghostly shimmer."
+  },
+  "creepy_vulture": {
+   "h": 210,
+   "kind": "animal",
+   "prompt": "A hunched, scruffy black cartoon vulture with ruffled feathers, skinny pink neck, and enormous unblinking yellow eyes that awkwardly tilt from side to side."
   }
  }
 }

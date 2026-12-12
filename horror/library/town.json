@@ -81,6 +81,8 @@
   "aviary_fog_day": "A towering rusted wire-mesh dome overgrown with tangled dead vines and choked with pale grey fog, where empty wooden perches sway gently in the chill daylight breeze.",
   "auto_repair_garage_night": "A shadowy mechanic shop where an old sedan hovers overhead on squeaking hydraulic lifts under the sickly yellow glare of dangling caged inspection lamps.",
   "storage_facility_night": "An eerie indoor corridor of identical metal storage doors painted bright orange, illuminated by a flickering fluorescent tube light casting pale green shadows.",
-  "wind_turbine_field_fog_day": "A vast foggy field where giant white wind turbine blades slowly spin and disappear into low gray clouds under dim daytime light."
+  "wind_turbine_field_fog_day": "A vast foggy field where giant white wind turbine blades slowly spin and disappear into low gray clouds under dim daytime light.",
+  "puppet_workshop_night": "Wooden workbenches covered in half-carved marionettes, tangle of tangled strings, and chisels rest under a single swinging yellow lightbulb that casts nervous, jerking shadows across empty display shelves.",
+  "water_tower_platform_fog_night": "A narrow metal catwalk with safety rails encircling a giant rusted tank high above the town, engulfed in swirling pale mist under cold ambient moonlight."
  }
 }

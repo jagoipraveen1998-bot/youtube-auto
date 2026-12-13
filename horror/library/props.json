@@ -425,6 +425,16 @@
    "h": 210,
    "kind": "animal",
    "prompt": "A hunched, scruffy black cartoon vulture with ruffled feathers, skinny pink neck, and enormous unblinking yellow eyes that awkwardly tilt from side to side."
+  },
+  "haunted_snow_globe": {
+   "h": 65,
+   "kind": "object",
+   "prompt": "A heavy glass snow globe filled with murky purple fluid, swirling silver glitter, and tiny ghostly silhouettes that tap gently against the glass."
+  },
+  "creepy_platypus": {
+   "h": 95,
+   "kind": "animal",
+   "prompt": "An eerily deadpan platypus with damp brown fur, a rubbery bill, and wide unblinking eyes that seem to judge everyone in the room."
   }
  }
 }

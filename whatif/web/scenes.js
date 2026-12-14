@@ -374,10 +374,56 @@ const EXTRA = {
     deer(lerp(-150, 620, ease(S.p)), 1280, 1.2, S.lt * 7);
   }, { cam: { z0: 1.0, z1: 1.1 } }),
 };
-const ORDER = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 'x10', 10, 11, 12, 'x14', 'x15', 'x16', 13, 14, 15, 'x20', 16, 'x22', 17, 18, 19, 20, 'x27', 21, 22, 'x30', 23];
-export const SCENES = ORDER.map((o) => (typeof o === 'string' ? EXTRA[o.slice(1)] : BASE[o]));
+
+// ---------- TV show, NASA, movie ----------
+function screen(S, title, sub) {   // a glowing screen with a title card: no film imagery, just the name
+  const c = g(); c.fillStyle = '#05070d'; c.fillRect(0, 0, W, H);
+  c.fillStyle = '#1a2236'; rr(90, 330, 900, 560, 30); c.fill(); c.fillStyle = '#0b1020'; rr(120, 360, 840, 500, 18); c.fill();
+  c.save(); c.globalAlpha = 0.12; for (let k = 0; k < 40; k++) { c.fillStyle = '#fff'; c.fillRect(120 + rnd(S.f + k) * 840, 360 + rnd(S.f * 3 + k) * 500, 30, 2); } c.restore();
+  text(title, W / 2, 560, 92, COL.white, { stroke: 10 }); if (sub) text(sub, W / 2, 680, 44, COL.dim);
+  c.fillStyle = '#1a2236'; c.fillRect(500, 890, 80, 60); c.fillRect(380, 945, 320, 20);
+}
+function monkey(x, y, s) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#8a5a3a';
+  c.beginPath(); c.ellipse(0, -60, 34, 44, 0, 0, 7); c.fill(); c.beginPath(); c.arc(0, -125, 30, 0, 7); c.fill();
+  c.fillStyle = '#e8c9a8'; c.beginPath(); c.arc(0, -120, 19, 0, 7); c.fill(); c.fillStyle = '#8a5a3a'; c.beginPath(); c.arc(-30, -130, 12, 0, 7); c.arc(30, -130, 12, 0, 7); c.fill();
+  c.strokeStyle = '#8a5a3a'; c.lineWidth = 9; c.lineCap = 'round'; c.beginPath(); c.moveTo(25, -40); c.quadraticCurveTo(90, -30, 70, -110); c.stroke(); c.restore(); }
+function helmet(x, y, s, col) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#e9eef7'; c.beginPath(); c.arc(0, 0, 50, 0, 7); c.fill();
+  c.fillStyle = col; rr(-36, -24, 72, 44, 20); c.fill(); c.fillStyle = 'rgba(255,255,255,0.4)'; rr(-26, -18, 22, 12, 6); c.fill(); c.restore(); }
+const MORE = {
+  // Hollywood already imagined this. In the TV show Y: The Last Man, only one man and his pet monkey survive.
+  A: Object.assign((c, S) => {
+    if (after(S, 12) < 0) { screen(S, 'Y: THE LAST MAN', 'TV SERIES · 2021'); stamp('ALREADY A TV SHOW', W / 2, 1060, 58, COL.amber, S.lt, S.wt(1), -0.05); return; }
+    stars(13, 50); ground(1150);
+    for (let k = 0; k < 9; k++) person(90 + k * 120, 1150, 170, COL.woman, true, { a: 0.55 });
+    const p = back(pin(S, 13, 0.35)); person(470, 1150, 380 * p, COL.man, false); monkey(640, 1150, 1.3 * back(pin(S, 18, 0.35)));
+    stamp('THE LAST MAN', W / 2, 560, 90, COL.man, S.lt, S.wt(14));
+  }, { cam: { z0: 1.0, z1: 1.07 } }),
+  // Even NASA. Nearly nine in ten people who have ever flown to space are men. Every person who ever walked on the Moon was a man.
+  B: Object.assign((c, S) => {
+    stars(55, 140);
+    if (after(S, 15) < 0) {
+      c.fillStyle = '#2e6fd0'; c.beginPath(); c.arc(W / 2, 2350, 1250, 0, 7); c.fill(); c.strokeStyle = 'rgba(140,200,255,0.6)'; c.lineWidth = 18; c.stroke();
+      text('NASA', W / 2, 360, 120, COL.white, { stroke: 12, a: pin(S, 1, 0.25) });
+      for (let k = 0; k < 10; k++) { const pp = pin(S, 3, 0.25, k * 0.05); if (pp <= 0) continue; helmet(150 + (k % 5) * 195, 640 + Math.floor(k / 5) * 190, 1.1 * back(pp), k === 7 ? COL.woman : COL.man); }
+      text('9 IN 10 ASTRONAUTS: MEN', W / 2, 1050, 54, COL.white, { stroke: 8, a: pin(S, 12) }); return; }
+    c.fillStyle = '#d9dde6'; c.beginPath(); c.arc(W / 2, 700, 300, 0, 7); c.fill(); c.fillStyle = '#b9bfcc';
+    [[-120, -80, 50], [90, 60, 70], [40, -150, 30], [-60, 140, 40], [150, -60, 25]].forEach(([x, y, r]) => { c.beginPath(); c.arc(W / 2 + x, 700 + y, r, 0, 7); c.fill(); });
+    for (let k = 0; k < 12; k++) { const pp = pin(S, 19, 0.2, k * 0.06); if (pp <= 0) continue; helmet(130 + (k % 6) * 164, 1110 + Math.floor(k / 6) * 140, 0.85 * back(pp), COL.man); }
+    stamp('12 OF 12: MEN', W / 2, 700, 90, COL.amber, S.lt, S.wt(25));
+  }, { cam: { z0: 1.0, z1: 1.06 } }),
+  // It's the movie Children of Men, where no baby is born for eighteen years. That movie is set in twenty twenty-seven. Next year.
+  C: Object.assign((c, S) => {
+    if (after(S, 14) < 0) { screen(S, 'CHILDREN OF MEN', 'MOVIE · 2006'); if (after(S, 7) > 0) { cot(W / 2, 1150, 1.6); text('0 BABIES · 18 YEARS', W / 2, 1300, 56, COL.red, { stroke: 8, a: pin(S, 12) }); } return; }
+    const yr = after(S, 19) < 0 ? 2006 : Math.round(lerp(2006, 2027, ease(after(S, 19) / 0.7)));
+    c.fillStyle = '#e9eef7'; rr(290, 420, 500, 560, 30); c.fill(); c.fillStyle = COL.red; rr(290, 420, 500, 140, 30); c.fill(); c.fillRect(290, 500, 500, 60);
+    text('SET IN', W / 2, 490, 58, COL.white); text(String(yr), W / 2, 770, 170, '#0a0f1c');
+    stamp('NEXT YEAR', W / 2, 1120, 110, COL.red, S.lt, S.wt(21));
+  }, { cam: { z0: 1.0, z1: 1.08 }, shake: (S) => (after(S, 21) > 0 && after(S, 21) < 0.3 ? 0.6 : 0) }),
+};
+const ORDER = [0, 1, 2, 'yA', 3, 4, 5, 6, 'yB', 7, 8, 9, 'x10', 10, 11, 12, 'x14', 'x15', 'x16', 13, 14, 15, 'x20', 16, 'yC', 'x22', 17, 18, 19, 20, 'x27', 21, 22, 'x30', 23];
+export const SCENES = ORDER.map((o) => (typeof o !== 'string' ? BASE[o] : o[0] === 'x' ? EXTRA[o.slice(1)] : MORE[o.slice(1)]));
 const tc = (s) => { s = Math.max(0, Math.floor(s)); const h = Math.floor(s / 3600) % 24, m = Math.floor(s / 60) % 60, x = s % 60; return [h, m, x].map((v) => String(v).padStart(2, '0')).join(':'); };
-export const CLOCK = [
+const CLOCK0 = [
   (S) => (S.lt < S.wt(1) ? '23:59:59' : S.lt < S.wt(6) ? '00:00:00' : '00:00:01'),
   (S) => tc(1 + S.lt), (S) => tc(3 + S.lt),
   (S) => tc(60 + S.lt * 4), (S) => tc(80 + S.lt * 8), (S) => tc(120 + S.lt * 20), (S) => tc(240 + S.lt * 30),
@@ -389,3 +435,8 @@ export const CLOCK = [
   (S) => `YEAR ${Math.round(lerp(2040, 2100, ease(S.p)))}`, () => 'YEAR 2100', () => 'YEAR 2100',
   (S) => tc(86399 - Math.max(0, S.dur - S.lt)),
 ];
+
+CLOCK0.splice(3, 0, (S) => tc(5 + S.lt));
+CLOCK0.splice(8, 0, (S) => tc(420 + S.lt * 30));
+CLOCK0.splice(24, 0, () => 'YEAR 1');
+export const CLOCK = CLOCK0;

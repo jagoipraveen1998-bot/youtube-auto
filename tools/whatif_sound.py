@@ -4,11 +4,18 @@ import numpy as np
 from scipy.io import wavfile
 
 SR = 48000
-# word hits per line (index into the line's words); 'end' = after the line's last word
-HITS = {0: [6], 1: [2, 4], 2: [12], 3: [2], 4: [4], 5: [10], 7: [5], 8: [4], 9: [1], 10: [4, 7, 9], 11: [4], 12: [0, 7], 13: [1],
-        15: [2, 14], 16: [7, 21], 18: [6], 20: [13], 21: [3], 24: [2], 25: [6], 26: [2], 28: [3]}
-NO_WHOOSH = {0, 17, 29, 31}
-TURN = 17          # "But that's not the scary part."
+# word hits per line, keyed by how the line starts (index into the line's words)
+HITS = {"At midnight": [6], "Four billion": [2, 4], "And by the end": [12], "Hollywood": [11, 18], "Minute one": [2], "Thousands": [4],
+        "Where a woman": [10], "Even NASA": [1, 3, 25], "Hour one": [5], "In the US": [4], "Something breaks": [1], "No power": [4, 7, 9],
+        "But hospitals": [4], "Ninety-three": [0, 7], "Crime falls": [1], "Day three": [2, 14], "Almost three": [7, 21],
+        "The world has": [6], "Women already": [13], "Then someone": [3], "It's the movie": [3, 20, 22], "In twenty eighteen": [2],
+        "Those mice": [6], "For humans": [2], "If the labs": [3]}
+NO_WHOOSH = ("At midnight", "But that's not", "And humans end", "So what happens")
+TURN = "But that's not"
+
+
+def _idx(spec, prefix):
+    return next(i for i, l in enumerate(spec["lines"]) if l.startswith(prefix))
 
 
 def _env(n, a=0.005, r=0.2):
@@ -44,7 +51,7 @@ def riser(dur):
     return np.sin(2 * np.pi * np.cumsum(f) / SR) * k ** 2 * 0.35
 
 
-def bed(total, lines, seed=3):
+def bed(total, lines, turn, seed=3):
     """A low drone and a pulsing bass on A minor; heavier after the turn; out for the turn itself."""
     n = int(SR * total); t = np.arange(n) / SR
     drone = (np.sin(2 * np.pi * 55 * t) + 0.5 * np.sin(2 * np.pi * 82.4 * t) + 0.25 * np.sin(2 * np.pi * 110.3 * t)) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.11 * t))
@@ -59,7 +66,7 @@ def bed(total, lines, seed=3):
     # gentle low-pass on the pulse
     from scipy.signal import lfilter
     y = lfilter([0.08], [1, -0.92], pulse)
-    turn_a, turn_b = lines[TURN]["a"], lines[TURN + 1]["a"]
+    turn_a, turn_b = lines[turn]["a"], lines[turn + 1]["a"]
     after = t > turn_b
     g_pulse = np.where(t < turn_a, 0.55 + 0.25 * (t / turn_a), np.where(after, 0.9, 0.0))
     g_drone = np.where((t >= turn_a) & ~after, 0.25, np.where(after, 0.55, 0.4))
@@ -78,7 +85,8 @@ def build(spec, lines, total, voice_wav, out_wav):
         v = np.interp(np.arange(0, len(v), sr / SR), np.arange(len(v)), v).astype(np.float32)
     n = int(SR * total)
     voice = np.zeros(n, np.float32); voice[:min(n, len(v))] = v[:n]
-    music = bed(total, lines)
+    turn = _idx(spec, TURN)
+    music = bed(total, lines, turn)
     # duck the bed under the voice
     hop = SR // 50; env = np.sqrt(np.convolve(voice ** 2, np.ones(hop) / hop, mode="same"))
     duck = 1 - 0.55 * np.clip(env / (env.max() * 0.3 + 1e-9), 0, 1)
@@ -92,17 +100,21 @@ def build(spec, lines, total, voice_wav, out_wav):
         m = min(len(x), n - i); fx[i:i + m] += x[:m] * gain
 
     for i, l in enumerate(lines):
-        if i and i not in NO_WHOOSH:
+        text = spec["lines"][i]
+        if i and not text.startswith(NO_WHOOSH):
             put(whoosh(rng), max(0, l["a"] - 0.2), 0.5)
-        for k in HITS.get(i, []):
-            w = l["words"][min(k, len(l["words"]) - 1)]
-            put(hit(rng), w[1], 0.55 if i == 10 else 0.8)
+        for pre, ks in HITS.items():
+            if text.startswith(pre):
+                for k in ks:
+                    w = l["words"][min(k, len(l["words"]) - 1)]
+                    put(hit(rng), w[1], 0.55 if pre == "No power" else 0.8)
     # riser into the turn, a beat of silence, then the boom on its last word
-    ta = lines[TURN]["a"]
+    ta = lines[turn]["a"]
     put(riser(2.2), ta - 2.2, 1.0)
-    put(hit(rng), lines[TURN]["words"][-1][2] + 0.05, 1.2)
+    put(hit(rng), lines[turn]["words"][-1][2] + 0.05, 1.2)
     # the clock: ticking under the opening, the clock line, and the ending
-    tick_spans = [(0, lines[3]["a"]), (lines[27]["a"], lines[28]["a"]), (lines[31]["a"], total)]
+    ck, end = _idx(spec, "And the clock"), _idx(spec, "So what happens")
+    tick_spans = [(0, lines[_idx(spec, "Minute one")]["a"]), (lines[ck]["a"], lines[ck + 1]["a"]), (lines[end]["a"], total)]
     for a, b in tick_spans:
         s = np.ceil(a)
         while s < b:

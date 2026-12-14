@@ -1,0 +1,130 @@
+{
+ "id": "whatif-boy",
+ "scenes": "boy",
+ "title": "The First Boy Born After Every Man Vanished",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a gripping documentary narrator, deep and calm but urgent, like a viral 'what if' explainer channel",
+  "style": "fast, punchy, confident documentary pace; short dramatic beats; every number lands hard; warm wonder on the first lines about the baby, a hushed tense drop on 'But there's a hidden problem.' and on 'And here's the strangest part.', thoughtful and quiet on the last full line. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Nine months after every man vanished, a baby boy is born. This is his story, and it's stranger than you think.",
+  "And the biggest danger isn't the one you'd expect.",
+  "Day one. He's the most famous baby in history. Billions of people watch him sleep.",
+  "His hospital has more guards than a president.",
+  "Then the fights start. Frozen sperm is now the most valuable thing on Earth.",
+  "Countries ration it. Some hold lotteries. Others hide their stockpiles.",
+  "But there's a hidden problem.",
+  "In real life, one Dutch sperm donor fathered more than five hundred children. A court had to stop him.",
+  "His children grow up afraid of falling for a half-sibling without knowing it.",
+  "Now imagine a whole generation coming from just a few thousand donors. Millions of half-siblings.",
+  "Every couple would need a DNA test before they marry.",
+  "Nature has a warning. Cheetahs went through a bottleneck like this thousands of years ago.",
+  "They're so alike that their bodies accept skin grafts from other cheetahs, like identical twins.",
+  "Less variety means one new disease could hit everyone at once.",
+  "Year eighteen. The first boys grow up. A few thousand young men, in a world of four billion women.",
+  "They were raised by women, taught by women, in a world rebuilt by women.",
+  "Nobody knows what kind of men they'll become. That's the real experiment.",
+  "And here's the strangest part. It has happened before.",
+  "Scientists found that about sixteen million men alive today may share one Y chromosome, likely from Genghis Khan.",
+  "A handful of men, millions of descendants. History could repeat.",
+  "After World War Two, the Soviet Union had eighteen million more women than men. It took decades to even out.",
+  "Here, it takes about three generations. Then boys and girls are born one to one again.",
+  "So humanity survives. But every person alive a hundred years from now comes from a few thousand men in a freezer.",
+  "Part four: what if every woman vanished instead? Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {
+   "Nine months": [
+    10
+   ],
+   "And the biggest": [
+    3
+   ],
+   "Day one": [
+    5,
+    9
+   ],
+   "His hospital": [
+    4
+   ],
+   "Then the fights": [
+    2,
+    10
+   ],
+   "Countries": [
+    1,
+    5,
+    7
+   ],
+   "In real life": [
+    11,
+    17
+   ],
+   "His children": [
+    9
+   ],
+   "Now imagine": [
+    10,
+    12
+   ],
+   "Every couple": [
+    5
+   ],
+   "Nature has": [
+    4,
+    8
+   ],
+   "They're so": [
+    13
+   ],
+   "Less variety": [
+    8
+   ],
+   "Year eighteen": [
+    4,
+    17
+   ],
+   "Nobody knows": [
+    10
+   ],
+   "Scientists found": [
+    5,
+    12,
+    16
+   ],
+   "A handful": [
+    4
+   ],
+   "After World": [
+    8,
+    16
+   ],
+   "Here, it": [
+    4,
+    12
+   ],
+   "So humanity": [
+    20
+   ]
+  },
+  "no_whoosh": [
+   "Nine months",
+   "But there's",
+   "And here's",
+   "Part four"
+  ],
+  "turn": "But there's",
+  "ticks": [
+   [
+    "Nine months",
+    "And the biggest"
+   ],
+   [
+    "Year eighteen",
+    "They were"
+   ]
+  ]
+ }
+}

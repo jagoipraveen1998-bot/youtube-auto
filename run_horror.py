@@ -219,7 +219,7 @@ def main():
         story["cast_call"] = True                 # Monday morning's Short invites viewers into a story
     seed = random.randint(0, 10_000)
     take = None
-    if not args.voice_file:
+    if not args.voice_file and not story.get("silent"):        # silent comedies need no voice at all
         # Praveen's rule: ONLY the storyteller voice. If it can't be had right now, nothing is uploaded:
         # the script stays first in the queue and the next run (03:07 / 08:07 / 14:07 UTC) tries again.
         take = None
@@ -252,7 +252,7 @@ def main():
             (out / "WAITING_FOR_VOICE").write_text(story.get("story_id", ""), encoding="utf-8")
             return
     video = None
-    if story.get("three_d") and take:            # this story has a 3D set: make it in 3D; any failure falls back to the drawn style
+    if story.get("three_d") and (take or story.get("silent")):            # this story has a 3D set: make it in 3D; any failure falls back to the drawn style
         try:
             from autotube import horror3d
             if args.phase == "prepare":           # the workflow renders the frames on several machines, then runs --phase finish

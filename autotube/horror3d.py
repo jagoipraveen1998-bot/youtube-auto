@@ -274,6 +274,14 @@ def make_short(story: dict, take: Path | None, work: Path, stage: str = "all"):
         if missing:
             raise RuntimeError(f"3D render incomplete: {len(missing)} of {total} frames missing")
         return _finish(story, work, src, name, shots, total, voice, frames)
+    if story.get("silent"):                      # pure physical comedy: no voice; each beat lasts what the gag needs
+        shots, t = [], 0.0
+        for b in story["beats"]:
+            a = int(round(t * FPS)); t += float(b["dur"])
+            shots.append({"a": a, "b": int(round(t * FPS)) - 1, "beat": a + 2, "said": int(round(t * FPS)) - 1, "words": []})
+        total = int(round((t + (3.4 if story.get("cta") else TAIL)) * FPS)); shots[-1]["b"] = total - 1
+        voice = np.zeros(int(total / FPS * ha.SR))
+        return _prepare_3d(story, work, src, name, shots, total, voice, frames, web, state, stage)
     if story.get("speed") and take:              # a faster read (e.g. 1.1x): same pitch, the whole film follows the voice
         fast = work / "take_fast.wav"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(take), "-filter:a", f"atempo={float(story['speed'])}", str(fast)], check=True)
@@ -284,6 +292,10 @@ def make_short(story: dict, take: Path | None, work: Path, stage: str = "all"):
     for s, t in zip(shots, timing):
         s["said"] = int(round(t["end"] * FPS))
     _word_frames(story, take, shots, timing, voice)
+    return _prepare_3d(story, work, src, name, shots, total, voice, frames, web, state, stage)
+
+
+def _prepare_3d(story, work, src, name, shots, total, voice, frames, web, state, stage):
     need = int((src / "LINES").read_text().strip()) if (src / "LINES").exists() else len(shots)
     if len(shots) != need:
         raise ValueError(f"the 3D set '{name}' was built for {need} lines but the script has {len(shots)}")

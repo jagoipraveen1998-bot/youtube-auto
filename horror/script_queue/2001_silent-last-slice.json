@@ -1,0 +1,897 @@
+{
+ "id": "silent-last-slice",
+ "title": "The Last Slice of Cake (No Words Needed)",
+ "approved": false,
+ "three_d": "auto",
+ "comedy": "silent",
+ "description": "Midnight. One slice of cake left. Grandma is watching. Doug is not smart.",
+ "cta": "Tag the friend who always steals the last slice",
+ "hashtags": [
+  "#comedy",
+  "#cartoon",
+  "#nowords"
+ ],
+ "cover_text": [
+  "THE LAST",
+  "SLICE"
+ ],
+ "cover_offset": 50,
+ "written_by": "Claude, 14 Dec 2026 (silent comedy)",
+ "lines": [],
+ "plan": {
+  "silent": true,
+  "title": "The Last Slice of Cake (No Words Needed)",
+  "cast": [
+   {
+    "name": "Doug",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "mustard",
+     "extras": [
+      "stout",
+      "moustache"
+     ]
+    }
+   },
+   {
+    "name": "Grandma Edna",
+    "look": {
+     "kind": "oldwoman",
+     "hair": "bun",
+     "hair_color": "white",
+     "skin": "light",
+     "outfit": "purple",
+     "extras": [
+      "glasses"
+     ]
+    }
+   },
+   {
+    "name": "Officer Mike",
+    "look": {
+     "kind": "man",
+     "hair": "short",
+     "hair_color": "brown",
+     "skin": "light",
+     "outfit": "blue",
+     "extras": []
+    }
+   },
+   {
+    "name": "Tyler",
+    "look": {
+     "kind": "boy",
+     "hair": "short",
+     "hair_color": "blonde",
+     "skin": "light",
+     "outfit": "red",
+     "extras": [
+      "cap"
+     ]
+    }
+   }
+  ],
+  "lines": [
+   {
+    "place": "kitchen",
+    "light": "night",
+    "cam": "wide",
+    "dur": 3.2,
+    "chars": [
+     {
+      "name": "Doug",
+      "keys": [
+       [
+        0,
+        -2.8,
+        -1.5
+       ],
+       [
+        2.8,
+        -0.7,
+        -1.5
+       ]
+      ],
+      "act": "tiptoe",
+      "expr": "grin",
+      "pose": "hold",
+      "looks": [
+       [
+        0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "props": [
+     {
+      "icon": "cake",
+      "keys": [
+       [
+        0,
+        0.7,
+        0.95,
+        -2.95
+       ]
+      ],
+      "s": 0.24
+     }
+    ],
+    "pops": [
+     [
+      2.2,
+      "LAST SLICE",
+      "pink",
+      0.7,
+      1.6
+     ]
+    ],
+    "sfx": [
+     [
+      0.2,
+      "tiptoe"
+     ],
+     [
+      1.1,
+      "tiptoe"
+     ],
+     [
+      2.0,
+      "tiptoe"
+     ]
+    ]
+   },
+   {
+    "place": "kitchen",
+    "light": "night",
+    "cam": "close",
+    "focus": "Doug",
+    "dur": 1.8,
+    "chars": [
+     {
+      "name": "Doug",
+      "keys": [
+       [
+        0,
+        -0.7,
+        -1.5
+       ]
+      ],
+      "expr": "smug",
+      "pose": "reach",
+      "looks": [
+       [
+        0,
+        0.7
+       ]
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      0.7,
+      "gulp"
+     ]
+    ]
+   },
+   {
+    "place": "kitchen",
+    "light": "night",
+    "cam": "medium",
+    "dur": 2.8,
+    "chars": [
+     {
+      "name": "Doug",
+      "keys": [
+       [
+        0,
+        -0.7,
+        -1.5
+       ],
+       [
+        1.0,
+        -0.1,
+        -1.5
+       ],
+       [
+        1.25,
+        -0.1,
+        -1.5,
+        0.0
+       ],
+       [
+        1.45,
+        -0.1,
+        -1.5,
+        0.45
+       ],
+       [
+        1.75,
+        -0.3,
+        -1.5,
+        0.0
+       ]
+      ],
+      "act": "tiptoe",
+      "exprs": [
+       [
+        0,
+        "grin"
+       ],
+       [
+        1.25,
+        "shock"
+       ]
+      ],
+      "poses": [
+       [
+        0,
+        "reach"
+       ],
+       [
+        1.25,
+        "cheek"
+       ]
+      ],
+      "looks": [
+       [
+        1.25,
+        0.6
+       ]
+      ]
+     },
+     {
+      "name": "Grandma Edna",
+      "keys": [
+       [
+        0,
+        3.6,
+        -1.6
+       ],
+       [
+        1.0,
+        3.6,
+        -1.6
+       ],
+       [
+        1.22,
+        0.9,
+        -1.6
+       ]
+      ],
+      "act": "run",
+      "exprs": [
+       [
+        0,
+        "stern"
+       ]
+      ],
+      "pose": "hips",
+      "looks": [
+       [
+        1.3,
+        -0.6
+       ]
+      ]
+     }
+    ],
+    "props": [
+     {
+      "icon": "cake",
+      "keys": [
+       [
+        0,
+        0.7,
+        0.95,
+        -2.95
+       ]
+      ],
+      "s": 0.24
+     }
+    ],
+    "sfx": [
+     [
+      1.05,
+      "zip"
+     ],
+     [
+      1.25,
+      "boing"
+     ]
+    ],
+    "hush": [
+     [
+      1.3,
+      2.8
+     ]
+    ]
+   },
+   {
+    "place": "kitchen",
+    "light": "night",
+    "cam": "close",
+    "focus": "Grandma Edna",
+    "dur": 2.4,
+    "chars": [
+     {
+      "name": "Grandma Edna",
+      "keys": [
+       [
+        0,
+        0.9,
+        -1.6
+       ]
+      ],
+      "expr": "stern",
+      "poses": [
+       [
+        0,
+        "hips"
+       ],
+       [
+        0.7,
+        "point"
+       ]
+      ],
+      "looks": [
+       [
+        0,
+        -0.6
+       ]
+      ]
+     }
+    ],
+    "sfx": [
+     [
+      0.7,
+      "sting"
+     ]
+    ],
+    "hush": [
+     [
+      0,
+      2.4
+     ]
+    ]
+   },
+   {
+    "place": "kitchen",
+    "light": "night",
+    "cam": "medium",
+    "dur": 4.0,
+    "chars": [
+     {
+      "name": "Doug",
+      "keys": [
+       [
+        0,
+        -0.2,
+        -1.5
+       ],
+       [
+        1.4,
+        -1.2,
+        -1.5
+       ],
+       [
+        1.9,
+        -1.2,
+        -1.5
+       ],
+       [
+        2.2,
+        -1.2,
+        -1.5
+       ],
+       [
+        3.6,
+        0.1,
+        -1.5
+       ]
+      ],
+      "act": "sneak",
+      "exprs": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        1.9,
+        "grin"
+       ]
+      ],
+      "poses": [
+       [
+        0,
+        "hang"
+       ],
+       [
+        2.2,
+        "reach"
+       ]
+      ],
+      "looks": [
+       [
+        1.5,
+        0.8
+       ]
+      ]
+     },
+     {
+      "name": "Grandma Edna",
+      "keys": [
+       [
+        0,
+        0.9,
+        -1.6
+       ],
+       [
+        1.6,
+        0.9,
+        -1.6
+       ],
+       [
+        1.8,
+        3.8,
+        -1.6
+       ]
+      ],
+      "act": "run",
+      "expr": "stern",
+      "pose": "point",
+      "looks": [
+       [
+        0,
+        -0.6
+       ]
+      ]
+     }
+    ],
+    "props": [
+     {
+      "icon": "cake",
+      "keys": [
+       [
+        0,
+        0.7,
+        0.95,
+        -2.95
+       ]
+      ],
+      "s": 0.24
+     }
+    ],
+    "pops": [
+     [
+      0.4,
+      "♪ ♪",
+      "yellow",
+      -0.6,
+      1.6
+     ]
+    ],
+    "sfx": [
+     [
+      1.62,
+      "zip"
+     ],
+     [
+      3.0,
+      "tiptoe"
+     ]
+    ]
+   },
+   {
+    "place": "kitchen",
+    "light": "night",
+    "cam": "medium",
+    "dur": 3.4,
+    "chars": [
+     {
+      "name": "Doug",
+      "keys": [
+       [
+        0,
+        0.1,
+        -1.5
+       ],
+       [
+        0.6,
+        0.1,
+        -1.5
+       ],
+       [
+        1.1,
+        -0.5,
+        -1.4
+       ],
+       [
+        1.35,
+        -0.65,
+        -1.4,
+        0.25
+       ],
+       [
+        1.7,
+        -0.8,
+        -1.4,
+        0.0
+       ]
+      ],
+      "act": "run",
+      "exprs": [
+       [
+        0,
+        "laugh"
+       ],
+       [
+        1.1,
+        "shock"
+       ],
+       [
+        1.7,
+        "dazed"
+       ]
+      ],
+      "poses": [
+       [
+        0,
+        "reach"
+       ],
+       [
+        0.45,
+        "hold"
+       ],
+       [
+        1.1,
+        "up"
+       ]
+      ],
+      "roll": [
+       [
+        1.1,
+        0
+       ],
+       [
+        1.6,
+        85
+       ]
+      ]
+     }
+    ],
+    "props": [
+     {
+      "icon": "cake",
+      "keys": [
+       [
+        0,
+        0.7,
+        0.95,
+        -2.95
+       ],
+       [
+        0.45,
+        0.35,
+        0.95,
+        -1.35
+       ],
+       [
+        0.6,
+        0.35,
+        0.95,
+        -1.35
+       ],
+       [
+        1.1,
+        -0.6,
+        1.05,
+        -1.3
+       ],
+       [
+        1.5,
+        0.6,
+        2.3,
+        -1.3
+       ],
+       [
+        1.9,
+        2.4,
+        2.2,
+        -1.3
+       ],
+       [
+        2.3,
+        4.4,
+        1.6,
+        -1.3
+       ]
+      ],
+      "s": 0.24,
+      "spin": 9
+     }
+    ],
+    "pops": [
+     [
+      1.15,
+      "WHOOPS",
+      "yellow",
+      -0.3,
+      1.2
+     ]
+    ],
+    "sfx": [
+     [
+      1.05,
+      "slide_up"
+     ],
+     [
+      1.65,
+      "crash"
+     ]
+    ]
+   },
+   {
+    "place": "kitchen",
+    "light": "night",
+    "cam": "medium",
+    "dur": 2.6,
+    "chars": [
+     {
+      "name": "Officer Mike",
+      "keys": [
+       [
+        0,
+        1.4,
+        -1.5
+       ]
+      ],
+      "exprs": [
+       [
+        0,
+        "neutral"
+       ],
+       [
+        0.5,
+        "dazed"
+       ]
+      ],
+      "pose": "hang",
+      "looks": [
+       [
+        0,
+        -0.5
+       ]
+      ]
+     }
+    ],
+    "props": [
+     {
+      "icon": "cake",
+      "keys": [
+       [
+        0,
+        -1.6,
+        2.1,
+        -1.3
+       ],
+       [
+        0.5,
+        1.4,
+        1.3,
+        -1.32
+       ]
+      ],
+      "s": 0.3,
+      "spin": 0
+     }
+    ],
+    "pops": [
+     [
+      0.5,
+      "SPLAT!",
+      "pink",
+      1.1,
+      1.6
+     ]
+    ],
+    "sfx": [
+     [
+      0.5,
+      "splat"
+     ]
+    ],
+    "hush": [
+     [
+      0.6,
+      2.6
+     ]
+    ]
+   },
+   {
+    "place": "kitchen",
+    "light": "night",
+    "cam": "close",
+    "focus": "Officer Mike",
+    "dur": 2.2,
+    "chars": [
+     {
+      "name": "Officer Mike",
+      "keys": [
+       [
+        0,
+        1.4,
+        -1.5
+       ]
+      ],
+      "expr": "stern",
+      "poses": [
+       [
+        0,
+        "hang"
+       ],
+       [
+        1.0,
+        "hips"
+       ]
+      ],
+      "looks": [
+       [
+        0,
+        -0.4
+       ]
+      ]
+     }
+    ],
+    "props": [
+     {
+      "icon": "cake",
+      "keys": [
+       [
+        0,
+        1.4,
+        1.3,
+        -1.32
+       ]
+      ],
+      "s": 0.3
+     }
+    ],
+    "sfx": [
+     [
+      1.0,
+      "honk"
+     ]
+    ]
+   },
+   {
+    "place": "kitchen",
+    "light": "night",
+    "cam": "medium",
+    "dur": 3.4,
+    "twist": true,
+    "chars": [
+     {
+      "name": "Doug",
+      "keys": [
+       [
+        0,
+        0.2,
+        -1.3
+       ]
+      ],
+      "expr": "dazed",
+      "pose": "hang",
+      "roll": [
+       [
+        0,
+        85
+       ]
+      ]
+     },
+     {
+      "name": "Grandma Edna",
+      "keys": [
+       [
+        0,
+        2.6,
+        -1.7
+       ],
+       [
+        0.4,
+        0.6,
+        -1.7
+       ]
+      ],
+      "act": "run",
+      "exprs": [
+       [
+        0,
+        "laugh"
+       ]
+      ],
+      "poses": [
+       [
+        0,
+        "up"
+       ]
+      ]
+     },
+     {
+      "name": "Officer Mike",
+      "keys": [
+       [
+        0,
+        1.5,
+        -1.5
+       ]
+      ],
+      "expr": "stern",
+      "pose": "point",
+      "looks": [
+       [
+        0,
+        -0.6
+       ]
+      ]
+     },
+     {
+      "name": "Tyler",
+      "keys": [
+       [
+        0,
+        -1.3,
+        -1.6
+       ]
+      ],
+      "expr": "grin",
+      "pose": "phone",
+      "looks": [
+       [
+        0,
+        0.6
+       ]
+      ]
+     }
+    ],
+    "props": [
+     {
+      "icon": "cake",
+      "keys": [
+       [
+        0,
+        1.5,
+        1.3,
+        -1.32
+       ]
+      ],
+      "s": 0.3
+     }
+    ],
+    "pops": [
+     [
+      1.4,
+      "10M VIEWS",
+      "green",
+      -1.2,
+      1.3
+     ]
+    ],
+    "sfx": [
+     [
+      0.3,
+      "laugh"
+     ],
+     [
+      1.4,
+      "cheer"
+     ]
+    ]
+   }
+  ],
+  "bpm": 132,
+  "music_seed": 61
+ }
+}

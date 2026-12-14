@@ -256,6 +256,18 @@ def _story(script: dict, plan: dict, model: str) -> dict:
 
 def stage_script(cfg: dict, script: dict) -> dict:
     """Stage one of Praveen's approved, finished scripts word for word (Gemini only does the staging)."""
+    if script.get("plan", {}).get("silent"):                  # a silent physical comedy: hand-made beat by beat, no words to check
+        plan = script["plan"]
+        story = {"story_id": script["id"], "title": script["title"], "description": script["description"], "silent": True,
+                 "beats": [{"line": "", "dur": l["dur"], "twist": bool(l.get("twist"))} for l in plan["lines"]],
+                 "three_d": "auto", "plan": {**plan, "title": script["title"]}, "part": None, "cta": script["cta"], "hashtags": script["hashtags"],
+                 "tags": [t.strip("#") for t in script["hashtags"]] + ["comedy", "silent comedy", "animation", "cartoon", "no words"]}
+        tw = next((i for i, l in enumerate(plan["lines"]) if l.get("twist")), len(plan["lines"]) - 1)
+        story["cover_line"], story["cover_offset"] = tw, int(script.get("cover_offset", 20))
+        if script.get("cover_text"):
+            story["cover_text"] = script["cover_text"]
+        log(f"Silent comedy '{script['title']}': {len(plan['lines'])} beats, {sum(l['dur'] for l in plan['lines']):.1f}s")
+        return story
     lines = [str(x).lstrip("*").strip() for x in script["lines"]]
     if script.get("plan"):                                     # staged by hand and checked frame by frame: use it as is
         raw = dict(script["plan"])

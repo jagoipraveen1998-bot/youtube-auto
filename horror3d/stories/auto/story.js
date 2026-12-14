@@ -54,25 +54,27 @@ function sitLook(name, L, ex) {
 function shadeHexS(c, k) { return '#' + [1, 3, 5].map((i) => Math.round(parseInt(c.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join(''); }
 const FACE = (p, s) => [p[0], p[1] + 1.73 * s, p[2]];
 const posOf = (k, slot) => at(k)(...SLOT[slot]);
+const homeOf = (k, c) => (c.keys ? at(k)(c.keys[0][1], 0, c.keys[0][2]) : posOf(k, c.slot));
 
 // ---------- cameras ----------
 const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9']/g, '');
-const midWord = (l) => { const w = l.text.split(/\s+/).map(norm).filter(Boolean); return w[Math.floor(w.length / 2)] || w[0]; };
-const firstWord = (l) => norm(l.text.split(/\s+/)[0] || '');
+const midWord = (l) => { const w = (l.text || '').split(/\s+/).map(norm).filter(Boolean); return w[Math.floor(w.length / 2)] || w[0]; };
+const firstWord = (l) => norm((l.text || '').split(/\s+/)[0] || '');
 const CAMS = {}, FOCUS = {}, FLY = {}, CLOSE = {};
 PL.forEach((l, i) => {
-  const id = IDS[i], k = l.place, xs = l.chars.map((c) => SLOT[c.slot][0]), cx = xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0;
+  const id = IDS[i], k = l.place, xs = PLAN.silent ? l.chars.flatMap((c) => (c.keys || []).map((q) => q[1]).filter((x) => Math.abs(x) < 2.5)) : l.chars.map((c) => (c.keys ? c.keys[0][1] : SLOT[c.slot][0])), cx = xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0;
   const side = (i % 2 ? -1 : 1);
   const wide = OUTDOOR.has(k) ? { pos: at(k)(cx * 0.4 + side * 1.4, 1.9, 5.4), look: at(k)(cx * 0.6, 1.25, -1.6), fov: 54 } : { pos: at(k)(side * 1.9, 2.1, 3.2), look: at(k)(cx * 0.5, 1.15, -1.8), fov: 62 };   // indoors the camera stays inside the room
-  const medium = PLAN.dialogue ? { pos: at(k)(cx * 0.8 + side * 0.3, 1.45, OUTDOOR.has(k) ? 2.5 : 2.3), look: at(k)(cx, 1.3, -1.4), fov: 50 }   // sitcom framing: knees up
+  const medium = PLAN.silent ? { pos: at(k)(cx * 0.6 + side * 0.3, 1.5, OUTDOOR.has(k) ? 3.2 : 3.0), look: at(k)(cx * 0.8, 1.2, -1.4), fov: 56 }   // silent: a little wider, so the whole action stays in frame
+    : PLAN.dialogue ? { pos: at(k)(cx * 0.8 + side * 0.3, 1.45, OUTDOOR.has(k) ? 2.5 : 2.3), look: at(k)(cx, 1.3, -1.4), fov: 50 }   // sitcom framing: knees up
     : { pos: at(k)(cx * 0.7 + side * 0.4, 1.5, OUTDOOR.has(k) ? 3.4 : 3.2), look: at(k)(cx, 1.22, -1.4), fov: 48 };
   const base = l.cam === 'wide' ? wide : medium;
   const ks = [base];
   if (l.cam === 'push' || l.cam === 'wide') { const w = l.pop ? l.pop.word : midWord(l), tgt = at(k)(cx, 1.35, -1.45); ks.push({ pos: lerp3(base.pos, tgt, 0.22), look: tgt, fov: base.fov - 4, at: w }); }
   CAMS[id] = ks; FOCUS[id] = base.look;
-  if (i > 0 && PL[i - 1].place !== k && !PLAN.dialogue) FLY[id] = { through: at(PL[i - 1].place)(0, 1.5, -3.2), whiteout: 1 };
+  if (i > 0 && PL[i - 1].place !== k && !PLAN.dialogue && !PLAN.silent) FLY[id] = { through: at(PL[i - 1].place)(0, 1.5, -3.2), whiteout: 1 };
   const cl = [];
-  if (l.cam === 'close' && l.focus) { const c = l.chars.find((x) => x.name === l.focus); if (c) cl.push([l.pop ? l.pop.word : firstWord(l), null, posOf(k, c.slot), CAST[c.name].fs ?? CAST[c.name].s, side * 0.2]); }
+  if (l.cam === 'close' && l.focus) { const c = l.chars.find((x) => x.name === l.focus); if (c) cl.push([l.pop ? l.pop.word : firstWord(l), null, homeOf(k, c), CAST[c.name].fs ?? CAST[c.name].s, side * 0.2]); }
   else if (l.twist && l.pop && l.chars.length) { const c = l.chars.find((x) => x.name !== l.speaker) || l.chars[0]; cl.push([l.pop.word, null, posOf(k, c.slot), CAST[c.name].fs ?? CAST[c.name].s, side * 0.25]); }   // the twist lands on a reaction
   CLOSE[id] = cl;
 });
@@ -396,6 +398,7 @@ export const worldAt = () => ({});
 
 // ---------- characters ----------
 export const actorsAt = (f, T) => {
+  if (PLAN.silent) return silentActors(f, T);
   const S = shotAt(f), i = IDS.indexOf(S.id), l = PL[i], out = [], prev = i > 0 ? PL[i - 1] : null;
   const popF = l.pop ? K.wordF(S, l.pop.word) : null;
   for (const c of l.chars) {
@@ -427,6 +430,58 @@ export const actorsAt = (f, T) => {
   return out;
 };
 
+
+// ---------- silent comedy (PLAN.silent): every beat is acted from keyframes, in seconds from the beat's start ----------
+// char: { name, keys: [[t, x, z, lift?], ...], act: walk|tiptoe|run|sneak, roll: [[t, deg]], exprs: [[t, expr]], poses: [[t, pose]],
+//         looks: [[t, -1..1]], shake: [[t0, t1]] }   prop: { icon, keys: [[t, x, y, z]], spin, s }   pops: [[t, TEXT, color, x, y]]
+const stepTL = (arr, t, d) => { if (!arr || !arr.length) return d; let v = d; for (const [tt, vv] of arr) if (t >= tt) v = vv; return v; };
+const lerpTL = (arr, t, ease = true) => {
+  if (!arr || !arr.length) return null;
+  if (t <= arr[0][0]) return arr[0].slice(1);
+  for (let i = 1; i < arr.length; i++) if (t <= arr[i][0]) {
+    const [t0, ...a] = arr[i - 1], [t1, ...b] = arr[i]; let u = (t - t0) / Math.max(1e-6, t1 - t0); if (ease) u = u * u * (3 - 2 * u);
+    return a.map((v, j) => v + ((b[j] ?? v) - v) * u);
+  }
+  return arr[arr.length - 1].slice(1);
+};
+const RATE = { walk: 1.7, sneak: 1.1, tiptoe: 1.25, run: 3.2 };
+function silentActors(f, T) {
+  const S = shotAt(f), i = IDS.indexOf(S.id), l = PL[i], out = [], t = (f - S.a) / FPS;
+  for (const c of l.chars) {
+    const who = CAST[c.name]; if (!who || !who.SL) continue;
+    const run = c.act === 'run', k = lerpTL(c.keys, t, !run) || [SLOT.center[0], SLOT.center[2], 0], k0 = lerpTL(c.keys, t - 1 / FPS, !run) || k;
+    const vx = (k[0] - k0[0]) * FPS, vz = (k[1] - k0[1]) * FPS, moving = Math.hypot(vx, vz) > 0.15;
+    const act = c.act || 'walk', step = moving ? 0.001 + t * (RATE[act] || 1.7) : 0;
+    let lift = k[2] || 0;
+    if (moving && act === 'tiptoe') lift += Math.abs(Math.sin(t * RATE.tiptoe * Math.PI * 2)) * 0.07;
+    if (moving && act === 'run') lift += Math.abs(Math.sin(t * RATE.run * Math.PI * 2)) * 0.04;
+    let x = k[0];
+    for (const [a, b] of c.shake || []) if (t >= a && t <= b) x += Math.sin(f * 2.3) * 0.03;
+    const expr = stepTL(c.exprs, t, c.expr || 'neutral'), pose = stepTL(c.poses, t, c.pose || 'hang');
+    const look = moving && Math.abs(vx) > 0.1 ? Math.sign(vx) * 0.9 : stepTL(c.looks, t, c.look ?? 0);
+    const roll = (lerpTL(c.roll, t) || [0])[0] * Math.PI / 180;
+    const o = { seed: who.seed, f, blink: blinkAt(f, who.seed), expr, R: pose, L: c.left || undefined, look, step,
+      tilt: run && moving ? -Math.sign(vx) * 8 : (act === 'sneak' && moving ? -Math.sign(vx) * 4 : 0), headTilt: 2 * Math.sin(f * 0.05 + who.seed) };
+    const key = c.name + JSON.stringify([expr, pose, c.left || '', q(look, 1), o.blink, q(step % 1, 0.125), o.tilt, Math.round(o.headTilt), pose === 'wave' || pose === 'fist' ? f % 20 : 0]);
+    const p = at(l.place)(x, lift, k[1]);
+    out.push({ key, draw: (pp) => sitcomFront(pp, who.SL, o), x: p[0], y: p[1], z: p[2], s: who.s, roll });
+  }
+  return out;
+}
+function silentFx(f) {
+  const S = shotAt(f), i = IDS.indexOf(S.id), l = PL[i], out = [], t = (f - S.a) / FPS;
+  (l.props || []).forEach((pr, n) => {
+    if (t < pr.keys[0][0] || (pr.until !== undefined && t > pr.until)) return;
+    const [x, y, z] = lerpTL(pr.keys, t, false), rot = (pr.spin || 0) * t;
+    out.push(fx('pr' + n + pr.icon, (pp) => ICON[pr.icon](pp.g), at(l.place)(x, y, z), pr.s || 0.3, { order: 7, roll: rot }));
+  });
+  for (const [t0, text, color, x = 0, y = 2.2] of l.pops || []) {
+    const a = S.a + Math.round(t0 * FPS), dur = 20;
+    if (f >= a && f < a + dur) out.push(fx('pop' + text + q(ramp(f, a, a + dur), 1), word(text, ramp(f, a, a + dur), POPC[color] || '#ffd23f'), at(l.place)(x, y, -0.9), 0.55, { order: 8 }));
+  }
+  return out;
+}
+
 // ---------- pops and icons ----------
 const ICON = {
   money: (g) => { g.fillStyle = '#6ac86a'; g.strokeStyle = '#1a4a1a'; g.lineWidth = 10; for (let k = 0; k < 3; k++) { g.save(); g.translate(300 + k * 30, 520 - k * 40); g.rotate(-0.2 + k * 0.15); g.fillRect(-170, -85, 340, 170); g.strokeRect(-170, -85, 340, 170); txt(g, '$', 0, 0, 120, '#ffffff'); g.restore(); } },
@@ -453,6 +508,7 @@ const ICON = {
 };
 const POPC = { red: '#ff4a4a', yellow: '#ffd23f', blue: '#8ad0ff', green: '#8ae86a', pink: '#ff8ad0', white: '#ffffff' };
 export const fxAt = (f) => {
+  if (PLAN.silent) return silentFx(f);
   const S = shotAt(f), i = IDS.indexOf(S.id), l = PL[i], out = [];
   const anchor = (name) => { const c = l.chars.find((x) => x.name === name) || l.chars[0]; return c ? [posOf(l.place, c.slot), CAST[c.name].s] : [at(l.place)(0, 0, -1.5), 0.76]; };
   if (l.pop) { const a = K.wordF(S, l.pop.word), [p, s] = anchor(l.speaker !== 'narrator' ? l.speaker : (l.focus || (l.chars[0] || {}).name)), dur = 20;

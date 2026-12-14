@@ -1,0 +1,33 @@
+{
+ "id": "whatif-men",
+ "title": "What If Every Man Disappeared Tonight?",
+ "voice": {"gemini_voice": "Charon", "max_pause": 0.3,
+           "persona": "a gripping documentary narrator, deep and calm but urgent, like a viral 'what if' explainer channel",
+           "style": "fast, punchy, confident documentary pace; short dramatic beats; every number lands hard; a hushed, tense drop on 'But that's not the scary part' and on the last two lines. Leave a short silent pause of about half a second after every line"},
+ "lines": [
+  "At midnight, every man on Earth vanished.",
+  "Four billion people. One second.",
+  "And by the end of this video, you'll see the one problem nobody can fix.",
+  "Minute one. Ninety-five percent of airline pilots are men.",
+  "Thousands of cockpits, suddenly empty.",
+  "Where a woman co-pilot is flying, she takes over and lands.",
+  "Everywhere else, the control tower talks passengers down.",
+  "Hour one. The lights go out.",
+  "In the US, only three percent of electricians are women.",
+  "Something breaks, and nobody knows how to fix it.",
+  "But hospitals? Still running. Two out of three health workers are women.",
+  "Ninety-three percent of prisoners are men. Prisons, empty overnight.",
+  "Crime falls off a cliff.",
+  "But that's not the scary part.",
+  "The world has done this before. In World War Two, millions of women ran the factories.",
+  "Now they rebuild power, farms and armies from scratch.",
+  "Then someone notices. No new babies.",
+  "Sperm banks help for a while. Then they run out.",
+  "In twenty eighteen, scientists in China made baby mice from two mothers.",
+  "Those mice grew up, and had babies of their own.",
+  "For humans? Nobody has done it.",
+  "If the labs fail, the last generation is already alive.",
+  "And humans end within a single lifetime.",
+  "So what happens if it's the women who vanish, at midnight..."
+ ]
+}

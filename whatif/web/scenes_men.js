@@ -1,29 +1,29 @@
 // "What if every man disappeared tonight?" — one scene per narration line. S = {lt, dur, wt(k), p, f}.
 import { W, H, COL, clamp, ease, out, back, lerp, rnd, rr, text, person, puff, plane, skyline, stamp, counter, ring, bar, ctx, shade, MONO, FONT } from './kit.js';
 
-const g = () => ctx();
-const after = (S, k, d = 0) => S.lt - (S.wt(k) + d);           // seconds since word k
-const pin = (S, k, len = 0.35, d = 0) => clamp(after(S, k, d) / len);
+export const g = () => ctx();
+export const after = (S, k, d = 0) => S.lt - (S.wt(k) + d);           // seconds since word k
+export const pin = (S, k, len = 0.35, d = 0) => clamp(after(S, k, d) / len);
 
-function stars(seed = 1, n = 90, a = 1) {
+export function stars(seed = 1, n = 90, a = 1) {
   const c = g(); c.save();
   for (let k = 0; k < n; k++) { c.globalAlpha = a * (0.3 + 0.7 * rnd(seed + k * 5)); c.fillStyle = '#fff'; c.fillRect(rnd(seed + k) * W, rnd(seed + k * 3) * H * 0.6, 3, 3); }
   c.restore();
 }
-function moon(x, y, r) { const c = g(); c.fillStyle = '#f6f1d9'; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.fillStyle = COL.bg0; c.beginPath(); c.arc(x + r * 0.45, y - r * 0.2, r * 0.9, 0, 7); c.fill(); }
-function ground(y, col = '#0c1426') { const c = g(); c.fillStyle = col; c.fillRect(-200, y, W + 400, H); }
+export function moon(x, y, r) { const c = g(); c.fillStyle = '#f6f1d9'; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.fillStyle = COL.bg0; c.beginPath(); c.arc(x + r * 0.45, y - r * 0.2, r * 0.9, 0, 7); c.fill(); }
+export function ground(y, col = '#0c1426') { const c = g(); c.fillStyle = col; c.fillRect(-200, y, W + 400, H); }
 
 // the crowd: rows of people in perspective; who(k) -> [isMan, vanishAt or null]
 const CROWD = []; (() => { let k = 0; for (let r = 0; r < 5; r++) { const n = 6 + r, y = 820 + r * 120, h = 110 + r * 32;
   for (let i = 0; i < n; i++) { CROWD.push({ x: (i + 0.5 + (r % 2 ? 0.25 : -0.1)) * (W / n), y, h, man: rnd(k * 9.1 + 4) < 0.5, d: rnd(k * 3.7) * 0.35, k }); k++; } } })();
-function crowd(S, vanishT, sex = 'man', fade = 1) {
+export function crowd(S, vanishT, sex = 'man', fade = 1) {
   CROWD.forEach((p) => {
     const isGone = sex === 'man' ? p.man : !p.man, v = vanishT == null ? -1 : (S.lt - vanishT - p.d) / 0.45;
     if (isGone && v > 0) { puff(p.x, p.y - p.h * 0.5, v, p.man ? COL.man : COL.woman, p.k * 13, 16, p.h * 0.6); return; }
     person(p.x, p.y, p.h, p.man ? COL.man : COL.woman, !p.man, { a: fade });
   });
 }
-function cockpit(S, { right = null, alarm = 1 } = {}) {
+export function cockpit(S, { right = null, alarm = 1 } = {}) {
   const c = g();
   c.fillStyle = '#0a1020'; c.fillRect(0, 0, W, H);
   // windscreen
@@ -44,7 +44,7 @@ function cockpit(S, { right = null, alarm = 1 } = {}) {
     if (isRight && right) right(x);
   });
 }
-function cot(x, y, s, a = 1) {
+export function cot(x, y, s, a = 1) {
   const c = g(); c.save(); c.globalAlpha *= a; c.translate(x, y); c.scale(s, s);
   c.strokeStyle = '#c9d4ea'; c.lineWidth = 6;
   c.fillStyle = 'rgba(200,215,240,0.08)'; rr(-80, -70, 160, 70, 12); c.fill(); c.stroke();
@@ -52,7 +52,7 @@ function cot(x, y, s, a = 1) {
   c.beginPath(); c.moveTo(-70, 0); c.lineTo(-70, 60); c.moveTo(70, 0); c.lineTo(70, 60); c.stroke();
   c.restore();
 }
-function mouse(x, y, s, col = '#cfd6e4', a = 1) {
+export function mouse(x, y, s, col = '#cfd6e4', a = 1) {
   const c = g(); c.save(); c.globalAlpha *= a; c.translate(x, y); c.scale(s, s);
   c.strokeStyle = col; c.lineWidth = 6; c.lineCap = 'round'; c.beginPath(); c.moveTo(-90, 10); c.quadraticCurveTo(-170, 30, -190, -40); c.stroke();
   c.fillStyle = col; c.beginPath(); c.ellipse(0, 0, 95, 55, 0, 0, 7); c.fill();
@@ -62,23 +62,23 @@ function mouse(x, y, s, col = '#cfd6e4', a = 1) {
   c.fillStyle = '#111'; c.beginPath(); c.arc(110, -18, 6, 0, 7); c.fill();
   c.restore();
 }
-function pylon(x, y, h, col = '#5b6b8e') {
+export function pylon(x, y, h, col = '#5b6b8e') {
   const c = g(); c.save(); c.strokeStyle = col; c.lineWidth = 7; c.translate(x, y);
   c.beginPath(); c.moveTo(-h * 0.22, 0); c.lineTo(0, -h); c.lineTo(h * 0.22, 0); c.stroke();
   for (let k = 1; k < 6; k++) { const yy = -h * k / 6, w = h * 0.22 * (1 - k / 6); c.beginPath(); c.moveTo(-w, yy); c.lineTo(w, yy - h / 6); c.moveTo(w, yy); c.lineTo(-w, yy - h / 6); c.stroke(); }
   c.beginPath(); c.moveTo(-h * 0.3, -h * 0.72); c.lineTo(h * 0.3, -h * 0.72); c.moveTo(-h * 0.22, -h * 0.85); c.lineTo(h * 0.22, -h * 0.85); c.stroke();
   c.restore();
 }
-function bolt(x, y, s, col = COL.amber, a = 1) {
+export function bolt(x, y, s, col = COL.amber, a = 1) {
   const c = g(); c.save(); c.globalAlpha *= a; c.translate(x, y); c.scale(s, s); c.fillStyle = col;
   c.beginPath(); c.moveTo(10, -60); c.lineTo(-30, 8); c.lineTo(0, 8); c.lineTo(-12, 60); c.lineTo(32, -12); c.lineTo(2, -12); c.closePath(); c.fill(); c.restore();
 }
-function glitchText(s, x, y, px, col, S, k = 1) {
+export function glitchText(s, x, y, px, col, S, k = 1) {
   const c = g();
   for (let j = 0; j < 3; j++) { const dx = (rnd(S.f * 3 + j) - 0.5) * 24 * k; text(s, x + dx, y, px, j === 0 ? 'rgba(255,0,60,0.7)' : j === 1 ? 'rgba(0,220,255,0.7)' : col, { stroke: j === 2 ? px * 0.1 : 0 }); }
 }
 
-const BASE = [
+export const BASE = [
   // 0 At midnight, every man on Earth vanished.
   Object.assign((c, S) => { stars(3); moon(860, 330, 70); skyline(900, 11, () => true, { scale: 0.8 }); ground(860); crowd(S, S.wt(6) - 0.15); },
     { cam: { z0: 1.0, z1: 1.12 }, noflash: true, shake: (S) => (pin(S, 6, 0.5, -0.1) > 0 && pin(S, 6, 0.5, -0.1) < 1 ? 0.7 : 0) }),
@@ -279,12 +279,12 @@ const BASE = [
 ];
 
 // ---------- the eight extra beats ----------
-function xmark(x, y, s, p) { if (p <= 0) return; const c = g(); c.save(); c.translate(x, y); c.scale(s * back(p), s * back(p)); c.strokeStyle = COL.red; c.lineWidth = 22; c.lineCap = 'round';
+export function xmark(x, y, s, p) { if (p <= 0) return; const c = g(); c.save(); c.translate(x, y); c.scale(s * back(p), s * back(p)); c.strokeStyle = COL.red; c.lineWidth = 22; c.lineCap = 'round';
   c.beginPath(); c.moveTo(-60, -60); c.lineTo(60, 60); c.moveTo(60, -60); c.lineTo(-60, 60); c.stroke(); c.restore(); }
-function truck(x, y, s, a = 1, col = '#8fb3e8') { const c = g(); c.save(); c.globalAlpha *= a; c.translate(x, y); c.scale(s, s);
+export function truck(x, y, s, a = 1, col = '#8fb3e8') { const c = g(); c.save(); c.globalAlpha *= a; c.translate(x, y); c.scale(s, s);
   c.fillStyle = '#d7dfee'; rr(-120, -110, 170, 100, 8); c.fill(); c.fillStyle = col; rr(55, -80, 70, 70, 10); c.fill();
   c.fillStyle = '#9fd8ff'; c.fillRect(85, -70, 30, 26); c.fillStyle = '#111'; [-85, -30, 95].forEach((wx) => { c.beginPath(); c.arc(wx, -6, 18, 0, 7); c.fill(); }); c.restore(); }
-function deer(x, y, s, step) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#c99a6b'; c.strokeStyle = '#c99a6b'; c.lineWidth = 9; c.lineCap = 'round';
+export function deer(x, y, s, step) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#c99a6b'; c.strokeStyle = '#c99a6b'; c.lineWidth = 9; c.lineCap = 'round';
   c.beginPath(); c.ellipse(0, -120, 75, 34, 0, 0, 7); c.fill(); const sw = Math.sin(step) * 14;
   [[-50, sw], [-30, -sw], [40, -sw], [60, sw]].forEach(([lx, d]) => { c.beginPath(); c.moveTo(lx, -100); c.lineTo(lx + d, 0); c.stroke(); });
   c.beginPath(); c.moveTo(60, -140); c.lineTo(90, -200); c.stroke(); c.beginPath(); c.ellipse(105, -205, 26, 16, -0.4, 0, 7); c.fill();
@@ -376,18 +376,18 @@ const EXTRA = {
 };
 
 // ---------- TV show, NASA, movie ----------
-function screen(S, title, sub) {   // a glowing screen with a title card: no film imagery, just the name
+export function screen(S, title, sub) {   // a glowing screen with a title card: no film imagery, just the name
   const c = g(); c.fillStyle = '#05070d'; c.fillRect(0, 0, W, H);
   c.fillStyle = '#1a2236'; rr(90, 330, 900, 560, 30); c.fill(); c.fillStyle = '#0b1020'; rr(120, 360, 840, 500, 18); c.fill();
   c.save(); c.globalAlpha = 0.12; for (let k = 0; k < 40; k++) { c.fillStyle = '#fff'; c.fillRect(120 + rnd(S.f + k) * 840, 360 + rnd(S.f * 3 + k) * 500, 30, 2); } c.restore();
   text(title, W / 2, 560, 92, COL.white, { stroke: 10 }); if (sub) text(sub, W / 2, 680, 44, COL.dim);
   c.fillStyle = '#1a2236'; c.fillRect(500, 890, 80, 60); c.fillRect(380, 945, 320, 20);
 }
-function monkey(x, y, s) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#8a5a3a';
+export function monkey(x, y, s) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#8a5a3a';
   c.beginPath(); c.ellipse(0, -60, 34, 44, 0, 0, 7); c.fill(); c.beginPath(); c.arc(0, -125, 30, 0, 7); c.fill();
   c.fillStyle = '#e8c9a8'; c.beginPath(); c.arc(0, -120, 19, 0, 7); c.fill(); c.fillStyle = '#8a5a3a'; c.beginPath(); c.arc(-30, -130, 12, 0, 7); c.arc(30, -130, 12, 0, 7); c.fill();
   c.strokeStyle = '#8a5a3a'; c.lineWidth = 9; c.lineCap = 'round'; c.beginPath(); c.moveTo(25, -40); c.quadraticCurveTo(90, -30, 70, -110); c.stroke(); c.restore(); }
-function helmet(x, y, s, col) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#e9eef7'; c.beginPath(); c.arc(0, 0, 50, 0, 7); c.fill();
+export function helmet(x, y, s, col) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#e9eef7'; c.beginPath(); c.arc(0, 0, 50, 0, 7); c.fill();
   c.fillStyle = col; rr(-36, -24, 72, 44, 20); c.fill(); c.fillStyle = 'rgba(255,255,255,0.4)'; rr(-26, -18, 22, 12, 6); c.fill(); c.restore(); }
 const MORE = {
   // Hollywood already imagined this. In the TV show Y: The Last Man, only one man and his pet monkey survive.
@@ -422,7 +422,7 @@ const MORE = {
 };
 const ORDER = [0, 1, 2, 'yA', 3, 4, 5, 6, 'yB', 7, 8, 9, 'x10', 10, 11, 12, 'x14', 'x15', 'x16', 13, 14, 15, 'x20', 16, 'yC', 'x22', 17, 18, 19, 20, 'x27', 21, 22, 'x30', 23];
 export const SCENES = ORDER.map((o) => (typeof o !== 'string' ? BASE[o] : o[0] === 'x' ? EXTRA[o.slice(1)] : MORE[o.slice(1)]));
-const tc = (s) => { s = Math.max(0, Math.floor(s)); const h = Math.floor(s / 3600) % 24, m = Math.floor(s / 60) % 60, x = s % 60; return [h, m, x].map((v) => String(v).padStart(2, '0')).join(':'); };
+export const tc = (s) => { s = Math.max(0, Math.floor(s)); const h = Math.floor(s / 3600) % 24, m = Math.floor(s / 60) % 60, x = s % 60; return [h, m, x].map((v) => String(v).padStart(2, '0')).join(':'); };
 const CLOCK0 = [
   (S) => (S.lt < S.wt(1) ? '23:59:59' : S.lt < S.wt(6) ? '00:00:00' : '00:00:01'),
   (S) => tc(1 + S.lt), (S) => tc(3 + S.lt),

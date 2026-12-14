@@ -21,7 +21,7 @@ export const K = {
     let i = 0; while (i + 1 < L.length && t >= L[i + 1].a) i++;
     const l = L[i], lt = t - l.a, dur = (i + 1 < L.length ? L[i + 1].a : T.total / FPS) - l.a;
     const wt = (k) => { const w = l.words[Math.min(k, l.words.length - 1)]; return w ? w[1] - l.a : 0; };   // seconds from line start to word k
-    const S = { t, lt, dur, wt, i, p: clamp(lt / dur), f };
+    const S = { t, lt, dur, wt, i, p: clamp(lt / dur), f, words: l.words.map((w) => w[0]) };
     // background
     const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, COL.bg0); bg.addColorStop(1, COL.bg1);
     g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.fillStyle = bg; g.fillRect(0, 0, W, H);

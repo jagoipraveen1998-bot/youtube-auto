@@ -76,6 +76,10 @@ def bed(total, lines, turn, seed=3):
 
 
 def build(spec, lines, total, voice_wav, out_wav):
+    global HITS, NO_WHOOSH, TURN
+    snd = spec.get("sound")
+    if snd:
+        HITS, NO_WHOOSH, TURN = snd["hits"], tuple(snd["no_whoosh"]), snd["turn"]
     rng = np.random.default_rng(7)
     sr, v = wavfile.read(str(voice_wav))
     v = v.astype(np.float32) / (32768.0 if v.dtype == np.int16 else 1.0)
@@ -113,8 +117,11 @@ def build(spec, lines, total, voice_wav, out_wav):
     put(riser(2.2), ta - 2.2, 1.0)
     put(hit(rng), lines[turn]["words"][-1][2] + 0.05, 1.2)
     # the clock: ticking under the opening, the clock line, and the ending
-    ck, end = _idx(spec, "And the clock"), _idx(spec, "So what happens")
-    tick_spans = [(0, lines[_idx(spec, "Minute one")]["a"]), (lines[ck]["a"], lines[ck + 1]["a"]), (lines[end]["a"], total)]
+    if snd:
+        tick_spans = [(lines[_idx(spec, a)]["a"], lines[_idx(spec, b)]["a"]) for a, b in snd["ticks"]]
+    else:
+        ck, end = _idx(spec, "And the clock"), _idx(spec, "So what happens")
+        tick_spans = [(0, lines[_idx(spec, "Minute one")]["a"]), (lines[ck]["a"], lines[ck + 1]["a"]), (lines[end]["a"], total)]
     for a, b in tick_spans:
         s = np.ceil(a)
         while s < b:

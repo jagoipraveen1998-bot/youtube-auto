@@ -435,6 +435,16 @@
    "h": 95,
    "kind": "animal",
    "prompt": "An eerily deadpan platypus with damp brown fur, a rubbery bill, and wide unblinking eyes that seem to judge everyone in the room."
+  },
+  "creepy_mole_rat": {
+   "h": 85,
+   "kind": "animal",
+   "prompt": "A wrinkly, pink hairless mole rat standing on its hind legs with oversized goofy buckteeth and tiny squinting eyes that stare blankly into the distance."
+  },
+  "haunted_gramophone": {
+   "h": 210,
+   "kind": "object",
+   "prompt": "An antique phonograph with a giant tarnished brass horn that tilts ominously toward listeners, covered in faint glowing swirls as its vinyl record spins backward without a crank."
   }
  }
 }

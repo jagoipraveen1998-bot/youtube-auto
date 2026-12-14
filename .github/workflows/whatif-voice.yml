@@ -25,7 +25,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          for f in whatif/*.json; do id=$(python -c "import json;print(json.load(open('$f'))['id'])"); [ -f whatif/out/${id}_voice.wav ] || python tools/whatif_voice.py "$f"; done
+          for f in whatif/*.json; do case "$f" in *upload_*) continue;; esac; id=$(python -c "import json;print(json.load(open('$f'))['id'])"); [ -f whatif/out/${id}_voice.wav ] || python tools/whatif_voice.py "$f"; done
       - name: Save to the branch
         run: |
           git config user.name "whatif-bot"; git config user.email "bot@users.noreply.github.com"

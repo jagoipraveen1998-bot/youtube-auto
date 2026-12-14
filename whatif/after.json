@@ -1,0 +1,135 @@
+{
+ "id": "whatif-after",
+ "scenes": "after",
+ "title": "The Day After Every Man Disappeared",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a gripping documentary narrator, deep and calm but urgent, like a viral 'what if' explainer channel",
+  "style": "fast, punchy, confident documentary pace; short dramatic beats; every number lands hard; a hushed, tense drop on 'Now, the twist.' then building wonder through the twist; thoughtful and quiet on the last two lines. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Yesterday, every man on Earth vanished. This is what really happens next.",
+  "And one twist at the end changes everything.",
+  "Week one. The disaster keeps going. Crashes, fires and breakdowns, with most firefighters gone.",
+  "Month one. Six out of ten paid workers were men. The world economy shrinks faster than in any depression in history.",
+  "But the money doesn't vanish. Eighty-six percent of billionaires were men. Overnight, their fortunes pass to wives, daughters and mothers.",
+  "It's the biggest inheritance in history. Homes, farms, companies, all changing hands in one night.",
+  "Then something nobody expected. About ninety-five percent of murderers are men.",
+  "Murders could fall by around ninety percent. Streets become the safest they've ever been.",
+  "Most armies are gone too. Many wars simply stop.",
+  "But thousands of nuclear weapons are still out there, guarded by skeleton crews. It's the most dangerous week in history.",
+  "Year one. Cities go hungry, but villages don't.",
+  "In sub-Saharan Africa, women are already half of everyone who grows and handles food.",
+  "And the sky changes. In twenty twenty, lockdowns cut carbon emissions by seven percent, the biggest drop ever recorded.",
+  "Now half of humanity is gone. The air gets cleaner than anyone alive has ever seen.",
+  "Science goes all in. In twenty twenty-three, scientists in Japan made eggs from the cells of male mice.",
+  "Making sperm from women's cells is much harder. It needs genes found only on the Y chromosome.",
+  "Every lab on Earth chases the same goal: a baby without a father.",
+  "Now, the twist.",
+  "Sperm banks didn't just store sperm. They stored the last Y chromosomes on Earth.",
+  "About half the babies born from them are boys.",
+  "Nine months later, the first boy is born. He becomes the most protected child in human history.",
+  "Men come back. One baby at a time, in a world of four billion women.",
+  "So, is it a better world? Safer, yes. Cleaner, yes. Richer? No.",
+  "And for the next hundred years, lonelier than anyone imagined.",
+  "Part three: what if every woman vanished instead? Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {
+   "Yesterday": [
+    5
+   ],
+   "And one twist": [
+    6
+   ],
+   "Week one": [
+    6,
+    7
+   ],
+   "Month one": [
+    2,
+    13
+   ],
+   "But the money": [
+    5,
+    15,
+    18
+   ],
+   "It's the biggest": [
+    6,
+    7,
+    8
+   ],
+   "Then something": [
+    5
+   ],
+   "Murders could": [
+    5,
+    10
+   ],
+   "Most armies": [
+    8
+   ],
+   "But thousands": [
+    3,
+    15
+   ],
+   "Year one": [
+    4
+   ],
+   "In sub-Saharan": [
+    6
+   ],
+   "And the sky": [
+    11,
+    18
+   ],
+   "Science goes": [
+    6,
+    11
+   ],
+   "Making sperm": [
+    16
+   ],
+   "Every lab": [
+    12
+   ],
+   "Sperm banks": [
+    11
+   ],
+   "About half": [
+    8
+   ],
+   "Nine months": [
+    6,
+    13
+   ],
+   "Men come back": [
+    2
+   ],
+   "So, is it": [
+    6,
+    8,
+    10
+   ]
+  },
+  "no_whoosh": [
+   "Yesterday",
+   "Now, the twist",
+   "And for the next",
+   "Part three"
+  ],
+  "turn": "Now, the twist",
+  "ticks": [
+   [
+    "Yesterday",
+    "Week one"
+   ],
+   [
+    "Nine months",
+    "Men come back"
+   ]
+  ]
+ }
+}

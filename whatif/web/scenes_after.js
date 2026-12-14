@@ -71,6 +71,7 @@ export const SCENES = [
   }, { cam: { z0: 1.0, z1: 1.05 } }),
   // 5 It's the biggest inheritance in history. Homes, farms, companies, all changing hands in one night.
   Object.assign((c, S) => { ground(1150, '#0e1528');
+    if (after(S, 6) < 0) { coins(W / 2, 1000, 2.2 * (1 + 0.04 * Math.sin(S.lt * 9)), 7); for (let k = 0; k < 10; k++) { const t = (S.lt * 1.5 + k / 10) % 1; coins(120 + k * 95, 300 + t * 900, 0.5, 1); } }
     stamp('BIGGEST INHERITANCE IN HISTORY', W / 2, 420, 52, COL.amber, S.lt, S.wt(2), -0.04);
     const items = [[6, (x) => house(x, 1150, 1.6)], [7, (x) => barn(x, 1150, 1.4)], [8, (x) => tower(x, 1150, 1.6)]];
     items.forEach(([k, draw], j) => { const p = pin(S, k, 0.3); if (p <= 0) return; const x = 200 + j * 340; c.save(); c.translate(x, 1150); c.scale(back(p), back(p)); c.translate(-x, -1150); draw(x); c.restore();

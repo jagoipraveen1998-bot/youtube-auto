@@ -2,31 +2,31 @@
 import { W, H, COL, clamp, ease, out, back, lerp, rnd, rr, text, person, puff, plane, skyline, stamp, counter, ring, bar, shade } from './kit.js';
 import { g, after, pin, stars, ground, crowd, cot, mouse, bolt, glitchText, xmark, truck, helmet, tc, BASE } from './scenes_men.js';
 
-function flames(x, y, s, f) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s);
+export function flames(x, y, s, f) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s);
   for (let k = 0; k < 3; k++) { const h = 90 + 40 * Math.sin(f * 0.5 + k * 2), col = ['#ff3b1f', '#ff8a1f', '#ffd23f'][k], w = 60 - k * 16;
     c.fillStyle = col; c.beginPath(); c.moveTo(-w, 0); c.quadraticCurveTo(-w * 0.8, -h * 0.6, 0, -h * (1 - k * 0.2)); c.quadraticCurveTo(w * 0.8, -h * 0.6, w, 0); c.closePath(); c.fill(); }
   c.restore(); }
-function smoke(x, y, f, a = 0.5) { const c = g(); for (let k = 0; k < 8; k++) { const t = ((f * 0.01 + k / 8) % 1); c.fillStyle = `rgba(60,60,70,${a * (1 - t)})`; c.beginPath(); c.arc(x + Math.sin(k * 3 + t * 4) * 40, y - t * 520, 40 + t * 110, 0, 7); c.fill(); } }
-function coins(x, y, s, n = 5) { const c = g(); for (let k = 0; k < n; k++) { c.fillStyle = '#e8b42a'; c.beginPath(); c.ellipse(x, y - k * 18 * s, 60 * s, 18 * s, 0, 0, 7); c.fill(); c.strokeStyle = '#a07416'; c.lineWidth = 4; c.stroke(); } }
-function house(x, y, s, col = '#cfd8ea') { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = col; c.fillRect(-70, -110, 140, 110);
+export function smoke(x, y, f, a = 0.5) { const c = g(); for (let k = 0; k < 8; k++) { const t = ((f * 0.01 + k / 8) % 1); c.fillStyle = `rgba(60,60,70,${a * (1 - t)})`; c.beginPath(); c.arc(x + Math.sin(k * 3 + t * 4) * 40, y - t * 520, 40 + t * 110, 0, 7); c.fill(); } }
+export function coins(x, y, s, n = 5) { const c = g(); for (let k = 0; k < n; k++) { c.fillStyle = '#e8b42a'; c.beginPath(); c.ellipse(x, y - k * 18 * s, 60 * s, 18 * s, 0, 0, 7); c.fill(); c.strokeStyle = '#a07416'; c.lineWidth = 4; c.stroke(); } }
+export function house(x, y, s, col = '#cfd8ea') { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = col; c.fillRect(-70, -110, 140, 110);
   c.fillStyle = '#c0504d'; c.beginPath(); c.moveTo(-90, -110); c.lineTo(0, -190); c.lineTo(90, -110); c.fill(); c.fillStyle = '#3a4660'; c.fillRect(-20, -60, 40, 60); c.restore(); }
-function tower(x, y, s) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#8aa0c8'; c.fillRect(-60, -260, 120, 260);
+export function tower(x, y, s) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#8aa0c8'; c.fillRect(-60, -260, 120, 260);
   c.fillStyle = '#ffe08a'; for (let r = 0; r < 7; r++) for (let k = 0; k < 3; k++) c.fillRect(-45 + k * 34, -240 + r * 34, 22, 20); c.restore(); }
-function barn(x, y, s) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#b0413e'; c.fillRect(-80, -120, 160, 120);
+export function barn(x, y, s) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#b0413e'; c.fillRect(-80, -120, 160, 120);
   c.fillStyle = '#7a2a28'; c.beginPath(); c.moveTo(-95, -120); c.lineTo(0, -190); c.lineTo(95, -120); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 6; c.strokeRect(-30, -70, 60, 70); c.beginPath(); c.moveTo(-30, -70); c.lineTo(30, 0); c.moveTo(30, -70); c.lineTo(-30, 0); c.stroke(); c.restore(); }
-function missile(x, y, s) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#cfd6e4'; rr(-40, -420, 80, 380, 30); c.fill();
+export function missile(x, y, s) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#cfd6e4'; rr(-40, -420, 80, 380, 30); c.fill();
   c.beginPath(); c.moveTo(-40, -380); c.quadraticCurveTo(0, -500, 40, -380); c.fill(); c.fillStyle = '#7d8aa6'; c.beginPath(); c.moveTo(-40, -80); c.lineTo(-90, -20); c.lineTo(-40, -40); c.moveTo(40, -80); c.lineTo(90, -20); c.lineTo(40, -40); c.fill();
   c.fillStyle = '#ffc43d'; c.beginPath(); c.arc(0, -250, 38, 0, 7); c.fill(); c.fillStyle = '#111';
   for (let k = 0; k < 3; k++) { c.beginPath(); c.moveTo(0, -250); c.arc(0, -250, 34, -Math.PI / 2 + k * 2.094 - 0.5, -Math.PI / 2 + k * 2.094 + 0.5); c.fill(); }
   c.fillStyle = '#ffc43d'; c.beginPath(); c.arc(0, -250, 9, 0, 7); c.fill(); c.restore(); }
-function chromo(x, y, s, kind, col, glow = 0) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s);
+export function chromo(x, y, s, kind, col, glow = 0) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s);
   if (glow) { c.shadowColor = col; c.shadowBlur = 40 * glow; }
   c.strokeStyle = col; c.lineWidth = 34; c.lineCap = 'round'; c.beginPath();
   if (kind === 'X') { c.moveTo(-50, -90); c.lineTo(50, 90); c.moveTo(50, -90); c.lineTo(-50, 90); } else { c.moveTo(-50, -90); c.lineTo(0, 0); c.moveTo(50, -90); c.lineTo(0, 0); c.lineTo(0, 90); }
   c.stroke(); c.restore(); }
-function baby(x, y, s, col) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#f1d3b8'; c.beginPath(); c.arc(0, -40, 30, 0, 7); c.fill();
+export function baby(x, y, s, col) { const c = g(); c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = '#f1d3b8'; c.beginPath(); c.arc(0, -40, 30, 0, 7); c.fill();
   c.fillStyle = col; rr(-42, -14, 84, 64, 30); c.fill(); c.restore(); }
-function dawn(c) { const sky = c.createLinearGradient(0, 200, 0, 1250); sky.addColorStop(0, '#22305a'); sky.addColorStop(1, '#e08a6a'); c.fillStyle = sky; c.fillRect(0, 0, W, 1250); }
+export function dawn(c) { const sky = c.createLinearGradient(0, 200, 0, 1250); sky.addColorStop(0, '#22305a'); sky.addColorStop(1, '#e08a6a'); c.fillStyle = sky; c.fillRect(0, 0, W, 1250); }
 
 export const SCENES = [
   // 0 Yesterday, every man on Earth vanished. This is what really happens next.

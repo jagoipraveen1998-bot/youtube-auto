@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { T } from './timing.js';
+import { SCENES, CLOCK } from './scenes.js';
+import { K } from './kit.js';
+const c = document.getElementById('c'), g = c.getContext('2d');
+K.init(g, T);
+window.renderFrame = (f) => { try { K.frame(f, SCENES, CLOCK); } catch (e) { window.err = String(e.stack || e); throw e; } };
+document.fonts.ready.then(() => { window.ready = true; });
+</script></body></html>

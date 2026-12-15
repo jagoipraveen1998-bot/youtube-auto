@@ -88,7 +88,7 @@ function captions(l, t) {
   if (t > endT && ci === cs.length - 1) return;
   g.save(); g.font = FONT(96); g.textBaseline = 'middle'; g.textAlign = 'left';
   const txt = c.map((k) => ws[k][0].replace(/[…]/g, '').toUpperCase());
-  const sp = 46, widths = txt.map((s) => g.measureText(s).width);
+  const sp = 56, widths = txt.map((s) => g.measureText(s).width);
   const tot = widths.reduce((a, b) => a + b, 0) + sp * (txt.length - 1);
   let lines = [[0, txt.length]];
   if (tot > W - 120 && txt.length > 1) lines = [[0, 1], [1, txt.length]];

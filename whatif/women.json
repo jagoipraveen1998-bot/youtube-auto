@@ -1,0 +1,121 @@
+{
+ "id": "whatif-women",
+ "scenes": "women",
+ "title": "What If Every Woman Disappeared Tonight?",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a gripping documentary narrator, deep and calm but urgent, like a viral 'what if' explainer channel",
+  "style": "Start with the very first line, 'Rewind. Midnight again.', and read every line in order, exactly once. Fast, punchy, confident documentary pace; short dramatic beats; every number lands hard; a hushed, heavy drop on 'No new babies. Ever.'; slow, quiet and final on 'the last man switches off the lights' and the two lines after it. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Rewind. Midnight again. But this time, every woman on Earth vanishes.",
+  "Four billion people, gone in one second. And this time, there's no twist that saves us.",
+  "Minute one. Planes keep flying. The lights stay on. Then you walk into a hospital.",
+  "Two out of three health workers are women. Most nurses, gone. Operations stop halfway.",
+  "Newborn units go silent. Nobody there knows the routine.",
+  "Day one. Ninety-four percent of preschool teachers were women. Millions of dads pack a school bag for the first time.",
+  "Schools can't open. Daycares close. Every parent on Earth is now a single father.",
+  "Week one. The economy loses four in ten workers. Bad, but less than in Part one.",
+  "Men learn nursing, cooking and childcare, fast. And they manage.",
+  "But one clock can't be stopped.",
+  "No new babies. Ever.",
+  "In Part two, sperm banks saved us. Here, clinics still hold frozen eggs and embryos.",
+  "But there's nobody left to carry them.",
+  "Science tries. In twenty twenty-three, scientists in Japan made mice with two fathers.",
+  "But every one of those pups still grew inside a mother mouse.",
+  "Artificial wombs? They've only kept premature lambs alive for a few weeks, not grown a baby from the start.",
+  "So the youngest boy alive tonight becomes, one day, the last human on Earth.",
+  "And it comes sooner. Men live about five years less than women.",
+  "Around the year twenty-one hundred, the last man switches off the lights.",
+  "A world with no men survives. A world with no women doesn't.",
+  "Because a freezer can store a life. Only a womb can grow one.",
+  "Which world would you rather live in? Tell me in the comments, and follow for the next what if."
+ ],
+ "sound": {
+  "hits": {
+   "Rewind": [
+    10
+   ],
+   "Four billion": [
+    1,
+    12
+   ],
+   "Minute one": [
+    14
+   ],
+   "Two out of": [
+    3,
+    10
+   ],
+   "Newborn": [
+    3
+   ],
+   "Day one": [
+    2,
+    15
+   ],
+   "Schools can't": [
+    2,
+    4,
+    13
+   ],
+   "Week one": [
+    7
+   ],
+   "Men learn": [
+    9
+   ],
+   "In Part two": [
+    11,
+    14
+   ],
+   "But there's": [
+    5
+   ],
+   "Science tries": [
+    4,
+    12
+   ],
+   "But every one": [
+    11
+   ],
+   "Artificial": [
+    1,
+    11
+   ],
+   "So the youngest": [
+    11
+   ],
+   "And it comes": [
+    7
+   ],
+   "A world with": [
+    5,
+    11
+   ],
+   "Because a": [
+    6,
+    12
+   ]
+  },
+  "no_whoosh": [
+   "Rewind",
+   "No new babies",
+   "Around the year",
+   "Because a",
+   "Which world"
+  ],
+  "turn": "No new babies",
+  "ticks": [
+   [
+    "Rewind",
+    "Four billion"
+   ],
+   [
+    "But one clock",
+    "No new babies"
+   ]
+  ]
+ }
+}

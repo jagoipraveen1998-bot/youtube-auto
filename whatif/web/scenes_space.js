@@ -175,9 +175,9 @@ Object.assign(P, {
       for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3 + S.t * 0.15; c.strokeStyle = 'rgba(220,235,255,0.35)'; c.lineWidth = r * 0.06; c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.cos(a) * r * 3.4, y + Math.sin(a) * r * 3.4); c.stroke(); } });
     circle(x, y, r, e.core || '#f4f8ff'); },
   galaxy(e, S, p) { const c = g(), x = e.x ?? 540, y = e.y ?? 760, R = (e.r || 320) * back(p), sp = S.t * (e.spin ?? 0.18), tl = e.tilt ?? 0.55, hue = e.h ?? 215;
-    add((c) => { glow(x, y, R * 1.15, `hsla(${hue},70%,50%,${0.18 * p})`); for (let k = 0; k < 1400; k++) { const arm = k % 2, t = Math.pow(rnd(k * 1.7), 0.8), a = arm * Math.PI + t * 4.6 + sp + (rnd(k * 5.3) - 0.5) * (0.5 - t * 0.25), d = t * R, j = (rnd(k * 3.1) - 0.5) * 50 * (0.3 + t);
-      const px = x + Math.cos(a) * d + j * 0.4, py = y + (Math.sin(a) * d + j) * tl; const warm = 1 - t; c.fillStyle = `hsla(${warm > 0.6 ? 40 : hue + rnd(k) * 40},${warm > 0.6 ? 80 : 70}%,${55 + 35 * rnd(k * 2)}%,${(0.35 + 0.5 * rnd(k * 9)) * p})`;
-      const s = 1 + rnd(k) * (t < 0.3 ? 2.4 : 2.0); c.fillRect(px, py, s, s); if (rnd(k * 11) > 0.985) { c.fillStyle = `hsla(${330 + rnd(k) * 30},90%,70%,${0.6 * p})`; c.beginPath(); c.arc(px, py, 4, 0, TAU); c.fill(); } }
+    add((c) => { glow(x, y, R * 1.15, `hsla(${hue},70%,50%,${0.18 * p})`); for (let k = 0; k < 2200; k++) { const arm = k % 2, t = Math.pow(rnd(k * 1.7), 0.8), a = arm * Math.PI + t * 4.6 + sp + (rnd(k * 5.3) - 0.5) * (0.5 - t * 0.25), d = t * R, j = (rnd(k * 3.1) - 0.5) * 50 * (0.3 + t);
+      const px = x + Math.cos(a) * d + j * 0.4, py = y + (Math.sin(a) * d + j) * tl; const warm = 1 - t; c.fillStyle = `hsla(${warm > 0.6 ? 40 : hue + rnd(k) * 40},${warm > 0.6 ? 80 : 70}%,${55 + 35 * rnd(k * 2)}%,${(0.55 + 0.45 * rnd(k * 9)) * p})`;
+      const s = 1.8 + rnd(k) * (t < 0.3 ? 2.8 : 2.4); c.fillRect(px, py, s, s); if (rnd(k * 11) > 0.985) { c.fillStyle = `hsla(${330 + rnd(k) * 30},90%,70%,${0.6 * p})`; c.beginPath(); c.arc(px, py, 4, 0, TAU); c.fill(); } }
       glow(x, y, R * 0.42, `rgba(255,225,170,${0.9 * p})`); glow(x, y, R * 0.16, `rgba(255,250,235,${p})`); });
     c.save(); c.globalAlpha = 0.35 * p; c.strokeStyle = '#0a0612'; c.lineWidth = R * 0.05; for (let arm = 0; arm < 2; arm++) { c.beginPath(); for (let t = 0.12; t < 0.8; t += 0.02) { const a = arm * Math.PI + t * 4.6 + sp - 0.18, d = t * R; c.lineTo(x + Math.cos(a) * d, y + Math.sin(a) * d * tl); } c.stroke(); } c.restore(); },
   sun(e, S, p) { const c = g(), x = e.x ?? 540, y = e.y ?? 760, r = (e.r || 160) * back(p);

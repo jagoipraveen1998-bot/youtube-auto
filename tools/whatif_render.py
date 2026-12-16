@@ -45,6 +45,7 @@ lines, dur = timing()
 total = int(round((dur + 0.4) * FPS))
 tmp = Path(tempfile.mkdtemp()); web = tmp / "web"; shutil.copytree(ROOT / "whatif" / "web", web)
 shutil.copy(web / f"scenes_{spec.get('scenes', 'men')}.js", web / "scenes.js")
+if (web / f"plan_{spec['id']}.js").exists(): shutil.copy(web / f"plan_{spec['id']}.js", web / "plan.js")
 (web / "timing.js").write_text(f"export const T = {json.dumps({'total': total, 'lines': lines})};\n")
 (web / "story.js").write_text("export const SIZE = [1080, 1920];\n")
 frames = tmp / "frames"

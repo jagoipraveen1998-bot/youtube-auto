@@ -445,6 +445,16 @@
    "h": 210,
    "kind": "object",
    "prompt": "An antique phonograph with a giant tarnished brass horn that tilts ominously toward listeners, covered in faint glowing swirls as its vinyl record spins backward without a crank."
+  },
+  "creepy_cassowary": {
+   "h": 530,
+   "kind": "animal",
+   "prompt": "A massive, prehistoric-looking cassowary with vivid blue neck wattles, a towering helmet-like casque, and wide, unblinking yellow eyes that stare judgmentally."
+  },
+  "haunted_bagpipes": {
+   "h": 220,
+   "kind": "object",
+   "prompt": "A set of faded tartan bagpipes whose swollen leather bag breathes on its own while the carved drone pipes wiggle and wheeze out discordant phantom melodies."
   }
  }
 }

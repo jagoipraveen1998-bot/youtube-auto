@@ -4,6 +4,10 @@ import { W, H, COL, clamp, ease, out, back, lerp, rnd, rr, text, person, puff, s
 import { V, CLK } from './plan.js';
 
 const g = () => ctx();
+{ const P0 = CanvasRenderingContext2D.prototype, cr = P0.createRadialGradient, el = P0.ellipse, ar = P0.arc;
+  P0.createRadialGradient = function (x0, y0, r0, x1, y1, r1) { return cr.call(this, x0, y0, Math.max(0, r0 || 0), x1, y1, Math.max(0.01, r1 || 0)); };
+  P0.ellipse = function (x, y, a, b, ...r) { return el.call(this, x, y, Math.max(0, a), Math.max(0, b), ...r); };
+  P0.arc = function (x, y, r, ...q) { return ar.call(this, x, y, Math.max(0, r), ...q); }; }
 const TAU = Math.PI * 2;
 function glow(x, y, r, col, a = 1) { const c = g(); const gr = c.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, col); gr.addColorStop(1, 'rgba(0,0,0,0)'); c.save(); c.globalAlpha *= a; c.fillStyle = gr; c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); c.restore(); }
 function circle(x, y, r, col) { const c = g(); c.fillStyle = col; c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); c.fill(); }

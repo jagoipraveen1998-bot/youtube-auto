@@ -27,5 +27,17 @@
   "Today, our Milky Way holds an estimated one hundred to four hundred billion stars. And it's just one of hundreds of billions of galaxies.",
   "But one ordinary star hasn't been born yet. On our calendar, it won't arrive until September.",
   "Part two: how the Sun was born. Follow, so you don't miss it."
- ]
+ ],
+ "sound": {
+  "hits": {
+   "Until the center": [
+    16
+   ],
+   "Those first stars": [
+    14
+   ]
+  },
+  "turn": "January first, midnight.",
+  "no_whoosh": []
+ }
 }

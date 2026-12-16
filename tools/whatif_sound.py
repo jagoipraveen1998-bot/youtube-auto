@@ -118,7 +118,7 @@ def build(spec, lines, total, voice_wav, out_wav):
     put(hit(rng), lines[turn]["words"][-1][2] + 0.05, 1.2)
     # the clock: ticking under the opening, the clock line, and the ending
     if snd:
-        tick_spans = [(lines[_idx(spec, a)]["a"], lines[_idx(spec, b)]["a"]) for a, b in snd["ticks"]]
+        tick_spans = [(lines[_idx(spec, a)]["a"], lines[_idx(spec, b)]["a"]) for a, b in snd.get("ticks", [])]
     else:
         ck, end = _idx(spec, "And the clock"), _idx(spec, "So what happens")
         tick_spans = [(0, lines[_idx(spec, "Minute one")]["a"]), (lines[ck]["a"], lines[ck + 1]["a"]), (lines[end]["a"], total)]

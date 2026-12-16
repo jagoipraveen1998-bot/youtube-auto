@@ -28,5 +28,17 @@
   "But one group of microbes learns a trick that will change the whole planet: making food from sunlight.",
   "Part six: how plants changed the world. Follow, so you don't miss it."
  ],
- "take": 2
+ "take": 2,
+ "sound": {
+  "hits": {
+   "The next day": [
+    11
+   ],
+   "Wherever it started": [
+    5
+   ]
+  },
+  "turn": "So how do you",
+  "no_whoosh": []
+ }
 }

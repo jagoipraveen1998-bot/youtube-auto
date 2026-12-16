@@ -27,5 +27,17 @@
   "And the Sun is only halfway through its life. It will keep shining for billions of years more.",
   "But on one small rocky world, something special is about to happen.",
   "Part three: how Earth was made. Follow, so you don't miss it."
- ]
+ ],
+ "sound": {
+  "hits": {
+   "That center gets": [
+    15
+   ],
+   "Ninety-nine point": [
+    11
+   ]
+  },
+  "turn": "Then something disturbs",
+  "no_whoosh": []
+ }
 }

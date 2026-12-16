@@ -27,5 +27,17 @@
   "And those crystals hold a secret. They show there was already liquid water on Earth.",
   "But where did all that water come from?",
   "Part four: where Earth's water came from. Follow, so you don't miss it."
- ]
+ ],
+ "sound": {
+  "hits": {
+   "A planet about": [
+    9
+   ],
+   "Earth was born": [
+    9
+   ]
+  },
+  "turn": "Then, disaster.",
+  "no_whoosh": []
+ }
 }

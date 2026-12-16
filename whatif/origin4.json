@@ -26,5 +26,14 @@
   "With oceans in place, Earth had everything it needed. Water, rock, energy and chemistry.",
   "And somewhere in those ancient oceans, something started copying itself.",
   "Part five: how life began. Follow, so you don't miss it."
- ]
+ ],
+ "sound": {
+  "hits": {
+   "In twenty fourteen": [
+    25
+   ]
+  },
+  "turn": "Case closed?",
+  "no_whoosh": []
+ }
 }

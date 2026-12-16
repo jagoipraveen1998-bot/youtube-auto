@@ -28,5 +28,17 @@
   "You're made of atoms forged in stars, carrying genes from a microbe four billion years old.",
   "You are the part of the universe that finally figured out its own story.",
   "Follow for more stories about how everything began."
- ]
+ ],
+ "sound": {
+  "hits": {
+   "Then comes the": [
+    17
+   ],
+   "For billions of": [
+    17
+   ]
+  },
+  "turn": "Then, sixty-six",
+  "no_whoosh": []
+ }
 }

@@ -1,0 +1,30 @@
+{
+ "id": "origin6",
+ "scenes": "space",
+ "title": "How Plants Changed the Planet",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled science documentary narrator, deep and calm, like a top space and science explainer channel",
+  "style": "Start with the very first line, 'Almost every breath you take exists beca', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly and soften on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Almost every breath you take exists because of tiny green microbes that nearly wiped out life on Earth.",
+  "Here's how.",
+  "Cyanobacteria learned to use sunlight, water and carbon dioxide to make food. Their waste? Oxygen.",
+  "For hundreds of millions of years, that oxygen was soaked up by iron in the oceans and rocks.",
+  "Then, about two point four billion years ago, those sinks filled up. Oxygen flooded the air.",
+  "Scientists call it the Great Oxidation Event. On our calendar, it's the end of October.",
+  "For most life back then, oxygen was poison. It's thought to be the first mass extinction.",
+  "Around that time, the Earth froze. Ice may have reached all the way to the tropics. A snowball Earth.",
+  "But oxygen also built a shield. High in the sky, it formed ozone, blocking the Sun's harmful ultraviolet light.",
+  "Life could finally survive out of the water.",
+  "About four hundred and seventy million years ago, the first plants crept onto land. Tiny, mossy, no roots. On our calendar: December nineteenth.",
+  "Then they grew up. Roots broke rock into soil. Stems reached for the light.",
+  "By about three hundred and eighty-five million years ago, the first forests stood on Earth.",
+  "Today the air is nearly twenty-one percent oxygen. Almost all of it made by living things.",
+  "Plants and ocean algae keep making it, every second of every day.",
+  "With oxygen in the air and food on land, the stage was set for something bigger. Animals.",
+  "Part seven: how evolution made us. Follow, so you don't miss it."
+ ]
+}

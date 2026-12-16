@@ -1,0 +1,30 @@
+{
+ "id": "origin4",
+ "scenes": "space",
+ "title": "Where Earth's Water Came From",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled science documentary narrator, deep and calm, like a top space and science explainer channel",
+  "style": "Start with the very first line, 'The water you drink traces back to a clo', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly and soften on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "The water you drink traces back to a cloud older than the Sun.",
+  "But how did it end up on Earth? Scientists are still arguing about it.",
+  "September sixth on our cosmic calendar. The young Earth is far too hot for oceans.",
+  "Earth formed close to the Sun. Most of the water there would have boiled away.",
+  "So the oceans must have come from somewhere colder. Out past a boundary astronomers call the snow line, where ice can survive.",
+  "Suspect number one: comets. Dirty snowballs from the edge of the solar system.",
+  "To test it, scientists check a fingerprint in water: how much heavy hydrogen it has.",
+  "In twenty fourteen, the Rosetta spacecraft measured the water on comet sixty-seven P. It had more than three times the heavy hydrogen of Earth's oceans. No match.",
+  "Case closed? Not quite. A NASA-led team later found that dust had skewed those readings. The case for comets is open again.",
+  "Suspect number two: asteroids. Rocky, but carrying water locked inside their minerals. Their fingerprint matches Earth's much better.",
+  "Most scientists think a rain of asteroids, and maybe some comets, delivered much of our water while Earth was young.",
+  "And there's a third idea. Some water may have been here from the very start, hidden inside the rocks that built Earth.",
+  "Whatever the answer, the water came early. Those four point four billion year old crystals show liquid water was already here.",
+  "Steam rained down. Low places filled. Earth became a blue world.",
+  "With oceans in place, Earth had everything it needed. Water, rock, energy and chemistry.",
+  "And somewhere in those ancient oceans, something started copying itself.",
+  "Part five: how life began. Follow, so you don't miss it."
+ ]
+}

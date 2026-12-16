@@ -1,0 +1,32 @@
+{
+ "id": "origin7",
+ "scenes": "space",
+ "title": "How Evolution Made Us",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled science documentary narrator, deep and calm, like a top space and science explainer channel",
+  "style": "Start with the very first line, 'If the whole history of the universe wer', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly and soften on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "If the whole history of the universe were one year, humans showed up eleven minutes before midnight on December thirty-first.",
+  "Here's everything that happened to get us there.",
+  "For billions of years, life is tiny. Then, about five hundred and thirty-nine million years ago, it explodes.",
+  "The Cambrian explosion. The oceans fill with animals with eyes, shells, legs and teeth. Most major animal groups first appear.",
+  "On our calendar, that's December seventeenth.",
+  "Fish evolve backbones. About three hundred and seventy-five million years ago, a fish called Tiktaalik has fins that work almost like legs.",
+  "Life crawls out of the water. Amphibians, reptiles, insects.",
+  "Then comes the worst disaster in Earth's history. Two hundred and fifty-one million years ago, the Great Dying wipes out ninety-six percent of species.",
+  "Among the survivors are the ancestors of dinosaurs. They rule for over a hundred and fifty million years.",
+  "Then, sixty-six million years ago, an asteroid hits. Seventy-six percent of species disappear, including every dinosaur that couldn't fly. On our calendar, December thirtieth.",
+  "Small, furry mammals survive. With the dinosaurs gone, they take over.",
+  "Some become primates. About six million years ago, one line of apes starts walking upright.",
+  "Brains grow. Stone tools appear. Fire is tamed.",
+  "And about three hundred thousand years ago, in Africa, the first Homo sapiens appear. Us.",
+  "On our cosmic calendar, that's eleven minutes to midnight on December thirty-first. All of written history fits in the last twelve seconds.",
+  "From a point smaller than an atom, to stars, to a planet, to oceans, to a single cell, to you.",
+  "You're made of atoms forged in stars, carrying genes from a microbe four billion years old.",
+  "You are the part of the universe that finally figured out its own story.",
+  "Follow for more stories about how everything began."
+ ]
+}

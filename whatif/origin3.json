@@ -1,0 +1,31 @@
+{
+ "id": "origin3",
+ "scenes": "space",
+ "title": "How Earth Was Made",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled science documentary narrator, deep and calm, like a top space and science explainer channel",
+  "style": "Start with the very first line, 'Earth was born in fire. And then it was ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly and soften on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Earth was born in fire. And then it was hit by another planet.",
+  "That crash gave us the Moon.",
+  "September second on our cosmic calendar. Four point five four billion years ago.",
+  "Around the young Sun, rocks keep smashing together. The bigger they get, the stronger their gravity.",
+  "One of them grows big enough to pull itself into a ball. Earth.",
+  "But it's nothing like today. The surface is an ocean of molten rock. The air is poison. Nowhere to stand, nothing to drink.",
+  "Heavy iron sinks to the center and becomes Earth's core. Lighter rock floats to the top.",
+  "Then, disaster.",
+  "A planet about the size of Mars, called Theia, slams into the young Earth.",
+  "Theia is destroyed. Huge amounts of molten rock are blasted into space.",
+  "The debris circles Earth, then clumps together. That's our Moon. New simulations say it may have formed in just hours.",
+  "How do we know? Apollo astronauts brought back Moon rocks. They show the Moon was once covered in a deep ocean of magma, just what a giant crash would leave behind.",
+  "And Earth is still being bombarded. Asteroids and comets keep raining down for hundreds of millions of years.",
+  "Slowly, the surface cools. A thin crust forms. Volcanoes pour out gas, and steam fills the sky.",
+  "The oldest pieces of Earth ever found are tiny crystals called zircons, from Australia. Four point four billion years old.",
+  "And those crystals hold a secret. They show there was already liquid water on Earth.",
+  "But where did all that water come from?",
+  "Part four: where Earth's water came from. Follow, so you don't miss it."
+ ]
+}

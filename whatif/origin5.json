@@ -1,0 +1,31 @@
+{
+ "id": "origin5",
+ "scenes": "space",
+ "title": "How Life Began",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled science documentary narrator, deep and calm, like a top space and science explainer channel",
+  "style": "Start with the very first line, 'Every living thing on Earth, you, a tree', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly and soften on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Every living thing on Earth, you, a tree, a mushroom, a bacterium, comes from one single ancestor.",
+  "Scientists even gave it a name: LUCA.",
+  "Late September on our cosmic calendar. Earth has oceans, volcanoes, lightning, and no life at all.",
+  "So how do you get life from chemistry?",
+  "In nineteen fifty-two, a young student named Stanley Miller tried to find out.",
+  "He filled glass flasks with water and the gases thought to be in Earth's early air, then zapped them with electric sparks, like lightning.",
+  "The next day, a brown sludge sat at the bottom. It contained amino acids. The building blocks of proteins.",
+  "Life's ingredients can make themselves.",
+  "But ingredients aren't life. Life needs something that can copy itself.",
+  "Many scientists think the first step was a molecule like RNA, which can store information and help copy itself.",
+  "Where did it happen? Maybe in warm ponds. Maybe at hot vents on the deep ocean floor, where heat and minerals pour out of the Earth.",
+  "Wherever it started, it started fast.",
+  "In twenty twenty-four, scientists rebuilt the genes of LUCA, the last ancestor shared by all life. They estimated it lived about four point two billion years ago.",
+  "Just a few hundred million years after Earth formed. And LUCA already lived off hydrogen gas and carbon dioxide.",
+  "The oldest fossils we can see are stromatolites in Western Australia. Layered mounds built by microbes, three and a half billion years ago.",
+  "For more than a billion years after that, life stays tiny. Single cells. No plants. No animals.",
+  "But one group of microbes learns a trick that will change the whole planet: making food from sunlight.",
+  "Part six: how plants changed the world. Follow, so you don't miss it."
+ ]
+}

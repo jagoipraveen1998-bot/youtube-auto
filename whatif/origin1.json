@@ -1,0 +1,31 @@
+{
+ "id": "origin1",
+ "scenes": "space",
+ "title": "How Galaxies Were Born",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled science documentary narrator, deep and calm, like a top space and science explainer channel",
+  "style": "Start with the very first line, 'Everything you've ever seen started smal', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly and soften on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Everything you've ever seen started smaller than an atom.",
+  "And the universe sat in darkness for two hundred million years before the first star switched on.",
+  "Here's how galaxies were born.",
+  "Imagine the whole history of the universe squeezed into one year. Today is December thirty-first, just before midnight. And the year starts... now.",
+  "January first, midnight. The Big Bang. Everything that exists starts to expand.",
+  "One second later, the universe is ten billion degrees. Too hot for anything to hold together.",
+  "Five minutes in, the first elements form. Hydrogen and helium. That's almost all there is.",
+  "Fifteen minutes into our year, three hundred and eighty thousand real years, it finally cools enough for atoms. The fog clears. Light travels freely for the first time.",
+  "And then... darkness. No stars. Nothing shines for about two hundred million years. Scientists call it the cosmic dark ages.",
+  "But gravity is working. Gas gathers into clumps. The clumps get heavier, denser, hotter.",
+  "Until the center of one gets so hot that hydrogen starts to fuse. The first star switches on.",
+  "Those first stars were made of almost nothing but hydrogen and helium. When they exploded, they made heavier elements. Carbon. Oxygen. Iron. The stuff that's in you right now.",
+  "Stars pulled together into the first galaxies.",
+  "In January twenty twenty-six, the James Webb Space Telescope confirmed the most distant galaxy ever seen. We see it as it was just two hundred and eighty million years after the Big Bang. On our calendar, that's January eighth.",
+  "And it's far brighter than scientists expected. Galaxies grew up faster than anyone thought.",
+  "Today, our Milky Way holds an estimated one hundred to four hundred billion stars. And it's just one of hundreds of billions of galaxies.",
+  "But one ordinary star hasn't been born yet. On our calendar, it won't arrive until September.",
+  "Part two: how the Sun was born. Follow, so you don't miss it."
+ ]
+}

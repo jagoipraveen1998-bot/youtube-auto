@@ -1,0 +1,31 @@
+{
+ "id": "origin2",
+ "scenes": "space",
+ "title": "How the Sun Was Born",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled science documentary narrator, deep and calm, like a top space and science explainer channel",
+  "style": "Start with the very first line, 'Ninety-nine point eight percent of every', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly and soften on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Ninety-nine point eight percent of everything in our solar system is one single object.",
+  "The Sun. And it was born from a collapsing cloud.",
+  "On our cosmic calendar, it's now September first. The universe is already more than nine billion years old.",
+  "Somewhere in the Milky Way floats a cold, wispy cloud of gas and dust.",
+  "It's mostly hydrogen and helium, with a little stardust left over from older stars that exploded.",
+  "Then something disturbs it. Scientists think it may have been the shockwave from a nearby exploding star.",
+  "Gravity takes over. The cloud starts to collapse, and as it shrinks, it spins faster.",
+  "It flattens into a spinning disk. And the center gobbles up ninety-nine point eight percent of all the material.",
+  "That center gets so hot and so dense that hydrogen starts to fuse. The Sun switches on. Four point six billion years ago.",
+  "Around it, the leftovers keep spinning.",
+  "Dust sticks to dust. Pebbles become boulders. Boulders become mountains.",
+  "Close to the Sun it's too hot for ice, so only rock and metal survive. That's why the inner planets are rocky: Mercury, Venus, Earth and Mars.",
+  "Further out, it's cold enough for ice, and there's far more material. The giants grow there: Jupiter, Saturn, Uranus and Neptune.",
+  "Then the young Sun blows the leftover gas away. Whatever has formed by then is what we get.",
+  "The pieces that never became planets are still out there. The asteroid belt is leftover building material from the birth of the solar system.",
+  "And the Sun is only halfway through its life. It will keep shining for billions of years more.",
+  "But on one small rocky world, something special is about to happen.",
+  "Part three: how Earth was made. Follow, so you don't miss it."
+ ]
+}

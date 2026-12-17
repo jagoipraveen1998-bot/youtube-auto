@@ -455,6 +455,16 @@
    "h": 220,
    "kind": "object",
    "prompt": "A set of faded tartan bagpipes whose swollen leather bag breathes on its own while the carved drone pipes wiggle and wheeze out discordant phantom melodies."
+  },
+  "creepy_kookaburra": {
+   "h": 140,
+   "kind": "animal",
+   "prompt": "A wide-eyed, disheveled kookaburra perched stiffly with an unblinking stare and an oversized beak poised to burst into mocking, ghostly laughter."
+  },
+  "haunted_pedestal_fan": {
+   "h": 390,
+   "kind": "object",
+   "prompt": "A tall, tarnished metal oscillating fan with dusty ribbons tied to its wire cage that slowly pivots on its own to blow an icy draft right at whoever is speaking."
   }
  }
 }

@@ -465,6 +465,16 @@
    "h": 390,
    "kind": "object",
    "prompt": "A tall, tarnished metal oscillating fan with dusty ribbons tied to its wire cage that slowly pivots on its own to blow an icy draft right at whoever is speaking."
+  },
+  "haunted_theremin": {
+   "h": 380,
+   "kind": "object",
+   "prompt": "A vintage wooden theremin with looping brass antennae that crackles with faint turquoise sparks and emits warbling musical wails entirely on its own."
+  },
+  "creepy_proboscis_monkey": {
+   "h": 290,
+   "kind": "animal",
+   "prompt": "A stout cartoon proboscis monkey with a colossal pendulous nose, unblinking glassy eyes, and an eerie Mona Lisa smile while crouching completely motionless."
   }
  }
 }

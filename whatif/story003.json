@@ -1,0 +1,36 @@
+{
+ "id": "story003",
+ "scenes": "space",
+ "title": "How Dinosaurs Learned to Fly 🐦",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'The chicken on your plate is a dinosaur.', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "The chicken on your plate is a dinosaur.",
+  "Not like a dinosaur. Scientists say birds are dinosaurs.",
+  "Episode three: how dinosaurs took to the sky.",
+  "In eighteen sixty-one, quarry workers in southern Germany split open a slab of limestone.",
+  "Inside was a creature about the size of a magpie, with wings and feathers.",
+  "But it also had teeth, claws on its wings, and a long bony tail. Just like a small meat-eating dinosaur.",
+  "They named it Archaeopteryx. It lived about one hundred and fifty million years ago.",
+  "Was it a bird or a dinosaur? The answer turned out to be: both.",
+  "Since the nineteen nineties, fossils from China have revealed dozens of feathered dinosaurs.",
+  "Many had feathers but could not fly. The feathers came first, probably for warmth and for showing off.",
+  "Microraptor even had four wings, with long feathers on its arms and on its legs.",
+  "Little by little, some small feathered dinosaurs became light enough, with wings big enough, to fly.",
+  "Other reptiles already ruled the skies: the pterosaurs, with wings made of skin. They were not dinosaurs.",
+  "Down below, something else new was happening. About one hundred and thirty million years ago, the first flowers bloomed.",
+  "Flowers and insects started working together, and colour spread across the planet.",
+  "Today there are more than ten thousand species of birds. Every one is a living dinosaur.",
+  "But for the giant dinosaurs, time was running out.",
+  "Next: the day the asteroid hit. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Other reptiles alr",
+  "no_whoosh": []
+ }
+}

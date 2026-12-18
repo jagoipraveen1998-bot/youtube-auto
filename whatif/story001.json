@@ -1,0 +1,36 @@
+{
+ "id": "story001",
+ "scenes": "space",
+ "title": "The First Dinosaurs 🦖",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'The first dinosaurs weren't giants. Some', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "The first dinosaurs weren't giants. Some were about the size of a dog.",
+  "And for millions of years, they weren't even in charge.",
+  "Welcome to The Story of Us. Episode one: the dinosaurs arrive.",
+  "Two hundred and fifty million years ago, the Great Dying has just wiped out almost all life.",
+  "All the land on Earth is joined into one giant supercontinent: Pangaea.",
+  "Its middle is a scorching desert. Too hot and too dry for most animals.",
+  "From the survivors comes a new group of reptiles that stand with their legs straight under their bodies, not sprawled out to the side.",
+  "That posture lets them run fast, and breathe while they run.",
+  "About two hundred and thirty million years ago, in what is now Argentina, live some of the oldest dinosaurs ever found.",
+  "Eoraptor. Small, fast, walking on two legs.",
+  "And Herrerasaurus, a hunter about as long as a car.",
+  "But the real rulers of the Triassic were crocodile relatives. Some were bigger and scarier than any early dinosaur.",
+  "Then, about two hundred and one million years ago, the ground split open.",
+  "Pangaea started tearing apart. Volcanoes poured out lava for hundreds of thousands of years.",
+  "The air filled with carbon dioxide. The planet heated up. About three quarters of all species disappeared.",
+  "Most of the crocodile relatives were gone. But the dinosaurs survived.",
+  "And with their rivals gone, the world was theirs.",
+  "Next: the age of giants. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then, about two hu",
+  "no_whoosh": []
+ }
+}

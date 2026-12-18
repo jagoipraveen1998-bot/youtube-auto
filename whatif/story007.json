@@ -1,0 +1,36 @@
+{
+ "id": "story007",
+ "scenes": "space",
+ "title": "Giants of the Ice Age 🦣",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Some woolly mammoths were still alive wh', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Some woolly mammoths were still alive when the Great Pyramid of Egypt was already standing.",
+  "Here's what the ice age world looked like.",
+  "Episode seven: giants of the ice age.",
+  "Picture a cold, grassy plain stretching from Europe across Asia to North America. Scientists call it the mammoth steppe.",
+  "The woolly mammoth was about the size of an African elephant, covered in thick hair, with a layer of fat to stay warm.",
+  "Its tusks could grow more than four meters long.",
+  "The woolly rhinoceros had a front horn longer than your arm.",
+  "In South America, a ground sloth called Megatherium was as big as an elephant.",
+  "Glyptodon was an armadillo the size of a small car.",
+  "Hunting them was Smilodon, the saber-toothed cat, with fangs almost thirty centimeters long.",
+  "The Irish elk, a giant deer, carried antlers more than three and a half meters wide.",
+  "Then, as the ice age ended, most of these giants disappeared.",
+  "Why? Scientists still argue. The warming climate shrank their grasslands.",
+  "And a new hunter had spread across the world: humans.",
+  "Most scientists think it was a mix of both.",
+  "The very last mammoths survived on a remote Arctic island until about four thousand years ago.",
+  "But who were these humans? To find out, we have to go back millions of years, to Africa.",
+  "Next: our ape ancestors. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Why? Scientists st",
+  "no_whoosh": []
+ }
+}

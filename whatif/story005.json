@@ -1,0 +1,36 @@
+{
+ "id": "story005",
+ "scenes": "space",
+ "title": "How Mammals Took Over 🐾",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'When the dinosaurs died, the biggest mam', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "When the dinosaurs died, the biggest mammals left were about the size of a rat.",
+  "Seven hundred thousand years later, some were as big as a wolf.",
+  "Episode five: how mammals took over.",
+  "Mammals had lived alongside the dinosaurs for more than a hundred and fifty million years. Small, furry and mostly active at night.",
+  "When the asteroid hit, being small helped. They could hide in burrows and eat almost anything.",
+  "In the first years after the impact, the land was covered in ferns.",
+  "Then fossils dug up in Colorado show something amazing.",
+  "Within about three hundred thousand years, the biggest mammals were already three times heavier.",
+  "Within seven hundred thousand years, some were a hundred times heavier than the survivors.",
+  "With no dinosaurs left to eat them, mammals moved into every empty space.",
+  "Some went back to the sea. Over millions of years, a group of land animals became whales.",
+  "Some took to the air as bats.",
+  "Others led to horses, elephants, cats and dogs.",
+  "And up in the trees, a group with grasping hands and forward-facing eyes appeared: the primates.",
+  "Their eyes could judge distance, perfect for leaping between branches.",
+  "Those tree-climbers are our family.",
+  "But the planet was about to get much colder.",
+  "Next: the ice ages. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Others led to hors",
+  "no_whoosh": []
+ }
+}

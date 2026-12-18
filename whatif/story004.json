@@ -1,0 +1,36 @@
+{
+ "id": "story004",
+ "scenes": "space",
+ "title": "The Day the Asteroid Hit ☄️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Sixty-six million years ago, one ordinar', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Sixty-six million years ago, one ordinary day ended the age of the dinosaurs.",
+  "And the worst of it happened in just a few hours.",
+  "Episode four: the day the asteroid hit.",
+  "It's the end of the Cretaceous. Tyrannosaurus rex and Triceratops walk the Earth.",
+  "Flowers bloom everywhere. Small mammals hide in burrows.",
+  "Then a space rock about twelve kilometers wide appears in the sky.",
+  "It's moving about twenty times faster than a rifle bullet.",
+  "It slams into the sea near what is now Mexico.",
+  "In an instant, it punches a hole thirty kilometers deep into the Earth.",
+  "The crater it leaves is about one hundred and eighty kilometers wide. Today we call it Chicxulub.",
+  "Rock is blasted all the way into space. As it falls back, it heats the sky.",
+  "Wildfires burn across whole continents, and a giant tsunami races across the ocean.",
+  "Then soot and dust block out the Sun. The world goes dark and cold for years.",
+  "Plants stop growing. Plant-eaters starve. Then the meat-eaters starve.",
+  "About three quarters of all species disappear, including every dinosaur that couldn't fly.",
+  "But some animals made it. Birds. Turtles. Crocodiles. And small, furry mammals.",
+  "The age of reptiles is over. The age of mammals is about to begin.",
+  "Next: how mammals took over. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then soot and dust",
+  "no_whoosh": []
+ }
+}

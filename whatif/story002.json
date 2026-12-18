@@ -1,0 +1,36 @@
+{
+ "id": "story002",
+ "scenes": "space",
+ "title": "The Age of Giants 🦕",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Some dinosaurs grew longer than three bu', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Some dinosaurs grew longer than three buses parked end to end.",
+  "So how did anything get that big?",
+  "Episode two: the age of giants.",
+  "Two hundred million years ago, the Jurassic begins. Pangaea keeps splitting apart, and new seas open up.",
+  "The desert gives way to a warmer, wetter world. Forests of conifers, ferns and cycads spread everywhere. But no grass, and no flowers yet.",
+  "This is when the long-necked giants, the sauropods, take off.",
+  "Diplodocus stretched about twenty-seven meters from head to tail.",
+  "Brachiosaurus held its head high, like a giraffe, to reach the tops of trees.",
+  "How did they get so big? Their bones were full of air pockets, like birds' bones today. Light, but strong.",
+  "They didn't chew. They swallowed plants whole and let their huge guts do the work.",
+  "They hatched from eggs about the size of a grapefruit, then grew incredibly fast.",
+  "Hunting them were predators like Allosaurus, with a mouth full of jagged teeth.",
+  "The record holders came later, in the Cretaceous. Patagotitan from Argentina was about thirty-seven meters long and weighed around fifty-seven tonnes.",
+  "Its thigh bone alone was taller than a grown man.",
+  "Argentinosaurus may have been even heavier. Scientists are still arguing about who wins.",
+  "Nothing that heavy has walked on land since.",
+  "But while the giants ruled the ground, small feathered dinosaurs were heading for the sky.",
+  "Next: how dinosaurs learned to fly. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "The record holders",
+  "no_whoosh": []
+ }
+}

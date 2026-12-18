@@ -1,0 +1,36 @@
+{
+ "id": "story006",
+ "scenes": "space",
+ "title": "The Ice Ages ❄️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Twenty thousand years ago, you could wal', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Twenty thousand years ago, you could walk from Asia to America.",
+  "The sea was about one hundred and twenty meters lower than today.",
+  "Episode six: the ice ages.",
+  "Fifty million years ago, Earth was a hothouse. There were forests near the North Pole.",
+  "Then, slowly, the planet started cooling.",
+  "About thirty-four million years ago, Antarctica was cut off by a cold ocean current that circles the South Pole.",
+  "Ice began to cover Antarctica. It has never fully melted since.",
+  "About three million years ago, ice sheets started growing in the north too.",
+  "From then on, the world swung back and forth. Long freezing ice ages, then shorter warm periods.",
+  "Scientists link the rhythm to small wobbles in Earth's orbit around the Sun.",
+  "At the peak of the last ice age, about twenty thousand years ago, ice up to three kilometers thick covered Canada.",
+  "So much water was locked up in ice that the oceans dropped.",
+  "Britain was joined to Europe. Many Indonesian islands were joined to Asia. And a land bridge connected Siberia to Alaska.",
+  "On average, the world was about six degrees colder than today.",
+  "It was dry, dusty and windy. But huge animals thrived in the cold.",
+  "Woolly mammoths. Woolly rhinos. Giant cave bears.",
+  "And walking among them was a new kind of ape. One that would change everything.",
+  "Next: giants of the ice age. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Britain was joined",
+  "no_whoosh": []
+ }
+}

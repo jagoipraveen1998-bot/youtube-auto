@@ -1,0 +1,37 @@
+{
+ "id": "story010",
+ "scenes": "space",
+ "title": "The First Tools 🪨",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'The most important invention in human hi', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "The most important invention in human history might be a broken rock.",
+  "And our ancestors made it before humans even existed.",
+  "Episode ten: the first tools.",
+  "In twenty fifteen, scientists in Kenya announced stone tools about three point three million years old.",
+  "That's older than any fossil of our own genus, Homo.",
+  "Someone had picked up a rock and struck it against another, again and again, to knock off sharp flakes.",
+  "Then, about two point six million years ago, a new tool kit spread across East Africa.",
+  "Scientists call it Oldowan. Simple choppers and razor-sharp flakes.",
+  "With a sharp flake, you can cut meat off a bone. With a heavy stone, you can smash the bone and get to the fat-rich marrow inside.",
+  "That meant more energy-rich food.",
+  "Around this time, a new kind of human appears: Homo habilis. The name means handy man.",
+  "Its brain was bigger than Lucy's.",
+  "Many scientists think this is a loop that drove our evolution. Better tools meant better food. Better food could feed a bigger brain. A bigger brain made better tools.",
+  "Making a good stone tool isn't easy. You have to plan each strike, and learn by watching others.",
+  "So every tool was also a lesson, passed from one generation to the next.",
+  "That's the first spark of culture.",
+  "Soon, another kind of human would learn to carry a real spark.",
+  "Next: taming fire. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Its brain was bigg",
+  "no_whoosh": []
+ },
+ "slug": "the first stone tools"
+}

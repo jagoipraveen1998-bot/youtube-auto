@@ -1,0 +1,36 @@
+{
+ "id": "story013",
+ "scenes": "space",
+ "title": "The First Homo Sapiens 🌍",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Every person alive today, all eight bill', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Every person alive today, all eight billion of us, belongs to one species. And it began in Africa.",
+  "Episode thirteen: the first Homo sapiens.",
+  "In twenty seventeen, scientists re-dated fossils from Jebel Irhoud in Morocco.",
+  "They were about three hundred thousand years old. The oldest known members of our species.",
+  "Their faces looked a lot like ours. Their skulls were still a little longer.",
+  "For most of our history, Homo sapiens lived only in Africa.",
+  "Then, around sixty thousand years ago, a group crossed into Asia. Genetics shows that most people outside Africa descend from them.",
+  "They spread fast. Along coasts, across deserts, through mountains.",
+  "By at least fifty thousand years ago, people had reached Australia. That meant crossing open sea, by boat or raft.",
+  "Along the way they met other humans: Neanderthals in the west, and a mysterious group called Denisovans in Asia.",
+  "Some people in Asia and Oceania today carry Denisovan DNA.",
+  "What made Homo sapiens so successful?",
+  "Many scientists point to language, and big social networks. We could share ideas, trade, and learn from strangers far away.",
+  "We made better clothes, needles, and tools for every new land.",
+  "In time, we became the last humans standing.",
+  "And we started doing something no other animal had ever done: making art.",
+  "Next: the first art. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "What made Homo sap",
+  "no_whoosh": []
+ },
+ "slug": "first homo sapiens out of africa"
+}

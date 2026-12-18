@@ -1,0 +1,37 @@
+{
+ "id": "story012",
+ "scenes": "space",
+ "title": "The Neanderthals 🧔",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'If you're not of fully African descent, ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "If you're not of fully African descent, about one to two percent of your DNA probably comes from Neanderthals.",
+  "So who were they, and what happened to them?",
+  "Episode twelve: the Neanderthals.",
+  "Neanderthals lived across Europe and western Asia, for hundreds of thousands of years.",
+  "They were built for the cold. Short, strong, with wide chests and powerful arms.",
+  "Their brains were as big as ours, sometimes bigger.",
+  "They hunted big animals like bison and deer, often up close.",
+  "They made skilled stone tools, controlled fire, and made glue from birch tar to fix stone points to wooden handles.",
+  "They cared for their sick and injured. Some skeletons show old injuries that healed over many years, which means someone looked after them.",
+  "And they buried some of their dead.",
+  "Then, our species arrived in their lands.",
+  "And the two kinds of humans met, and sometimes had children together. That's why their DNA lives on in many of us today.",
+  "About forty thousand years ago, the Neanderthals disappear from the record.",
+  "Why? Nobody knows for sure. Small populations, a changing climate, and competition with newcomers may all have played a part.",
+  "Scientists don't think there was one single reason.",
+  "Neanderthals were not dim cavemen. They were another way of being human.",
+  "So who were the newcomers?",
+  "Next: the first Homo sapiens. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "And the two kinds ",
+  "no_whoosh": []
+ },
+ "slug": "the neanderthals"
+}

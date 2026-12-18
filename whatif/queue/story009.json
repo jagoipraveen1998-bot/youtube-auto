@@ -1,0 +1,37 @@
+{
+ "id": "story009",
+ "scenes": "space",
+ "title": "Lucy 🦴",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In nineteen seventy-four, a scientist sp', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In nineteen seventy-four, a scientist spotted a bone sticking out of a dry gully in Ethiopia.",
+  "It turned out to be one of the most famous skeletons ever found.",
+  "Episode nine: Lucy.",
+  "The scientist was Donald Johanson. Over the next weeks, his team collected hundreds of pieces of bone.",
+  "Together, they made up about forty percent of one skeleton. A female, about three point two million years old.",
+  "That night, the team celebrated in camp, playing a Beatles song over and over: Lucy in the Sky with Diamonds.",
+  "So she became Lucy. In Ethiopia, she's also called Dinkinesh, which means you are marvelous.",
+  "Lucy was small. About one hundred and ten centimeters tall, the height of a young child today.",
+  "Her brain was about the size of a chimpanzee's.",
+  "But her hips and her knees were built for walking upright on two legs.",
+  "Her species, Australopithecus afarensis, lived in East Africa for close to a million years.",
+  "And we have their footprints.",
+  "At Laetoli in Tanzania, about three point six million years ago, a volcano covered the ground in wet ash.",
+  "Two of Lucy's kind walked across it. The ash hardened, and their footprints were frozen in stone.",
+  "Those footprints look almost like ours. A clear heel, and a big toe in line with the others.",
+  "Lucy's kind could walk like us, but they didn't think like us yet.",
+  "That was about to change, with a simple rock.",
+  "Next: the first tools. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "And we have their ",
+  "no_whoosh": []
+ },
+ "slug": "lucy australopithecus"
+}

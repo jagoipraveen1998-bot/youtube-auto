@@ -1,0 +1,37 @@
+{
+ "id": "story011",
+ "scenes": "space",
+ "title": "Taming Fire 🔥",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Fire made us human. And our ancestors we', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Fire made us human. And our ancestors were using it long before they could start it.",
+  "Episode eleven: taming fire.",
+  "About two million years ago, a new human appears in Africa: Homo erectus.",
+  "Long legs. A body shaped almost like ours. Built for walking and running long distances.",
+  "And Homo erectus was the first to leave Africa.",
+  "By about one point eight million years ago, they had reached Georgia, at the edge of Europe and Asia.",
+  "Later, they spread as far as China and Indonesia.",
+  "In a cave in South Africa called Wonderwerk, scientists found ash and burned bones about one million years old.",
+  "In twenty twenty-six, a new study pushed the cave's oldest traces of fire back to around one point eight million years.",
+  "But the researchers think these early humans didn't light it. They probably carried fire from wildfires and kept it going.",
+  "Clear evidence that humans could start fires themselves only appears hundreds of thousands of years later.",
+  "So what did fire give us?",
+  "Warmth on cold nights. Light after dark. Protection from animals.",
+  "And most of all, cooking. Cooked food is softer and easier to digest, so the body gets more energy from it.",
+  "Some scientists think cooking helped our brains grow even bigger, and our teeth and guts get smaller.",
+  "Around the fire, people sat together. Maybe that's where stories began.",
+  "But Homo erectus was not alone. In Europe, a tough new cousin was evolving.",
+  "Next: the Neanderthals. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "So what did fire g",
+  "no_whoosh": []
+ },
+ "slug": "taming fire homo erectus"
+}

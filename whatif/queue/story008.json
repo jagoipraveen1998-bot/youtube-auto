@@ -1,0 +1,37 @@
+{
+ "id": "story008",
+ "scenes": "space",
+ "title": "Our Ape Ancestors 🐒",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Seven million years ago, our family tree', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Seven million years ago, our family tree split in two.",
+  "One branch led to chimpanzees. The other led to you.",
+  "Episode eight: our ape ancestors.",
+  "Africa, about seven million years ago. The climate is getting drier, and thick forests are breaking up into patches of woodland and grass.",
+  "Apes live in the trees, eating fruit and leaves.",
+  "In two thousand and one, scientists digging in the desert of Chad found a skull about seven million years old.",
+  "They named it Toumai. In the local language, it means hope of life.",
+  "Toumai lived close to the time when our line and the chimpanzees' line went separate ways.",
+  "The hole where the spine meets its skull sits underneath, not at the back. Many scientists think it may have walked upright, at least some of the time.",
+  "Then, four point four million years ago, in Ethiopia, lived Ardipithecus. Scientists call her Ardi.",
+  "Ardi could climb trees with grasping feet, but also walk on two legs on the ground.",
+  "So why stand up at all?",
+  "Walking upright uses less energy over long distances. It frees your hands to carry food and babies.",
+  "And standing tall lets you see further across the grass.",
+  "Our ancestors still had small, ape-sized brains. Walking came first. Big brains came much later.",
+  "Chimpanzees are still our closest living relatives. We share most of our DNA with them.",
+  "But to see just how human our ancestors could walk, we need to meet the most famous fossil of all.",
+  "Next: Lucy. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "So why stand up at",
+  "no_whoosh": []
+ },
+ "slug": "our ape ancestors"
+}

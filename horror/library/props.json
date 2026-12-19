@@ -485,6 +485,16 @@
    "h": 190,
    "kind": "animal",
    "prompt": "An armored, scaly pangolin standing upright on its hind legs with sharp curled claws and a shifty, paranoid gaze."
+  },
+  "creepy_quokka": {
+   "h": 190,
+   "kind": "animal",
+   "prompt": "A chubby, fuzzy marsupial sitting up on its hind legs with an unnervingly wide, unblinking smile that never wavers."
+  },
+  "haunted_sewing_machine": {
+   "h": 360,
+   "kind": "object",
+   "prompt": "An ornate cast-iron antique treadle sewing machine that rhythmically clatters by itself, stitching bizarre geometric zig-zags into trailing bolts of lace."
   }
  }
 }

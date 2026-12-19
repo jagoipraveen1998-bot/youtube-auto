@@ -1,0 +1,36 @@
+{
+ "id": "story016",
+ "scenes": "space",
+ "title": "The First Dogs 🐕",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Dogs were our friends thousands of years', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Dogs were our friends thousands of years before we planted a single crop.",
+  "Episode sixteen: the first dogs.",
+  "Every dog alive today, from a chihuahua to a great dane, descends from wolves.",
+  "So how did a wild wolf become a dog?",
+  "Many scientists think it began with wolves that were less afraid of people.",
+  "They hung around human camps, eating scraps. Humans who tolerated them got an early-warning system and a hunting partner.",
+  "Generation after generation, the friendlier animals stayed close, and slowly changed.",
+  "Some genetic studies suggest it may have started in Siberia, around twenty-three thousand years ago, during the coldest part of the ice age.",
+  "In twenty twenty-six, scientists announced the oldest dog DNA ever found, in Turkey. About fifteen thousand eight hundred years old.",
+  "They say dogs may have been domesticated more than ten thousand years before any other animal or plant.",
+  "In Germany, about fourteen thousand years ago, a dog was buried together with two people.",
+  "It was a puppy, and it had been very sick with a disease called distemper.",
+  "It could only have survived as long as it did because people looked after it.",
+  "That's not just a useful animal. That's a family member.",
+  "Dogs later helped people herd, hunt, guard and travel into new lands.",
+  "Possibly even into a whole new continent.",
+  "Next: reaching the Americas. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "In Germany, about ",
+  "no_whoosh": []
+ },
+ "slug": "the first dogs"
+}

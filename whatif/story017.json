@@ -1,0 +1,36 @@
+{
+ "id": "story017",
+ "scenes": "space",
+ "title": "Reaching the Americas 🌎",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'For decades, scientists believed humans ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "For decades, scientists believed humans reached the Americas only thirteen thousand years ago.",
+  "Then a set of footprints changed everything.",
+  "Episode seventeen: reaching the Americas.",
+  "During the ice age, sea levels were so low that Siberia and Alaska were joined by land.",
+  "Scientists call it Beringia. A cold, grassy plain, home to mammoths, bison and horses.",
+  "People lived there. And from there, some moved into North America.",
+  "But how, and when?",
+  "In White Sands National Park in New Mexico, there are thousands of fossil footprints of people and animals, pressed into mud by an ancient lake.",
+  "In twenty twenty-one, scientists dated them to between twenty-one and twenty-three thousand years ago.",
+  "Many experts doubted it. So in twenty twenty-three, the team re-dated them with two completely different methods. Same answer.",
+  "That means people were in North America during the peak of the last ice age.",
+  "How did they get past the giant ice sheets? Some scientists think they traveled by boat, along the Pacific coast.",
+  "Over thousands of years, people spread all the way down to the southern tip of South America.",
+  "They adapted to arctic tundra, deserts, rainforests and the high Andes mountains.",
+  "The Americas had been an empty land of giant animals. Now it had people.",
+  "And soon, all around the world, people began to do something that would change the planet: plant seeds.",
+  "Next: how farming began. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "That means people ",
+  "no_whoosh": []
+ },
+ "slug": "first people in the americas"
+}

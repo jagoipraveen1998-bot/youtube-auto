@@ -1,0 +1,36 @@
+{
+ "id": "story018",
+ "scenes": "space",
+ "title": "How Farming Began 🌾",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'For almost all of human history, nobody ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "For almost all of human history, nobody farmed. Then, in just a few thousand years, people on different continents started farming on their own.",
+  "Episode eighteen: how farming began.",
+  "About eleven and a half thousand years ago, the ice age is over, and the climate is warmer and more stable.",
+  "In the Middle East, in a region called the Fertile Crescent, people gather wild wheat and barley.",
+  "They begin replanting the seeds of the best plants.",
+  "Over generations, the crops change. Their seeds stop falling off, so they can be harvested.",
+  "People also start keeping goats, sheep, pigs and cattle.",
+  "Farming didn't start in just one place.",
+  "In China, people grew rice and millet. In Mexico, a scraggly wild grass called teosinte slowly became corn.",
+  "In the Andes, potatoes. In New Guinea, bananas and taro.",
+  "Farming changed everything. One field could feed far more people than hunting and gathering.",
+  "Populations boomed. People settled down in one place.",
+  "But it wasn't all good. Early farmers often worked longer hours, had less varied diets, and living close to animals spread new diseases.",
+  "Still, there was no going back.",
+  "With food stored for the year, people had time to build something new.",
+  "Something so old and so big that it rewrote the history books.",
+  "Next: Göbekli Tepe. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Farming changed ev",
+  "no_whoosh": []
+ },
+ "slug": "how farming began"
+}

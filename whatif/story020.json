@@ -1,0 +1,36 @@
+{
+ "id": "story020",
+ "scenes": "space",
+ "title": "The First Towns 🏘️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In one of the world's first towns, there', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In one of the world's first towns, there were no streets.",
+  "People walked across the rooftops and climbed down ladders into their homes.",
+  "Episode twenty: the first towns.",
+  "About nine thousand years ago, in what is now Turkey, thousands of people lived together at a place called Çatalhöyük.",
+  "The houses were made of mud brick and packed tightly side by side, like cells in a honeycomb.",
+  "There were no doors at ground level. You entered through a hole in the roof.",
+  "Inside, the walls were plastered and painted with hunting scenes and patterns.",
+  "People buried their family members beneath the floors of their own homes.",
+  "They grew wheat and barley, kept sheep and goats, and still hunted wild animals.",
+  "They made tools from obsidian, a sharp volcanic glass, and traded it across the region.",
+  "Living together brought new problems. Crowding, rubbish, and diseases that spread easily.",
+  "Studies of the skeletons suggest people here sometimes suffered from more disease and injury as the town grew.",
+  "But towns also brought new ideas: specialists, trading, and shared beliefs.",
+  "Çatalhöyük was lived in for over a thousand years.",
+  "Around the world, villages grew into towns. And towns were about to grow into something much bigger.",
+  "Cities, with kings, temples and armies.",
+  "Next: the first cities. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Living together br",
+  "no_whoosh": []
+ },
+ "slug": "the first towns catalhoyuk"
+}

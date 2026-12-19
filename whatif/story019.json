@@ -1,0 +1,37 @@
+{
+ "id": "story019",
+ "scenes": "space",
+ "title": "Göbekli Tepe 🗿",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'This place is about seven thousand years', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "This place is about seven thousand years older than the Great Pyramid.",
+  "And it may have been built by people who had not yet started farming.",
+  "Episode nineteen: Göbekli Tepe.",
+  "On a hilltop in southeastern Turkey, archaeologists dug into what looked like an ordinary mound.",
+  "Inside, they found huge rings of carved stone pillars, shaped like a giant letter T.",
+  "The tallest are about five and a half meters high and weigh many tonnes.",
+  "It was built around eleven thousand six hundred years ago.",
+  "Long before writing, metal tools, or even pottery.",
+  "Many of the pillars seem to be stylized people, with arms and hands carved on their sides.",
+  "Others are covered with animals. Foxes, snakes, wild boars, vultures and scorpions.",
+  "For a long time, experts believed people only built big monuments after farming made them rich.",
+  "Göbekli Tepe flipped that idea. The builders were mostly hunter-gatherers, maybe just starting to use early grains.",
+  "So why build it? Probably for gatherings, feasts and ceremonies that brought many groups together.",
+  "Some researchers think big gatherings like these may even have pushed people toward farming, to feed the crowds.",
+  "Göbekli Tepe is the oldest known example of monumental architecture in the world.",
+  "And it's still being dug up today.",
+  "Soon, people would start living together in real towns.",
+  "Next: the first towns. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "For a long time, e",
+  "no_whoosh": []
+ },
+ "slug": "gobekli tepe"
+}

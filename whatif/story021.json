@@ -1,0 +1,36 @@
+{
+ "id": "story021",
+ "scenes": "space",
+ "title": "The First Cities 🏛️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'The first great cities on Earth rose bet', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "The first great cities on Earth rose between two rivers, in what is now Iraq.",
+  "Episode twenty-one: the first cities.",
+  "The land between the Tigris and Euphrates rivers was called Mesopotamia. It means the land between the rivers.",
+  "It hardly ever rained there. But the rivers flooded every year.",
+  "So people dug canals to carry river water to their fields. Irrigation turned the dry land green.",
+  "With extra food, villages grew into towns, and towns grew into cities.",
+  "The people of southern Mesopotamia are called the Sumerians.",
+  "Their biggest city, Uruk, may have had tens of thousands of people by around five thousand years ago.",
+  "It's often called the first true city in the world.",
+  "At the center stood huge temples on raised platforms. Later, these became stepped towers called ziggurats.",
+  "Most people didn't farm anymore. There were priests, potters, weavers, metalworkers, merchants and soldiers.",
+  "Someone had to organize all of this. Kings and temple officials collected grain, paid workers, and kept order.",
+  "Cities fought each other over land and water, so they built thick walls.",
+  "And Sumerians made inventions we still use today. The sixty-minute hour and three hundred and sixty degrees in a circle come from their counting system.",
+  "But running a city meant keeping track of a lot of things.",
+  "And that led to one of the most important inventions of all time.",
+  "Next: the invention of writing. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Most people didn't",
+  "no_whoosh": []
+ },
+ "slug": "the first cities sumer"
+}

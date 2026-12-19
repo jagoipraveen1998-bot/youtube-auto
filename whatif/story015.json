@@ -1,0 +1,37 @@
+{
+ "id": "story015",
+ "scenes": "space",
+ "title": "Surviving the Ice Age 🧊",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Twenty thousand years ago, winter in Eur', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Twenty thousand years ago, winter in Europe could last most of the year.",
+  "And our ancestors survived it without a single wall of brick.",
+  "Episode fifteen: surviving the ice age.",
+  "This is the Last Glacial Maximum, the coldest point of the last ice age.",
+  "Huge ice sheets cover northern Europe and North America. Much of the land is frozen grassland. There are very few trees.",
+  "Many people retreat south, into warmer pockets like Spain, Italy and the Balkans.",
+  "But some stay in the cold, and they get clever.",
+  "With bone needles that have tiny eyes, they sew fitted clothing from fur and leather.",
+  "Layered, tailored clothes trap warm air close to the body.",
+  "Where wood is scarce, they build shelters from what they have: mammoth bones.",
+  "At Mezhyrich in Ukraine, a hut built from hundreds of mammoth bones and tusks has been dated to around eighteen thousand years ago.",
+  "They hunt reindeer, horses and mammoths, using spear-throwers that send spears much faster and further.",
+  "They burn bones as fuel. They store meat in the frozen ground.",
+  "And they travel and trade over long distances, so no group is ever completely alone.",
+  "Then, about fifteen thousand years ago, the world starts warming.",
+  "The ice slowly melts. Forests return. Sea levels rise.",
+  "And somewhere in this cold world, humans had already made a new friend.",
+  "Next: the first dogs. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "At Mezhyrich in Uk",
+  "no_whoosh": []
+ },
+ "slug": "surviving the ice age"
+}

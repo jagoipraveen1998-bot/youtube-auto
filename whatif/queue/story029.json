@@ -1,0 +1,36 @@
+{
+ "id": "story029",
+ "scenes": "space",
+ "title": "How the Alphabet Was Born 🔤",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Every word you're read', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Every word you're reading right now uses letters that began as tiny pictures, nearly four thousand years ago.",
+  "Episode twenty-nine: the alphabet.",
+  "Early writing systems, like cuneiform and hieroglyphs, used hundreds of signs. Learning them took years.",
+  "So only a small group of scribes could read and write.",
+  "Then, almost four thousand years ago, workers in Egypt and the Sinai had a simple idea.",
+  "They took a few pictures and used each one for just one sound.",
+  "A picture of an ox head, called aleph, stood for the first sound of its name. A house, called bet, stood for B.",
+  "Instead of hundreds of signs, you only needed a couple of dozen.",
+  "About three thousand years ago, the Phoenicians, sea traders from what is now Lebanon, spread a twenty-two letter alphabet across the Mediterranean.",
+  "It had only consonants. No vowels.",
+  "Around eight hundred BC, the Greeks borrowed it and added vowels. Alpha and beta gave us the word alphabet.",
+  "From Greek came the Latin letters used for English today.",
+  "The same Phoenician family also led to Aramaic, then Hebrew and Arabic scripts.",
+  "That little ox head slowly turned on its side, and became the letter A.",
+  "Suddenly, reading was something almost anyone could learn.",
+  "Merchants, soldiers, and ordinary people could now write their own words.",
+  "Next: the Iron Age. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then, almost four t",
+  "no_whoosh": []
+ },
+ "slug": "alphabet origin phoenician"
+}

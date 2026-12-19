@@ -1,0 +1,36 @@
+{
+ "id": "story035",
+ "scenes": "space",
+ "title": "The Buddha and Ashoka: From War to Peace ☸️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'An emperor won one of ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "An emperor won one of the biggest wars in Indian history. Then he said he regretted it.",
+  "Episode thirty-five: the Buddha and Ashoka.",
+  "Around two and a half thousand years ago, a prince named Siddhartha Gautama was born at Lumbini, in what is now Nepal.",
+  "He grew up in comfort. But he saw old age, sickness and death, and wanted to understand suffering.",
+  "So he left the palace and searched for years.",
+  "Sitting under a tree at Bodh Gaya, he found what he called enlightenment. He became the Buddha, the awakened one.",
+  "He taught a middle way, between too much comfort and too much hardship.",
+  "Later, Chandragupta Maurya built a huge empire across north India.",
+  "His grandson, Ashoka, made it even bigger.",
+  "Around two sixty-one BC, Ashoka conquered the kingdom of Kalinga, on India's east coast.",
+  "His own words say a hundred thousand people were killed there, and many more were taken away.",
+  "Ashoka wrote that he felt deep sorrow.",
+  "He turned to the Buddha's teachings, and to what he called dhamma: kindness, honesty and respect for all beliefs.",
+  "He carved his messages on rocks and tall stone pillars across his empire.",
+  "He sent teachers abroad, and Buddhism spread to Sri Lanka and beyond.",
+  "Today, Ashoka's lion pillar is India's national emblem, and his wheel sits on India's flag.",
+  "Next: the first emperor of China. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "His own words say",
+  "no_whoosh": []
+ },
+ "slug": "buddha ashoka maurya"
+}

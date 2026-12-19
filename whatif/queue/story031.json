@@ -1,0 +1,36 @@
+{
+ "id": "story031",
+ "scenes": "space",
+ "title": "The First Superpower: Persia 👑",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Around two and a half ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Around two and a half thousand years ago, one empire stretched from Egypt to the edge of India.",
+  "Episode thirty-one: the Persian Empire.",
+  "It began with a king called Cyrus, from what is now Iran.",
+  "Within about a dozen years, Cyrus conquered the Medes, the rich kingdom of Lydia, and then Babylon, in five thirty-nine BC.",
+  "But Cyrus became famous for how he ruled.",
+  "He let conquered peoples keep their gods and customs. He allowed the exiled Jews to return home to Jerusalem.",
+  "Later, King Darius the First organized this giant empire.",
+  "He split it into provinces called satrapies, each with a governor.",
+  "He built the Royal Road, more than two and a half thousand kilometers long.",
+  "Riders waited at stations along the way, passing messages from one fresh horse to the next.",
+  "The Greek historian Herodotus said nothing on Earth traveled faster.",
+  "Darius also used gold coins, called darics, to help trade.",
+  "And he built the grand palace city of Persepolis, where people from across the empire brought gifts to the king.",
+  "At its height, Persia ruled more of the world's people than any empire before it.",
+  "But on its western edge, a few small Greek cities refused to bow.",
+  "And one of them was trying something new: rule by the people.",
+  "Next: Greek democracy. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But Cyrus became",
+  "no_whoosh": []
+ },
+ "slug": "persian empire cyrus darius"
+}

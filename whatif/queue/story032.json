@@ -1,0 +1,36 @@
+{
+ "id": "story032",
+ "scenes": "space",
+ "title": "How Democracy Was Born in Athens 🏛️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'What if your whole cit', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "What if your whole city voted on every big decision, out in the open, by a show of hands?",
+  "Episode thirty-two: Greek democracy.",
+  "Ancient Greece wasn't one country. It was hundreds of city-states, each with its own rulers.",
+  "In Athens, around five hundred and eight BC, a leader called Cleisthenes changed everything.",
+  "Power would belong to the citizens. The Greeks called it demokratia: people power.",
+  "The Assembly met on a hill called the Pnyx. Thousands of citizens came to speak and vote.",
+  "Many officials weren't elected. They were picked by lot, using a stone machine with slots for name tags.",
+  "Juries were huge, often hundreds of people, so no one could easily bribe them.",
+  "And once a year, Athens could vote to send one person away for ten years.",
+  "They scratched the name on a piece of broken pottery, called an ostrakon. That's where we get the word ostracize.",
+  "But it was far from democracy for everyone.",
+  "Women couldn't vote. Neither could enslaved people, or foreigners living in Athens.",
+  "Only adult male citizens had a say.",
+  "Still, in four ninety BC, citizen soldiers of Athens beat a Persian army at Marathon.",
+  "The idea that ordinary people could rule themselves never fully went away.",
+  "And in that same restless Greek world, people started asking how nature itself worked.",
+  "Next: Greek science. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But it was far fr",
+  "no_whoosh": []
+ },
+ "slug": "athens democracy history"
+}

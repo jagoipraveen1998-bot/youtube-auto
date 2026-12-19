@@ -1,0 +1,36 @@
+{
+ "id": "story033",
+ "scenes": "space",
+ "title": "How the Greeks Measured the Earth 🌍",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'More than two thousand', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "More than two thousand years ago, a man measured the size of the whole Earth, using only shadows.",
+  "Episode thirty-three: Greek science.",
+  "For a long time, people explained storms, sickness and eclipses with stories about gods.",
+  "Some Greek thinkers tried a different idea: maybe nature follows rules we can discover.",
+  "Thales said everything was made from water. He was wrong, but he looked for natural causes.",
+  "Pythagoras and his followers believed the world could be described with numbers.",
+  "Hippocrates taught doctors that illness had natural causes, not curses.",
+  "Aristotle studied hundreds of animals, and argued the Earth was a sphere, from the round shadow it casts on the Moon.",
+  "Then came Eratosthenes, a librarian in Alexandria, in Egypt.",
+  "He heard that at noon on midsummer, in the town of Syene, the Sun shone straight down a well.",
+  "But in Alexandria, on the same day, a stick still cast a small shadow.",
+  "The angle was about one fiftieth of a full circle. So the Earth had to be about fifty times the distance between the towns.",
+  "His answer was close to the real size of the Earth, about forty thousand kilometers around.",
+  "Archimedes worked out the science of levers and floating. Aristarchus even suggested the Earth goes around the Sun.",
+  "They didn't get everything right. But they started asking how, and checking with reason.",
+  "Meanwhile, a student of Aristotle was about to conquer the known world.",
+  "Next: Alexander the Great. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then came Eratost",
+  "no_whoosh": []
+ },
+ "slug": "greek science eratosthenes"
+}

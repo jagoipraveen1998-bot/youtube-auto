@@ -1,0 +1,36 @@
+{
+ "id": "story034",
+ "scenes": "space",
+ "title": "Alexander the Great: An Empire by 30 ⚔️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'By the age of thirty, ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "By the age of thirty, he ruled an empire stretching from Greece to India.",
+  "Episode thirty-four: Alexander the Great.",
+  "Alexander was born in Macedonia, north of Greece, in three fifty-six BC.",
+  "As a boy, his teacher was the philosopher Aristotle.",
+  "When his father was killed, Alexander became king at just twenty.",
+  "Two years later, he crossed into Asia, to attack the mighty Persian Empire.",
+  "He won battle after battle, often against much bigger armies.",
+  "He took Egypt, where he founded a new city by the sea: Alexandria.",
+  "Then he beat the Persian king Darius the Third, and Persia's capital Persepolis burned.",
+  "But Alexander didn't stop. He marched through what is now Afghanistan, all the way to the Indus.",
+  "In three twenty-six BC, he fought King Porus and his war elephants, near the Jhelum river.",
+  "Then his exhausted army refused to go any further east. After eight years away, they wanted to go home.",
+  "Alexander turned back. In three twenty-three BC, he died in Babylon. He was only thirty-two.",
+  "His generals split the empire between them.",
+  "But Greek language, art and ideas had spread from Egypt to Central Asia, mixing with local cultures.",
+  "And in India, a young man named Chandragupta was about to build an empire of his own.",
+  "Next: the Buddha and Emperor Ashoka. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then his exhauste",
+  "no_whoosh": []
+ },
+ "slug": "alexander the great"
+}

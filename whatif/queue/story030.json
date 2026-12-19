@@ -1,0 +1,36 @@
+{
+ "id": "story030",
+ "scenes": "space",
+ "title": "How Iron Changed the World ⚒️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Bronze needed rare tin', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Bronze needed rare tin. But iron was hiding in rocks almost everywhere.",
+  "Episode thirty: the Iron Age.",
+  "After the Bronze Age collapse broke the tin trade, smiths needed a new metal.",
+  "People had known iron for a long time. Some of the first iron came from fallen meteorites.",
+  "Tutankhamun was even buried with a dagger made of meteorite iron.",
+  "But getting iron out of ordinary rock was hard. It needs a hot furnace, around twelve hundred degrees.",
+  "Even then, smiths didn't get liquid metal. They got a spongy lump called a bloom.",
+  "They hammered it again and again, while it was red hot, to squeeze out the rubbish.",
+  "Then they learned a secret. Iron heated with charcoal picks up a little carbon, and becomes steel.",
+  "Plunge hot steel into water, and it becomes even harder.",
+  "From around twelve hundred BC, iron spread across the Middle East, then Europe, Africa and Asia.",
+  "Because iron ore was so common, tools were no longer only for the rich.",
+  "Farmers got iron ploughs and axes. They could clear forests and farm heavy soil.",
+  "Armies got cheaper weapons, and more soldiers.",
+  "In India, the iron pillar of Delhi has stood for about sixteen hundred years, and it has barely rusted.",
+  "Iron made bigger farms, bigger armies, and soon, the biggest empire the world had yet seen.",
+  "Next: the Persian Empire. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then they learned",
+  "no_whoosh": []
+ },
+ "slug": "iron age history"
+}

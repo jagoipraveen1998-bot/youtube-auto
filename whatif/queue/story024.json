@@ -1,0 +1,36 @@
+{
+ "id": "story024",
+ "scenes": "space",
+ "title": "Egypt & the Pyramids 🔺",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'For more than three thousand eight hundr', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "For more than three thousand eight hundred years, the tallest thing humans ever built was a pyramid.",
+  "Episode twenty-four: Egypt and the pyramids.",
+  "Egypt is almost all desert. But through it runs the Nile, the longest river in Africa.",
+  "Every year, the Nile flooded and left behind rich black mud. Perfect for farming.",
+  "Around five thousand one hundred years ago, the land of Egypt was united under one king. Later, these kings were called pharaohs.",
+  "Egyptians believed the pharaoh was a link between people and the gods, and that life continued after death.",
+  "So pharaohs built huge tombs. And the biggest of all is the Great Pyramid of Giza, built for a king named Khufu, about four and a half thousand years ago.",
+  "It stood about one hundred and forty-six meters tall.",
+  "It's made of an estimated two point three million stone blocks. Many weigh more than two tonnes.",
+  "Who built it? Not slaves, as people used to think.",
+  "Archaeologists found the workers' town nearby, with bakeries, breweries, and even tombs for the builders themselves. These were organized, fed workers.",
+  "Stone was moved on sledges and boats, and lifted up ramps. Exactly how, experts still debate.",
+  "Egyptians also mummified their dead, to preserve the body for the afterlife.",
+  "They wrote in hieroglyphs, measured the stars, and made one of the earliest calendars of three hundred and sixty-five days.",
+  "Ancient Egypt lasted around three thousand years.",
+  "But Egypt wasn't the only great civilization along a river. Far to the east, another one was building perfectly planned cities.",
+  "Next: the Indus Valley. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Who built it? Not ",
+  "no_whoosh": []
+ },
+ "slug": "ancient egypt pyramids"
+}

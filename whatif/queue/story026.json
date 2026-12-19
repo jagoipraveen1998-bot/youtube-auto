@@ -1,0 +1,35 @@
+{
+ "id": "story026",
+ "scenes": "space",
+ "title": "The Bronze Age ⚔️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Mix two soft metals together, and you ge', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Mix two soft metals together, and you get one that is hard enough to change the world.",
+  "Episode twenty-six: the Bronze Age.",
+  "For thousands of years, people's toughest tools were made of stone.",
+  "Then they learned that heating certain green rocks in a very hot fire releases a metal: copper.",
+  "Copper is shiny and can be shaped. But it's soft, and blades go blunt quickly.",
+  "Then, about five thousand years ago, metalworkers discovered that adding a little tin to copper makes bronze.",
+  "Bronze is much harder than copper, and it can be melted and poured into molds.",
+  "Suddenly people could make sharp axes, saws, swords, helmets, and beautiful jewelry and statues.",
+  "There was one problem. Tin is rare. It only came from a few places, often very far away.",
+  "So the Bronze Age built the first great trade networks, linking mines, ports and cities across thousands of kilometers.",
+  "Ships carried copper ingots, tin, glass, timber and wine across the Mediterranean.",
+  "Kings wrote letters to each other, sent gifts, and arranged marriages between their families.",
+  "It was the first truly connected world.",
+  "Egypt, the Hittites in Turkey, Babylon, the Mycenaean Greeks and the Minoans of Crete all traded with each other.",
+  "But a world that depends on everyone else can fall together too.",
+  "Next: early China. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "So the Bronze Age ",
+  "no_whoosh": []
+ },
+ "slug": "the bronze age"
+}

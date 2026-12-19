@@ -1,0 +1,36 @@
+{
+ "id": "story022",
+ "scenes": "space",
+ "title": "The Invention of Writing ✍️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Writing wasn't invented to tell stories.', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Writing wasn't invented to tell stories. It was invented to count sheep.",
+  "Episode twenty-two: the invention of writing.",
+  "Uruk, about five thousand two hundred years ago. The city's temples collect grain, beer, sheep and cloth.",
+  "Too much to remember in anyone's head.",
+  "For a long time, people used small clay tokens to stand for goods. One token, one sheep.",
+  "Then scribes started pressing marks into soft clay tablets. Pictures for things. Little marks for numbers.",
+  "They wrote with a cut reed, which left wedge-shaped marks. We call this writing cuneiform, which means wedge-shaped.",
+  "At first, it was mostly lists. Who owes what, to whom.",
+  "But slowly the signs began to stand for sounds, not just things. Now you could write names, prayers, laws and stories.",
+  "Learning it took years. Scribes went to special schools, copying signs again and again.",
+  "Around the same time, Egypt developed its own writing: hieroglyphs.",
+  "Later, writing was invented again, separately, in China and in Mesoamerica.",
+  "Writing let people send messages far away, make laws everyone could check, and remember things after they died.",
+  "One of the oldest great stories ever written down is the Epic of Gilgamesh, about a king searching for a way to live forever.",
+  "For the first time, the dead could speak to the future.",
+  "That's why history, in a way, begins here.",
+  "Next: the wheel. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Learning it took y",
+  "no_whoosh": []
+ },
+ "slug": "invention of writing cuneiform"
+}

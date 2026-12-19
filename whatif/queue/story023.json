@@ -1,0 +1,36 @@
+{
+ "id": "story023",
+ "scenes": "space",
+ "title": "The Wheel 🛞",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'The wheel was invented thousands of year', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "The wheel was invented thousands of years after farming. And at first, it wasn't for carts.",
+  "Episode twenty-three: the wheel.",
+  "The first wheels were probably potter's wheels, spinning clay to make pots faster.",
+  "Putting a wheel on a vehicle is much harder than it sounds.",
+  "You need a perfectly round wheel, a smooth axle, and a hole that fits just right. Too tight, it sticks. Too loose, it wobbles.",
+  "Wheeled carts appear around five and a half thousand years ago, across the Middle East and Europe, at almost the same time.",
+  "The oldest wooden wheel ever found was pulled from a marsh in Slovenia.",
+  "It's more than five thousand years old, and it was still attached to its axle.",
+  "The first wheels were solid, made from planks of wood. Heavy, and slow, often pulled by oxen.",
+  "Then came a huge upgrade: spokes. Lighter wheels, much faster.",
+  "By around four thousand years ago, horse-drawn chariots with spoked wheels were racing across the steppes.",
+  "Chariots changed warfare. Kings who had them could strike fast and far.",
+  "Wheels also moved harvests, building stones and trade goods. Roads followed.",
+  "But some great civilizations, like the Inca, mostly did without them, because their mountain roads suited llamas and people on foot.",
+  "Today, wheels are everywhere. In cars, in clocks, in the turbines that make our electricity.",
+  "Not bad for a round piece of wood.",
+  "Next: Egypt and the pyramids. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then came a huge u",
+  "no_whoosh": []
+ },
+ "slug": "invention of the wheel"
+}

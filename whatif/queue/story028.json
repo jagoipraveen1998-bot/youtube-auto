@@ -1,0 +1,36 @@
+{
+ "id": "story028",
+ "scenes": "space",
+ "title": "When Civilization Collapsed 🌋",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Around twelve hundred BC, some of the mo', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Around twelve hundred BC, some of the most powerful kingdoms on Earth fell within just a few decades.",
+  "Episode twenty-eight: when civilization collapsed.",
+  "The Late Bronze Age was a connected world. Egypt, the Hittites, Babylon, Mycenaean Greece, Cyprus and Canaan all traded and wrote to each other.",
+  "Then everything started going wrong.",
+  "A long drought hit the region. Harvests failed. Letters from the time beg for grain.",
+  "Earthquakes shook cities. Rebellions broke out.",
+  "And groups of people on the move, whom we now call the Sea Peoples, attacked coastal cities.",
+  "The rich port city of Ugarit, in what is now Syria, was destroyed. Its last letters warn of enemy ships.",
+  "The mighty Hittite empire disappeared. The palaces of Mycenaean Greece burned and were abandoned.",
+  "Egypt survived. Records say Pharaoh Ramesses the Third fought off the Sea Peoples around eleven seventy-seven BC.",
+  "But even Egypt was badly weakened.",
+  "So what caused it? Historians like Eric Cline argue there was no single cause. It was a perfect storm.",
+  "Drought, famine, earthquakes, invasions and broken trade, all at once. Because everyone was connected, the failure spread like dominoes.",
+  "In Greece, even writing was forgotten for centuries.",
+  "But out of the ruins came new things. Iron, the Phoenician alphabet, and new kingdoms.",
+  "It's a warning that still matters today: a connected world can be strong, but also fragile.",
+  "Next: the alphabet. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Egypt survived. Re",
+  "no_whoosh": []
+ },
+ "slug": "bronze age collapse 1177 bc"
+}

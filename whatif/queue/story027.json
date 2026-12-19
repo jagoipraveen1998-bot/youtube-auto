@@ -1,0 +1,36 @@
+{
+ "id": "story027",
+ "scenes": "space",
+ "title": "Early China 🐉",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Three thousand years ago, Chinese kings ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Three thousand years ago, Chinese kings asked their ancestors questions by cracking bones with fire.",
+  "Episode twenty-seven: early China.",
+  "China grew up around two great rivers: the Yellow River in the north and the Yangtze in the south.",
+  "Farmers there grew millet in the north and rice in the south, thousands of years before any kings.",
+  "Around thirty-six hundred years ago, a dynasty called the Shang ruled the Yellow River valley.",
+  "Shang kings were powerful rulers, generals and priests.",
+  "To see the future, they asked questions like: will the harvest be good? Will we win the battle?",
+  "Diviners carved the question onto turtle shells or cattle bones, then touched them with hot metal until they cracked.",
+  "The pattern of cracks gave the answer. These are called oracle bones.",
+  "Their writing is the oldest known form of Chinese writing. And it's the ancestor of characters still used today.",
+  "That makes Chinese one of the longest continuously used writing systems in the world.",
+  "The Shang were also master bronze casters. They made huge ritual vessels decorated with swirling animal faces.",
+  "China also made silk, from the cocoons of silkworms. For thousands of years, how it was made was a closely guarded secret.",
+  "About three thousand years ago, the Shang were overthrown by the Zhou.",
+  "The Zhou said heaven had given them the right to rule. An idea Chinese dynasties would use for three thousand years.",
+  "Meanwhile, at the other end of Asia, the Bronze Age world was about to collapse.",
+  "Next: the Bronze Age collapse. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Their writing is t",
+  "no_whoosh": []
+ },
+ "slug": "early china shang dynasty"
+}

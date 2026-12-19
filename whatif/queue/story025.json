@@ -1,0 +1,36 @@
+{
+ "id": "story025",
+ "scenes": "space",
+ "title": "The Indus Valley 🏙️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Four and a half thousand years ago, a ci', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Four and a half thousand years ago, a city in South Asia had drains under its streets and toilets in its homes.",
+  "Episode twenty-five: the Indus Valley civilization.",
+  "Along the Indus River, in what is now Pakistan and northwest India, a great civilization grew.",
+  "Its biggest cities were Mohenjo-daro and Harappa. Each may have had tens of thousands of people.",
+  "The cities were carefully planned, with streets laid out in a grid.",
+  "Houses were built from baked bricks of standard sizes, used across hundreds of kilometers.",
+  "Many homes had their own wells, bathrooms and toilets, connected to covered drains along the streets.",
+  "In the middle of Mohenjo-daro stood the Great Bath, a watertight pool with steps leading down into it. It may have been used for ritual bathing.",
+  "Indus people used standard weights, traded cotton, beads and shells, and sent goods by sea as far as Mesopotamia.",
+  "They carved small stone seals with animals and signs.",
+  "Those signs are a script. But nobody has managed to read it yet.",
+  "Strangely, archaeologists have found no grand palaces or huge royal tombs. We don't really know who was in charge.",
+  "Then, after about nineteen hundred BC, the big cities slowly emptied.",
+  "Why? Scientists think the climate grew drier, the monsoon rains weakened, and rivers changed course.",
+  "People moved east and south into smaller villages. The great cities were forgotten for thousands of years.",
+  "Until archaeologists dug them up a century ago.",
+  "Next: the Bronze Age. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "They carved small ",
+  "no_whoosh": []
+ },
+ "slug": "indus valley civilization"
+}

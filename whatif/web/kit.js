@@ -35,9 +35,9 @@ export const K = {
     g.save(); g.translate(W / 2 + sx + px, H * 0.46 + sy + py); g.scale(z, z); g.translate(-W / 2, -H * 0.46);
     sc(g, S);
     g.restore();
-    if (sc.hq) post(f, t);
+    if (sc.hq) { post(f, t); dissolve(f, i, lt); }
     // cut flash and whip
-    if (i > 0 && lt < 0.1 && !sc.noflash) { g.fillStyle = `rgba(255,255,255,${0.55 * (1 - lt / 0.1)})`; g.fillRect(0, 0, W, H); }
+    if (!sc.hq && i > 0 && lt < 0.1 && !sc.noflash) { g.fillStyle = `rgba(255,255,255,${0.55 * (1 - lt / 0.1)})`; g.fillRect(0, 0, W, H); }
     vignette(sc.red ? sc.red(S) : 0);
     hud(S, CLOCK[i] ? CLOCK[i](S) : '', i);
     captions(l, t, i);
@@ -45,6 +45,16 @@ export const K = {
   },
 };
 
+// smooth cross-dissolve between lines: keep the last frame of the outgoing line and fade it out over the new one
+let curC = null, outC = null, curF = -9, curI = -1, outOk = false;
+function dissolve(f, i, lt) {
+  if (!curC) { curC = document.createElement('canvas'); curC.width = W; curC.height = H; outC = document.createElement('canvas'); outC.width = W; outC.height = H; }
+  if (i !== curI) { outOk = curI >= 0 && f >= curF && f - curF <= 2; if (outOk) outC.getContext('2d').drawImage(curC, 0, 0); }
+  const D = 0.38;
+  if (outOk && lt < D) { const k = lt / D, a = 1 - k * k * (3 - 2 * k), z = 1 + 0.05 * k;
+    g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = a; g.translate(W / 2, H * 0.46); g.scale(z, z); g.translate(-W / 2, -H * 0.46); g.drawImage(outC, 0, 0); g.restore(); }
+  const c = curC.getContext('2d'); c.globalAlpha = 1; c.drawImage(g.canvas, 0, 0); curF = f; curI = i;
+}
 // cinematic finish for the HQ series: soft bloom on bright areas, floating light motes, gentle colour grade
 let bloomC = null;
 function post(f, t) {

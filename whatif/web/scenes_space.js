@@ -461,6 +461,7 @@ Object.assign(P, {
 // timing helpers
 const at = (S, k) => (k == null || k < 0 ? 0 : S.wt(k));
 
+const STILL = new Set(['bg', 'stars', 'fog', 'sand', 'sea', 'heat', 'snow', 'rain', 'steam', 'shade', 'nile', 'river', 'hiero', 'wheat', 'clumps', 'icesheet', 'stamp', 'counter', 'text', 'mapdots', 'timeline', 'flowers', 'ferns', 'conifers', 'trees', 'sprouts', 'mudtown', 'gridcity', 'calendar', 'thermo', 'bar2']);
 function makeScene(v) {
   const els = v.els || [];
   const f = (c, S) => {
@@ -468,7 +469,14 @@ function makeScene(v) {
       const t0 = at(S, e.at) + (e.delay || 0); const tt = S.lt - t0; if (tt < 0) return;
       if (e.until != null && S.lt >= at(S, e.until) + (e.ud || 0)) return;
       const p = e.instant ? 1 : clamp(tt / (e.pin || 0.4));
-      const fn = P[e.t]; if (fn) fn(e, S, p, tt, n);
+      const fn = P[e.t]; if (!fn) return;
+      if (STILL.has(e.t) || e.instant) { fn(e, S, p, tt, n); return; }
+      // polish: ease in (fade + rise), gentle idle float, ease out before 'until'
+      let a = clamp(tt / 0.35); a = a * a * (3 - 2 * a);
+      if (e.until != null) { const left = at(S, e.until) + (e.ud || 0) - S.lt; a *= clamp(left / 0.3); }
+      const rise = (1 - a) * 46, bob = Math.sin(S.t * 1.1 + n * 1.9) * 5;
+      const c = g(); c.save(); c.globalAlpha *= a; c.translate(0, rise + bob);
+      fn(e, S, p, tt, n); c.restore();
     });
   };
   f.cam = v.cam || { z0: 1.0, z1: 1.10 };

@@ -161,6 +161,23 @@ function terminator(c, x, y, r, a = 0.82) { c.save(); c.beginPath(); c.arc(x, y,
 function rim(c, x, y, r, col, w = 0.07) { c.save(); c.beginPath(); c.arc(x, y, r, 0, TAU); c.clip(); const gr = c.createRadialGradient(x, y, r * (1 - w * 2), x, y, r); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, col); c.fillStyle = gr; c.fillRect(x - r, y - r, r * 2, r * 2); c.restore(); }
 const NEB = { space: [[270, 60], [200, 70], [320, 55]], black: [[250, 40], [210, 30], [280, 30]], deep: [[195, 70], [220, 60], [170, 50]] };
 Object.assign(P, {
+  // ox head pictogram that turns on its side and becomes the letter A
+  oxa(e, S, p, tt) { const c = g(), x = e.x ?? 540, y = e.y ?? 760, s = (e.s || 1) * back(p); const k = e.turn ? ease(clamp((tt - 1.2) / 1.6)) : 0, m = e.turn ? clamp((tt - 2.6) / 0.8) : 0;
+    c.save(); c.translate(x, y); c.scale(s, s); c.fillStyle = 'rgba(20,14,8,0.55)'; rr(-230, -230, 460, 460, 60); c.fill(); c.rotate(k * Math.PI);
+    c.globalAlpha = 1 - m; c.strokeStyle = '#f4e2b8'; c.lineWidth = 22; c.lineCap = 'round'; c.lineJoin = 'round';
+    c.beginPath(); c.moveTo(-70, -40); c.lineTo(0, 110); c.lineTo(70, -40); c.closePath(); c.stroke(); c.beginPath(); c.moveTo(-70, -40); c.quadraticCurveTo(-150, -60, -130, -160); c.moveTo(70, -40); c.quadraticCurveTo(150, -60, 130, -160); c.stroke();
+    c.restore(); if (m > 0) text('A', x, y + 20, 340, '#f4e2b8', { stroke: 14, a: m }); },
+  abc(e, S, p, tt) { const rows = e.rows || [['Α', 'Β', 'Γ', 'Δ'], ['A', 'B', 'C', 'D']], labs = e.labs || ['GREEK', 'LATIN'];
+    const c = g(); c.save(); c.fillStyle = 'rgba(10,8,6,0.5)'; rr(110, 520, 860, 170 * rows.length + 40, 40); c.fill(); c.restore();
+    rows.forEach((r, j) => { const a = clamp((tt - j * 0.6) / 0.4); if (a <= 0) return; text(labs[j], 540, 575 + j * 170, 34, '#ffc43d', { a }); r.forEach((ch, i) => text(ch, 260 + i * 187, 650 + j * 170, 96, '#f4e2b8', { stroke: 8, a })); }); },
+  coin(e, S, p, tt) { const c = g(), x = e.x ?? 540, y = e.y ?? 760, R = (e.r || 190) * back(p), sq = Math.cos(tt * 2.2); c.save(); c.translate(x, y); c.scale(Math.max(0.08, Math.abs(sq)), 1);
+    const q = c.createRadialGradient(-R * 0.3, -R * 0.3, R * 0.1, 0, 0, R); q.addColorStop(0, '#fff1a8'); q.addColorStop(0.6, '#e2a83a'); q.addColorStop(1, '#8a5a10'); c.fillStyle = q; c.beginPath(); c.ellipse(0, 0, R, R * 0.96, 0, 0, TAU); c.fill();
+    if (sq > 0) { c.strokeStyle = 'rgba(110,70,10,0.8)'; c.lineWidth = 10; c.lineCap = 'round'; c.beginPath(); c.arc(-10, -70, 26, 0, TAU); c.moveTo(-10, -44); c.lineTo(10, 40); c.lineTo(-40, 110); c.moveTo(10, 40); c.lineTo(60, 100); c.moveTo(-5, -10); c.lineTo(-90, -30); c.moveTo(-5, -10); c.lineTo(80, 10); c.stroke(); c.beginPath(); c.arc(-100, -10, 60, -1.6, 1.0); c.stroke(); }
+    c.restore(); add(() => glow(x, y, R * 2, 'rgba(255,210,90,0.25)')); },
+  ostrakon(e, S, p, tt) { const c = g(), x = e.x ?? 540, y = e.y ?? 780, s = (e.s || 1) * back(p); c.save(); c.translate(x, y); c.scale(s, s); c.rotate(-0.08);
+    const q = c.createLinearGradient(-260, -160, 260, 160); q.addColorStop(0, '#c8683a'); q.addColorStop(1, '#8a3e1e'); c.fillStyle = q; c.beginPath(); c.moveTo(-250, -90); c.lineTo(-60, -170); c.lineTo(180, -130); c.lineTo(260, 40); c.lineTo(120, 160); c.lineTo(-170, 140); c.lineTo(-270, 30); c.closePath(); c.fill();
+    c.fillStyle = 'rgba(255,255,255,0.12)'; c.fillRect(-200, -100, 340, 18); c.restore(); const n = Math.floor((e.name || 'ΘΕΜΙΣΤΟΚΛΗΣ').length * clamp(tt / 1.6)); text((e.name || 'ΘΕΜΙΣΤΟΚΛΗΣ').slice(0, n), x, y + 10, 62, '#f6e2c8', { stroke: 6 }); },
+
   w3d(e, S, p, tt) { const c = g(); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); drawWorld(c, e.world, tt + (e.t0 ?? 0), e); c.restore(); },
   bg(e, S) { const c = g(); const k = e.k || 'space';
     const pal = { space: ['#02030a', '#0a0c26', '#140a2a'], black: ['#000000', '#03030a', '#05030c'], fire: ['#1a0402', '#5a1606', '#a8380c'], ocean: ['#03213f', '#0a4a7a', '#0f6a9a'], sky: ['#2a78d0', '#7cbcf0', '#d8efff'],

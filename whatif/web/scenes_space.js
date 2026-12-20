@@ -3,6 +3,7 @@
 import { W, H, COL, clamp, ease, out, back, lerp, rnd, rr, text, person, puff, stamp, counter, ring, bar, ctx } from './kit.js';
 import { V, CLK } from './plan.js';
 import { monkey, deer } from './scenes_men.js';
+import { drawWorld } from './three_world.js';
 
 const g = () => ctx();
 { const P0 = CanvasRenderingContext2D.prototype, cr = P0.createRadialGradient, el = P0.ellipse, ar = P0.arc;
@@ -160,6 +161,7 @@ function terminator(c, x, y, r, a = 0.82) { c.save(); c.beginPath(); c.arc(x, y,
 function rim(c, x, y, r, col, w = 0.07) { c.save(); c.beginPath(); c.arc(x, y, r, 0, TAU); c.clip(); const gr = c.createRadialGradient(x, y, r * (1 - w * 2), x, y, r); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, col); c.fillStyle = gr; c.fillRect(x - r, y - r, r * 2, r * 2); c.restore(); }
 const NEB = { space: [[270, 60], [200, 70], [320, 55]], black: [[250, 40], [210, 30], [280, 30]], deep: [[195, 70], [220, 60], [170, 50]] };
 Object.assign(P, {
+  w3d(e, S, p, tt) { const c = g(); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); drawWorld(c, e.world, tt + (e.t0 ?? 0), e); c.restore(); },
   bg(e, S) { const c = g(); const k = e.k || 'space';
     const pal = { space: ['#02030a', '#0a0c26', '#140a2a'], black: ['#000000', '#03030a', '#05030c'], fire: ['#1a0402', '#5a1606', '#a8380c'], ocean: ['#03213f', '#0a4a7a', '#0f6a9a'], sky: ['#2a78d0', '#7cbcf0', '#d8efff'],
       dusk: ['#120b26', '#4a1f45', '#b8504a'], land: ['#2d5f8f', '#8cc4ea', '#e8f4fb'], ice: ['#7fa8cc', '#c8def0', '#f4fbff'], lab: ['#070d1a', '#122038', '#1d2e4e'], deep: ['#01050d', '#041a2e', '#07304a'], green: ['#071a10', '#1d4a2a', '#3f7a3a'], dawn: ['#151d40', '#6a3a5a', '#f09a6a'] }[k];
@@ -461,7 +463,7 @@ Object.assign(P, {
 // timing helpers
 const at = (S, k) => (k == null || k < 0 ? 0 : S.wt(k));
 
-const STILL = new Set(['bg', 'stars', 'fog', 'sand', 'sea', 'heat', 'snow', 'rain', 'steam', 'shade', 'nile', 'river', 'hiero', 'wheat', 'clumps', 'icesheet', 'stamp', 'counter', 'text', 'mapdots', 'timeline', 'flowers', 'ferns', 'conifers', 'trees', 'sprouts', 'mudtown', 'gridcity', 'calendar', 'thermo', 'bar2']);
+const STILL = new Set(['w3d', 'bg', 'stars', 'fog', 'sand', 'sea', 'heat', 'snow', 'rain', 'steam', 'shade', 'nile', 'river', 'hiero', 'wheat', 'clumps', 'icesheet', 'stamp', 'counter', 'text', 'mapdots', 'timeline', 'flowers', 'ferns', 'conifers', 'trees', 'sprouts', 'mudtown', 'gridcity', 'calendar', 'thermo', 'bar2']);
 function makeScene(v) {
   const els = v.els || [];
   const f = (c, S) => {

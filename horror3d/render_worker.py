@@ -36,7 +36,7 @@ with sync_playwright() as p:
         fn = out / f"f{f:05d}.jpg"
         if fn.exists():
             continue
-        d = pg.evaluate("f => { window.renderFrame(f); return document.getElementById('c').toDataURL('image/jpeg', 0.94); }", f)
+        d = pg.evaluate("f => { window.renderFrame(f); return document.getElementById('c').toDataURL('image/jpeg', 0.97); }", f)
         fn.write_bytes(base64.b64decode(d.split(",")[1]))
         if k == 0 and i % 60 == 0:
             print(f"[3d] worker 0: {i}/{len(frames)} frames", flush=True)

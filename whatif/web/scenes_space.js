@@ -411,10 +411,10 @@ Object.assign(P, {
 });
 
 // ---------- Story of Us: early civilizations painters ----------
-function wedge(c, x, y, s, a) { c.save(); c.translate(x, y); c.rotate(a); c.beginPath(); c.moveTo(0, -s); c.lineTo(s * 0.6, s * 0.2); c.lineTo(-s * 0.6, s * 0.2); c.closePath(); c.fill(); c.fillRect(-s * 0.12, 0, s * 0.24, s * 1.4); c.restore(); }
+function wedge(c, x, y, s, a) { c.save(); c.translate(x, y); c.rotate(a); c.fillStyle = 'rgba(60,38,20,0.85)'; c.beginPath(); c.moveTo(-s * 0.55, -s * 0.5); c.lineTo(s * 0.55, -s * 0.5); c.lineTo(0, s * 0.35); c.closePath(); c.fill(); c.fillStyle = 'rgba(255,235,200,0.35)'; c.beginPath(); c.moveTo(-s * 0.55, -s * 0.5); c.lineTo(0, s * 0.35); c.lineTo(-s * 0.2, -s * 0.5); c.closePath(); c.fill(); c.strokeStyle = 'rgba(60,38,20,0.7)'; c.lineWidth = s * 0.16; c.beginPath(); c.moveTo(0, s * 0.3); c.lineTo(0, s * 1.6); c.stroke(); c.restore(); }
 Object.assign(P, {
   tablet(e, S, p, tt) { const c = g(), x = e.x ?? 540, y = e.y ?? 760, s = (e.s || 1) * back(p); c.save(); c.translate(x, y); c.scale(s, s); c.rotate(e.rot ?? -0.05); const q = c.createLinearGradient(-200, -260, 200, 260); q.addColorStop(0, '#d8b48a'); q.addColorStop(1, '#9a7450'); c.fillStyle = q;
-    rr(-210, -270, 420, 540, 50); c.fill(); c.fillStyle = 'rgba(70,45,25,0.75)'; const n = Math.floor((e.n || 40) * (e.write ? clamp(tt / 3) : 1)); for (let k = 0; k < n; k++) { const row = Math.floor(k / 6), col = k % 6; if (e.pics && k % 7 === 0) { c.strokeStyle = 'rgba(70,45,25,0.75)'; c.lineWidth = 5; c.beginPath(); c.arc(-150 + col * 60, -210 + row * 70, 16, 0, TAU); c.stroke(); continue; } wedge(c, -150 + col * 60 + rnd(k) * 10, -210 + row * 70, 12, rnd(k * 3) * 3.2); }
+    rr(-210, -270, 420, 540, 50); c.fill(); c.fillStyle = 'rgba(70,45,25,0.75)'; const n = Math.floor((e.n || 40) * (e.write ? clamp(tt / 3) : 1)); for (let k = 0; k < n; k++) { const row = Math.floor(k / 6), col = k % 6; if (e.pics && k % 7 === 0) { c.strokeStyle = 'rgba(70,45,25,0.75)'; c.lineWidth = 5; c.beginPath(); c.arc(-150 + col * 60, -210 + row * 70, 16, 0, TAU); c.stroke(); continue; } { const r = rnd(k * 3); const n2 = 1 + Math.floor(rnd(k * 5) * 3); for (let j = 0; j < n2; j++) wedge(c, -160 + col * 60 + j * 14, -220 + row * 70 + (r < 0.6 ? 0 : j * 10), 13, r < 0.6 ? 0 : r < 0.85 ? -Math.PI / 2 : -0.8); } }
     c.strokeStyle = 'rgba(70,45,25,0.35)'; c.lineWidth = 3; for (let r = 1; r < 8; r++) { c.beginPath(); c.moveTo(-180, -240 + r * 70); c.lineTo(180, -240 + r * 70); c.stroke(); } c.restore(); },
   tokens(e, S, p, tt) { const c = g(); for (let k = 0; k < (e.n || 9); k++) { const q = clamp((tt - k * 0.15) / 0.3); if (q <= 0) continue; const x = 220 + (k % 3) * 320, y = 560 + Math.floor(k / 3) * 260, sh = k % 3; c.save(); c.translate(x, y); c.scale(back(q), back(q)); c.fillStyle = '#c8a070';
       if (sh === 0) { c.beginPath(); c.arc(0, 0, 60, 0, TAU); c.fill(); } else if (sh === 1) { c.beginPath(); c.moveTo(0, -70); c.lineTo(60, 50); c.lineTo(-60, 50); c.fill(); } else { rr(-55, -55, 110, 110, 20); c.fill(); } c.strokeStyle = '#6a4a2a'; c.lineWidth = 5; c.beginPath(); c.moveTo(-25, 0); c.lineTo(25, 0); c.stroke(); c.restore(); } },
@@ -471,7 +471,8 @@ function makeScene(v) {
       const fn = P[e.t]; if (fn) fn(e, S, p, tt, n);
     });
   };
-  f.cam = v.cam || { z0: 1.0, z1: 1.06 };
+  f.cam = v.cam || { z0: 1.0, z1: 1.10 };
+  f.hq = true;
   if (v.noflash) f.noflash = true;
   if (v.shake) f.shake = (S) => (S.lt > at(S, v.shake[0]) && S.lt < at(S, v.shake[0]) + (v.shake[1] || 0.5) ? 0.6 : 0);
   if (v.red) f.red = () => v.red;

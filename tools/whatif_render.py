@@ -73,6 +73,6 @@ wav = out / f"{spec['id']}_mix.wav"
 build(spec, lines, total / FPS, out / f"{spec['id']}_voice.wav", wav)
 mp4 = out / f"{spec['id']}.mp4"
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "f%05d.jpg"), "-i", str(wav),
-                "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
+                "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-profile:v", "high", "-tune", "animation", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
                 "-movflags", "+faststart", str(mp4)], check=True)
 print(mp4, f"{total / FPS:.1f}s")

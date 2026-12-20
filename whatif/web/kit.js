@@ -31,9 +31,11 @@ export const K = {
     const z = (cam.z0 ?? 1.0) + ((cam.z1 ?? 1.08) - (cam.z0 ?? 1.0)) * ease(S.p) + 0.06 * (1 - out(lt / 0.35));
     const shake = (sc.shake ? sc.shake(S) : 0);
     const sx = shake * (rnd(f * 1.3) - 0.5) * 30, sy = shake * (rnd(f * 2.1 + 9) - 0.5) * 30;
-    g.save(); g.translate(W / 2 + sx, H * 0.46 + sy); g.scale(z, z); g.translate(-W / 2, -H * 0.46);
+    const px = sc.hq ? Math.sin(t * 0.21 + i * 1.7) * 14 : 0, py = sc.hq ? Math.cos(t * 0.17 + i) * 8 : 0;   // slow cinematic drift
+    g.save(); g.translate(W / 2 + sx + px, H * 0.46 + sy + py); g.scale(z, z); g.translate(-W / 2, -H * 0.46);
     sc(g, S);
     g.restore();
+    if (sc.hq) post(f, t);
     // cut flash and whip
     if (i > 0 && lt < 0.1 && !sc.noflash) { g.fillStyle = `rgba(255,255,255,${0.55 * (1 - lt / 0.1)})`; g.fillRect(0, 0, W, H); }
     vignette(sc.red ? sc.red(S) : 0);
@@ -43,6 +45,25 @@ export const K = {
   },
 };
 
+// cinematic finish for the HQ series: soft bloom on bright areas, floating light motes, gentle colour grade
+let bloomC = null;
+function post(f, t) {
+  if (!bloomC) { bloomC = document.createElement('canvas'); bloomC.width = W / 4; bloomC.height = H / 4; }
+  const b = bloomC.getContext('2d'); b.filter = 'none'; b.globalCompositeOperation = 'copy'; b.drawImage(g.canvas, 0, 0, W / 4, H / 4);
+  b.globalCompositeOperation = 'source-over'; b.filter = 'blur(7px) brightness(0.9) contrast(1.6)'; b.drawImage(bloomC, 0, 0);
+  g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'screen'; g.globalAlpha = 0.32; g.imageSmoothingQuality = 'high'; g.drawImage(bloomC, 0, 0, W, H);
+  g.globalAlpha = 1; g.globalCompositeOperation = 'soft-light';
+  const cg = g.createLinearGradient(0, 0, 0, H); cg.addColorStop(0, 'rgba(70,120,255,0.22)'); cg.addColorStop(0.55, 'rgba(255,255,255,0)'); cg.addColorStop(1, 'rgba(255,150,60,0.22)');
+  g.fillStyle = cg; g.fillRect(0, 0, W, H);
+  g.globalCompositeOperation = 'lighter';
+  for (let k = 0; k < 26; k++) {
+    const x = (rnd(k * 3.1) * W + Math.sin(t * 0.3 + k) * 40 + t * (8 + rnd(k) * 14)) % W, y = (rnd(k * 7.7) * H - t * (10 + rnd(k * 2) * 18) % H + H) % H;
+    const r = 2 + rnd(k * 5) * 5, a = 0.10 + 0.12 * (0.5 + 0.5 * Math.sin(t * 1.3 + k * 2));
+    const q = g.createRadialGradient(x, y, 0, x, y, r * 4); q.addColorStop(0, `rgba(255,236,200,${a})`); q.addColorStop(1, 'rgba(255,236,200,0)');
+    g.fillStyle = q; g.fillRect(x - r * 4, y - r * 4, r * 8, r * 8);
+  }
+  g.restore();
+}
 function vignette(red) {
   const v = g.createRadialGradient(W / 2, H * 0.45, H * 0.25, W / 2, H * 0.45, H * 0.75);
   v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, red ? `rgba(120,0,0,${0.35 + 0.4 * red})` : 'rgba(0,0,0,0.55)');
@@ -95,7 +116,8 @@ function captions(l, t) {
   const y0 = H * 0.735;
   lines.forEach(([a, b], li) => {
     const lw = widths.slice(a, b).reduce((p, q) => p + q, 0) + sp * (b - a - 1);
-    let x = W / 2 - lw / 2; const y = y0 + li * 112;
+    const fit = Math.min(1, (W - 90) / lw); let x = W / 2 - lw / 2; const y = y0 + li * 112;
+    g.save(); g.translate(W / 2, y); g.scale(fit, fit); g.translate(-W / 2, -y);
     for (let k = a; k < b; k++) {
       const w = ws[c[k]], cur = t >= w[1] - 0.04 && t < (k + 1 < c.length ? ws[c[k + 1]][1] : w[2] + 0.4);
       const pop = cur ? 1 + 0.16 * (1 - out((t - w[1]) / 0.16)) : 1;
@@ -104,6 +126,7 @@ function captions(l, t) {
       g.fillStyle = cur ? COL.amber : COL.white; g.fillText(txt[k], -widths[k] / 2, 0);
       g.restore(); x += widths[k] + sp;
     }
+    g.restore();
   });
   g.restore();
 }

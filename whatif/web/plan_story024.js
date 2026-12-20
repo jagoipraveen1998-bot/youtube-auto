@@ -17,6 +17,6 @@ export const V = [
   { els: [{ t: 'hiero' }, st('365-DAY CALENDAR', 13, { px: 62, col: '#ff3b3b' })] },
   { els: [SK, SD, { t: 'pyramid', s: 0.8, x: 360 }, { t: 'pyramid', s: 0.6, x: 800 }, { t: 'counter', v: 3000, at: 3, y: 330, px: 130, suffix: ' YEARS', dur: 0.8 }] },
   { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[380, 760, 'EGYPT', 0], [820, 760, 'INDUS', 1.2]] }, st('PLANNED CITIES', 17, { y: 1150, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'gridcity', drains: true }, st('EPISODE 25', 0, { y: 250, px: 70, col: '#ff3b3b' }), { t: 'text', s: 'THE INDUS VALLEY', y: 1260, px: 66, col: '#ffc43d' }] },
+  { els: [{ t: 'bg', k: 'dawn' }, { t: 'gridcity', drains: true }, st('EPISODE 25', 0, { y: 330, px: 70, col: '#ff3b3b' }), { t: 'text', s: 'THE INDUS VALLEY', y: 1260, px: 66, col: '#ffc43d' }] },
 ];
 export const CLK = ['2560 BC', 'THE STORY OF US', 'ANCIENT EGYPT', 'ANCIENT EGYPT', '3100 BC', 'ANCIENT EGYPT', '2560 BC', '2560 BC', '2560 BC', '2560 BC', '2560 BC', '2560 BC', 'ANCIENT EGYPT', 'ANCIENT EGYPT', '3100–30 BC', '2600 BC', 'COMING NEXT'];

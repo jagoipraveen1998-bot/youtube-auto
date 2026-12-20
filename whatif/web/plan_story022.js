@@ -5,7 +5,7 @@ export const V = [
   { els: [LB, { t: 'tablet', s: 1.0, write: true }, st('EPISODE 22', 0, { col: '#ff3b3b' }), st('THE INVENTION OF WRITING', 2, { y: 1250, px: 52 })] },
   { els: [DW, { t: 'ziggurat', s: 0.8 }, st('URUK · 3200 BC', 0, { px: 64, until: 8 }), st('GRAIN · BEER · SHEEP · CLOTH', 11, { px: 46, col: '#ffc43d' })] },
   { els: [DW, { t: 'wheat', n: 30 }, st('TOO MUCH TO REMEMBER', 0, { px: 58, col: '#ff9f43' })] },
-  { els: [LB, { t: 'tokens', at: 6 }, st('CLAY TOKENS', 6, { until: 13 }), st('1 TOKEN = 1 SHEEP', 13, { col: '#ffc43d' })] },
+  { els: [LB, { t: 'tokens' }, st('CLAY TOKENS', 6, { until: 13 }), st('1 TOKEN = 1 SHEEP', 13, { col: '#ffc43d' })] },
   { els: [LB, { t: 'tablet', s: 1.0, write: true, pics: true }, st('MARKS IN CLAY', 3, { col: '#ffc43d' })] },
   { els: [LB, { t: 'tablet', s: 1.1 }, st('CUNEIFORM', 13, { px: 90, until: 16 }), st('“WEDGE-SHAPED”', 16, { col: '#3ddc84' })] },
   { els: [LB, { t: 'tablet', s: 0.9 }, st('LISTS', 4, { px: 90, until: 6 }), st('WHO OWES WHAT', 6, { col: '#ff9f43' })] },

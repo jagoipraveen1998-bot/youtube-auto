@@ -1,0 +1,36 @@
+{
+ "id": "story043",
+ "scenes": "space",
+ "title": "The Silk Road: The World's First Superhighway 🐫",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Two thousand years ago', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Two thousand years ago, Roman nobles wore Chinese silk. But almost no Roman had ever seen China.",
+  "Episode forty-three: the Silk Road.",
+  "It wasn't one road. It was a huge web of routes across deserts and mountains, linking China to the Mediterranean.",
+  "The name Silk Road was only invented in eighteen seventy-seven, by a German geographer.",
+  "Around one thirty-eight BC, China's Han dynasty sent an envoy named Zhang Qian west, into Central Asia.",
+  "He came back with news of rich lands, and amazing horses. Trade began to grow.",
+  "Camel caravans crossed the Taklamakan desert, stopping at oasis cities like Kashgar and Samarkand.",
+  "Almost nobody traveled the whole way. Goods passed from trader to trader, rising in price at every step.",
+  "China sent silk, so prized that Rome's Senate once tried to stop men from wearing it.",
+  "West to east went glass, gold, wool and horses.",
+  "But silk wasn't the most important thing that traveled.",
+  "Ideas did. Buddhism spread from India into China along these routes.",
+  "Later, paper making and the compass moved west.",
+  "There were sea routes too. Roman coins have been found in southern India, from the spice trade with Kerala.",
+  "Sadly, diseases traveled the routes as well.",
+  "For over a thousand years, the Silk Road tied the old world together.",
+  "Next: Pompeii. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But silk wasn't",
+  "no_whoosh": []
+ },
+ "slug": "silk road history"
+}

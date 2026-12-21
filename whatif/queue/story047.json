@@ -1,0 +1,36 @@
+{
+ "id": "story047",
+ "scenes": "space",
+ "title": "India's Golden Age and the Invention of Zero 0️⃣",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Every phone, computer ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Every phone, computer and bank on Earth depends on a number that means nothing: zero.",
+  "Episode forty-seven: the Gupta Empire and the zero.",
+  "Around AD three twenty, the Gupta dynasty built an empire across northern India.",
+  "It's often called India's golden age, a time of art, science and learning.",
+  "The poet Kalidasa wrote plays and poems still loved today.",
+  "Artists painted the beautiful murals of the Ajanta caves.",
+  "And the great university of Nalanda began, attracting students from across Asia.",
+  "The mathematician Aryabhata calculated pi as about three point one four one six.",
+  "He also argued that the Earth spins, which is why the stars seem to move across the sky.",
+  "Then came the big idea. Indian mathematicians used just ten symbols, where a digit's place changes its value.",
+  "And they used a dot, later a circle, to mark an empty place: zero.",
+  "In six twenty-eight, Brahmagupta wrote rules for using zero as a real number, for adding, subtracting and multiplying.",
+  "Before this, many systems, like Roman numerals, had no zero at all. Big calculations were painful.",
+  "Arab scholars learned these numbers, and later passed them to Europe.",
+  "That's why Europeans called them Arabic numerals. But they began in India.",
+  "Today, every digital device runs on just two digits: one, and zero.",
+  "Next: the Islamic Golden Age. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then came the bi",
+  "no_whoosh": []
+ },
+ "slug": "gupta empire zero aryabhata"
+}

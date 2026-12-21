@@ -1,0 +1,36 @@
+{
+ "id": "story044",
+ "scenes": "space",
+ "title": "Pompeii: The City Frozen in Time 🌋",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'One day in AD seventy-', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "One day in AD seventy-nine, a busy Roman town disappeared under ash, in less than two days.",
+  "Episode forty-four: Pompeii.",
+  "Pompeii was a wealthy town near Naples, in southern Italy, home to around ten thousand people or more.",
+  "It had shops, bakeries, bathhouses, a theater, and an amphitheater for games.",
+  "Above it stood Mount Vesuvius. Most people didn't know it was a volcano.",
+  "Then it erupted. A giant column of ash and stone shot more than thirty kilometers into the sky.",
+  "A young Roman named Pliny watched from across the bay, and later described it in letters.",
+  "He said the cloud looked like a pine tree, spreading out at the top.",
+  "Ash and pumice rained down on Pompeii, piling up several meters deep.",
+  "Many people fled. But those who stayed were caught by the deadly volcanic flows that followed.",
+  "Pompeii, and the nearby town of Herculaneum, were buried and forgotten for centuries.",
+  "In seventeen forty-eight, excavations began. And people found a Roman town almost exactly as it was.",
+  "Loaves of bread still in the oven. Paintings on the walls. Fast-food counters on the streets.",
+  "Even graffiti: jokes, adverts and election slogans scratched on walls.",
+  "It's like a photograph of everyday Roman life.",
+  "Vesuvius is still active today. Around three million people live nearby.",
+  "Next: the fall of Rome. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "In seventeen fo",
+  "no_whoosh": []
+ },
+ "slug": "pompeii vesuvius history"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "story048",
+ "scenes": "space",
+ "title": "The Islamic Golden Age: Baghdad's House of Wisdom 📚",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Twelve hundred years a', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Twelve hundred years ago, one of the world's greatest centers of science was in Baghdad.",
+  "Episode forty-eight: the Islamic Golden Age.",
+  "In seven sixty-two, the Abbasid caliph al-Mansur founded a new round city on the Tigris river: Baghdad.",
+  "It quickly became one of the largest cities in the world.",
+  "The caliphs collected books from Greece, Persia and India, and paid scholars to translate them into Arabic.",
+  "A great library and research center grew, known as the House of Wisdom.",
+  "Papermaking, learned from China, made books much cheaper. Baghdad had paper mills by the late seven hundreds.",
+  "One mathematician, al-Khwarizmi, wrote a book on solving equations. The word algebra comes from its title.",
+  "Even the word algorithm comes from his name.",
+  "Ibn al-Haytham studied light and vision. He showed that we see because light enters our eyes.",
+  "He tested ideas with careful experiments, an early step toward the scientific method.",
+  "Doctors built hospitals, and Ibn Sina wrote a medical encyclopedia used in Europe for centuries.",
+  "Astronomers measured the stars, and improved the astrolabe.",
+  "Muslim, Christian and Jewish scholars often worked side by side.",
+  "In twelve fifty-eight, Mongol armies destroyed Baghdad. But its knowledge had already spread to Spain, and then to Europe.",
+  "Meanwhile, across the ocean, another civilization was reading the stars.",
+  "Next: the Maya. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "One mathematician",
+  "no_whoosh": []
+ },
+ "slug": "islamic golden age baghdad"
+}

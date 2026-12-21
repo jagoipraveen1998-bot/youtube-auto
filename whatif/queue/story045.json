@@ -1,0 +1,36 @@
+{
+ "id": "story045",
+ "scenes": "space",
+ "title": "How the Roman Empire Fell 🏚️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'For centuries Rome see', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "For centuries Rome seemed unbeatable. Then, in the west, it slowly fell apart.",
+  "Episode forty-five: the fall of Rome.",
+  "By the three hundreds, the empire was too big to rule from one place.",
+  "In AD three ninety-five, it was split for good, into a Western half and an Eastern half.",
+  "The West had big problems. Money was losing its value, taxes were high, and the army was stretched thin.",
+  "Rulers changed again and again, often after civil wars.",
+  "Meanwhile, the Huns swept in from the steppe, pushing other peoples toward Roman lands.",
+  "Groups like the Goths and Vandals crossed the borders. Some became allies. Some became enemies.",
+  "In four ten, the Visigoths captured and looted the city of Rome itself. The first time in eight hundred years.",
+  "In four fifty-five, the Vandals looted it again.",
+  "More and more, the Western Empire depended on soldiers from these same groups.",
+  "In AD four seventy-six, a general called Odoacer removed the last Western emperor, a teenager named Romulus Augustulus.",
+  "He didn't even bother to name a new one.",
+  "Historians often use this date as the end of the Western Roman Empire.",
+  "But Rome didn't completely vanish. The Eastern half carried on, with its capital at Constantinople.",
+  "And it would last for almost another thousand years.",
+  "Next: the Byzantine Empire. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "In AD four seve",
+  "no_whoosh": []
+ },
+ "slug": "fall of rome 476"
+}

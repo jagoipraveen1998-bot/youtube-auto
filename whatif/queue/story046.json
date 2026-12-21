@@ -1,0 +1,36 @@
+{
+ "id": "story046",
+ "scenes": "space",
+ "title": "The Byzantine Empire: Rome's Last Thousand Years 👑",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Rome's last empire las', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Rome's last empire lasted almost a thousand years after the West fell. And it spoke Greek.",
+  "Episode forty-six: the Byzantine Empire.",
+  "In AD three thirty, Emperor Constantine moved the capital east, to an old Greek town called Byzantium.",
+  "He renamed it Constantinople. Today it's Istanbul, in Turkey.",
+  "The city sat where Europe meets Asia, controlling trade between the Black Sea and the Mediterranean.",
+  "Its people called themselves Romans. Historians later called their empire Byzantine.",
+  "In the five hundreds, Emperor Justinian tried to win back the lost West, and retook Italy and North Africa.",
+  "He also gathered centuries of Roman law into one great code. It still shapes laws in many countries today.",
+  "Its greatest building was the Hagia Sophia, finished in five thirty-seven.",
+  "Its giant dome seems to float on light. For about a thousand years, it was the largest cathedral in the world.",
+  "Constantinople was protected by massive triple land walls, and by a secret weapon called Greek fire, which burned even on water.",
+  "For centuries, the city was one of the richest and biggest on Earth.",
+  "Byzantine scholars copied and kept ancient Greek books, saving them for the future.",
+  "But over time, the empire shrank, attacked from east and west.",
+  "In fourteen fifty-three, the Ottoman Turks finally captured Constantinople. The last Roman empire was gone.",
+  "Meanwhile in India, a golden age had given the world something tiny, but huge.",
+  "Next: the Gupta Empire and the zero. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Its greatest bui",
+  "no_whoosh": []
+ },
+ "slug": "byzantine empire history"
+}

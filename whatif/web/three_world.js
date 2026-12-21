@@ -411,24 +411,24 @@ function soldiers(scene, n, pts, col, shield = '#8a2a1a') {
 }
 
 function china() {
-  const W = place({ seed: 81, sun: [0.5, 0.35, -0.8], sky: ['#4b7fc0', '#f2d8b0', '#6a7a5a'], sunCol: '#ffcf8a', fog: ['#d8d4c4', 0.006], sunPower: 2.8, span: 120 });
+  const W = place({ seed: 81, sun: [0.5, 0.35, -0.8], sky: ['#4b7fc0', '#f2d8b0', '#6a7a5a'], sunCol: '#ffcf8a', fog: ['#d8d4c4', 0.0032], sunPower: 3.2, span: 120 });
   const { r, nz, scene, cam } = W;
   const hfn = (x, z) => nz(x * 0.012, z * 0.012, 5) * 70 - 22;
   terrain(scene, 900, 180, hfn, (x, z, y) => (y > 30 ? [0.42, 0.44, 0.34] : [0.24 + nz(x * 0.05, z * 0.05) * 0.12, 0.36 + nz(x * 0.04, z * 0.04) * 0.1, 0.16]));
-  trees(scene, r, 380, [-250, 250, -350, 60], hfn, 'round');
   // the wall follows the ridge: walk along x, at each step pick the highest z nearby
-  const seg = new THREE.BoxGeometry(1, 1, 1), wallM = std('#9c9282', { roughness: 0.95 }), N = 170, wall = new THREE.InstancedMesh(seg, wallM, N * 2), towers = [];
+  const seg = new THREE.BoxGeometry(1, 1, 1), wallM = std('#c4b8a2', { roughness: 0.9 }), N = 170, wall = new THREE.InstancedMesh(seg, wallM, N * 2), towers = [];
   let prev = null, k = 0; const path = [];
   for (let i = 0; i < N; i++) { const x = -170 + i * 2.2; let best = -1e9, bz = 0; for (let z = -160; z <= -20; z += 4) { const y = hfn(x, z) + (prev ? -Math.abs(z - prev) * 0.9 : 0); if (y > best) { best = y; bz = z; } } prev = prev == null ? bz : prev + (bz - prev) * 0.25; path.push(new THREE.Vector3(x, hfn(x, prev), prev)); }
   for (let i = 0; i < N - 1; i++) { const a = path[i], b = path[i + 1], mid = a.clone().add(b).multiplyScalar(0.5), len = a.distanceTo(b), ang = Math.atan2(b.z - a.z, b.x - a.x);
-    _M.compose(_P.set(mid.x, mid.y + 1.6, mid.z), _Q.setFromEuler(_E.set(0, -ang, Math.atan2(b.y - a.y, Math.hypot(b.x - a.x, b.z - a.z)))), _S.set(len + 0.3, 4.4, 3.2)); wall.setMatrixAt(k++, _M);
-    if (i % 2 === 0) { _M.compose(_P.set(mid.x, mid.y + 4.2, mid.z), _Q.setFromEuler(_E.set(0, -ang, 0)), _S.set(0.8, 0.9, 3.4)); wall.setMatrixAt(k++, _M); }
+    _M.compose(_P.set(mid.x, mid.y + 1.6, mid.z), _Q.setFromEuler(_E.set(0, -ang, Math.atan2(b.y - a.y, Math.hypot(b.x - a.x, b.z - a.z)))), _S.set(len + 0.3, 6.5, 4.6)); wall.setMatrixAt(k++, _M);
+    if (i % 2 === 0) { _M.compose(_P.set(mid.x, mid.y + 5.4, mid.z), _Q.setFromEuler(_E.set(0, -ang, 0)), _S.set(0.9, 1.1, 4.8)); wall.setMatrixAt(k++, _M); }
     if (i % 18 === 9) towers.push(mid.clone()); }
   wall.count = k; wall.castShadow = wall.receiveShadow = true; scene.add(wall);
-  towers.forEach((t) => { const tw = new THREE.Mesh(new THREE.BoxGeometry(6, 8, 6), wallM); tw.position.set(t.x, t.y + 3.5, t.z); tw.castShadow = true; scene.add(tw); const rf = new THREE.Mesh(new THREE.BoxGeometry(6.8, 0.6, 6.8), std('#7a7062')); rf.position.set(t.x, t.y + 7.8, t.z); scene.add(rf); });
+  trees(scene, r, 380, [-250, 250, -350, 60], hfn, 'round', (x, z) => path.some((q) => Math.abs(q.x - x) < 14 && Math.abs(q.z - z) < 14));
+  towers.forEach((t) => { const tw = new THREE.Mesh(new THREE.BoxGeometry(7, 11, 7), wallM); tw.position.set(t.x, t.y + 4.5, t.z); tw.castShadow = true; scene.add(tw); const rf = new THREE.Mesh(new THREE.BoxGeometry(6.8, 0.6, 6.8), std('#7a7062')); rf.position.set(t.x, t.y + 10.2, t.z); scene.add(rf); });
   const motes = dust(r, 500, [120, 40, 120, 0], 'rgba(255,245,220,1)', 0.35); motes.position.set(0, path[80].y - 10, path[80].z + 40); scene.add(motes);
   const f = path[80];
-  const shots = [{ p: [f.x + 30, f.y + 18, f.z + 60], l: [f.x - 20, f.y, f.z - 10], d: [-0.8, 0.05, -0.3] }, { p: [f.x - 70, f.y + 60, f.z + 90], l: [f.x, f.y - 10, f.z - 30], d: [0.9, 0, -0.4] }, { p: [path[60].x, path[60].y + 7, path[60].z], l: [path[90].x, path[90].y + 5, path[90].z], d: [0.6, 0.03, 0] }];
+  const shots = [{ p: [f.x + 30, f.y + 18, f.z + 60], l: [f.x - 20, f.y, f.z - 10], d: [-0.8, 0.05, -0.3] }, { p: [f.x - 70, f.y + 60, f.z + 90], l: [f.x, f.y - 10, f.z - 30], d: [0.9, 0, -0.4] }, { p: [path[40].x, path[40].y + 16, path[40].z + 34], l: [path[72].x, path[72].y + 4, path[72].z], d: [0.6, 0.02, 0] }];
   return { scene, cam, ticks: [motes.userData.tick], move(t, e) { shoot(cam, shots, t, e); } };
 }
 
@@ -437,14 +437,14 @@ function terracotta() {
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), std('#7a5e42', { roughness: 1 })); floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
   for (let k = 0; k < 9; k++) { const wl = new THREE.Mesh(new THREE.BoxGeometry(1.6, 3, 120), std('#8a6c4c', { roughness: 1 })); wl.position.set(-26 + k * 6.5, 1.5, -40); wl.castShadow = wl.receiveShadow = true; scene.add(wl); }
   const pts = []; for (let lane = 0; lane < 8; lane++) for (let row = 0; row < 40; row++) for (let c = 0; c < 3; c++) pts.push([-23 + lane * 6.5 + (c - 1) * 1.4, 0, 18 - row * 2.6, Math.PI / 2]);
-  const clay = new THREE.InstancedMesh(new THREE.CapsuleGeometry(0.34, 1.2, 4, 12), std('#a88666', { roughness: 1 }), pts.length), heads = new THREE.InstancedMesh(new THREE.SphereGeometry(0.25, 12, 10), std('#a07e60', { roughness: 1 }), pts.length), C = new THREE.Color();
-  pts.forEach(([x, y, z], k) => { _M.compose(_P.set(x + (r() - 0.5) * 0.1, 1.0, z), _Q.identity(), _S.set(1, 1, 1)); clay.setMatrixAt(k, _M); clay.setColorAt(k, C.setHSL(0.07, 0.22, 0.42 + r() * 0.08)); _M.compose(_P.set(x, 2.0, z), _Q.identity(), _S.set(1, 1.1, 1)); heads.setMatrixAt(k, _M); });
+  const clay = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.3, 0.5, 1.9, 14), std('#a88666', { roughness: 1 }), pts.length), heads = new THREE.InstancedMesh(new THREE.SphereGeometry(0.27, 14, 12), std('#a07e60', { roughness: 1 }), pts.length), C = new THREE.Color();
+  pts.forEach(([x, y, z], k) => { _M.compose(_P.set(x + (r() - 0.5) * 0.1, 0.95, z), _Q.identity(), _S.set(1, 1, 1)); clay.setMatrixAt(k, _M); clay.setColorAt(k, C.setHSL(0.07, 0.22, 0.42 + r() * 0.08)); _M.compose(_P.set(x, 2.0, z), _Q.identity(), _S.set(1, 1.1, 1)); heads.setMatrixAt(k, _M); });
   clay.castShadow = heads.castShadow = true; clay.receiveShadow = true; scene.add(clay, heads);
   scene.add(new THREE.HemisphereLight('#ffe2b8', '#3a2a1a', 0.7));
   const sun = new THREE.DirectionalLight('#ffd9a8', 2.6); sun.position.set(30, 60, 30); sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); Object.assign(sun.shadow.camera, { left: -50, right: 50, top: 50, bottom: -50, far: 200 }); scene.add(sun);
   const motes = dust(r, 600, [60, 12, 80, 20], 'rgba(255,230,190,1)', 0.18); scene.add(motes);
   const cam = new THREE.PerspectiveCamera(46, RW / RH, 0.1, 400);
-  const shots = [{ p: [0, 4.5, 26], l: [0, 1.6, -10], d: [0, 0, -0.6] }, { p: [-20, 14, 30], l: [-3, 0, -20], d: [0.4, -0.05, -0.3] }, { p: [-6, 2.4, 18], l: [-3, 1.8, 0], d: [0, 0, -0.25] }];
+  const shots = [{ p: [0, 4.5, 26], l: [0, 1.6, -10], d: [0, 0, -0.6] }, { p: [-20, 14, 30], l: [-3, 0, -20], d: [0.4, -0.05, -0.3] }, { p: [-3.5, 3.6, 24], l: [-3.5, 1.6, 0], d: [0, 0, -0.25] }];
   return { scene, cam, ticks: [motes.userData.tick], move(t, e) { shoot(cam, shots, t, e); } };
 }
 
@@ -458,7 +458,7 @@ function rome() {
   const forum = new THREE.Mesh(new THREE.BoxGeometry(60, 0.6, 26), std('#d8ccb4', { roughness: 0.8 })); forum.position.set(0, hfn(0, 20) + 0.2, 20); forum.receiveShadow = true; scene.add(forum);
   [[-18, 10, 0], [18, 10, Math.PI], [0, 4, Math.PI / 2]].forEach(([x, z, ry], k) => { const tp = temple(6, 9, 2.6, 8, '#ece4d2'); tp.scale.setScalar(0.8); tp.position.set(x, hfn(x, z + 20), z + 20 - 14); tp.rotation.y = ry; scene.add(tp); });
   houses(scene, r, 360, [-160, 160, -180, 120], hfn, { gable: true, tall: 6, cols: ['#e8c9a0', '#dcb48a', '#f0dcc0', '#c99a72'], skip: (x, z) => Math.abs(x) < 40 && z > -10 && z < 50 || (z > 70 && Math.abs(x - 20) < 8) });
-  trees(scene, r, 120, [-200, 200, -220, 160], hfn, 'olive');
+  trees(scene, r, 120, [-200, 200, -220, 160], hfn, 'olive', (x, z) => z > 50 && Math.abs(x - 20) < 12 || Math.abs(x) < 40 && z > -10 && z < 50);
   // aqueduct: row of arches crossing the plain
   const aqM = std('#c8a880', { roughness: 0.95 });
   for (let i = 0; i < 26; i++) { const x = -150 + i * 9, z = -40 + i * 2.5; const pier = new THREE.Mesh(new THREE.BoxGeometry(2, 18, 2.6), aqM); pier.position.set(x, 9 + hfn(x, z) * 0.0, z); pier.castShadow = true; scene.add(pier);
@@ -484,7 +484,7 @@ function alps() {
   const snowG = new THREE.BufferGeometry(), sn = 2600, sp = new Float32Array(sn * 3), sb = new Float32Array(sn * 3); for (let i = 0; i < sn; i++) sb.set([(r() - 0.5) * 60, r() * 40, -r() * 80 + 30], i * 3); snowG.setAttribute('position', new THREE.BufferAttribute(sp, 3));
   const snow = new THREE.Points(snowG, new THREE.PointsMaterial({ map: spriteTex(), size: 0.25, transparent: true, depthWrite: false, color: '#ffffff' })); scene.add(snow);
   const tick = (t) => { const a = snowG.attributes.position.array; for (let i = 0; i < sn; i++) { a[i * 3] = sb[i * 3] + Math.sin(t * 0.7 + i) * 0.8 + t * 1.5; a[i * 3 + 1] = ((sb[i * 3 + 1] - t * 2.2) % 40 + 40) % 40 + hfn(0, sb[i * 3 + 2]) - 5; a[i * 3 + 2] = sb[i * 3 + 2]; } snowG.attributes.position.needsUpdate = true; };
-  const shots = [{ p: [9, hfn(0, 30) + 5, 36], l: [0, hfn(0, -20) + 3, -20], d: [-0.1, 0.02, -0.4] }, { p: [-40, hfn(0, 0) + 30, 40], l: [0, hfn(0, -20), -30], d: [0.5, 0, -0.3] }, { p: [6, hfn(0, 0) + 3.5, 0], l: [0, hfn(0, -10) + 3, -12], d: [-0.05, 0, -0.1] }];
+  const shots = [{ p: [9, hfn(0, 30) + 5, 36], l: [0, hfn(0, -20) + 3, -20], d: [-0.1, 0.02, -0.4] }, { p: [-40, hfn(0, 0) + 30, 40], l: [0, hfn(0, -20), -30], d: [0.5, 0, -0.3] }, { p: [11, hfn(0, -20) + 4.5, -18], l: [0, hfn(0, -32) + 3, -32], d: [-0.05, 0, -0.08] }];
   return { scene, cam, ticks: [tick], move(t, e) { els.forEach((el, k) => { el.position.z = -10 - k * 22 + t * 0.6; el.position.y = hfn(0, el.position.z) + Math.abs(Math.sin(t * 2 + k)) * 0.08; }); shoot(cam, shots, t, e); } };
 }
 
@@ -496,7 +496,7 @@ function scriptorium() {
   const desk = new THREE.Mesh(new THREE.BoxGeometry(5, 0.3, 3), std('#5a3a20')); desk.position.set(0, 2.6, -2); desk.rotation.x = -0.2; desk.castShadow = desk.receiveShadow = true; scene.add(desk);
   [-1.8, 1.8].forEach((x) => [-1.2, 1.2].forEach((z) => { const l = new THREE.Mesh(new THREE.BoxGeometry(0.25, 2.6, 0.25), std('#4a2e18')); l.position.set(x, 1.3, -2 + z); scene.add(l); }));
   const pages = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.12, 1.8), std('#efe2c0', { roughness: 0.9 })); pages.position.set(0, 2.82, -2); pages.rotation.x = -0.2; scene.add(pages);
-  const tex = noiseTex(512, 256, (x, w, h) => { x.fillStyle = '#efe2c0'; x.fillRect(0, 0, w, h); x.fillStyle = 'rgba(40,20,10,0.75)'; x.font = '18px serif'; for (let j = 0; j < 9; j++) x.fillText('ANNO DOMINI DXXV · ' + 'm'.repeat(12), 20, 30 + j * 24); x.fillStyle = '#a02818'; x.font = 'bold 54px serif'; x.fillText('A', 18, 70); });
+  const tex = noiseTex(512, 256, (x, w, h) => { x.fillStyle = '#efe2c0'; x.fillRect(0, 0, w, h); x.fillStyle = 'rgba(40,20,10,0.75)'; x.font = '18px serif'; const L = ['nno domini dxxv incipit', 'liber de paschate et de', 'annis ab incarnatione', 'domini nostri iesu christi', 'quos ordine digessimus', 'ut sequentes facile', 'inveniant tempora', 'paschalis festi per', 'cyclos annorum xcv']; for (let j = 0; j < 9; j++) x.fillText(L[j], j === 0 ? 62 : 20, 30 + j * 24); x.fillStyle = '#a02818'; x.font = 'bold 54px serif'; x.fillText('A', 18, 70); });
   const page = new THREE.Mesh(new THREE.PlaneGeometry(2.5, 1.7), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.9 })); page.position.set(0, 2.9, -2); page.rotation.x = -Math.PI / 2 - 0.2 + Math.PI / 2 - Math.PI / 2; page.rotation.x = -Math.PI / 2 + 1.37; page.rotation.x = -1.37; scene.add(page);
   const candleM = std('#efe6cc'); const flames = [];
   [[-2, -2.6], [2.1, -2.8], [-6, 2], [5, 1]].forEach(([x, z], k) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.8, 12), candleM); c.position.set(x, k < 2 ? 3.2 : 1.2, z); scene.add(c);
@@ -505,7 +505,7 @@ function scriptorium() {
   scene.add(new THREE.AmbientLight('#2a1c10', 0.5));
   const motes = dust(r, 300, [10, 8, 14, 4], 'rgba(255,230,180,1)', 0.05); scene.add(motes);
   const cam = new THREE.PerspectiveCamera(45, RW / RH, 0.05, 100);
-  const shots = [{ p: [3, 5.5, 5], l: [0, 2.8, -2], d: [-0.08, -0.03, -0.12] }, { p: [0.4, 4.2, -0.2], l: [0, 2.85, -2], d: [0, -0.02, -0.03] }, { p: [-9, 4, 8], l: [-4, 5, -12], d: [0.15, 0, -0.1] }];
+  const shots = [{ p: [3, 5.5, 5], l: [0, 2.8, -2], d: [-0.08, -0.03, -0.12] }, { p: [0.4, 4.2, -0.2], l: [0, 2.85, -2], d: [0, -0.02, -0.03] }, { p: [6, 6, 9], l: [-1, 3, -4], d: [-0.12, -0.02, -0.1] }];
   return { scene, cam, ticks: [motes.userData.tick], move(t, e) { flames.forEach((f, k) => { f.intensity = 5 + Math.sin(t * 11 + k * 3) * 0.8 + Math.sin(t * 7 + k) * 0.6; }); shoot(cam, shots, t, e); } };
 }
 

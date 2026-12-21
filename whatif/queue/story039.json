@@ -1,0 +1,36 @@
+{
+ "id": "story039",
+ "scenes": "space",
+ "title": "Julius Caesar: The Man Who Crossed the Rubicon 🗡️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'One man crossed a smal', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "One man crossed a small river, and ended the Roman Republic.",
+  "Episode thirty-nine: Julius Caesar.",
+  "Julius Caesar was a Roman politician and general, born around one hundred BC.",
+  "He was clever, ambitious, and very good at winning people over.",
+  "From fifty-eight BC, he conquered Gaul, roughly modern France and Belgium, in about eight years of war.",
+  "His soldiers were loyal to him, more than to Rome.",
+  "But the Senate feared him. They ordered him to give up his army and come home.",
+  "In forty-nine BC, he reached the Rubicon, a small river at the edge of Italy.",
+  "Crossing it with an army was against the law. He crossed anyway.",
+  "Today, crossing the Rubicon means a decision you can't take back.",
+  "Caesar won the civil war that followed, and made himself dictator.",
+  "He fixed the calendar, with three hundred sixty-five days and a leap year every four years.",
+  "The month of July is named after him.",
+  "But many senators feared he wanted to be king.",
+  "On the Ides of March, the fifteenth of March, forty-four BC, a group of senators killed him in Rome.",
+  "They wanted to save the Republic. Instead, more civil wars followed.",
+  "Next: how BC and AD began. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the Senate f",
+  "no_whoosh": []
+ },
+ "slug": "julius caesar rubicon"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "story042",
+ "scenes": "space",
+ "title": "How Christianity Spread Across the World ✝️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'It began with a small ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "It began with a small group in a corner of the Roman Empire. Today it is the world's largest religion.",
+  "Episode forty-two: the spread of Christianity.",
+  "Jesus of Nazareth was a Jewish teacher in Judea, a province ruled by Rome.",
+  "He taught about love, forgiveness and the kingdom of God, and gathered followers.",
+  "Around AD thirty, he was executed by the Roman authorities, by crucifixion.",
+  "His followers said he rose from the dead, and they began spreading his message.",
+  "One of them, Paul, traveled thousands of kilometers, writing letters to new communities.",
+  "Roman roads and the shared Greek language helped the message travel quickly.",
+  "At times, Christians were persecuted, because they would not worship Rome's gods or the emperor.",
+  "But their numbers kept growing, in cities across the empire.",
+  "Then, in three thirteen, Emperor Constantine allowed Christians to worship freely.",
+  "In three eighty, under Emperor Theodosius, Christianity became the empire's official religion.",
+  "Monks, missionaries and traders later carried it to Africa, Asia and, much later, the Americas.",
+  "In India, Christian communities in Kerala trace their story back many centuries.",
+  "Today, about one in three people on Earth are Christians.",
+  "Meanwhile, the Silk Road was connecting Rome and China like never before.",
+  "Next: the Silk Road. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then, in three t",
+  "no_whoosh": []
+ },
+ "slug": "spread of christianity history"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "story038",
+ "scenes": "space",
+ "title": "Hannibal Crossed the Alps with Elephants 🐘",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'What kind of general m', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "What kind of general marches war elephants over snowy mountains?",
+  "Episode thirty-eight: Hannibal.",
+  "Carthage was a rich trading city in what is now Tunisia. It and Rome fought for control of the Mediterranean.",
+  "They fought three wars, called the Punic Wars.",
+  "In the second war, Carthage's general Hannibal had a daring plan.",
+  "Rome expected an attack from the sea. Instead, Hannibal marched from Spain, over the Alps.",
+  "In two eighteen BC, he crossed with tens of thousands of soldiers, and about thirty-seven war elephants.",
+  "Snow, cold and steep paths cost him many men, and most of the elephants.",
+  "But he made it into Italy, and won battle after battle.",
+  "At Cannae, in two sixteen BC, he surrounded a much bigger Roman army.",
+  "It was one of the worst defeats in Rome's history. Generals still study the battle today.",
+  "Then Hannibal did something surprising. He never attacked the city of Rome itself.",
+  "Rome refused to give up. A young general, Scipio, attacked Carthage at home instead.",
+  "Hannibal was called back to Africa, and lost at Zama, in two oh two BC.",
+  "About fifty years later, in a third war, Rome destroyed Carthage completely.",
+  "Now Rome ruled the Mediterranean. And its generals were becoming more powerful than the Senate.",
+  "Next: Julius Caesar. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then Hannibal di",
+  "no_whoosh": []
+ },
+ "slug": "hannibal alps elephants"
+}

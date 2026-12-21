@@ -1,0 +1,36 @@
+{
+ "id": "story040",
+ "scenes": "space",
+ "title": "Why We Count Years with BC and AD 📅",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Why is this year twent', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Why is this year twenty twenty-six? Who decided where the counting starts?",
+  "Episode forty: BC and AD.",
+  "For most of history, people counted years in their own ways.",
+  "Romans counted from the founding of Rome, or by who was consul that year.",
+  "Others counted by the years of a king's reign.",
+  "In AD five twenty-five, a monk named Dionysius Exiguus worked out a new system.",
+  "He counted from the year he believed Jesus was born. He called it Anno Domini, the year of the Lord.",
+  "Later, the English monk Bede used it in his history books, and it spread across Europe.",
+  "Years before it were counted backwards, as BC, before Christ.",
+  "But there's a strange detail. There is no year zero. One BC is followed straight by AD one.",
+  "And many historians think Jesus was actually born a few years earlier, around six to four BC.",
+  "Today, many people say BCE and CE, Before Common Era and Common Era. The numbers are the same.",
+  "It's not the only calendar.",
+  "The Islamic calendar counts from AD six twenty-two. The Hebrew calendar and the Chinese calendar are much older.",
+  "India uses several, like the Vikram Samvat and the official Saka calendar.",
+  "But for global trade, travel, and science, most of the world now shares this one count.",
+  "Next: Augustus, Rome's first emperor. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But there's a st",
+  "no_whoosh": []
+ },
+ "slug": "bc ad calendar history"
+}

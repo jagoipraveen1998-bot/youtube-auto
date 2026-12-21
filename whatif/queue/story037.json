@@ -1,0 +1,36 @@
+{
+ "id": "story037",
+ "scenes": "space",
+ "title": "How Rome Began 🏛️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'It started as a few vi', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "It started as a few villages on seven hills. It became one of the greatest powers in history.",
+  "Episode thirty-seven: the rise of Rome.",
+  "Roman legend says Rome was founded in seven fifty-three BC, by twin brothers, Romulus and Remus.",
+  "The story says they were raised by a she-wolf. Historians see it as a myth, but Romans loved it.",
+  "For a while, Rome was ruled by kings.",
+  "In five oh nine BC, the Romans threw out their last king, and swore never to have another.",
+  "They created a republic. Instead of a king, two consuls were elected, for just one year.",
+  "A council of powerful men, the Senate, advised them and controlled the money.",
+  "Ordinary citizens, called plebeians, fought for their rights, and slowly won a bigger voice.",
+  "Rome's army was its secret weapon: disciplined soldiers in units called legions.",
+  "And Rome built roads. The Appian Way, started in three twelve BC, is still walkable today.",
+  "Roads let armies, traders and messages move fast.",
+  "By about two seventy BC, Rome controlled almost all of Italy.",
+  "Conquered cities often became allies, and some people could even become Roman citizens.",
+  "But across the sea in North Africa, another rich city was growing just as fast.",
+  "Carthage. And it had a general who would almost destroy Rome.",
+  "Next: Hannibal. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "In five oh nine",
+  "no_whoosh": []
+ },
+ "slug": "rise of rome republic"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "story041",
+ "scenes": "space",
+ "title": "Augustus and the Roman Peace 🦅",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'After Caesar died, his', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "After Caesar died, his teenage heir became the most powerful man in the world.",
+  "Episode forty-one: Augustus.",
+  "His name was Octavian, Caesar's great-nephew and adopted son.",
+  "He was only eighteen when Caesar was killed.",
+  "He fought Caesar's killers, and then his own rival, Mark Antony, who had joined Cleopatra of Egypt.",
+  "At the sea battle of Actium, in thirty-one BC, Octavian won. Egypt became part of Rome.",
+  "In twenty-seven BC, the Senate gave him a new name: Augustus, the honored one.",
+  "He never called himself king. But he controlled the army, the money, and the laws. He was Rome's first emperor.",
+  "He boasted that he found Rome a city of bricks, and left it a city of marble.",
+  "Then came the Pax Romana, the Roman Peace, around two hundred years without major wars inside the empire.",
+  "Roads, ports and one currency joined lands from Britain to Egypt.",
+  "Traders moved grain, olive oil, wine and pottery across the Mediterranean.",
+  "Tens of millions of people lived under Roman rule.",
+  "The month of August is named after him.",
+  "Augustus ruled for about forty years, and died in AD fourteen.",
+  "And during his reign, in the Roman province of Judea, a child named Jesus was born.",
+  "Next: how Christianity spread. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "In twenty-seven",
+  "no_whoosh": []
+ },
+ "slug": "augustus pax romana"
+}

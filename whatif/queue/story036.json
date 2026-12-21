@@ -1,0 +1,36 @@
+{
+ "id": "story036",
+ "scenes": "space",
+ "title": "The First Emperor of China 🐉",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In two twenty-one BC, ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In two twenty-one BC, one king conquered all his rivals, and gave himself a brand new title: First Emperor.",
+  "Episode thirty-six: the first emperor of China.",
+  "For centuries, China had been split into warring states, fighting each other.",
+  "Then the king of Qin, a young ruler named Ying Zheng, defeated them one by one.",
+  "He called himself Qin Shi Huang, the First Emperor of Qin. Many think the name China comes from Qin.",
+  "Then he did something just as powerful as winning wars. He made everything the same.",
+  "One way of writing. One kind of coin. The same weights and measures.",
+  "Even cart axles had to be the same width, so wheels fit the same ruts in the road.",
+  "In the north, he joined older walls together, to keep out raiders from the steppe.",
+  "It was an early Great Wall. Most of the wall you see today was built much later, by the Ming dynasty.",
+  "Hundreds of thousands of workers built his walls, roads and canals. Many never went home.",
+  "He also ordered many books burned, to silence ideas he didn't like.",
+  "And he was obsessed with living forever, searching for a potion of immortality.",
+  "He died in two ten BC. Within four years, his dynasty had collapsed.",
+  "But in nineteen seventy-four, farmers digging a well found something incredible.",
+  "An army of about eight thousand life-sized clay soldiers, guarding his tomb. The Terracotta Army.",
+  "Next: the rise of Rome. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then he did som",
+  "no_whoosh": []
+ },
+ "slug": "qin shi huang great wall"
+}

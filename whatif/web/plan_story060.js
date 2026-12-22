@@ -18,7 +18,7 @@ export const V = [
   { els: [w('castle', 2), st("GUNS REPLACE BOWS", 2, { px: 82, col: Y }), sub("ARMOR NOT ENOUGH", 9, { px: 64, col: O })] },
   { els: [w('siege', 2), st("KINGS GROW STRONGER", 5, { px: 74, col: Y })] },
   { els: [w('siege', 0, { t0: 6 }), st("PANIPAT, 1526", 10, { px: 86, col: Y }), sub("BABUR'S CANNONS", 2, { px: 64, col: R })] },
-  { els: [w('alps', 0), st("TUNNELS · MINES · ROADS", 8, { px: 61, col: G })] },
+  { els: [w('alps', 0, { plain: true }), st("TUNNELS · MINES · ROADS", 8, { px: 61, col: G })] },
   { els: [w('press', 0), st("FASTER THAN BULLETS", 13, { px: 74, col: Y })] },
   { els: [w('press', 1), st('EPISODE 61', 0, { y: 380, px: 80, col: R }), ttl("THE PRINTING PRESS", 78, 560)] }
 ];

@@ -495,6 +495,16 @@
    "h": 360,
    "kind": "object",
    "prompt": "An ornate cast-iron antique treadle sewing machine that rhythmically clatters by itself, stitching bizarre geometric zig-zags into trailing bolts of lace."
+  },
+  "inflatable_tube_man": {
+   "h": 660,
+   "kind": "object",
+   "prompt": "A frantically thrashing neon-yellow inflatable air dancer with manic printed eyes and noodle-like streamer arms that contorts violently even when unplugged."
+  },
+  "creepy_tapir": {
+   "h": 360,
+   "kind": "animal",
+   "prompt": "A stout, two-toned tapir with a twitching snout and wide, glassy unblinking eyes that perpetually stare in deadpan silence."
   }
  }
 }

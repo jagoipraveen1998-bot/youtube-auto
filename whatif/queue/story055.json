@@ -1,0 +1,36 @@
+{
+ "id": "story055",
+ "scenes": "space",
+ "title": "The Cholas: India's Empire of the Sea 🌊",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'A thousand years ago, ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "A thousand years ago, a Tamil king sent a fleet across the ocean, to Southeast Asia.",
+  "Episode fifty-five: the Chola Empire.",
+  "The Cholas are one of the oldest royal families of South India. Their name appears on Emperor Ashoka's rock edicts.",
+  "Their greatest age began in nine eighty-five, with King Rajaraja the First.",
+  "In Thanjavur, he built the Brihadisvara temple, completed around ten ten.",
+  "Its granite tower rises more than sixty meters, and was one of the tallest buildings in India.",
+  "More than a thousand years later, people still worship there every day.",
+  "His son, Rajendra, marched north, all the way to the Ganges.",
+  "To celebrate, he built a new capital: Gangaikonda Cholapuram, the city of the Chola who took the Ganges.",
+  "But the Cholas didn't stop at land. They already controlled parts of Sri Lanka and the Maldives.",
+  "In ten twenty-five, Rajendra sent ships against Srivijaya, a rich trading kingdom in what is now Indonesia and Malaysia.",
+  "Chola merchants traded with China, Arabia and Southeast Asia.",
+  "Village assemblies managed water tanks and local taxes. At Uthiramerur, members were chosen by drawing names from a pot.",
+  "Chola artists made magnificent bronze statues, like Nataraja, the dancing Shiva.",
+  "In twelve seventy-nine, the dynasty ended. But its temples still stand across Tamil Nadu.",
+  "And across another ocean, two more great empires were about to rise.",
+  "Next: the Aztecs and the Inca. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the Cholas d",
+  "no_whoosh": []
+ },
+ "slug": "chola empire rajendra chola"
+}

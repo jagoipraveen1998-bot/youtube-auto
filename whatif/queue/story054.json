@@ -1,0 +1,36 @@
+{
+ "id": "story054",
+ "scenes": "space",
+ "title": "The Black Death: The Plague That Changed the World 🐀",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In about five years, a', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In about five years, a disease killed at least a third of the people in Europe.",
+  "Episode fifty-four: the Black Death.",
+  "It was caused by a tiny bacterium called Yersinia pestis, carried by fleas that lived on rats and other animals.",
+  "Studies of ancient DNA point to an early outbreak in Central Asia, in the late thirteen thirties.",
+  "It moved along trade routes, and in October thirteen forty-seven, ships brought it to Sicily.",
+  "From there it spread across Europe, the Middle East and North Africa.",
+  "Whole villages were left empty.",
+  "People didn't know about germs. Many blamed bad air, or the stars.",
+  "In some places, frightened crowds blamed Jewish people, and attacked them. They were innocent, and died of the plague too.",
+  "But some cities found something that helped.",
+  "In thirteen seventy-seven, the port of Ragusa, now Dubrovnik, made travelers wait thirty days before entering.",
+  "Later it became forty days. In Italian, quaranta. That's where we get the word quarantine.",
+  "The plague also changed society. With fewer workers, many of those who survived could ask for better pay.",
+  "In western Europe, the old system of serfs slowly began to break down.",
+  "The plague came back many times, for centuries. Today, antibiotics can treat it.",
+  "But in southern India, an earlier empire had shown what ships could do.",
+  "Next: the Chola Empire. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "People didn't kn",
+  "no_whoosh": []
+ },
+ "slug": "black death plague history"
+}

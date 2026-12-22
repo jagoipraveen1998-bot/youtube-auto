@@ -1,0 +1,36 @@
+{
+ "id": "story050",
+ "scenes": "space",
+ "title": "The Vikings: Raiders Who Reached America 🛶",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Almost five hundred ye', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Almost five hundred years before Columbus, Vikings were already in North America.",
+  "Episode fifty: the Vikings.",
+  "They came from Scandinavia: what is now Norway, Sweden and Denmark.",
+  "In seven ninety-three, raiders from the sea attacked the monastery of Lindisfarne, in England.",
+  "For the next three centuries, Viking ships appeared all around Europe.",
+  "Their secret was the longship. It was fast, light, and could sail up shallow rivers or land on a beach.",
+  "But Vikings were not only raiders. Many were farmers, craftsmen and traders.",
+  "They traded furs and amber for silver, as far away as Constantinople and Baghdad.",
+  "They settled in Britain, Ireland, and northern France. The name Normandy means land of the Northmen.",
+  "They crossed the open Atlantic, and settled Iceland. Then Greenland, led by Erik the Red.",
+  "His son, Leif Erikson, sailed even further west, to a place he called Vinland.",
+  "In Newfoundland, Canada, archaeologists found the remains of Norse houses.",
+  "By studying tree rings, scientists showed that wood there was cut in the year ten twenty-one.",
+  "And the famous horned helmets? There's no evidence Vikings wore them in battle. That image became popular in the eighteen hundreds.",
+  "Over time, Vikings became Christians, and their kingdoms became part of medieval Europe.",
+  "A Europe that was now filling up with stone castles.",
+  "Next: castles and knights. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But Vikings were",
+  "no_whoosh": []
+ },
+ "slug": "vikings history"
+}

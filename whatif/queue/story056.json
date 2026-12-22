@@ -1,0 +1,36 @@
+{
+ "id": "story056",
+ "scenes": "space",
+ "title": "The Aztecs and the Inca: Empires of the Americas 🦙",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'One empire built its c', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "One empire built its capital on a lake. Another built its cities in the clouds.",
+  "Episode fifty-six: the Aztecs and the Inca.",
+  "Around thirteen twenty-five, the Mexica people, also called the Aztecs, founded a city on an island in Lake Texcoco.",
+  "They called it Tenochtitlan. Today, Mexico City stands on top of it.",
+  "By fifteen hundred, it may have had two hundred thousand people, more than most cities in Europe.",
+  "Long causeways joined it to the shore, and canoes moved along its canals.",
+  "Farmers grew food on chinampas: small, very fertile islands built in the shallow water.",
+  "The Aztecs demanded tribute from the peoples they conquered, and their religion included human sacrifice.",
+  "Far to the south, in the Andes mountains, the Inca built an even bigger empire.",
+  "From their capital, Cusco, they ruled about ten million people.",
+  "They had no iron tools, no wheeled carts, and no written alphabet.",
+  "But they built around forty thousand kilometers of roads, with rope bridges across deep valleys.",
+  "They kept records with knotted strings, called quipu.",
+  "Their stone blocks fit so tightly that many walls have survived centuries of earthquakes.",
+  "Around fourteen fifty, they built Machu Picchu, high on a mountain ridge.",
+  "Neither empire knew that ships from another world were coming.",
+  "Next: the fall of Constantinople. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Far to the south",
+  "no_whoosh": []
+ },
+ "slug": "aztec inca empire"
+}

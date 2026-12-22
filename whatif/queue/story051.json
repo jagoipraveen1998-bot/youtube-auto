@@ -1,0 +1,36 @@
+{
+ "id": "story051",
+ "scenes": "space",
+ "title": "Castles and Knights: Life in the Middle Ages 🏰",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Those spiral stairs in', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Those spiral stairs in old castles weren't just for show. A castle was a machine for defense.",
+  "Episode fifty-one: castles and knights.",
+  "After the Western Roman Empire fell, much of Europe broke into many small lands.",
+  "Local lords needed protection. So from about the nine hundreds, they built castles.",
+  "The first were often made of wood, on top of an earth mound. Later ones were built in stone.",
+  "Everything had a purpose. A moat kept attackers and their tunnels away from the walls.",
+  "Narrow slits let archers shoot out, while staying safe inside.",
+  "Knights were trained fighters on horseback. Training could begin at about seven, as a page, then as a squire.",
+  "By the fourteen hundreds, a full suit of plate armor weighed around twenty kilograms. But a knight could still run and climb in it.",
+  "In return for land, knights promised to serve their lord.",
+  "Most people were not knights, though. They were peasants, working the fields around the castle.",
+  "Many were serfs, who couldn't leave the land without permission.",
+  "Life was hard, but farming improved. Heavy ploughs and windmills fed growing towns.",
+  "Great cathedrals rose, and the first universities opened, like Bologna and Oxford.",
+  "Then gunpowder arrived. Cannons could smash walls that had stood for centuries.",
+  "But long before that, thousands of knights had marched east.",
+  "Next: the Crusades. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Most people were",
+  "no_whoosh": []
+ },
+ "slug": "castles knights medieval"
+}

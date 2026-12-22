@@ -1,0 +1,36 @@
+{
+ "id": "story052",
+ "scenes": "space",
+ "title": "The Crusades Explained ⚔️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'One city, holy to thre', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "One city, holy to three religions, became the center of almost two hundred years of war.",
+  "Episode fifty-two: the Crusades.",
+  "Jerusalem is sacred to Jews, Christians and Muslims. In the ten hundreds, it was under Muslim rule.",
+  "In ten ninety-five, the Byzantine emperor asked the West for help against the Seljuk Turks.",
+  "Pope Urban the Second called on Christians to march east, and take Jerusalem.",
+  "Tens of thousands answered. Some went for faith, some for land, some for adventure.",
+  "In ten ninety-nine, they captured Jerusalem, and killed many of the Muslims and Jews who lived there.",
+  "The Crusaders set up small states along the coast, and built huge castles.",
+  "But in eleven eighty-seven, Saladin, the sultan of Egypt and Syria, took Jerusalem back.",
+  "He let many of its people leave in return for a ransom, and was respected even by his enemies.",
+  "King Richard the Lionheart of England fought him, but never retook the city.",
+  "The two made a truce. Christian pilgrims could visit Jerusalem in peace.",
+  "In twelve oh four, another crusade went badly wrong. Crusaders attacked Constantinople, a Christian city.",
+  "In twelve ninety-one, the last big Crusader city, Acre, fell.",
+  "Millions suffered on every side. But trade also grew, and goods and ideas moved between East and West.",
+  "Meanwhile, far away on the grasslands of Asia, a new power was rising.",
+  "Next: Genghis Khan. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But in eleven ei",
+  "no_whoosh": []
+ },
+ "slug": "crusades history explained"
+}

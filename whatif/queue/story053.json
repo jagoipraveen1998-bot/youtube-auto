@@ -1,0 +1,36 @@
+{
+ "id": "story053",
+ "scenes": "space",
+ "title": "Genghis Khan and the Largest Land Empire 🐎",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'A boy abandoned on the', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "A boy abandoned on the freezing steppe grew up to found the largest connected land empire in history.",
+  "Episode fifty-three: Genghis Khan and the Mongols.",
+  "He was born around eleven sixty-two, in Mongolia, and named Temujin.",
+  "When he was still a child, his father was poisoned, and his clan left the family behind.",
+  "He survived, made allies, and slowly united the warring tribes of the steppe.",
+  "In twelve oh six, he was named Genghis Khan, ruler of all the Mongols.",
+  "His army was built on horses. Children learned to ride very young, and archers could shoot at full gallop.",
+  "Each rider had several horses, so the army could cover huge distances.",
+  "They conquered northern China, Central Asia and Persia. Cities that resisted were often destroyed.",
+  "Millions of people died in these wars.",
+  "Yet the Mongols also promoted people by skill, and allowed many religions.",
+  "They set up a relay system, with fresh horses waiting at stations across Asia.",
+  "With one power controlling the routes, trade on the Silk Road grew again.",
+  "Genghis died in twelve twenty-seven. His grave has never been found.",
+  "His grandson, Kublai Khan, ruled all of China, and welcomed a traveler named Marco Polo.",
+  "But along those same busy routes, something invisible was about to travel too.",
+  "Next: the Black Death. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Yet the Mongols",
+  "no_whoosh": []
+ },
+ "slug": "genghis khan mongol empire"
+}

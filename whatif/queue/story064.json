@@ -1,0 +1,36 @@
+{
+ "id": "story064",
+ "scenes": "space",
+ "title": "The First Voyage Around the World 🌍",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Five ships left Spain.', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Five ships left Spain. Three years later, only one came home, with eighteen men on board.",
+  "Episode sixty-four: the first voyage around the world.",
+  "In fifteen nineteen, spices like cloves were worth a fortune in Europe.",
+  "A Portuguese sailor named Ferdinand Magellan told the king of Spain he could reach the Spice Islands by sailing west.",
+  "He set out with five ships, and around two hundred and forty men.",
+  "First, they had to find a way past South America. One ship was wrecked. Another turned back.",
+  "At last they found a narrow, icy passage. Today, it's called the Strait of Magellan.",
+  "On the other side was a calm, huge ocean. Magellan named it the Pacific, which means peaceful.",
+  "It was far bigger than anyone expected. For more than three months, they had almost no fresh food.",
+  "The men ate old biscuit full of worms, and even leather. Many died of scurvy.",
+  "In fifteen twenty-one, they reached the Philippines. There, Magellan was killed in a battle.",
+  "But the captain's death did not end the voyage.",
+  "Juan Sebastián Elcano brought the last ship, the Victoria, home, loaded with cloves.",
+  "In September fifteen twenty-two, they landed in Spain. They had gone all the way around the Earth.",
+  "The voyage showed how big our planet really is, and that its great oceans are connected.",
+  "In that same century, a new empire was rising in India.",
+  "Next: the Mughals. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the captain",
+  "no_whoosh": []
+ },
+ "slug": "magellan elcano circumnavigation"
+}

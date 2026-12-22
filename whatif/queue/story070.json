@@ -1,0 +1,36 @@
+{
+ "id": "story070",
+ "scenes": "space",
+ "title": "The Age of Revolutions: When People Overthrew Kings 🔥",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In less than thirty ye', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In less than thirty years, three revolutions shook the world. One was led by people who had been enslaved.",
+  "Episode seventy: the age of revolutions.",
+  "In the seventeen seventies, Britain ruled thirteen colonies in North America.",
+  "The colonists had to pay British taxes, but had no vote in the British parliament.",
+  "On the fourth of July, seventeen seventy-six, they declared independence. After a long war, they won it.",
+  "Their declaration said all men are created equal. But hundreds of thousands of people there were still enslaved.",
+  "France had helped the Americans, and was now deep in debt. Bread was expensive, and people were hungry.",
+  "On the fourteenth of July, seventeen eighty-nine, a crowd in Paris stormed a royal prison, the Bastille.",
+  "France declared the rights of man, and ended the power of its king.",
+  "But the hope turned to fear. In the Reign of Terror, thousands were executed.",
+  "Then a general took power: Napoleon Bonaparte. He crowned himself emperor.",
+  "In the Caribbean, enslaved people in a rich French colony rose up, in seventeen ninety-one.",
+  "Led by Toussaint Louverture, and then Jean-Jacques Dessalines, they defeated Napoleon's army.",
+  "In eighteen oh four, Haiti became independent. It was the first country to end slavery for good.",
+  "The idea that ordinary people should choose their rulers spread around the world.",
+  "But another revolution had already begun, not with guns, but with steam.",
+  "Next: the steam engine. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the hope tu",
+  "no_whoosh": []
+ },
+ "slug": "american french haitian revolution"
+}

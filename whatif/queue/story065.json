@@ -1,0 +1,36 @@
+{
+ "id": "story065",
+ "scenes": "space",
+ "title": "The Mughals: The Empire Behind the Taj Mahal 🕌",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'The most famous buildi', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "The most famous building in India was made for love. The empire behind it was one of the richest on Earth.",
+  "Episode sixty-five: the Mughals.",
+  "In fifteen twenty-six, Babur, a prince from Central Asia, won the battle of Panipat, and founded the Mughal Empire.",
+  "His grandson, Akbar, became emperor when he was only thirteen.",
+  "Akbar expanded the empire across northern India, by war and by alliances with Rajput kings.",
+  "He ended a special tax on non-Muslims, and invited people of many religions to debate at his court.",
+  "By sixteen hundred, his empire had around a hundred million people.",
+  "Its weavers made some of the finest cotton cloth in the world.",
+  "Historians estimate that India made almost a quarter of everything the world produced.",
+  "In sixteen thirty-one, Emperor Shah Jahan lost his wife, Mumtaz Mahal.",
+  "In her memory, he built the Taj Mahal, in white marble. Around twenty thousand people worked on it.",
+  "But great wealth didn't reach everyone. Farmers paid heavy taxes, and many stayed poor.",
+  "Under Aurangzeb, the empire grew to its largest size. But long wars, and revolts, drained it.",
+  "After he died in seventeen oh seven, it slowly broke apart.",
+  "The Mughals left a deep mark on India's food, language, art and buildings.",
+  "Meanwhile, in Italy, one man was pointing a new invention at the sky.",
+  "Next: Galileo. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But great wealt",
+  "no_whoosh": []
+ },
+ "slug": "mughal empire taj mahal"
+}

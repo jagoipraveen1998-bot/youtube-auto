@@ -1,0 +1,36 @@
+{
+ "id": "story068",
+ "scenes": "space",
+ "title": "The Company That Ruled India 🏴",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Imagine a company with', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Imagine a company with its own army, bigger than its own country's army. It really existed.",
+  "Episode sixty-eight: the East India Company.",
+  "On the last day of the year sixteen hundred, Queen Elizabeth the First gave a group of London merchants the right to trade with Asia.",
+  "They came to India as traders, and needed permission from the Mughal emperors.",
+  "They bought cotton, silk, indigo and saltpetre, and later tea from China.",
+  "They built trading posts. One was Fort Saint George, which grew into the city of Madras, now Chennai.",
+  "As the Mughal Empire grew weaker, the Company used soldiers to protect its trade, and then to win land.",
+  "In seventeen fifty-seven, at Plassey, Robert Clive defeated the ruler of Bengal, helped by a secret deal with one of his generals.",
+  "Soon the Company was collecting taxes from millions of people.",
+  "In seventeen seventy, a terrible famine struck Bengal. Millions died, and the Company kept collecting taxes.",
+  "By around eighteen hundred, its army had over two hundred thousand men. Most of them were Indian soldiers, called sepoys.",
+  "But the Company had gone too far. In eighteen fifty-seven, a huge uprising spread across northern India.",
+  "It was crushed with great violence on both sides.",
+  "In eighteen fifty-eight, the British government took control of India for itself.",
+  "It would be almost ninety years before India was free.",
+  "But in Europe, people were already asking a dangerous question: who gave kings the right to rule?",
+  "Next: the Enlightenment. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the Company",
+  "no_whoosh": []
+ },
+ "slug": "east india company history"
+}

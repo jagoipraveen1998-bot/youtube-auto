@@ -1,0 +1,36 @@
+{
+ "id": "story067",
+ "scenes": "space",
+ "title": "Newton: The Apple, the Moon and One Big Idea 🍎",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Why does an apple fall', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Why does an apple fall, but the Moon doesn't? One man realized they were the same question.",
+  "Episode sixty-seven: Isaac Newton.",
+  "In sixteen sixty-five, plague was spreading in England. The university at Cambridge closed.",
+  "A young student named Isaac Newton went home to the countryside, and started to think.",
+  "Years later, he said that a falling apple had made him wonder about gravity. The story says it hit him on the head. There's no evidence of that.",
+  "His big idea was this. The same force that pulls an apple down also reaches the Moon.",
+  "The Moon is falling too. But it's also moving sideways, so fast that it keeps missing the Earth.",
+  "That's what an orbit is.",
+  "In sixteen eighty-seven, he published it all in a book, known as the Principia.",
+  "It had three laws of motion, which engineers still use today.",
+  "With a glass prism, he also showed that white light is made of many colors.",
+  "He built a new kind of telescope that used a mirror. Many giant telescopes still use that idea.",
+  "But Newton wasn't right about everything. He also spent years on alchemy, trying to change metals.",
+  "He once wrote that he had seen further by standing on the shoulders of giants.",
+  "For the first time, one set of rules explained both the Earth and the sky.",
+  "While scientists were mapping the heavens, a company of traders was taking over a country.",
+  "Next: the East India Company. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But Newton wasn",
+  "no_whoosh": []
+ },
+ "slug": "isaac newton gravity"
+}

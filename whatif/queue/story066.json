@@ -1,0 +1,36 @@
+{
+ "id": "story066",
+ "scenes": "space",
+ "title": "Galileo: The Man Who Looked Up 🔭",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Four tiny dots of ligh', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Four tiny dots of light helped change our place in the universe.",
+  "Episode sixty-six: Galileo.",
+  "For centuries, most people in Europe believed that everything in the sky moved around the Earth.",
+  "Copernicus had suggested something different: the Earth moves around the Sun. But it was hard to prove.",
+  "In sixteen oh eight, the telescope appeared in the Netherlands.",
+  "Galileo Galilei, a professor in Italy, heard about it, and built better ones himself.",
+  "He pointed one at the Moon. It wasn't a perfect, smooth ball. It had mountains and craters.",
+  "In January sixteen ten, he saw small lights beside Jupiter. Night after night, they moved.",
+  "They were moons, going around Jupiter. So not everything circled the Earth.",
+  "He also saw that Venus has phases, like our Moon. That fit with Venus going around the Sun.",
+  "But not everyone was ready for this. In sixteen sixteen, the Catholic Church said the idea was false.",
+  "Galileo wrote a book about it anyway. In sixteen thirty-three, he was put on trial in Rome.",
+  "He was forced to say he was wrong, and spent the rest of his life under house arrest.",
+  "In nineteen ninety-two, the Church formally admitted that a mistake had been made.",
+  "Galileo helped show us a new way to find the truth: look, measure, and test.",
+  "He died in sixteen forty-two. Around a year later, another genius was born.",
+  "Next: Isaac Newton. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But not everyon",
+  "no_whoosh": []
+ },
+ "slug": "galileo telescope jupiter moons"
+}

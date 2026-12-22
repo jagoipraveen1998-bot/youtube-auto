@@ -1,0 +1,36 @@
+{
+ "id": "story069",
+ "scenes": "space",
+ "title": "The Enlightenment: Ideas That Shook Kings 💡",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In coffee houses acros', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In coffee houses across Europe, people began asking questions that would shake kings.",
+  "Episode sixty-nine: the Enlightenment.",
+  "In the sixteen and seventeen hundreds, science had shown that nature follows rules.",
+  "So thinkers asked: could reason also help us build a fairer society?",
+  "In England, John Locke argued that people are born with rights: life, liberty and property.",
+  "He said a government needs the consent of its people. If it breaks their trust, they can replace it.",
+  "In France, Voltaire defended freedom of speech, and attacked religious intolerance.",
+  "Montesquieu said power should be split, so that no one person holds all of it.",
+  "Diderot and his team tried to collect human knowledge in one giant work: the Encyclopédie.",
+  "In coffee houses and salons, people read newspapers, argued, and shared new ideas.",
+  "Adam Smith wrote about how trade and markets work.",
+  "But these ideas had limits. Many thinkers left out women, the poor and enslaved people.",
+  "Mary Wollstonecraft answered back. She argued that women deserved the same education as men.",
+  "And across the Atlantic, millions of Africans were still being taken into slavery.",
+  "Still, the words were out: liberty, rights, equality. They could not be put back.",
+  "Soon, people would stop just talking, and start fighting for them.",
+  "Next: the age of revolutions. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But these ideas",
+  "no_whoosh": []
+ },
+ "slug": "age of enlightenment explained"
+}

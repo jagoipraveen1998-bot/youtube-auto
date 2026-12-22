@@ -1,0 +1,36 @@
+{
+ "id": "story058",
+ "scenes": "space",
+ "title": "China's Giant Treasure Fleet 🐲",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Almost ninety years be', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Almost ninety years before Columbus, China sent hundreds of ships across the Indian Ocean.",
+  "Episode fifty-eight: China's treasure fleet.",
+  "In the early fourteen hundreds, China was ruled by the Ming dynasty.",
+  "The Yongle Emperor wanted the world to see China's power.",
+  "He chose an admiral named Zheng He, a Muslim from Yunnan, in southwest China.",
+  "The first voyage set out in fourteen oh five, with around twenty-seven thousand men.",
+  "The biggest vessels were called treasure ships. Records say they were over a hundred meters long, but historians still debate their real size.",
+  "They carried silk, porcelain and gold coins, as gifts and for trade.",
+  "In total, the fleet made seven voyages, to Southeast Asia, India, Arabia and East Africa.",
+  "On India's west coast, it stopped at the great spice port of Calicut.",
+  "In fourteen fourteen, a giraffe arrived at the Chinese court. People thought it looked like a magical creature called the qilin.",
+  "Zheng He's fleet was mostly about trade and prestige, but it carried soldiers, and it did fight.",
+  "The last voyage ended in fourteen thirty-three.",
+  "Then China stopped. The voyages were expensive, and the empire faced threats on its northern border.",
+  "The great ships were left to rot, and many of the records were lost.",
+  "Meanwhile, a king in Africa had already shown the world what real wealth looked like.",
+  "Next: Mansa Musa. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "In fourteen fou",
+  "no_whoosh": []
+ },
+ "slug": "zheng he treasure fleet"
+}

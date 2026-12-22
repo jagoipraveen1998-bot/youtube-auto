@@ -1,0 +1,36 @@
+{
+ "id": "story060",
+ "scenes": "space",
+ "title": "How Gunpowder Changed the World 🎆",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'People searching for e', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "People searching for eternal life may have invented one of the deadliest things on Earth.",
+  "Episode sixty: gunpowder.",
+  "More than a thousand years ago, Chinese alchemists were mixing chemicals, looking for magical medicines.",
+  "Instead, they discovered a black powder that burned with a flash.",
+  "They called it huo yao. It means fire medicine.",
+  "At first, it was used in fireworks, and in arrows that carried fire.",
+  "Then someone realized it could push things, with enormous force.",
+  "By the twelve hundreds, China had bombs, rockets, and simple guns.",
+  "The knowledge spread west across Asia, helped by trade and by the Mongol wars.",
+  "By the thirteen twenties, cannons had appeared in Europe.",
+  "Castles and city walls, safe for centuries, could now be broken.",
+  "Slowly, handheld guns replaced bows and swords. A knight's armor was no longer enough.",
+  "Large armies with guns helped kings grow stronger than local lords.",
+  "In India, Babur used cannons to win the battle of Panipat, in fifteen twenty-six.",
+  "But the same powder also helped people build tunnels, mines and roads.",
+  "And around the same time, another invention was about to spread ideas even faster than bullets.",
+  "Next: the printing press. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then someone rea",
+  "no_whoosh": []
+ },
+ "slug": "gunpowder history"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "story059",
+ "scenes": "space",
+ "title": "Mansa Musa: The Richest King in History? 👑",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'One man gave away so m', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "One man gave away so much gold that he changed the price of it in an entire country.",
+  "Episode fifty-nine: Mansa Musa.",
+  "In the thirteen hundreds, the Mali Empire was one of the largest in the world, in West Africa.",
+  "It grew rich from two things: gold and salt.",
+  "Camel caravans carried them across the Sahara desert.",
+  "Around thirteen twelve, Musa became the mansa, which means king.",
+  "In thirteen twenty-four, he set out on the hajj, the Muslim pilgrimage to Mecca.",
+  "Writers of the time describe thousands of people, and camels loaded with gold.",
+  "On the way, he stopped in Cairo, in Egypt.",
+  "He gave away so much gold that its value there dropped, and stayed low for years.",
+  "On his way home, he brought back scholars and builders.",
+  "In Timbuktu, the great Djinguereber mosque was built. Made mostly of earth, it still stands today.",
+  "The city became a famous center of learning, with thousands of handwritten books.",
+  "In thirteen seventy-five, a map made in Europe showed Musa on a throne, holding a golden ball.",
+  "People often call him the richest person ever. In truth, nobody can really measure his wealth.",
+  "But the world was about to be changed by something much louder than gold.",
+  "Next: gunpowder. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "He gave away so",
+  "no_whoosh": []
+ },
+ "slug": "mansa musa mali"
+}

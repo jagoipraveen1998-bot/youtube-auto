@@ -1,0 +1,36 @@
+{
+ "id": "story057",
+ "scenes": "space",
+ "title": "The Fall of Constantinople, 1453 💥",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'For a thousand years, ', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "For a thousand years, almost nobody could break these walls. Then came the giant cannons.",
+  "Episode fifty-seven: the fall of Constantinople.",
+  "By fourteen fifty-three, the Byzantine Empire was little more than one city.",
+  "All around it was a rising power: the Ottoman Turks.",
+  "Their sultan, Mehmed the Second, was only twenty-one. And he wanted Constantinople.",
+  "An engineer named Orban built him a huge bronze cannon. It could throw stone balls weighing hundreds of kilograms.",
+  "Inside the walls, perhaps seven or eight thousand defenders faced a far larger army.",
+  "The Byzantines stretched a great iron chain across the harbor, to keep enemy ships out.",
+  "Then Mehmed did something astonishing. He had ships dragged over a hill, on greased logs, and into the harbor behind the chain.",
+  "The siege lasted fifty-three days.",
+  "On the twenty-ninth of May, the Ottomans broke through. The last emperor, Constantine the Eleventh, died in the fighting.",
+  "The city was looted. Then Mehmed made it his capital, and began to rebuild it.",
+  "The Hagia Sophia became a mosque.",
+  "Some Greek scholars went to Italy, carrying ancient books with them.",
+  "The world's trade routes were changing too, and Europeans were looking for new ways to reach Asia by sea.",
+  "But China had already sent out ships far bigger than theirs.",
+  "Next: China's treasure fleet. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "Then Mehmed did",
+  "no_whoosh": []
+ },
+ "slug": "fall of constantinople 1453"
+}

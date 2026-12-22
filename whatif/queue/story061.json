@@ -1,0 +1,36 @@
+{
+ "id": "story061",
+ "scenes": "space",
+ "title": "The Machine That Spread Ideas: The Printing Press 📖",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Once, a single book co', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Once, a single book could take months to copy by hand. Then one machine changed everything.",
+  "Episode sixty-one: the printing press.",
+  "For most of history, books were rare and very expensive.",
+  "China was already printing whole pages from carved wooden blocks, more than a thousand years ago.",
+  "Around ten forty, a Chinese inventor named Bi Sheng made movable type, with separate pieces for each character.",
+  "And in thirteen seventy-seven, a book called Jikji was printed in Korea, using metal type.",
+  "In the German city of Mainz, Johannes Gutenberg built his own system, around fourteen fifty.",
+  "He cast metal letters, mixed an oily ink, and used a press, like the ones for making wine.",
+  "His famous Bible was finished around fourteen fifty-five. About one hundred eighty copies were made.",
+  "Suddenly, hundreds of identical pages could be printed in a day.",
+  "By fifteen hundred, Europe had printed millions of books.",
+  "Prices fell. More people learned to read.",
+  "In fifteen seventeen, Martin Luther criticized the Church, and printers spread his words across Germany within weeks.",
+  "Scientists could now share the same drawings and numbers, and check each other's work.",
+  "But false stories spread faster too. That problem isn't new.",
+  "And in Italy, all this new knowledge was feeding an explosion of art and ideas.",
+  "Next: the Renaissance. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "In the German c",
+  "no_whoosh": []
+ },
+ "slug": "printing press gutenberg"
+}

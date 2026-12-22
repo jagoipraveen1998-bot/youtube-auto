@@ -1,0 +1,36 @@
+{
+ "id": "story063",
+ "scenes": "space",
+ "title": "Columbus: The Voyage That Joined Two Worlds ⛵",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'He was looking for Asi', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "He was looking for Asia. He found something Europe's maps didn't show.",
+  "Episode sixty-three: Columbus.",
+  "In the fourteen hundreds, Europeans wanted spices, silk and gold from Asia.",
+  "Christopher Columbus, a sailor from Genoa, had a plan: reach the east by sailing west.",
+  "Educated people already knew the Earth was round. But Columbus thought it was much smaller than it is.",
+  "The king and queen of Spain agreed to pay for his voyage.",
+  "In August fourteen ninety-two, he left with three ships and around ninety men.",
+  "After more than a month on the open ocean, on the twelfth of October, they saw land. It was an island in the Bahamas.",
+  "But this land was not empty. The Taino people had lived there for centuries.",
+  "Columbus thought he was near India, so he called them Indians.",
+  "He made four voyages, and never accepted that he had reached lands unknown to Europe.",
+  "What followed changed the planet. Tomatoes, potatoes, maize and chillies traveled to the rest of the world.",
+  "Horses, wheat and cattle went to the Americas.",
+  "But so did diseases like smallpox. Native peoples had no immunity, and millions died.",
+  "Many others were enslaved, or lost their land.",
+  "Two halves of the world were now joined, for better and for worse.",
+  "Next: the first voyage around the world. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But this land was",
+  "no_whoosh": []
+ },
+ "slug": "columbus 1492 history"
+}

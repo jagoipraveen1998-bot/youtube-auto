@@ -1,0 +1,36 @@
+{
+ "id": "story062",
+ "scenes": "space",
+ "title": "The Renaissance: When the World Was Reborn 🎨",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In a few Italian citie', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In a few Italian cities, artists, thinkers and bankers changed how we see the world.",
+  "Episode sixty-two: the Renaissance.",
+  "Renaissance means rebirth. It began in Italy, in the thirteen and fourteen hundreds.",
+  "Cities like Florence and Venice had grown rich from trade and banking.",
+  "Wealthy families, like the Medici, paid artists and scholars to create great works.",
+  "People rediscovered the books and buildings of ancient Greece and Rome.",
+  "In Florence, Brunelleschi built a giant dome over the cathedral, without a normal wooden frame to hold it up.",
+  "Painters learned perspective: how to make a flat wall look deep and real.",
+  "Leonardo da Vinci painted the Mona Lisa. He also studied the human body, and drew flying machines.",
+  "Michelangelo spent about four years painting the ceiling of the Sistine Chapel.",
+  "But the Renaissance wasn't just about art. It was about asking questions, and looking closely.",
+  "In fifteen forty-three, Copernicus published his idea that the Earth goes around the Sun.",
+  "The same year, Vesalius published detailed drawings of the human body.",
+  "New ideas spread north, across Europe, helped by the printing press.",
+  "Of course, most ordinary people were still farmers, and life changed slowly for them.",
+  "But sailors were becoming bolder, and one of them was about to make a very famous mistake.",
+  "Next: Columbus. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the Renaissa",
+  "no_whoosh": []
+ },
+ "slug": "renaissance history"
+}

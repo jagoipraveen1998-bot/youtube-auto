@@ -1,22 +1,25 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const DW = { t: 'bg', k: 'dawn' }, LB = { t: 'bg', k: 'lab' };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [DW, { t: 'gridcity', drains: true }, st('DRAINS + TOILETS', 13, { y: 330, px: 60, col: '#62c2ff' })] },
-  { els: [DW, { t: 'gridcity' }, st('EPISODE 25', 0, { y: 330, col: '#ff3b3b' }), st('THE INDUS VALLEY', 2, { y: 1250, px: 66, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'sky' }, { t: 'river', y: 1050, ph: 2 }, st('THE INDUS RIVER', 1, { until: 8 }), st('PAKISTAN + NW INDIA', 8, { px: 58, col: '#ffc43d' })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[420, 820, 'MOHENJO-DARO', 0], [600, 520, 'HARAPPA', 0.8]] }, st('TENS OF THOUSANDS EACH', 11, { y: 1200, px: 54, col: '#ffc43d' })] },
-  { els: [DW, { t: 'gridcity' }, st('A GRID PLAN', 9, { y: 330, col: '#3ddc84' })] },
-  { els: [LB, { t: 'mudtown', y: 1240 }, st('STANDARD BRICKS', 4, { until: 9 }), st('ACROSS 100s OF KM', 9, { px: 60, col: '#ffc43d' })] },
-  { els: [DW, { t: 'gridcity', drains: true }, st('WELLS · BATHROOMS', 4, { y: 330, px: 56, until: 9 }), st('COVERED DRAINS', 11, { y: 330, px: 60, col: '#62c2ff' })] },
-  { els: [DW, { t: 'gridcity', bath: true }, st('THE GREAT BATH', 6, { y: 330, col: '#62c2ff' })], cam: { z0: 1.0, z1: 1.15 } },
-  { els: [{ t: 'bg', k: 'ocean' }, { t: 'sea', y: 1150 }, { t: 'ship', sail: true, s: 0.9 }, st('TRADE TO MESOPOTAMIA', 12, { px: 56, col: '#ffc43d' })] },
-  { els: [LB, { t: 'seal', s: 1.1 }, st('STONE SEALS', 2, { col: '#ffc43d' })] },
-  { els: [LB, { t: 'seal', s: 1.0 }, st('A SCRIPT', 3, { until: 6 }), st('STILL UNREAD', 6, { col: '#ff3b3b' })] },
-  { els: [DW, { t: 'gridcity' }, st('NO PALACES?', 4, { y: 330, px: 64, until: 11 }), st('WHO WAS IN CHARGE?', 11, { y: 330, px: 58, col: '#b07ae0' })] },
-  { els: [{ t: 'bg', k: 'dusk' }, { t: 'mudtown', y: 1240 }, { t: 'shade', at: 6, a: 0.5 }, st('AFTER 1900 BC', 1, { px: 64, until: 6 }), st('CITIES EMPTY', 6, { col: '#ff3b3b' })] },
-  { els: [{ t: 'bg', k: 'sky' }, { t: 'sand', y: 1100, col: '#c8a060' }, { t: 'heat' }, st('DRIER', 4, { y: 330, px: 64, until: 7 }), st('WEAKER MONSOON', 7, { y: 330, px: 60, until: 11 }), st('RIVERS MOVE', 11, { y: 330, px: 64, col: '#62c2ff' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'wheat', n: 22 }, st('SMALLER VILLAGES', 5, { until: 8 }), st('FORGOTTEN', 8, { col: '#9fb0cc' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'sand', y: 1000, col: '#c8a060' }, { t: 'hominin', kind: 'sapiens', x: 540, y: 1100, s: 0.6 }, st('REDISCOVERED · 1920s', 1, { px: 60, col: '#ffc43d' })] },
-  { els: [LB, { t: 'ingot', bronze: true, s: 1.1 }, st('EPISODE 26', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'THE BRONZE AGE', y: 1180, px: 72, col: '#ffc43d' }] },
+  { els: [w('indus', 4), st("DRAINS", 13, { px: 86, col: B }), sub("+ TOILETS AT HOME", 18, { px: 64, col: Y })] },
+  { els: [w('indus', 0), st('EPISODE 25', 0, { col: R }), ttl("THE INDUS VALLEY", 88)] },
+  { els: [w('globe', 0, { lon: 72, lat: 28, R: 36 }), st("THE INDUS RIVER", 2, { px: 86, col: B }), sub("PAKISTAN + NW INDIA", 8, { px: 64, col: Y })] },
+  { els: [w('indus', 0, { t0: 4 }), st("MOHENJO-DARO", 4, { px: 86, col: Y }), sub("+ HARAPPA", 6, { px: 64, col: O })] },
+  { els: [w('indus', 5), st("STREETS IN A GRID", 11, { px: 82, col: Y })] },
+  { els: [w('indus', 1), st("STANDARD BRICKS", 7, { px: 86, col: O })] },
+  { els: [w('indus', 4, { t0: 4 }), st("WELLS + BATHROOMS", 5, { px: 82, col: B }), sub("COVERED DRAINS", 11, { px: 64, col: Y })] },
+  { els: [w('indus', 2), st("THE GREAT BATH", 7, { px: 86, col: B })] },
+  { els: [w('indus', 3, { t0: 5 }), st("STANDARD WEIGHTS", 3, { px: 86, col: Y }), sub("COTTON · BEADS · SHELLS", 6, { px: 61, col: G })] },
+  { els: [w('indus', 3), st("STONE SEALS", 4, { px: 86, col: Y })] },
+  { els: [w('indus', 3, { t0: 2 }), st("NOBODY CAN READ IT", 6, { px: 78, col: R })] },
+  { els: [w('indus', 1, { t0: 5 }), st("NO PALACES", 4, { px: 86, col: O }), sub("WHO WAS IN CHARGE?", 15, { px: 64, col: Y })] },
+  { els: [w('indus', 0, { empty: 1 }), st("THE CITIES EMPTY", 10, { px: 86, col: O })] },
+  { els: [w('collapse', 1), st("DRIER CLIMATE", 6, { px: 86, col: O }), sub("WEAKER MONSOON", 8, { px: 64, col: B })] },
+  { els: [w('farm', 2), st("SMALLER VILLAGES", 6, { px: 86, col: G }), sub("FORGOTTEN", 12, { px: 64, col: O })] },
+  { els: [w('indus', 2, { empty: 1 }), st("DUG UP AGAIN", 2, { px: 86, col: Y })] },
+  { els: [w('bronze', 0), st('EPISODE 26', 0, { y: 380, px: 80, col: R }), ttl("THE BRONZE AGE", 100, 560)] }
 ];
-export const CLK = ['2500 BC', 'THE STORY OF US', '2600 BC', '2600 BC', '2600 BC', '2600 BC', '2500 BC', '2500 BC', '2300 BC', '2500 BC', 'NOW', '2500 BC', '1900 BC', '1900 BC', '1700 BC', 'AD 1920s', 'COMING NEXT'];
+export const CLK = ["2500 BC", "THE STORY OF US", "2500 BC", "2500 BC", "2500 BC", "2500 BC", "2500 BC", "MOHENJO-DARO", "2500 BC", "2500 BC", "2500 BC", "THE MYSTERY", "AFTER 1900 BC", "AFTER 1900 BC", "AFTER 1900 BC", "THE 1920s", "COMING NEXT"];

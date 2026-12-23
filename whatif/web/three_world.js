@@ -1043,7 +1043,7 @@ function caribbean() { // three ocean ships reaching a green island with a Taino
 
 const MAKERS = { siege, junks, mali, fireworks, press, florence, caribbean, jungle, stars, sea, forge, persepolis, athens, egypt, india, china, terracotta, rome, alps, scriptorium, silkroad, volcano, constantinople, baghdad, library, maya, fjord, castle, holycity, steppe, medtown, chola, lakecity, andes };
 
-Object.assign(MAKERS, beasts({ RW, RH, rng, spriteTex, noiseTex, vnoise, dust, godRays, std, terrain, mountains, palmLeaf, trees, water, envFromSky, embers, shoot, place, box, shadeAll, puffs, h01, person }));
+Object.assign(MAKERS, beasts({ RW, RH, rng, spriteTex, noiseTex, vnoise, dust, godRays, std, terrain, mountains, palmLeaf, trees, water, envFromSky, embers, shoot, place, box, shadeAll, puffs, h01, person, houses, hull, crenels, horse }));
 
 // world-space grain: colour mottling and small bumps so stone, sand and wood stop looking like plastic
 function roughen(scene) {

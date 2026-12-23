@@ -1,22 +1,25 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const DW = { t: 'bg', k: 'dawn' };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [DW, { t: 'river', y: 1130 }, { t: 'ziggurat', s: 0.6, y: 900 }, st('BETWEEN TWO RIVERS', 7, { col: '#ffc43d' })] },
-  { els: [DW, { t: 'ziggurat', s: 1.0 }, st('EPISODE 21', 0, { col: '#ff3b3b' }), st('THE FIRST CITIES', 2, { y: 470, px: 70 })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[420, 600, 'TIGRIS', 0], [640, 900, 'EUPHRATES', 0.5]] }, st('MESOPOTAMIA', 10, { y: 1180, px: 76, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'sky' }, { t: 'sand', y: 1100, col: '#d8b070' }, { t: 'heat' }, { t: 'river', at: 5, y: 1150 }, st('ALMOST NO RAIN', 0, { until: 5, col: '#ff9f43' }), st('YEARLY FLOODS', 6, { col: '#62c2ff' })] },
-  { els: [{ t: 'bg', k: 'sky' }, { t: 'river', y: 900, canals: true }, st('CANALS', 2, { until: 11 }), st('IRRIGATION', 11, { col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'mudtown', y: 1240 }, { t: 'citywall', at: 9, y: 1240, h: 200 }, st('VILLAGE → TOWN → CITY', 3, { px: 54 })] },
-  { els: [DW, { t: 'mudtown', y: 1240 }, { t: 'ziggurat', s: 0.6, y: 1050 }, st('THE SUMERIANS', 7, { col: '#ffc43d' })] },
-  { els: [DW, { t: 'citywall', y: 1240, h: 260 }, { t: 'ziggurat', s: 0.7, y: 980 }, st('URUK', 3, { px: 100, until: 7 }), st('TENS OF THOUSANDS', 7, { col: '#ffc43d' })] },
-  { els: [DW, { t: 'ziggurat', s: 0.9 }, st('THE FIRST TRUE CITY', 1, { px: 64, col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'sky' }, { t: 'sand', y: 1240, col: '#d8b070' }, { t: 'ziggurat', s: 1.05 }, st('ZIGGURATS', 14, { px: 80, col: '#ffc43d' })] },
-  { els: [DW, { t: 'mudtown', y: 1240 }, { t: 'hominin', kind: 'sapiens', x: 300, y: 1050, s: 0.45 }, { t: 'hominin', kind: 'sapiens', x: 760, y: 1050, s: 0.45, flip: true }, st('NOT EVERYONE FARMED', 0, { px: 58, until: 5 }), st('PRIESTS · POTTERS · MERCHANTS', 6, { px: 46, col: '#ffc43d' })] },
-  { els: [DW, { t: 'ziggurat', s: 0.8 }, { t: 'wheat', y: 1340, n: 30 }, st('KINGS + OFFICIALS', 7, { px: 62, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dusk' }, { t: 'citywall', y: 1240, h: 300 }, st('THICK WALLS', 10, { col: '#ff9f43' })], shake: [1, 0.3] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'ringv', at: 15, f: 1, r: 240, col: '#62c2ff' }, st('60 MINUTES', 9, { y: 330, px: 72, until: 15 }), st('360°', 15, { y: 760, px: 120, col: '#ffc43d' })] },
-  { els: [DW, { t: 'wheat', n: 30 }, st('KEEP TRACK OF EVERYTHING', 5, { px: 52 })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'stonetool', s: 0.9, rot: 0 }, st('A HUGE INVENTION', 4, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'ziggurat', s: 0.9 }, st('EPISODE 22', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'THE INVENTION OF WRITING', y: 560, px: 56, col: '#ffc43d' }] },
+  { els: [w('sumer', 0), st("BETWEEN TWO RIVERS", 8, { px: 78, col: B }), sub("TODAY'S IRAQ", 14, { px: 64, col: Y })] },
+  { els: [w('sumer', 1), st('EPISODE 21', 0, { col: R }), ttl("THE FIRST CITIES", 88)] },
+  { els: [w('globe', 0, { lon: 44, lat: 33, R: 36 }), st("TIGRIS + EUPHRATES", 4, { px: 78, col: B }), sub("MESOPOTAMIA", 10, { px: 64, col: Y })] },
+  { els: [w('sumer', 2), st("HARDLY ANY RAIN", 1, { px: 86, col: O }), sub("BUT YEARLY FLOODS", 8, { px: 64, col: B })] },
+  { els: [w('sumer', 4), st("CANALS", 3, { px: 86, col: B }), sub("DRY LAND TURNS GREEN", 16, { px: 64, col: G })] },
+  { els: [w('sumer', 2, { t0: 5 }), st("VILLAGE > TOWN > CITY", 3, { px: 67, col: Y })] },
+  { els: [w('sumer', 5), st("THE SUMERIANS", 8, { px: 86, col: Y })] },
+  { els: [w('sumer', 0, { t0: 4 }), st("URUK", 3, { px: 86, col: Y }), sub("TENS OF THOUSANDS", 7, { px: 64, col: O })] },
+  { els: [w('sumer', 1, { t0: 4 }), st("THE FIRST TRUE CITY", 4, { px: 74, col: Y })] },
+  { els: [w('sumer', 3), st("RAISED TEMPLES", 4, { px: 86, col: O }), sub("LATER: ZIGGURATS", 15, { px: 64, col: Y })] },
+  { els: [w('sumer', 5, { t0: 3 }), st("NEW JOBS", 0, { px: 86, col: Y }), sub("POTTERS · WEAVERS · PRIESTS", 6, { px: 52, col: G })] },
+  { els: [w('sumer', 3, { t0: 5 }), st("KINGS + TEMPLES", 7, { px: 86, col: Y }), sub("GRAIN · PAY · ORDER", 12, { px: 64, col: G })] },
+  { els: [w('sumer', 6), st("CITY AGAINST CITY", 1, { px: 82, col: R }), sub("THICK WALLS", 11, { px: 64, col: O })] },
+  { els: [w('sumer', 0, { t0: 8 }), st("60-MINUTE HOUR", 9, { px: 86, col: Y }), sub("360° CIRCLE", 16, { px: 64, col: G })] },
+  { els: [w('sumer', 1, { t0: 7 }), st("SO MUCH TO TRACK", 6, { px: 86, col: O })] },
+  { els: [w('sumer', 5, { t0: 6 }), st("A HUGE INVENTION", 8, { px: 86, col: Y })] },
+  { els: [w('tablet', 0), st('EPISODE 22', 0, { y: 380, px: 80, col: R }), ttl("THE INVENTION OF WRITING", 58, 560)] }
 ];
-export const CLK = ['3500 BC', 'THE STORY OF US', '3500 BC', '3500 BC', '5000 BC', '4000 BC', '3500 BC', '3000 BC', '3000 BC', '3000 BC', '3000 BC', '3000 BC', '2800 BC', '2000 BC', '3200 BC', '3200 BC', 'COMING NEXT'];
+export const CLK = ["4000 BC", "THE STORY OF US", "4000 BC", "4000 BC", "4000 BC", "4000 BC", "SUMER", "3000 BC", "3000 BC", "SUMER", "SUMER", "SUMER", "SUMER", "STILL USED TODAY", "SUMER", "SUMER", "COMING NEXT"];

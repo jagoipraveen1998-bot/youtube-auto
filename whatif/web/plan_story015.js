@@ -1,23 +1,26 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const IC = { t: 'bg', k: 'ice' };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [IC, { t: 'snow', n: 150 }, { t: 'hominin', kind: 'sapiens', s: 1.0, walk: true }, st('20,000 YEARS AGO', 0, { px: 60, until: 4 }), st('ENDLESS WINTER', 4, { col: '#1d4f8a' })] },
-  { els: [IC, { t: 'snow' }, { t: 'bonehut', s: 0.8, x: 620 }, { t: 'hominin', kind: 'sapiens', x: 220, s: 0.8 }, st('NO BRICK WALLS', 5, { col: '#ff9f43' })] },
-  { els: [IC, { t: 'icesheet', h: 380 }, { t: 'snow' }, { t: 'hominin', kind: 'sapiens', s: 1.1 }, st('EPISODE 15', 0, { y: 520, col: '#ff3b3b' }), st('SURVIVING THE ICE AGE', 2, { y: 650, px: 56, col: '#1d4f8a' })] },
-  { els: [{ t: 'bg' }, { t: 'globeice', r: 280, f: 0.6 }, st('THE COLDEST POINT', 6, { col: '#62c2ff' })] },
-  { els: [IC, { t: 'icesheet', h: 600, dur: 2 }, { t: 'snow' }, st('FROZEN GRASSLAND', 13, { y: 1150, col: '#1d4f8a', until: 16 }), st('FEW TREES', 16, { y: 1150, col: '#ff9f43' })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[540, 420, 'ICE', 0], [300, 900, 'SPAIN', 0.8], [560, 960, 'ITALY', 1.3], [780, 880, 'BALKANS', 1.8]] }, st('RETREAT SOUTH', 2, { y: 1250, col: '#ffc43d' })] },
-  { els: [IC, { t: 'snow' }, { t: 'hominin', kind: 'sapiens', s: 1.2, hold: 'torch' }, st('THEY GET CLEVER', 6, { col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'bone', s: 0.5, rot: -0.7 }, st('BONE NEEDLES', 1, { until: 7 }), st('FITTED CLOTHING', 9, { col: '#ffc43d' })] },
-  { els: [IC, { t: 'snow', n: 100 }, { t: 'hominin', kind: 'sapiens', s: 1.25 }, st('LAYERS TRAP HEAT', 3, { col: '#ff9f43' })] },
-  { els: [IC, { t: 'snow' }, { t: 'bonehut', s: 0.9, at: 4 }, st('NO WOOD?', 0, { until: 4 }), st('MAMMOTH BONES', 11, { col: '#ffc43d' })] },
-  { els: [IC, { t: 'bonehut', s: 1.0 }, st('MEZHYRICH · UKRAINE', 1, { px: 60, until: 18 }), st('~18,000 YEARS AGO', 18, { col: '#1d4f8a' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'sand', y: 1240, col: '#a8a070' }, { t: 'mammoth', x: 780, s: 0.5 }, { t: 'hominin', kind: 'sapiens', x: 280, s: 0.9, raise: true }, st('SPEAR-THROWERS', 7, { col: '#ff9f43' })] },
-  { els: [IC, { t: 'campfire', y: 1240, s: 0.9 }, { t: 'bone', s: 0.3, x: 760, y: 1180, rot: 0.3 }, st('BONES AS FUEL', 1, { until: 5 }), st('FROZEN FRIDGE', 5, { col: '#62c2ff' })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[200, 800, '', 0], [460, 620, '', 0.4], [700, 760, '', 0.8], [900, 560, '', 1.2]] }, st('NEVER ALONE', 9, { y: 1200, col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'thermo', x: 540, y: 820 }, st('15,000 YEARS AGO', 1, { until: 6, px: 60 }), st('WARMING', 8, { col: '#ff9f43' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'trees', n: 6, y: 1240, at: 4 }, { t: 'sea', at: 6, y: 1300 }, st('ICE MELTS', 1, { until: 4, col: '#62c2ff' }), st('FORESTS RETURN', 4, { col: '#3ddc84' })] },
-  { els: [IC, { t: 'snow' }, { t: 'hominin', kind: 'sapiens', x: 360, s: 0.9 }, { t: 'dog', at: 9, x: 760, s: 0.9, wolf: true }, st('A NEW FRIEND', 10, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'dog', s: 1.2 }, st('EPISODE 16', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'THE FIRST DOGS', y: 560, px: 72, col: '#ffc43d' }] },
+  { els: [w('icecamp', 4, { pack: 1 }), st("20,000 YEARS AGO", 0, { px: 86, col: Y }), sub("ENDLESS WINTER", 4, { px: 64, col: B })] },
+  { els: [w('icecamp', 0), st("NO BRICK WALLS", 5, { px: 86, col: O })] },
+  { els: [w('icecamp', 6, { walk: 1, nodog: 1 }), st('EPISODE 15', 0, { col: R }), ttl("SURVIVING THE ICE AGE", 67)] },
+  { els: [w('globe', 0, { lon: 10, lat: 55, ice: 1, R: 44 }), st("LAST GLACIAL MAXIMUM", 3, { px: 70, col: B }), sub("THE COLDEST POINT", 7, { px: 64, col: Y })] },
+  { els: [w('globe', 0, { lon: -50, lat: 62, ice: 1, spin: 6 }), st("HUGE ICE SHEETS", 0, { px: 86, col: B }), sub("FROZEN GRASSLAND", 14, { px: 64, col: G })] },
+  { els: [w('globe', 0, { lon: 12, lat: 44, ice: 1, R: 38 }), st("RETREAT SOUTH", 2, { px: 86, col: Y }), sub("SPAIN · ITALY · BALKANS", 8, { px: 61, col: G })] },
+  { els: [w('icecamp', 0, { t0: 4 }), st("SOME STAY", 2, { px: 86, col: B }), sub("THEY GET CLEVER", 9, { px: 64, col: Y })] },
+  { els: [w('icecamp', 1), st("BONE NEEDLES", 1, { px: 86, col: Y }), sub("FITTED FUR CLOTHES", 9, { px: 64, col: O })] },
+  { els: [w('icecamp', 6, { walk: 1, nodog: 1, t0: 3 }), st("WARM LAYERS", 0, { px: 86, col: O })] },
+  { els: [w('icecamp', 0, { t0: 1 }), st("HOUSES OF BONE", 11, { px: 86, col: Y })] },
+  { els: [w('icecamp', 0, { t0: 7 }), st("MEZHYRICH, UKRAINE", 1, { px: 78, col: Y }), sub("~18,000 YEARS OLD", 19, { px: 64, col: G })] },
+  { els: [w('icecamp', 2), st("SPEAR-THROWERS", 7, { px: 86, col: Y }), sub("FASTER + FURTHER", 12, { px: 64, col: O })] },
+  { els: [w('icecamp', 3, { empty: 1, one: 1 }), st("BONES AS FUEL", 1, { px: 86, col: O }), sub("FROZEN FOOD STORES", 10, { px: 64, col: B })] },
+  { els: [w('icecamp', 6, { walk: 1, nodog: 1, t0: 6 }), st("LONG-DISTANCE TRADE", 4, { px: 74, col: Y }), sub("NEVER ALONE", 13, { px: 64, col: G })] },
+  { els: [w('globe', 0, { lon: 10, lat: 55, R: 44 }), st("THE WORLD WARMS", 9, { px: 86, col: O })] },
+  { els: [w('globe', 0, { lon: -20, lat: 50, spin: 6 }), st("ICE MELTS", 3, { px: 86, col: B }), sub("SEAS RISE", 6, { px: 64, col: Y })] },
+  { els: [w('icecamp', 3), st("A NEW FRIEND", 11, { px: 86, col: Y })] },
+  { els: [w('icecamp', 4, { dog: 1 }), st('EPISODE 16', 0, { y: 380, px: 80, col: R }), ttl("THE FIRST DOGS", 100, 560)] }
 ];
-export const CLK = ['20,000 YRS AGO', '20,000 YRS AGO', 'THE STORY OF US', '20,000 YRS AGO', '20,000 YRS AGO', '20,000 YRS AGO', '20,000 YRS AGO', 'ICE AGE', 'ICE AGE', 'ICE AGE', '18,000 YRS AGO', 'ICE AGE', 'ICE AGE', 'ICE AGE', '15,000 YRS AGO', '15,000 YRS AGO', 'ICE AGE', 'COMING NEXT'];
+export const CLK = ["20,000 YEARS AGO", "20,000 YEARS AGO", "THE STORY OF US", "20,000 YEARS AGO", "20,000 YEARS AGO", "20,000 YEARS AGO", "20,000 YEARS AGO", "20,000 YEARS AGO", "20,000 YEARS AGO", "18,000 YEARS AGO", "18,000 YEARS AGO", "20,000 YEARS AGO", "20,000 YEARS AGO", "20,000 YEARS AGO", "15,000 YEARS AGO", "12,000 YEARS AGO", "THE ICE AGE", "COMING NEXT"];

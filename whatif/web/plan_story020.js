@@ -1,22 +1,25 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const DW = { t: 'bg', k: 'dawn' }, TW = { t: 'mudtown', y: 1240 };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [DW, TW, st('NO STREETS', 8, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'land' }, TW, { t: 'hominin', kind: 'sapiens', x: 420, y: 1030, s: 0.4, walk: true }, st('WALK ON THE ROOFS', 1, { px: 62 })] },
-  { els: [DW, TW, st('EPISODE 20', 0, { col: '#ff3b3b' }), st('THE FIRST TOWNS', 2, { y: 470, px: 70 })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[560, 640, 'ÇATALHÖYÜK', 0]] }, st('9,000 YEARS AGO', 1, { px: 64, until: 10 }), st('THOUSANDS OF PEOPLE', 10, { y: 1150, px: 58, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'land' }, TW, st('MUD BRICK', 5, { until: 13 }), st('LIKE A HONEYCOMB', 13, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'land' }, TW, st('NO DOORS', 2, { until: 7, col: '#ff3b3b' }), st('ENTER THROUGH THE ROOF', 7, { px: 56, col: '#3ddc84' })] },
-  { els: [{ t: 'cave', lit: true }, { t: 'cavepaint', at: 8, items: [['bull', 520, 720, 0.9], ['human', 300, 900, 0.9], ['human', 760, 920, 0.9]] }, st('PAINTED WALLS', 5, { col: '#ffc43d' })] },
-  { els: [{ t: 'cave', lit: true }, { t: 'shade', a: 0.3, instant: true }, st('FAMILY BENEATH THE FLOOR', 5, { px: 54, col: '#cfe6ff' })] },
-  { els: [{ t: 'bg', k: 'sky' }, { t: 'wheat', n: 26 }, { t: 'deer', x: 760, y: 1240, s: 0.5, at: 5 }, st('FARM + HERD + HUNT', 1, { px: 60 })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'stonetool', s: 0.9, flake: true }, st('OBSIDIAN', 4, { until: 9, col: '#b07ae0' }), st('TRADED FAR', 10, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dusk' }, TW, st('CROWDING · RUBBISH', 5, { px: 58, until: 8 }), st('DISEASE', 8, { col: '#ff3b3b' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'skull', s: 0.9 }, st('MORE ILLNESS + INJURY', 10, { px: 56, col: '#ff9f43' })] },
-  { els: [DW, TW, st('SPECIALISTS', 6, { y: 330, px: 54, until: 7 }), st('TRADE', 7, { y: 330, px: 60, until: 9 }), st('SHARED BELIEFS', 9, { y: 330, px: 58, col: '#ffc43d' })] },
-  { els: [DW, TW, st('1,000+ YEARS', 4, { px: 80, col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'mudtown', y: 1240 }, { t: 'citywall', at: 14, y: 1240, h: 220 }, st('MUCH BIGGER', 14, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'ziggurat', s: 0.9 }, st('KINGS · TEMPLES · ARMIES', 1, { px: 52 })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'ziggurat', s: 1.0 }, st('EPISODE 21', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'THE FIRST CITIES', y: 560, px: 70, col: '#ffc43d' }] },
+  { els: [w('catal', 0), st("NO STREETS", 9, { px: 86, col: R })] },
+  { els: [w('catal', 1), st("WALK ON THE ROOFS", 4, { px: 82, col: Y }), sub("CLIMB DOWN LADDERS", 8, { px: 64, col: O })] },
+  { els: [w('catal', 3), st('EPISODE 20', 0, { col: R }), ttl("THE FIRST TOWNS", 93)] },
+  { els: [w('catal', 0, { t0: 4 }), st("ÇATALHÖYÜK, TURKEY", 9, { px: 78, col: Y }), sub("THOUSANDS OF PEOPLE", 10, { px: 64, col: G })] },
+  { els: [w('catal', 3, { t0: 3 }), st("MUD BRICK", 5, { px: 86, col: O }), sub("LIKE A HONEYCOMB", 17, { px: 64, col: Y })] },
+  { els: [w('catal', 5), st("THE DOOR IS IN THE ROOF", 11, { px: 61, col: Y })] },
+  { els: [w('catal', 4, { paint: 1 }), st("PAINTED WALLS", 6, { px: 86, col: Y })] },
+  { els: [w('catal', 2), st("BURIED UNDER THE FLOOR", 1, { px: 64, col: O })] },
+  { els: [w('farm', 1), st("WHEAT + BARLEY", 2, { px: 86, col: Y }), sub("SHEEP + GOATS", 6, { px: 64, col: G })] },
+  { els: [w('savanna', 12, { t0: 1 }), st("OBSIDIAN", 4, { px: 86, col: Y }), sub("VOLCANIC GLASS", 7, { px: 64, col: O })] },
+  { els: [w('catal', 1, { t0: 3 }), st("CROWDING · RUBBISH", 5, { px: 78, col: O }), sub("DISEASE", 8, { px: 64, col: R })] },
+  { els: [w('catal', 0, { t0: 7 }), st("BIGGER TOWN, MORE ILLNESS", 11, { px: 56, col: R })] },
+  { els: [w('catal', 1, { t0: 6 }), st("SPECIALISTS · TRADE", 6, { px: 74, col: Y }), sub("SHARED BELIEFS", 9, { px: 64, col: G })] },
+  { els: [w('catal', 3, { t0: 6 }), st("OVER 1,000 YEARS", 7, { px: 86, col: Y })] },
+  { els: [w('farm', 2), st("VILLAGES > TOWNS", 3, { px: 86, col: G }), sub("SOMETHING BIGGER…", 16, { px: 64, col: Y })] },
+  { els: [w('sumer', 1), st("KINGS · TEMPLES · ARMIES", 2, { px: 58, col: Y })] },
+  { els: [w('sumer', 0), st('EPISODE 21', 0, { y: 380, px: 80, col: R }), ttl("THE FIRST CITIES", 88, 560)] }
 ];
-export const CLK = ['9,000 YRS AGO', '9,000 YRS AGO', 'THE STORY OF US', '7100 BC', '7100 BC', '7100 BC', '7100 BC', '7100 BC', '7100 BC', '7100 BC', '7000 BC', '7000 BC', '7000 BC', '7100–6000 BC', '6000–4000 BC', '4000 BC', 'COMING NEXT'];
+export const CLK = ["7000 BC", "7000 BC", "THE STORY OF US", "7000 BC", "7000 BC", "7000 BC", "7000 BC", "7000 BC", "7000 BC", "7000 BC", "7000 BC", "7000 BC", "7000 BC", "7000 - 6000 BC", "AROUND THE WORLD", "4000 BC", "COMING NEXT"];

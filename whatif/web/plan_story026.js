@@ -1,21 +1,24 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const LB = { t: 'bg', k: 'lab' }, FR = { t: 'bg', k: 'fire' };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [LB, { t: 'ingot', x: 320, s: 0.6 }, { t: 'ingot', x: 760, s: 0.5, bronze: true, at: 4 }, st('CHANGE THE WORLD', 13, { col: '#ffc43d' })] },
-  { els: [LB, { t: 'ingot', bronze: true, s: 1.0 }, st('EPISODE 26', 0, { col: '#ff3b3b' }), st('THE BRONZE AGE', 2, { y: 1200, px: 72 })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'stonetool', s: 1.0 }, st('STONE TOOLS', 1, { col: '#9fb0cc' })] },
-  { els: [FR, { t: 'campfire', y: 1240, s: 1.2 }, { t: 'ingot', at: 15, y: 700, s: 0.5 }, st('GREEN ROCKS + FIRE', 4, { px: 58, until: 15 }), st('COPPER', 15, { px: 90, col: '#ff9f43' })], red: 0.2 },
-  { els: [LB, { t: 'ingot', s: 0.8 }, st('SHINY', 2, { until: 7 }), st('BUT TOO SOFT', 7, { col: '#ff3b3b' })] },
-  { els: [FR, { t: 'ingot', x: 300, s: 0.45 }, { t: 'ingot', x: 780, s: 0.3, bronze: false, at: 9 }, { t: 'ingot', at: 15, y: 1050, s: 0.6, bronze: true }, st('COPPER + TIN = BRONZE', 9, { px: 58, col: '#ffc43d' })] },
-  { els: [FR, { t: 'campfire', y: 1240, s: 0.9 }, { t: 'ingot', bronze: true, s: 0.7, y: 700 }, st('HARD · CAN BE CAST', 2, { px: 60 })], red: 0.2 },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'hominin', kind: 'sapiens', s: 1.1, hold: 'tool' }, st('AXES · SAWS · SWORDS', 4, { px: 56, until: 9 }), st('JEWELRY · STATUES', 10, { px: 58, col: '#ffc43d' })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[300, 600, 'TIN', 0], [800, 900, '', 1.0]] }, st('TIN IS RARE', 4, { y: 1200, col: '#ff3b3b' })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[180, 560, '', 0], [400, 760, '', 0.4], [620, 600, '', 0.8], [860, 820, '', 1.2], [700, 1050, '', 1.6]] }, st('THE FIRST TRADE NETWORKS', 4, { y: 1260, px: 52, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'ocean' }, { t: 'sea', y: 1150 }, { t: 'ship', sail: true, s: 1.0 }, st('ACROSS THE MEDITERRANEAN', 9, { px: 52, col: '#62c2ff' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'tablet', s: 0.8 }, st('LETTERS · GIFTS · MARRIAGES', 1, { px: 48, col: '#ffc43d' })] },
-  { els: [{ t: 'bg' }, { t: 'ocean', r: 280 }, st('THE FIRST CONNECTED WORLD', 2, { px: 52, col: '#3ddc84' })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[540, 900, 'EGYPT', 0], [600, 520, 'HITTITES', 0.4], [820, 700, 'BABYLON', 0.8], [320, 600, 'MYCENAE', 1.2], [380, 760, 'CRETE', 1.6]] }, st('ALL TRADING', 14, { y: 1250, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dusk' }, { t: 'palace', s: 0.9 }, st('CAN FALL TOGETHER', 7, { col: '#ff3b3b' })], red: 0.2 },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'ding', s: 1.0 }, st('EPISODE 27', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'EARLY CHINA', y: 560, px: 76, col: '#ffc43d' }] },
+  { els: [w('bronze', 0), st("SOFT + SOFT = HARD", 1, { px: 78, col: Y })] },
+  { els: [w('bronze', 4), st('EPISODE 26', 0, { col: R }), ttl("THE BRONZE AGE", 100)] },
+  { els: [w('savanna', 12, { t0: 1 }), st("TOOLS OF STONE", 10, { px: 86, col: O })] },
+  { els: [w('bronze', 3), st("GREEN ROCK + FIRE", 6, { px: 82, col: G }), sub("= COPPER", 16, { px: 64, col: O })] },
+  { els: [w('bronze', 1), st("SHINY", 2, { px: 86, col: O }), sub("BUT SOFT", 9, { px: 64, col: R })] },
+  { els: [w('bronze', 1, { t0: 4 }), st("COPPER + A LITTLE TIN", 12, { px: 67, col: Y }), sub("= BRONZE", 16, { px: 64, col: O })] },
+  { els: [w('bronze', 4, { t0: 3 }), st("HARDER", 3, { px: 86, col: Y }), sub("POURED INTO MOLDS", 12, { px: 64, col: O })] },
+  { els: [w('bronze', 2), st("AXES · SWORDS · HELMETS", 5, { px: 61, col: Y }), sub("JEWELRY + STATUES", 11, { px: 64, col: G })] },
+  { els: [w('bronze', 1, { t0: 7 }), st("TIN IS RARE", 6, { px: 86, col: R })] },
+  { els: [w('globe', 0, { lon: 35, lat: 38, spin: 5 }), st("GREAT TRADE NETWORKS", 8, { px: 70, col: Y }), sub("MINES · PORTS · CITIES", 11, { px: 64, col: G })] },
+  { els: [w('collapse', 2, { day: 1 }), st("COPPER · TIN · GLASS", 2, { px: 70, col: O }), sub("TIMBER · WINE", 6, { px: 64, col: G })] },
+  { els: [w('tablet', 0), st("KINGS WROTE LETTERS", 2, { px: 74, col: Y }), sub("GIFTS + MARRIAGES", 7, { px: 64, col: G })] },
+  { els: [w('globe', 0, { lon: 28, lat: 34, R: 40 }), st("A CONNECTED WORLD", 5, { px: 82, col: Y })] },
+  { els: [w('globe', 0, { lon: 32, lat: 34, R: 35 }), st("EGYPT · HITTITES · BABYLON", 0, { px: 54, col: Y }), sub("MYCENAE · CRETE", 7, { px: 64, col: B })] },
+  { els: [w('collapse', 0), st("IT CAN FALL TOGETHER", 9, { px: 70, col: R })] },
+  { els: [w('shang', 1), st('EPISODE 27', 0, { y: 380, px: 80, col: R }), ttl("EARLY CHINA", 100, 560)] }
 ];
-export const CLK = ['3000 BC', 'THE STORY OF US', 'STONE AGE', '5000 BC', '5000 BC', '3000 BC', '3000 BC', 'BRONZE AGE', 'BRONZE AGE', 'BRONZE AGE', '1400 BC', '1350 BC', '1400 BC', '1400 BC', '1200 BC', 'COMING NEXT'];
+export const CLK = ["3000 BC", "THE STORY OF US", "THE STONE AGE", "THE FIRST METAL", "COPPER", "3000 BC", "3000 BC", "THE BRONZE AGE", "ONE PROBLEM", "THE BRONZE AGE", "THE MEDITERRANEAN", "ROYAL MAIL", "THE BRONZE AGE", "1400 BC", "1200 BC", "COMING NEXT"];

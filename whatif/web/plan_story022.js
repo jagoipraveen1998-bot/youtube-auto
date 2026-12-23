@@ -1,22 +1,25 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const LB = { t: 'bg', k: 'lab' }, DW = { t: 'bg', k: 'dawn' };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [{ t: 'bg', k: 'land' }, { t: 'sand', y: 1240, col: '#b8a070' }, { t: 'dog', s: 0.6, x: 760, col: '#e8e0d0' }, { t: 'tablet', at: 6, x: 330, y: 820, s: 0.6 }, st('TO COUNT SHEEP', 9, { col: '#ffc43d' })] },
-  { els: [LB, { t: 'tablet', s: 1.0, write: true }, st('EPISODE 22', 0, { col: '#ff3b3b' }), st('THE INVENTION OF WRITING', 2, { y: 1250, px: 52 })] },
-  { els: [DW, { t: 'ziggurat', s: 0.8 }, st('URUK · 3200 BC', 0, { px: 64, until: 8 }), st('GRAIN · BEER · SHEEP · CLOTH', 11, { px: 46, col: '#ffc43d' })] },
-  { els: [DW, { t: 'wheat', n: 30 }, st('TOO MUCH TO REMEMBER', 0, { px: 58, col: '#ff9f43' })] },
-  { els: [LB, { t: 'tokens' }, st('CLAY TOKENS', 6, { until: 13 }), st('1 TOKEN = 1 SHEEP', 13, { col: '#ffc43d' })] },
-  { els: [LB, { t: 'tablet', s: 1.0, write: true, pics: true }, st('MARKS IN CLAY', 3, { col: '#ffc43d' })] },
-  { els: [LB, { t: 'tablet', s: 1.1 }, st('CUNEIFORM', 13, { px: 90, until: 16 }), st('“WEDGE-SHAPED”', 16, { col: '#3ddc84' })] },
-  { els: [LB, { t: 'tablet', s: 0.9 }, st('LISTS', 4, { px: 90, until: 6 }), st('WHO OWES WHAT', 6, { col: '#ff9f43' })] },
-  { els: [LB, { t: 'tablet', s: 0.9, pics: true }, st('SIGNS = SOUNDS', 6, { until: 12, col: '#62c2ff' }), st('NAMES · LAWS · STORIES', 15, { px: 56, col: '#ffc43d' })] },
-  { els: [DW, { t: 'mudtown', y: 1240 }, { t: 'hominin', kind: 'sapiens', x: 360, y: 1050, s: 0.5 }, { t: 'tablet', x: 760, y: 700, s: 0.45 }, st('SCRIBE SCHOOLS', 4, { col: '#ffc43d' })] },
-  { els: [{ t: 'hiero' }, st('EGYPT: HIEROGLYPHS', 4, { px: 60, col: '#ff9f43' })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[540, 560, 'MESOPOTAMIA', 0], [480, 760, 'EGYPT', 0.4], [880, 600, 'CHINA', 1.6], [200, 800, 'MESOAMERICA', 2.2]] }, st('INVENTED AGAIN', 2, { y: 1200, col: '#ffc43d' })] },
-  { els: [LB, { t: 'tablet', s: 0.8 }, st('MESSAGES', 3, { y: 330, px: 56, until: 7 }), st('LAWS', 7, { y: 330, px: 64, until: 12 }), st('MEMORY', 12, { y: 330, px: 64, col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'dusk' }, { t: 'tablet', s: 0.9 }, st('THE EPIC OF GILGAMESH', 10, { px: 56, col: '#ffc43d', until: 17 }), st('LIVE FOREVER?', 19, { col: '#b07ae0' })] },
-  { els: [{ t: 'bg', k: 'black' }, { t: 'stars' }, { t: 'tablet', s: 0.8 }, st('THE DEAD SPEAK', 4, { col: '#cfe6ff' })] },
-  { els: [DW, { t: 'tablet', s: 0.9 }, st('HISTORY BEGINS', 2, { px: 80, col: '#ffc43d' })] },
-  { els: [DW, { t: 'wheel', s: 1 }, st('EPISODE 23', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'THE WHEEL', y: 1180, px: 80, col: '#ffc43d' }] },
+  { els: [w('tablet', 1), st("NOT FOR STORIES", 5, { px: 86, col: O }), sub("TO COUNT SHEEP", 11, { px: 64, col: Y })] },
+  { els: [w('tablet', 0), st('EPISODE 22', 0, { col: R }), ttl("THE INVENTION OF WRITING", 58)] },
+  { els: [w('sumer', 0), st("URUK", 0, { px: 86, col: Y }), sub("GRAIN · BEER · SHEEP · CLOTH", 12, { px: 50, col: G })] },
+  { els: [w('tablet', 2), st("TOO MUCH TO REMEMBER", 0, { px: 70, col: O })] },
+  { els: [w('tablet', 1, { t0: 3 }), st("CLAY TOKENS", 7, { px: 86, col: Y }), sub("1 TOKEN = 1 SHEEP", 13, { px: 64, col: G })] },
+  { els: [w('tablet', 0, { pict: 1 }), st("PICTURES = THINGS", 9, { px: 82, col: Y }), sub("MARKS = NUMBERS", 4, { px: 64, col: O })] },
+  { els: [w('tablet', 5), st("CUT REED", 5, { px: 86, col: G }), sub("CUNEIFORM = WEDGE-SHAPED", 14, { px: 58, col: Y })] },
+  { els: [w('tablet', 5, { pict: 1, t0: 2 }), st("MOSTLY LISTS", 5, { px: 86, col: Y }), sub("WHO OWES WHAT", 7, { px: 64, col: O })] },
+  { els: [w('tablet', 0, { t0: 4 }), st("SIGNS BECOME SOUNDS", 8, { px: 74, col: Y }), sub("LAWS + STORIES", 18, { px: 64, col: G })] },
+  { els: [w('tablet', 2, { t0: 4 }), st("SCRIBE SCHOOL", 8, { px: 86, col: Y }), sub("YEARS OF COPYING", 11, { px: 64, col: O })] },
+  { els: [w('tablet', 4), st("HIEROGLYPHS", 9, { px: 86, col: Y })] },
+  { els: [w('globe', 0, { lon: 110, lat: 32, spin: 10 }), st("CHINA", 7, { px: 86, col: Y }), sub("MESOAMERICA", 10, { px: 64, col: G })] },
+  { els: [w('tablet', 3), st("MESSAGES · LAWS", 4, { px: 86, col: Y }), sub("MEMORY", 13, { px: 64, col: G })] },
+  { els: [w('tablet', 0, { t0: 7 }), st("EPIC OF GILGAMESH", 11, { px: 82, col: Y }), sub("LIVE FOREVER?", 22, { px: 64, col: O })] },
+  { els: [w('tablet', 3, { t0: 5 }), st("THE DEAD CAN SPEAK", 7, { px: 78, col: Y })] },
+  { els: [w('tablet', 2, { t0: 7 }), st("HISTORY BEGINS", 2, { px: 86, col: Y })] },
+  { els: [w('wheels', 3), st('EPISODE 23', 0, { y: 380, px: 80, col: R }), ttl("THE WHEEL", 100, 560)] }
 ];
-export const CLK = ['3200 BC', 'THE STORY OF US', '3200 BC', '3200 BC', '8000–3500 BC', '3200 BC', '3000 BC', '3000 BC', '2600 BC', '2500 BC', '3200 BC', '1200 BC → 300 BC', 'BRONZE AGE', '2100 BC', 'NOW', 'NOW', 'COMING NEXT'];
+export const CLK = ["3200 BC", "THE STORY OF US", "URUK · 3200 BC", "URUK · 3200 BC", "BEFORE WRITING", "URUK · 3200 BC", "SUMER", "SUMER", "SUMER", "SUMER", "EGYPT", "LATER", "WHY IT MATTERS", "MESOPOTAMIA", "3200 BC > TODAY", "3200 BC", "COMING NEXT"];

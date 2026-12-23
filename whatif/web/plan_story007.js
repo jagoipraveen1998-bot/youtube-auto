@@ -1,23 +1,26 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const IC = { t: 'bg', k: 'ice' };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [{ t: 'bg', k: 'sky' }, { t: 'sand', y: 1240 }, { t: 'pyramid', at: 7, x: 360, s: 0.9 }, { t: 'mammoth', x: 820, s: 0.45 }, st('BOTH AT ONCE', 13, { col: '#ffc43d' })] },
-  { els: [IC, { t: 'snow' }, { t: 'mammoth', s: 0.85, walk: true }, st('THE ICE AGE WORLD', 1, { col: '#1d4f8a' })] },
-  { els: [IC, { t: 'mammoth', s: 0.7 }, st('EPISODE 7', 0, { col: '#ff3b3b' }), st('GIANTS OF THE ICE AGE', 2, { y: 470, px: 58, col: '#1d4f8a' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'sand', y: 1180, col: '#b8b070' }, { t: 'mammoth', at: 13, x: 760, s: 0.45 }, { t: 'deer', at: 6, x: 300, y: 1240, s: 0.6 }, st('THE MAMMOTH STEPPE', 13, { col: '#1d4f8a' })] },
-  { els: [IC, { t: 'mammoth', s: 1.05 }, st('ELEPHANT-SIZED', 4, { until: 11 }), st('THICK HAIR + FAT', 11, { col: '#1d4f8a' })] },
-  { els: [IC, { t: 'mammoth', s: 1.25, x: 420 }, { t: 'counter', v: 4, at: 6, y: 420, px: 110, suffix: '+ M TUSKS', dur: 0.5 }], cam: { z0: 1.0, z1: 1.2 } },
-  { els: [IC, { t: 'mammoth', s: 0.8, col: '#5a4a3a' }, st('WOOLLY RHINO', 1, { until: 5 }), st('HORN > YOUR ARM', 5, { col: '#ff9f43' })] },
-  { els: [{ t: 'bg', k: 'green' }, { t: 'sloth', s: 0.95 }, st('MEGATHERIUM', 7, { until: 9 }), st('ELEPHANT-SIZED SLOTH', 9, { px: 60, col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'sand', y: 1230 }, { t: 'glyptodon', s: 1.0 }, st('GLYPTODON', 0), st('CAR-SIZED ARMADILLO', 3, { y: 470, px: 58, col: '#ff9f43' })] },
-  { els: [{ t: 'bg', k: 'dusk' }, { t: 'mammal', x: 540, y: 1240, s: 2.4, col: '#c8904a' }, st('SMILODON', 3, { until: 8 }), { t: 'counter', v: 28, at: 9, y: 330, px: 120, suffix: ' CM FANGS', col: '#ff3b3b', dur: 0.6 }] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'deer', x: 540, y: 1240, s: 1.3 }, st('IRISH ELK', 1, { until: 6 }), st('3.5 M ANTLERS', 7, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'mammoth', s: 0.7, until: 10 }, { t: 'shade', at: 10, a: 0.6 }, st('THE ICE AGE ENDS', 2, { until: 10 }), st('THE GIANTS VANISH', 10, { col: '#ff3b3b' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'trees', n: 6, y: 1240 }, st('WHY?', 0, { px: 110, until: 4 }), st('WARMING CLIMATE', 4, { col: '#ff9f43' })] },
-  { els: [{ t: 'bg', k: 'dusk' }, { t: 'human', x: 540, y: 1290, h: 560, col: '#8a6a4a' }, st('HUMANS', 9, { px: 110, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'mammoth', x: 760, s: 0.5 }, { t: 'human', x: 300, y: 1270, h: 420, col: '#8a6a4a' }, st('A MIX OF BOTH', 5, { col: '#3ddc84' })] },
-  { els: [IC, { t: 'sea', y: 1100 }, { t: 'mammoth', s: 0.5, y: 1110 }, st('WRANGEL ISLAND', 5, { until: 11, px: 60 }), st('4,000 YEARS AGO', 11, { col: '#1d4f8a' })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'sand', y: 1230, col: '#c8904a' }, { t: 'human', x: 540, y: 1270, h: 480, col: '#8a6a4a' }, st('WHO WERE THEY?', 1, { until: 5 }), st('BACK TO AFRICA', 16, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'green' }, { t: 'primate', s: 1.6 }, st('EPISODE 8', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'OUR APE ANCESTORS', y: 540, px: 62, col: '#ffc43d' }] },
+  { els: [w('iceage', 1), st("MAMMOTHS STILL ALIVE", 2, { px: 70, col: Y }), sub("AFTER THE GREAT PYRAMID", 8, { px: 61, col: O })] },
+  { els: [w('iceage', 0), st("THE ICE AGE WORLD", 3, { px: 82, col: B })] },
+  { els: [w('iceage', 8), st('EPISODE 7', 0, { col: R }), ttl("GIANTS OF THE ICE AGE", 67)] },
+  { els: [w('iceage', 0, { t0: 4 }), st("THE MAMMOTH STEPPE", 17, { px: 78, col: Y }), sub("EUROPE TO AMERICA", 7, { px: 64, col: G })] },
+  { els: [w('iceage', 1, { t0: 3 }), st("ELEPHANT-SIZED", 10, { px: 86, col: Y }), sub("THICK HAIR + FAT", 13, { px: 64, col: O })] },
+  { els: [w('iceage', 1, { t0: 9 }), st("TUSKS OVER 4 METERS", 6, { px: 74, col: R })] },
+  { els: [w('iceage', 2), st("WOOLLY RHINO", 1, { px: 86, col: Y }), sub("HORN LONGER THAN AN ARM", 7, { px: 61, col: R })] },
+  { els: [w('iceage', 3), st("MEGATHERIUM", 7, { px: 86, col: Y }), sub("ELEPHANT-SIZED SLOTH", 13, { px: 64, col: O })] },
+  { els: [w('iceage', 4), st("GLYPTODON", 0, { px: 86, col: Y }), sub("A CAR-SIZED ARMADILLO", 3, { px: 64, col: O })] },
+  { els: [w('iceage', 5), st("SMILODON", 3, { px: 86, col: R }), sub("FANGS ~30 CM", 8, { px: 64, col: Y })] },
+  { els: [w('iceage', 6), st("IRISH ELK", 1, { px: 86, col: Y }), sub("ANTLERS 3.5+ METERS WIDE", 10, { px: 58, col: O })] },
+  { els: [w('iceage', 0, { t0: 9, snow: 0.2 }), st("MOST DISAPPEARED", 10, { px: 86, col: R })] },
+  { els: [w('globe', 0, { ice: 0.75, dice: -0.09, lon: 30, lat: 45 }), st("WARMING CLIMATE", 5, { px: 86, col: R }), sub("GRASSLANDS SHRANK", 7, { px: 64, col: O })] },
+  { els: [w('iceage', 8, { t0: 3 }), st("A NEW HUNTER", 2, { px: 86, col: R }), sub("HUMANS", 9, { px: 64, col: Y })] },
+  { els: [w('iceage', 0, { t0: 2, men: 1 }), st("PROBABLY BOTH", 8, { px: 86, col: Y })] },
+  { els: [w('iceage', 1, { t0: 1, lone: 1, snow: 0.8 }), st("THE LAST MAMMOTHS", 2, { px: 82, col: Y }), sub("A REMOTE ARCTIC ISLAND", 7, { px: 64, col: B })] },
+  { els: [w('globe', 0, { ice: 0.3, lon: 20, lat: 5, R: 46 }), st("BACK TO AFRICA", 17, { px: 86, col: Y })] },
+  { els: [w('jungle', 0), st('EPISODE 8', 0, { y: 380, px: 80, col: R }), ttl("OUR APE ANCESTORS", 82, 560)] }
 ];
-export const CLK = ['4,500 YRS AGO', 'ICE AGE', 'THE STORY OF US', '20,000 YRS AGO', '20,000 YRS AGO', '20,000 YRS AGO', '20,000 YRS AGO', '20,000 YRS AGO', '20,000 YRS AGO', '20,000 YRS AGO', '20,000 YRS AGO', '12,000 YRS AGO', '12,000 YRS AGO', '12,000 YRS AGO', '12,000 YRS AGO', '4,000 YRS AGO', '7 MILLION YRS AGO', 'COMING NEXT'];
+export const CLK = ["2,500 BC", "20,000 YEARS AGO", "THE STORY OF US", "20,000 YEARS AGO", "20,000 YEARS AGO", "20,000 YEARS AGO", "20,000 YEARS AGO", "SOUTH AMERICA", "SOUTH AMERICA", "THE AMERICAS", "EURASIA", "~12,000 YEARS AGO", "WARMING", "HUMANS SPREAD", "MOST LIKELY", "4,000 YEARS AGO", "AFRICA", "COMING NEXT"];

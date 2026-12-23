@@ -505,6 +505,16 @@
    "h": 360,
    "kind": "animal",
    "prompt": "A stout, two-toned tapir with a twitching snout and wide, glassy unblinking eyes that perpetually stare in deadpan silence."
+  },
+  "creepy_slow_loris": {
+   "h": 240,
+   "kind": "animal",
+   "prompt": "A small slow loris sitting unnervingly still with oversized glowing yellow eyes and an unsettling subtle grin."
+  },
+  "haunted_jukebox": {
+   "h": 540,
+   "kind": "object",
+   "prompt": "A retro neon jukebox emitting a eerie blue glow while vintage vinyl records spin inside on their own."
   }
  }
 }

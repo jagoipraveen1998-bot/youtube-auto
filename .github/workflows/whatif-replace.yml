@@ -1,0 +1,31 @@
+name: What-if replace (upload new version, then remove the old scheduled one)
+
+on:
+  push:
+    branches: [whatif-shorts]
+    paths: ["whatif/replace/*.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: whatif-replace
+
+jobs:
+  replace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_HORROR_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}
+        run: for f in whatif/replace/*.json; do [ -f "${f%.json}.done" ] || python tools/whatif_replace.py "$f" || echo "FAILED $f"; done
+      - if: always()
+        run: |
+          git config user.name "whatif-bot"; git config user.email "bot@users.noreply.github.com"
+          git add whatif/*.done whatif/replace && git commit -m "What-if replaced [skip ci]" && git pull --rebase -q && git push || true

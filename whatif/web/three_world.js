@@ -1,6 +1,7 @@
 // Real 3D worlds for The Story of Us, rendered with three.js into an offscreen WebGL canvas
 // and drawn into the 2D frame as one painter ("w3d"), so captions, HUD, grade and dissolves still apply.
 import * as THREE from './lib/three.module.js';
+import { beasts } from './three_beasts.js';
 
 const RW = 1080, RH = 1920;
 let R = null;
@@ -1041,6 +1042,8 @@ function caribbean() { // three ocean ships reaching a green island with a Taino
 }
 
 const MAKERS = { siege, junks, mali, fireworks, press, florence, caribbean, jungle, stars, sea, forge, persepolis, athens, egypt, india, china, terracotta, rome, alps, scriptorium, silkroad, volcano, constantinople, baghdad, library, maya, fjord, castle, holycity, steppe, medtown, chola, lakecity, andes };
+
+Object.assign(MAKERS, beasts({ RW, RH, rng, spriteTex, noiseTex, vnoise, dust, godRays, std, terrain, mountains, palmLeaf, trees, water, envFromSky, embers, shoot, place, box, shadeAll, puffs, h01, person }));
 
 // world-space grain: colour mottling and small bumps so stone, sand and wood stop looking like plastic
 function roughen(scene) {

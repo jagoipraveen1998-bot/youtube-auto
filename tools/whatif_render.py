@@ -65,14 +65,27 @@ if board:
     dst = Path(f"/tmp/{spec['id']}_board.jpg"); sheet.save(dst, quality=82); shutil.copytree(frames, f"/tmp/{spec['id']}_frames", dirs_exist_ok=True)
     print(dst); sys.exit()
 
+X264 = ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "7M", "-bufsize", "14M", "-profile:v", "high", "-tune", "animation", "-pix_fmt", "yuv420p"]
+from tools.whatif_sound import build
+wav, mp4 = out / f"{spec['id']}_mix.wav", out / f"{spec['id']}.mp4"
+if "--shard" in sys.argv:      # one contiguous part, for the parallel render on GitHub: --shard 2/8 -> parts/<id>_2.mp4
+    i, n = map(int, sys.argv[sys.argv.index("--shard") + 1].split("/")); fr = list(range(total * i // n, total * (i + 1) // n)); W = max(2, (os.cpu_count() or 2) - 1)
+    ps = [subprocess.Popen(worker + ["1", "0", ",".join(map(str, fr[k::W]))], env=env) for k in range(W)]
+    assert all(p.wait() == 0 for p in ps), "frame render failed"
+    parts = ROOT / "parts"; parts.mkdir(exist_ok=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-start_number", str(fr[0]), "-i", str(frames / "f%05d.jpg"), "-frames:v", str(len(fr)), *X264, str(parts / f"{spec['id']}_{i}.mp4")], check=True); sys.exit()
+if "--join" in sys.argv:       # --join 8: parts/<id>_0..7.mp4 + sound -> the finished Short
+    n = int(sys.argv[sys.argv.index("--join") + 1]); lst = tmp / "list.txt"; lst.write_text("".join(f"file '{ROOT / 'parts' / (spec['id'] + '_' + str(i) + '.mp4')}'\n" for i in range(n)))
+    build(spec, lines, total / FPS, out / f"{spec['id']}_voice.wav", wav)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(mp4)], check=True)
+    nf = int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(mp4)], capture_output=True, text=True).stdout.strip().strip(","))
+    assert abs(nf - total) <= 3, f"{nf} frames, expected {total}"; print(mp4, f"{total / FPS:.1f}s", nf, "frames"); sys.exit()
+
 # full render: two Chrome workers side by side
 procs = [subprocess.Popen(worker + ["2", str(k)], env=env) for k in range(2)]
 assert all(p.wait() == 0 for p in procs), "frame render failed"
-from tools.whatif_sound import build
-wav = out / f"{spec['id']}_mix.wav"
 build(spec, lines, total / FPS, out / f"{spec['id']}_voice.wav", wav)
-mp4 = out / f"{spec['id']}.mp4"
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "f%05d.jpg"), "-i", str(wav),
-                "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "7M", "-bufsize", "14M", "-profile:v", "high", "-tune", "animation", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
+                *X264, "-c:a", "aac", "-b:a", "192k", "-shortest",
                 "-movflags", "+faststart", str(mp4)], check=True)
 print(mp4, f"{total / FPS:.1f}s")

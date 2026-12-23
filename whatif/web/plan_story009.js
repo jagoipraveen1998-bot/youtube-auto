@@ -1,23 +1,26 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const SAV = { t: 'bg', k: 'dawn' }, GR = { t: 'sand', y: 1240, col: '#b8a050' };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [{ t: 'bg', k: 'land' }, { t: 'sand', y: 1000, col: '#c8a060' }, { t: 'bone', at: 6, y: 1100, s: 0.5 }, st('1974 · ETHIOPIA', 1, { px: 70 })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'bone', s: 0.6, x: 360, y: 700, rot: -0.3 }, { t: 'bone', s: 0.5, x: 720, y: 860, rot: 0.6 }, { t: 'skull', s: 0.45, x: 560, y: 1080 }, st('MOST FAMOUS SKELETON', 6, { px: 58, col: '#ffc43d' })] },
-  { els: [SAV, GR, { t: 'hominin', kind: 'lucy', s: 1.2 }, st('EPISODE 9', 0, { col: '#ff3b3b' }), st('LUCY', 2, { y: 480, px: 110, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'sand', y: 1100, col: '#c8a060' }, { t: 'hominin', kind: 'sapiens', x: 400, y: 1180, s: 0.6 }, { t: 'hominin', kind: 'sapiens', x: 700, y: 1180, s: 0.6, at: 9 }, st('DONALD JOHANSON', 3, { px: 60, until: 9 }), st('HUNDREDS OF PIECES', 12, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'ringv', f: 0.4, s: '40%', col: '#ffc43d' }, st('3.2 MILLION YEARS OLD', 12, { y: 1230, px: 56 })] },
-  { els: [{ t: 'bg', k: 'black' }, { t: 'stars', n: 200 }, { t: 'campfire', y: 1240, s: 0.8 }, st('A BEATLES SONG', 8, { col: '#62c2ff', until: 14 }), st('LUCY IN THE SKY…', 14, { px: 64, col: '#ffc43d' })] },
-  { els: [SAV, GR, { t: 'hominin', kind: 'lucy', s: 1.2 }, st('DINKINESH', 9, { px: 80 }), st('“YOU ARE MARVELOUS”', 11, { y: 470, px: 56, col: '#3ddc84' })] },
-  { els: [SAV, GR, { t: 'hominin', kind: 'lucy', s: 1.0, x: 380 }, { t: 'hominin', kind: 'sapiens', s: 1.3, x: 760 }, { t: 'counter', v: 110, at: 4, y: 330, px: 120, suffix: ' CM', dur: 0.6 }] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'skull', s: 0.8, x: 360, brow: true }, { t: 'skull', s: 0.8, x: 760, at: 7 }, st('CHIMP-SIZED BRAIN', 1, { px: 60 })] },
-  { els: [SAV, GR, { t: 'hominin', kind: 'lucy', s: 1.2, walk: true }, st('HIPS + KNEES', 2, { until: 7 }), st('BUILT FOR WALKING', 7, { col: '#3ddc84' })] },
-  { els: [SAV, GR, { t: 'hominin', kind: 'lucy', x: 300, s: 0.8 }, { t: 'hominin', kind: 'lucy', x: 560, s: 0.7, at: 3 }, { t: 'hominin', kind: 'lucy', x: 820, s: 0.9, at: 5 }, st('AUSTRALOPITHECUS', 2, { px: 60, until: 8 }), st('~1 MILLION YEARS', 9, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dusk' }, { t: 'sand', y: 900, col: '#8a8070' }, { t: 'footprints', y0: 1300, n: 4, col: 'rgba(40,35,30,0.8)' }, st('FOOTPRINTS', 3, { px: 90 })] },
-  { els: [{ t: 'bg', k: 'fire' }, { t: 'volcano', y: 1250 }, { t: 'snow', n: 60 }, st('LAETOLI · TANZANIA', 1, { px: 60, until: 11 }), st('WET VOLCANIC ASH', 11, { col: '#ff9f43' })] },
-  { els: [{ t: 'bg', k: 'dusk' }, { t: 'sand', y: 800, col: '#8a8070' }, { t: 'footprints', n: 8, y0: 1320, col: 'rgba(40,35,30,0.85)' }, st('FROZEN IN STONE', 12, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dusk' }, { t: 'sand', y: 800, col: '#8a8070' }, { t: 'footprints', n: 3, y0: 1150, col: 'rgba(40,35,30,0.85)' }, st('ALMOST LIKE OURS', 2, { until: 7 }), st('HEEL + BIG TOE', 7, { col: '#3ddc84' })] },
-  { els: [SAV, GR, { t: 'hominin', kind: 'lucy', s: 1.1, walk: true }, st('WALK LIKE US', 2, { until: 6, col: '#3ddc84' }), st('NOT THINK LIKE US', 6, { col: '#ff9f43' })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'stonetool', at: 6, s: 1.0 }, st('A SIMPLE ROCK', 6, { y: 1250, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'stonetool', s: 1.1, chips: true }, st('EPISODE 10', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'THE FIRST TOOLS', y: 1180, px: 70, col: '#ffc43d' }] },
+  { els: [w('savanna', 6), st("1974 · ETHIOPIA", 1, { px: 86, col: Y }), sub("A BONE STICKS OUT", 7, { px: 64, col: O })] },
+  { els: [w('savanna', 7), st("A FAMOUS SKELETON", 9, { px: 82, col: Y })] },
+  { els: [w('savanna', 3, { who: 'luc' }), st('EPISODE 9', 0, { col: R }), ttl("LUCY", 104)] },
+  { els: [w('savanna', 6, { t0: 3 }), st("DONALD JOHANSON", 3, { px: 86, col: Y }), sub("HUNDREDS OF PIECES", 12, { px: 64, col: O })] },
+  { els: [w('savanna', 7, { t0: 4 }), st("~40% OF A SKELETON", 5, { px: 78, col: Y }), sub("3.2 MILLION YEARS OLD", 13, { px: 64, col: R })] },
+  { els: [w('savanna', 8), st("A PARTY IN CAMP", 4, { px: 86, col: O })] },
+  { els: [w('savanna', 8, { t0: 5 }), st("LUCY", 3, { px: 86, col: Y }), sub("“YOU ARE MARVELOUS”", 14, { px: 64, col: G })] },
+  { els: [w('savanna', 3, { who: 'luc', beside: 1 }), st("110 CM TALL", 4, { px: 86, col: Y })] },
+  { els: [w('savanna', 3, { who: 'luc', zoom: 0.35, zy: -0.2 }), st("CHIMP-SIZED BRAIN", 1, { px: 82, col: O })] },
+  { els: [w('savanna', 0, { who: 'luc' }), st("BUILT TO WALK UPRIGHT", 7, { px: 67, col: G })] },
+  { els: [w('savanna', 14, { who: 'luc' }), st("AUSTRALOPITHECUS AFARENSIS", 2, { px: 54, col: Y }), sub("~1 MILLION YEARS", 12, { px: 64, col: G })] },
+  { els: [w('savanna', 10), st("THEIR FOOTPRINTS!", 4, { px: 82, col: Y })] },
+  { els: [w('savanna', 9), st("LAETOLI, TANZANIA", 1, { px: 82, col: Y }), sub("WET VOLCANIC ASH", 12, { px: 64, col: O })] },
+  { els: [w('savanna', 9, { t0: 4 }), st("TWO WALKED ACROSS", 0, { px: 82, col: Y }), sub("FROZEN IN STONE", 14, { px: 64, col: B })] },
+  { els: [w('savanna', 10, { t0: 4 }), st("ALMOST LIKE OURS", 5, { px: 86, col: G }), sub("HEEL + BIG TOE", 8, { px: 64, col: Y })] },
+  { els: [w('savanna', 0, { who: 'luc', t0: 3 }), st("WALKED LIKE US", 3, { px: 86, col: G }), sub("DIDN'T THINK LIKE US", 8, { px: 64, col: O })] },
+  { els: [w('savanna', 11), st("A SIMPLE ROCK", 8, { px: 86, col: Y })] },
+  { els: [w('savanna', 12), st('EPISODE 10', 0, { y: 380, px: 80, col: R }), ttl("THE FIRST TOOLS", 93, 560)] }
 ];
-export const CLK = ['AD 1974', 'AD 1974', 'THE STORY OF US', 'AD 1974', '3.2 MILLION YRS AGO', 'AD 1974', '3.2 MILLION YRS AGO', '3.2 MILLION YRS AGO', '3.2 MILLION YRS AGO', '3.2 MILLION YRS AGO', '3.9–2.9 MILLION YRS', '3.6 MILLION YRS AGO', '3.6 MILLION YRS AGO', '3.6 MILLION YRS AGO', '3.6 MILLION YRS AGO', '3.2 MILLION YRS AGO', '3.3 MILLION YRS AGO', 'COMING NEXT'];
+export const CLK = ["AD 1974", "AD 1974", "THE STORY OF US", "AD 1974", "3.2 MILLION YEARS AGO", "AD 1974", "AD 1974", "3.2 MILLION YEARS AGO", "3.2 MILLION YEARS AGO", "3.2 MILLION YEARS AGO", "EAST AFRICA", "3.6 MILLION YEARS AGO", "3.6 MILLION YEARS AGO", "3.6 MILLION YEARS AGO", "3.6 MILLION YEARS AGO", "3 MILLION YEARS AGO", "3.3 MILLION YEARS AGO", "COMING NEXT"];

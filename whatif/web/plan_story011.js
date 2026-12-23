@@ -1,23 +1,26 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const NIGHT = { t: 'bg', k: 'black' }, GR = { t: 'sand', y: 1240, col: '#5a4a3a' };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [NIGHT, { t: 'stars' }, GR, { t: 'campfire', y: 1240, s: 1.0 }, { t: 'hominin', kind: 'erectus', x: 260, s: 0.8 }, st('FIRE MADE US HUMAN', 1, { px: 62, col: '#ff9f43', until: 4 }), st('BEFORE THEY COULD START IT', 9, { px: 50 })] },
-  { els: [NIGHT, { t: 'stars' }, { t: 'campfire', y: 1240, s: 1.2 }, st('EPISODE 11', 0, { col: '#ff3b3b' }), st('TAMING FIRE', 2, { y: 480, px: 80, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'sand', y: 1240, col: '#b8a050' }, { t: 'hominin', kind: 'erectus', s: 1.2, at: 5 }, st('2 MILLION YEARS AGO', 0, { px: 60, until: 11 }), st('HOMO ERECTUS', 11, { px: 72 })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'sand', y: 1240, col: '#b8a050' }, { t: 'hominin', kind: 'erectus', s: 1.2, walk: true }, st('LONG LEGS', 0, { until: 2 }), st('BUILT TO GO FAR', 8, { col: '#3ddc84' })] },
-  { els: [{ t: 'bg' }, { t: 'ocean', r: 280 }, st('FIRST TO LEAVE AFRICA', 5, { px: 60, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'conifers', n: 5 }, { t: 'hominin', kind: 'erectus', s: 0.9, walk: true }, st('1.8 MILLION YEARS AGO', 1, { px: 58, until: 10 }), st('GEORGIA', 11, { px: 80, col: '#ffc43d' })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[300, 900, 'AFRICA', 0], [520, 640, 'GEORGIA', 0.6], [800, 620, 'CHINA', 1.4], [860, 1050, 'INDONESIA', 2.2]] }, st('AS FAR AS CHINA', 6, { px: 60 })] },
-  { els: [{ t: 'cave', lit: true }, { t: 'bone', s: 0.4, x: 620, y: 1240, at: 12 }, { t: 'snow', n: 30 }, st('WONDERWERK CAVE', 6, { px: 62, until: 14 }), st('1 MILLION YEARS', 14, { col: '#ff9f43' })] },
-  { els: [{ t: 'cave', lit: true }, { t: 'campfire', y: 1250, s: 0.7, at: 6 }, st('2026 STUDY', 1, { until: 15 }), st('~1.8 MILLION YEARS', 15, { px: 64, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'fire' }, { t: 'trees', n: 6, y: 1240 }, { t: 'fog', at: 0 }, { t: 'hominin', kind: 'erectus', at: 10, s: 0.9, hold: 'torch' }, st('DIDN’T LIGHT IT', 7, { until: 12, col: '#ff3b3b' }), st('CARRIED IT', 12, { col: '#ffc43d' })], red: 0.3 },
-  { els: [NIGHT, { t: 'stars' }, GR, { t: 'stonetool', x: 420, y: 1150, s: 0.35, chips: true }, { t: 'campfire', at: 5, x: 680, y: 1240, s: 0.6 }, st('STARTING FIRE', 3, { until: 10 }), st('MUCH LATER', 10, { col: '#ff9f43' })] },
-  { els: [NIGHT, { t: 'stars' }, { t: 'campfire', y: 1240, s: 1.0 }, st('WHAT DID FIRE GIVE US?', 1, { px: 58 })] },
-  { els: [NIGHT, { t: 'stars' }, GR, { t: 'campfire', y: 1240, s: 0.9 }, { t: 'hominin', kind: 'erectus', x: 260, s: 0.8 }, { t: 'hominin', kind: 'erectus', x: 820, s: 0.7, flip: true }, st('WARMTH', 0, { x: 300, px: 56 }), st('LIGHT', 4, { x: 780, px: 56 }), st('PROTECTION', 7, { y: 460, px: 60, col: '#ff9f43' })] },
-  { els: [NIGHT, GR, { t: 'campfire', y: 1240, s: 0.9 }, { t: 'bone', s: 0.4, x: 540, y: 1000, rot: 0.2 }, st('COOKING', 4, { px: 90, col: '#ffc43d' }), st('MORE ENERGY', 17, { y: 470, px: 60, col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'skull', s: 0.6, x: 320, brow: true }, { t: 'skull', s: 0.85, x: 760, at: 6 }, st('BIGGER BRAINS', 6, { col: '#3ddc84', until: 11 }), st('SMALLER TEETH + GUTS', 11, { px: 56 })] },
-  { els: [NIGHT, { t: 'stars', n: 200 }, GR, { t: 'campfire', y: 1240, s: 0.9 }, { t: 'hominin', kind: 'erectus', x: 230, s: 0.6 }, { t: 'hominin', kind: 'erectus', x: 380, s: 0.5 }, { t: 'hominin', kind: 'erectus', x: 840, s: 0.6, flip: true }, st('WHERE STORIES BEGAN?', 6, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'ice' }, { t: 'snow' }, { t: 'hominin', kind: 'neander', at: 8, s: 1.1 }, st('NOT ALONE', 3, { until: 8 }), st('A TOUGH NEW COUSIN', 8, { px: 60, col: '#1d4f8a' })] },
-  { els: [{ t: 'bg', k: 'ice' }, { t: 'snow' }, { t: 'hominin', kind: 'neander', s: 1.25 }, st('EPISODE 12', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'THE NEANDERTHALS', y: 560, px: 70, col: '#1d4f8a', stroke: 0 }] },
+  { els: [w('savanna', 13), st("FIRE MADE US HUMAN", 0, { px: 78, col: O })] },
+  { els: [w('savanna', 0, { who: 'ere', torch: 1 }), st('EPISODE 11', 0, { col: R }), ttl("TAMING FIRE", 104)] },
+  { els: [w('savanna', 3, { who: 'ere' }), st("HOMO ERECTUS", 11, { px: 86, col: Y })] },
+  { els: [w('savanna', 0, { who: 'ere', run: 1 }), st("LONG LEGS", 0, { px: 86, col: Y }), sub("BUILT TO RUN", 12, { px: 64, col: G })] },
+  { els: [w('globe', 0, { path: 'er', lon: 45, lat: 22, spin: 3, pt: 6 }), st("FIRST TO LEAVE AFRICA", 5, { px: 67, col: Y })] },
+  { els: [w('savanna', 14, { who: 'ere' }), st("REACHED GEORGIA", 11, { px: 86, col: Y })] },
+  { els: [w('globe', 0, { path: 'er', lon: 92, lat: 16, spin: 2, t0: 5 }), st("CHINA + INDONESIA", 6, { px: 82, col: G })] },
+  { els: [w('cave', 0, { sap: 1 }), st("WONDERWERK CAVE", 7, { px: 86, col: Y }), sub("ASH + BURNED BONES", 10, { px: 64, col: O })] },
+  { els: [w('cave', 0, { sap: 1, t0: 5 }), st("2026: A NEW STUDY", 4, { px: 82, col: Y }), sub("UP TO ~1.8 MILLION YEARS", 16, { px: 58, col: R })] },
+  { els: [w('savanna', 0, { who: 'ere', torch: 1, wild: 1 }), st("THEY DIDN'T LIGHT IT", 7, { px: 70, col: O }), sub("CARRIED FROM WILDFIRES", 12, { px: 64, col: Y })] },
+  { els: [w('savanna', 13, { t0: 4 }), st("STARTING FIRE: MUCH LATER", 5, { px: 56, col: O })] },
+  { els: [w('savanna', 13, { t0: 8 }), st("WHAT DID IT GIVE US?", 1, { px: 70, col: Y })] },
+  { els: [w('savanna', 13, { t0: 11 }), st("WARMTH · LIGHT · SAFETY", 0, { px: 61, col: Y })] },
+  { els: [w('savanna', 13, { t0: 15, zoom: 0.2 }), st("COOKING!", 4, { px: 86, col: O }), sub("MORE ENERGY FROM FOOD", 17, { px: 64, col: G })] },
+  { els: [w('savanna', 3, { who: 'ere', zoom: 0.4, zy: 0.42 }), st("BIGGER BRAINS", 9, { px: 86, col: Y }), sub("SMALLER TEETH + GUTS", 12, { px: 64, col: O })] },
+  { els: [w('savanna', 13, { t0: 22 }), st("THE FIRST STORIES?", 9, { px: 78, col: Y })] },
+  { els: [w('iceage', 11), st("A TOUGH NEW COUSIN", 9, { px: 78, col: B })] },
+  { els: [w('cave', 1), st('EPISODE 12', 0, { y: 380, px: 80, col: R }), ttl("THE NEANDERTHALS", 88, 560)] }
 ];
-export const CLK = ['1.8 MILLION YRS AGO', 'THE STORY OF US', '2 MILLION YRS AGO', '2 MILLION YRS AGO', '1.9 MILLION YRS AGO', '1.8 MILLION YRS AGO', '1.8 – 1 MILLION YRS', '1 MILLION YRS AGO', 'AD 2026', '1.8 MILLION YRS AGO', '400,000 YRS AGO', 'STONE AGE', 'STONE AGE', 'STONE AGE', 'STONE AGE', 'STONE AGE', '400,000 YRS AGO', 'COMING NEXT'];
+export const CLK = ["1 MILLION YEARS AGO", "THE STORY OF US", "2 MILLION YEARS AGO", "2 MILLION YEARS AGO", "1.9 MILLION YEARS AGO", "1.8 MILLION YEARS AGO", "1.5 MILLION YEARS AGO", "1 MILLION YEARS AGO", "NEW STUDY, 2026", "1.8 MILLION YEARS AGO", "MUCH LATER", "FIRE", "FIRE", "FIRE", "1 MILLION YEARS AGO", "AROUND THE FIRE", "400,000 YEARS AGO", "COMING NEXT"];

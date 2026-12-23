@@ -1,23 +1,25 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const SAV = { t: 'bg', k: 'dawn' }, GR = { t: 'sand', y: 1240, col: '#c8904a' };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [{ t: 'bg' }, { t: 'ocean', r: 280 }, { t: 'counter', v: 8, at: 5, y: 330, px: 130, suffix: ' BILLION', dur: 0.5, until: 13 }, st('ONE SPECIES', 9, { y: 1200, col: '#ffc43d' }), st('BORN IN AFRICA', 16, { y: 330 })] },
-  { els: [SAV, GR, { t: 'hominin', kind: 'sapiens', s: 1.2 }, st('EPISODE 13', 0, { col: '#ff3b3b' }), st('THE FIRST HOMO SAPIENS', 2, { y: 470, px: 56 })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'skull', s: 1.0, long: true }, st('2017 · JEBEL IRHOUD', 1, { px: 60 }), st('MOROCCO', 9, { y: 1230, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'skull', s: 1.0, long: true }, { t: 'counter', v: 300000, at: 2, y: 330, px: 110, suffix: ' YRS', dur: 0.8 }, st('OLDEST OF OUR SPECIES', 8, { y: 1230, px: 56, col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'skull', s: 0.8, x: 330, long: true }, { t: 'skull', s: 0.8, x: 760, at: 7 }, st('FACES LIKE OURS', 1, { until: 7, col: '#3ddc84' }), st('LONGER SKULLS', 7, { col: '#ff9f43' })] },
-  { els: [SAV, GR, { t: 'hominin', kind: 'sapiens', x: 300, s: 0.8 }, { t: 'hominin', kind: 'sapiens', x: 560, s: 0.7 }, { t: 'hominin', kind: 'sapiens', x: 800, s: 0.85 }, st('ONLY IN AFRICA', 7, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[380, 1000, 'AFRICA', 0], [620, 720, 'ASIA', 1.2]] }, st('60,000 YEARS AGO', 1, { px: 60, until: 11 }), st('MOST OF US DESCEND FROM THEM', 11, { px: 46, y: 1250, col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'sand', y: 1240, col: '#c8a060' }, { t: 'hominin', kind: 'sapiens', x: 300, s: 0.8, walk: true }, { t: 'hominin', kind: 'sapiens', x: 560, s: 0.7, walk: true }, st('THEY SPREAD FAST', 1, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'ocean' }, { t: 'sea', y: 1150 }, { t: 'boat', y: 1140, s: 1.2 }, st('AUSTRALIA', 9, { until: 11, px: 80 }), st('ACROSS OPEN SEA', 12, { col: '#62c2ff' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'hominin', kind: 'neander', x: 280, s: 0.75 }, { t: 'hominin', kind: 'sapiens', x: 540, s: 0.8 }, { t: 'hominin', kind: 'erectus', x: 800, s: 0.75, flip: true }, st('NEANDERTHALS', 7, { x: 290, y: 450, px: 44 }), st('DENISOVANS', 16, { x: 790, y: 450, px: 44, col: '#b07ae0' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'dna', y: 380 }, st('DENISOVAN DNA TODAY', 7, { y: 1250, px: 58, col: '#b07ae0' })] },
-  { els: [SAV, GR, { t: 'hominin', kind: 'sapiens', s: 1.2 }, st('WHY US?', 1, { px: 100 })] },
-  { els: [{ t: 'bg', k: 'black' }, { t: 'stars' }, { t: 'campfire', y: 1240, s: 0.8 }, { t: 'hominin', kind: 'sapiens', x: 260, s: 0.65 }, { t: 'hominin', kind: 'sapiens', x: 820, s: 0.65, flip: true }, st('LANGUAGE', 4, { until: 6, col: '#ffc43d' }), st('BIG NETWORKS', 6, { col: '#62c2ff' })] },
-  { els: [IC_(), { t: 'snow' }, { t: 'hominin', kind: 'sapiens', s: 1.1, hold: 'tool' }, st('CLOTHES · NEEDLES · TOOLS', 2, { px: 50 })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'hominin', kind: 'sapiens', s: 1.3 }, st('THE LAST HUMANS STANDING', 2, { px: 54, col: '#ffc43d' })] },
-  { els: [{ t: 'cave', lit: true }, { t: 'cavepaint', at: 11, items: [['pig', 540, 760, 1.1]] }, st('MAKING ART', 11, { col: '#ffc43d' })] },
-  { els: [{ t: 'cave', lit: true }, { t: 'cavepaint', items: [['hand', 380, 700, 1.1], ['horse', 640, 950, 0.9]] }, st('EPISODE 14', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'THE FIRST ART', y: 1250, px: 72, col: '#ffc43d' }] },
+  { els: [w('globe', 0, { lon: 60, lat: 18, spin: 6 }), st("8 BILLION PEOPLE", 5, { px: 86, col: Y }), sub("ONE SPECIES", 11, { px: 64, col: G })] },
+  { els: [w('cave', 0, { sap: 1 }), st('EPISODE 13', 0, { col: R }), ttl("THE FIRST HOMO SAPIENS", 64)] },
+  { els: [w('savanna', 4, { t0: 2 }), st("2017 · MOROCCO", 1, { px: 86, col: Y }), sub("JEBEL IRHOUD", 7, { px: 64, col: O })] },
+  { els: [w('savanna', 2, { t0: 2 }), st("300,000 YEARS OLD", 3, { px: 82, col: Y }), sub("OLDEST OF OUR SPECIES", 9, { px: 64, col: G })] },
+  { els: [w('cave', 1, { sap: 1 }), st("FACES LIKE OURS", 1, { px: 86, col: G }), sub("LONGER SKULLS", 13, { px: 64, col: O })] },
+  { els: [w('globe', 0, { path: 'afr', lon: 12, lat: 2, R: 44, spin: 1 }), st("ONLY IN AFRICA", 8, { px: 86, col: Y })] },
+  { els: [w('globe', 0, { path: 'out', lon: 48, lat: 18, spin: 5, pt: 9 }), st("60,000 YEARS AGO", 2, { px: 86, col: Y }), sub("INTO ASIA", 10, { px: 64, col: G })] },
+  { els: [w('iceage', 11, { sap: 1 }), st("THEY SPREAD FAST", 2, { px: 86, col: Y })] },
+  { els: [w('raft', 0), st("AUSTRALIA", 10, { px: 86, col: Y }), sub("ACROSS OPEN SEA", 14, { px: 64, col: B })] },
+  { els: [w('iceage', 12, { meet: 1 }), st("MET NEANDERTHALS", 7, { px: 86, col: Y }), sub("+ DENISOVANS", 16, { px: 64, col: O })] },
+  { els: [w('raft', 0, { t0: 5 }), st("DENISOVAN DNA LIVES ON", 8, { px: 64, col: G })] },
+  { els: [w('cave', 1, { sap: 1, k: 2 }), st("WHY SO SUCCESSFUL?", 5, { px: 78, col: O })] },
+  { els: [w('cave', 0, { sap: 1, t0: 4 }), st("LANGUAGE + BIG NETWORKS", 4, { px: 61, col: Y }), sub("SHARE · TRADE · LEARN", 11, { px: 64, col: G })] },
+  { els: [w('iceage', 11, { sap: 1, t0: 3, snow: 1 }), st("CLOTHES · NEEDLES · TOOLS", 3, { px: 56, col: Y })] },
+  { els: [w('savanna', 5, { t0: 1 }), st("THE LAST HUMANS STANDING", 5, { px: 58, col: R })] },
+  { els: [w('cave', 2, { wall: 'story' }), st("MAKING ART", 12, { px: 86, col: Y })] },
+  { els: [w('cave', 5, { wall: 'lasc' }), st('EPISODE 14', 0, { y: 380, px: 80, col: R }), ttl("THE FIRST ART", 100, 560)] }
 ];
-function IC_() { return { t: 'bg', k: 'ice' }; }
-export const CLK = ['NOW', 'THE STORY OF US', 'AD 2017', '300,000 YRS AGO', '300,000 YRS AGO', '300,000–60,000 YRS AGO', '60,000 YRS AGO', '60,000 YRS AGO', '50,000 YRS AGO', '50,000 YRS AGO', 'NOW', '50,000 YRS AGO', '50,000 YRS AGO', '40,000 YRS AGO', '30,000 YRS AGO', '51,000 YRS AGO', 'COMING NEXT'];
+export const CLK = ["TODAY", "THE STORY OF US", "AD 2017", "300,000 YEARS AGO", "300,000 YEARS AGO", "300,000 YEARS AGO", "60,000 YEARS AGO", "60,000 YEARS AGO", "50,000 YEARS AGO", "50,000 YEARS AGO", "TODAY", "THE BIG QUESTION", "OUR SUPERPOWER", "ICE AGE", "~40,000 YEARS AGO", "51,000 YEARS AGO", "COMING NEXT"];

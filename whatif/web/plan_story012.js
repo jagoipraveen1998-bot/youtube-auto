@@ -1,23 +1,26 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const IC = { t: 'bg', k: 'ice' };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'dna', y: 380 }, { t: 'counter', v: 2, at: 8, y: 1150, px: 140, prefix: '1–', suffix: '%', col: '#ffc43d', dur: 0.4 }, st('NEANDERTHAL DNA', 14, { y: 1300, px: 56 })] },
-  { els: [IC, { t: 'snow' }, { t: 'hominin', kind: 'neander', s: 1.2 }, st('WHO WERE THEY?', 1, { px: 70, col: '#1d4f8a' })] },
-  { els: [IC, { t: 'hominin', kind: 'neander', s: 1.1, walk: true }, st('EPISODE 12', 0, { col: '#ff3b3b' }), st('THE NEANDERTHALS', 2, { y: 470, px: 64, col: '#1d4f8a' })] },
-  { els: [{ t: 'bg' }, { t: 'mapdots', pts: [[340, 700, 'EUROPE', 0], [700, 760, 'WESTERN ASIA', 0.6]] }, st('100,000s OF YEARS', 7, { px: 60 })] },
-  { els: [IC, { t: 'snow', n: 120 }, { t: 'hominin', kind: 'neander', s: 1.3 }, st('BUILT FOR THE COLD', 1, { px: 62, col: '#1d4f8a' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'skull', s: 0.85, x: 330, brow: true, long: true }, { t: 'skull', s: 0.85, x: 760 }, st('BRAINS AS BIG AS OURS', 1, { px: 60, col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'sand', y: 1240, col: '#a8a070' }, { t: 'mammoth', x: 760, s: 0.55, col: '#5a4030' }, { t: 'hominin', kind: 'neander', x: 300, s: 0.85, hold: 'tool' }, st('BIG GAME HUNTERS', 1, { px: 62 })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'stonetool', s: 0.8, x: 400 }, { t: 'stonetool', s: 0.6, x: 760, flake: true, at: 2 }, st('BIRCH-TAR GLUE', 8, { col: '#ffc43d' })] },
-  { els: [{ t: 'cave', lit: true }, { t: 'campfire', y: 1250, s: 0.6, x: 760 }, { t: 'hominin', kind: 'neander', x: 330, s: 0.8 }, { t: 'hominin', kind: 'neander', x: 520, s: 0.65, at: 7 }, st('THEY CARED', 1, { col: '#3ddc84', until: 7 }), st('INJURIES HEALED', 10, { col: '#ffc43d' })] },
-  { els: [{ t: 'cave' }, { t: 'shade', a: 0.3, instant: true }, st('THEY BURIED THEIR DEAD', 2, { px: 56, col: '#cfe6ff' })] },
-  { els: [IC, { t: 'snow' }, { t: 'hominin', kind: 'neander', x: 300, s: 0.9 }, { t: 'hominin', kind: 'sapiens', x: 780, s: 0.9, at: 1, flip: true }, st('OUR SPECIES ARRIVES', 1, { px: 60, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'land' }, { t: 'hominin', kind: 'neander', x: 330, s: 0.9 }, { t: 'hominin', kind: 'sapiens', x: 760, s: 0.9, flip: true }, { t: 'dna', at: 12, y: 380 }, st('THEIR DNA LIVES ON', 14, { y: 1300, px: 58, col: '#3ddc84' })] },
-  { els: [IC, { t: 'hominin', kind: 'neander', s: 1.0, until: 7 }, { t: 'shade', at: 7, a: 0.6 }, st('40,000 YEARS AGO', 1, { px: 60, until: 7 }), st('THEY DISAPPEAR', 7, { col: '#ff3b3b' })] },
-  { els: [IC, { t: 'snow' }, st('SMALL GROUPS', 5, { y: 520, px: 56, until: 7 }), st('CHANGING CLIMATE', 7, { y: 700, px: 56, until: 11 }), st('COMPETITION', 11, { y: 880, px: 56, col: '#ff9f43' })] },
-  { els: [{ t: 'bg', k: 'lab' }, st('NO SINGLE REASON', 1, { y: 760, px: 72, col: '#62c2ff' })] },
-  { els: [IC, { t: 'snow' }, { t: 'hominin', kind: 'neander', s: 1.25, hold: 'torch' }, st('NOT DIM CAVEMEN', 1, { until: 5, col: '#ff3b3b' }), st('ANOTHER WAY OF BEING HUMAN', 5, { px: 50, col: '#3ddc84' })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'hominin', kind: 'sapiens', s: 1.1, walk: true }, st('THE NEWCOMERS?', 1, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'dawn' }, { t: 'sand', y: 1240, col: '#c8904a' }, { t: 'hominin', kind: 'sapiens', s: 1.2 }, st('EPISODE 13', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'THE FIRST HOMO SAPIENS', y: 560, px: 60, col: '#ffc43d' }] },
+  { els: [w('cave', 1), st("1–2% NEANDERTHAL DNA", 8, { px: 70, col: Y })] },
+  { els: [w('iceage', 11), st("WHO WERE THEY?", 1, { px: 86, col: O })] },
+  { els: [w('cave', 0), st('EPISODE 12', 0, { col: R }), ttl("THE NEANDERTHALS", 88)] },
+  { els: [w('iceage', 11, { go: 1 }), st("EUROPE + WESTERN ASIA", 3, { px: 67, col: Y })] },
+  { els: [w('iceage', 11, { t0: 3 }), st("BUILT FOR THE COLD", 2, { px: 78, col: B }), sub("SHORT + STRONG", 6, { px: 64, col: Y })] },
+  { els: [w('cave', 1, { k: 1 }), st("BRAINS AS BIG AS OURS", 1, { px: 67, col: Y })] },
+  { els: [w('iceage', 12), st("HUNTED BISON + DEER", 1, { px: 74, col: O }), sub("OFTEN UP CLOSE", 10, { px: 64, col: R })] },
+  { els: [w('cave', 0, { haft: 1 }), st("SKILLED TOOLS + FIRE", 2, { px: 70, col: Y }), sub("GLUE FROM BIRCH TAR", 9, { px: 64, col: O })] },
+  { els: [w('cave', 0, { care: 1, t0: 4 }), st("CARED FOR THE INJURED", 1, { px: 67, col: G }), sub("OLD WOUNDS HEALED", 13, { px: 64, col: Y })] },
+  { els: [w('cave', 4), st("BURIED THEIR DEAD", 2, { px: 82, col: Y })] },
+  { els: [w('iceage', 11, { sap: 1 }), st("OUR SPECIES ARRIVES", 2, { px: 74, col: G })] },
+  { els: [w('cave', 1, { two: 1 }), st("THEY MET", 6, { px: 86, col: Y }), sub("AND HAD CHILDREN", 10, { px: 64, col: G })] },
+  { els: [w('iceage', 11, { go: 1, t0: 4, snow: 1 }), st("THEN THEY DISAPPEAR", 7, { px: 74, col: R })] },
+  { els: [w('globe', 0, { ice: 0.7, lon: 25, lat: 45, R: 44, shelf: 0.6 }), st("WHY?", 0, { px: 86, col: O }), sub("NOBODY KNOWS FOR SURE", 1, { px: 64, col: Y })] },
+  { els: [w('iceage', 12, { t0: 3, snow: 1 }), st("NO SINGLE REASON", 6, { px: 86, col: O })] },
+  { els: [w('cave', 1, { k: 3 }), st("NOT DIM CAVEMEN", 2, { px: 86, col: R }), sub("ANOTHER WAY TO BE HUMAN", 7, { px: 61, col: G })] },
+  { els: [w('cave', 1, { sap: 1 }), st("THE NEWCOMERS?", 4, { px: 86, col: Y })] },
+  { els: [w('cave', 1, { sap: 1, k: 1 }), st('EPISODE 13', 0, { y: 380, px: 80, col: R }), ttl("THE FIRST HOMO SAPIENS", 64, 560)] }
 ];
-export const CLK = ['NOW', '400,000–40,000 YRS AGO', 'THE STORY OF US', '400,000–40,000 YRS AGO', 'ICE AGE', 'ICE AGE', 'ICE AGE', 'ICE AGE', 'ICE AGE', 'ICE AGE', '50,000 YRS AGO', '50,000 YRS AGO', '40,000 YRS AGO', '40,000 YRS AGO', '40,000 YRS AGO', '40,000 YRS AGO', '300,000 YRS AGO', 'COMING NEXT'];
+export const CLK = ["IN YOUR DNA", "400,000–40,000 YEARS AGO", "THE STORY OF US", "400,000–40,000 YEARS AGO", "ICE AGE EUROPE", "ICE AGE EUROPE", "ICE AGE EUROPE", "ICE AGE EUROPE", "ICE AGE EUROPE", "ICE AGE EUROPE", "~45,000 YEARS AGO", "~45,000 YEARS AGO", "40,000 YEARS AGO", "40,000 YEARS AGO", "40,000 YEARS AGO", "NEANDERTHALS", "300,000 YEARS AGO", "COMING NEXT"];

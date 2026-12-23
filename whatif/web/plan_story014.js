@@ -1,22 +1,25 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
-const CV = { t: 'cave', lit: true };
+const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
+const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff', V2 = '#b07ae0';
+const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
+const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [CV, { t: 'cavepaint', items: [['pig', 640, 760, 1.0], ['human', 340, 760, 1.2]] }, st('THE OLDEST STORY', 1, { px: 70 })] },
-  { els: [CV, { t: 'cavepaint', items: [['pig', 640, 760, 1.0], ['human', 340, 760, 1.2], ['human', 230, 820, 1.0]] }, { t: 'counter', v: 51000, at: 3, y: 330, px: 110, suffix: '+ YRS', dur: 0.7 }] },
-  { els: [CV, { t: 'cavepaint', items: [['hand', 540, 760, 1.4]] }, st('EPISODE 14', 0, { col: '#ff3b3b' }), st('THE FIRST ART', 2, { y: 1200, px: 72, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'stonetool', s: 1.0, rot: 0.2 }, { t: 'cavepaint', at: 9, items: [['lines', 540, 760, 0.7]] }, st('BLOMBOS CAVE', 4, { until: 18 }), st('73,000 YEARS AGO', 18, { col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'stonetool', s: 1.0, rot: 0.2 }, { t: 'cavepaint', items: [['lines', 540, 760, 0.7]] }, st('OLDEST KNOWN DRAWING', 1, { px: 62, col: '#3ddc84' })] },
-  { els: [CV, { t: 'cavepaint', at: 11, items: [['human', 300, 760, 1.1], ['human', 430, 700, 1.0], ['human', 380, 900, 0.9], ['pig', 760, 780, 1.0]] }, st('SULAWESI · INDONESIA', 4, { px: 60 })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'counter', v: 51200, at: 10, y: 760, px: 150, suffix: '', dur: 0.8 }, { t: 'text', s: 'YEARS OLD · AT LEAST', at: 12, y: 900, px: 52, col: '#ffc43d' }, st('2024 · NEW DATING', 1, { px: 60 })] },
-  { els: [CV, { t: 'cavepaint', items: [['human', 300, 760, 1.1], ['human', 430, 700, 1.0], ['pig', 760, 780, 1.0]] }, st('A PICTURE', 3, { until: 5 }), st('A STORY', 8, { px: 90, col: '#ffc43d' })] },
-  { els: [CV, { t: 'cavepaint', at: 6, items: [['horse', 380, 640, 0.9], ['bull', 700, 900, 0.8], ['pig', 360, 1060, 0.7]] }, st('CHAUVET · FRANCE', 1, { px: 62, until: 12 }), st('36,000 YEARS OLD', 12, { col: '#ffc43d' })] },
-  { els: [{ t: 'cave', lit: true }, { t: 'cavepaint', items: [['horse', 540, 760, 1.2]] }, { t: 'hominin', kind: 'sapiens', x: 860, y: 1300, s: 0.6, hold: 'torch', flip: true }, st('MOVING IN FIRELIGHT', 13, { px: 60 })] },
-  { els: [CV, { t: 'cavepaint', at: 12, items: [['bull', 360, 620, 0.9], ['horse', 740, 800, 0.8], ['bull', 420, 1020, 0.7], ['horse', 760, 1120, 0.6]] }, st('LASCAUX', 1, { until: 6 }), st('17,000 YEARS AGO', 2, { y: 470, px: 56, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'lab' }, { t: 'bone', s: 0.6, rot: -0.9 }, st('IVORY FIGURES', 3, { until: 7 }), st('BONE FLUTES', 8, { col: '#62c2ff' })] },
-  { els: [CV, { t: 'cavepaint', items: [['hand', 300, 700, 0.8], ['hand', 760, 860, 0.7]] }, st('WHY MAKE ART?', 0, { until: 9 }), st('STORIES · TEACHING · SACRED?', 9, { px: 48, col: '#ffc43d' })] },
-  { els: [{ t: 'bg', k: 'black' }, { t: 'stars', n: 220 }, { t: 'hominin', kind: 'sapiens', s: 1.1 }, st('IMAGINATION', 0, { px: 90, col: '#b07ae0' })] },
-  { els: [{ t: 'bg', k: 'deep' }, st('CITIES', 9, { y: 520, px: 64 }), st('BOOKS', 11, { y: 720, px: 64, col: '#ffc43d' }), st('COMPUTERS', 14, { y: 920, px: 64, col: '#62c2ff' })] },
-  { els: [{ t: 'bg', k: 'ice' }, { t: 'snow', n: 140 }, { t: 'hominin', kind: 'sapiens', s: 1.1, walk: true }, st('THE COLDEST PART OF THE ICE AGE', 4, { px: 46, col: '#1d4f8a' })] },
-  { els: [{ t: 'bg', k: 'ice' }, { t: 'icesheet', h: 380 }, { t: 'snow' }, { t: 'hominin', kind: 'sapiens', s: 1.1 }, st('EPISODE 15', 0, { y: 520, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'SURVIVING THE ICE AGE', y: 680, px: 60, col: '#1d4f8a', stroke: 0 }] },
+  { els: [w('cave', 2, { wall: 'story' }), st("THE OLDEST STORY", 1, { px: 86, col: Y })] },
+  { els: [w('cave', 2, { wall: 'story', paint: 0, t0: 3 }), st("51,000+ YEARS OLD", 3, { px: 82, col: R })] },
+  { els: [w('cave', 5, { wall: 'lasc', watch: 1 }), st('EPISODE 14', 0, { col: R }), ttl("THE FIRST ART", 104)] },
+  { els: [w('cave', 3), st("BLOMBOS CAVE", 4, { px: 86, col: Y }), sub("RED OCHRE ON STONE", 12, { px: 64, col: R })] },
+  { els: [w('cave', 3, { t0: 5 }), st("OLDEST KNOWN DRAWING", 2, { px: 70, col: Y })] },
+  { els: [w('cave', 2, { wall: 'story', paint: 0 }), st("SULAWESI, INDONESIA", 5, { px: 74, col: Y }), sub("3 FIGURES + A WILD PIG", 13, { px: 64, col: O })] },
+  { els: [w('cave', 5, { wall: 'story', paint: 0 }), st("2024: NEW DATING", 4, { px: 86, col: Y }), sub("51,200+ YEARS OLD", 12, { px: 64, col: R })] },
+  { els: [w('cave', 2, { wall: 'story', k: 1, t0: 2 }), st("NOT JUST A PICTURE", 1, { px: 78, col: O }), sub("A STORY", 9, { px: 64, col: Y })] },
+  { els: [w('cave', 2, { wall: 'chau', paint: 0 }), st("CHAUVET, FRANCE", 3, { px: 86, col: Y }), sub("LIONS · HORSES · RHINOS", 8, { px: 61, col: O })] },
+  { els: [w('cave', 5, { wall: 'chau', k: 2 }), st("BUMPS IN THE ROCK", 4, { px: 82, col: Y }), sub("THEY SEEM TO MOVE", 16, { px: 64, col: O })] },
+  { els: [w('cave', 5, { wall: 'lasc', watch: 1 }), st("LASCAUX", 1, { px: 86, col: Y }), sub("WHOLE WALLS", 9, { px: 64, col: O })] },
+  { els: [w('cave', 3, { fig: 1 }), st("IVORY FIGURES", 5, { px: 86, col: Y }), sub("BONE FLUTES", 8, { px: 64, col: G })] },
+  { els: [w('cave', 0, { sap: 1 }), st("WHY MAKE ART?", 0, { px: 86, col: O }), sub("STORIES · TEACHING · SACRED", 12, { px: 52, col: Y })] },
+  { els: [w('cave', 2, { wall: 'lasc', k: 1 }), st("THINKING BEYOND NOW", 2, { px: 74, col: B })] },
+  { els: [w('cave', 2, { wall: 'lasc', paint: 0, t0: 4 }), st("IMAGINATION", 0, { px: 86, col: Y }), sub("CITIES · BOOKS · COMPUTERS", 9, { px: 54, col: G })] },
+  { els: [w('iceage', 11, { sap: 1, snow: 1 }), st("THE COLDEST PART", 7, { px: 86, col: B })] },
+  { els: [w('iceage', 8, { snow: 1 }), st('EPISODE 15', 0, { y: 380, px: 80, col: R }), ttl("SURVIVING THE ICE AGE", 67, 560)] }
 ];
-export const CLK = ['51,000 YRS AGO', '51,000 YRS AGO', 'THE STORY OF US', '73,000 YRS AGO', '73,000 YRS AGO', '51,000 YRS AGO', 'AD 2024', '51,000 YRS AGO', '36,000 YRS AGO', '36,000 YRS AGO', '17,000 YRS AGO', '40,000 YRS AGO', 'STONE AGE', 'STONE AGE', 'FUTURE', '20,000 YRS AGO', 'COMING NEXT'];
+export const CLK = ["INDONESIA", "INDONESIA", "THE STORY OF US", "73,000 YEARS AGO", "73,000 YEARS AGO", "SULAWESI", "NEW DATING, 2024", "51,200 YEARS AGO", "36,000 YEARS AGO", "36,000 YEARS AGO", "17,000 YEARS AGO", "40,000 YEARS AGO", "WHY?", "IMAGINATION", "IMAGINATION", "20,000 YEARS AGO", "COMING NEXT"];

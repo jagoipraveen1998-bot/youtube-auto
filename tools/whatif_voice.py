@@ -25,6 +25,8 @@ for attempt in range(3):              # a take that skips or garbles lines (Whis
     if first >= 6 and total >= 0.93 * n:
         break
     print(f"Take {attempt + 1} rejected: {total}/{n} words heard, {first}/12 of the opening")
+if not got or sum(t is not None for t in got) < 0.85 * len(words):
+    sys.exit("take rejected: too few words of the script are in the recording")
 sf.write(str(out / f"{spec['id']}_voice.wav"), a, sr)
 (out / f"{spec['id']}_words.json").write_text(json.dumps({"sr": sr, "dur": len(a) / sr, "lines": [len(l.split()) for l in spec["lines"]],
                                                           "words": words, "times": got}, indent=0))

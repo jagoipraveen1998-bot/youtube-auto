@@ -1,0 +1,45 @@
+name: What-if join (pieces from several render runs, never uploads)
+
+on:
+  push:
+    branches: [whatif-shorts]
+    paths: ["whatif/join/*.json"]
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q numpy scipy pillow playwright
+      - name: Join
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          python3 - <<'PY'
+          # {"run": id, "n": 12, "fix_run": id, "episodes": {"story005": [2]}} : listed parts come from fix_run, cut in four
+          import json, shutil, subprocess
+          from pathlib import Path
+          f = subprocess.check_output("git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'whatif/join/*.json' | tail -1", shell=True, text=True).strip()
+          j = json.loads(Path(f).read_text()); n = j["n"]; Path("parts").mkdir(exist_ok=True)
+          def get(run, ep, i):
+              d = Path(f"dl/{run}-{ep}-{i}"); subprocess.run(["gh", "run", "download", str(run), "-n", f"part-{ep}-{i}", "-D", str(d)], check=True)
+              return next(d.rglob("*.mp4"))
+          for ep, bad in j["episodes"].items():
+              src = []
+              for i in range(n):
+                  src += [get(j["fix_run"], ep, 4 * i + k) for k in range(4)] if i in bad else [get(j["run"], ep, i)]
+              for k, s in enumerate(src): shutil.copy(s, f"parts/{ep}_{k}.mp4")
+              subprocess.run(["python", "tools/whatif_render.py", f"whatif/{ep}.json", "--join", str(len(src))], check=True)
+              subprocess.run(["git", "add", "-f", f"whatif/out/{ep}.mp4"], check=True)
+          PY
+          git config user.name "whatif-bot"; git config user.email "bot@users.noreply.github.com"
+          git commit -qm "Rendered (joined) [skip ci]"
+          for k in 1 2 3 4 5 6; do git pull --rebase -q origin whatif-shorts && git push -q origin HEAD:whatif-shorts && exit 0; sleep 7; done; exit 1

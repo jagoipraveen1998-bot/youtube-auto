@@ -77,7 +77,7 @@ if "--shard" in sys.argv:      # one contiguous part, for the parallel render on
 if "--join" in sys.argv:       # --join 8: parts/<id>_0..7.mp4 + sound -> the finished Short
     n = int(sys.argv[sys.argv.index("--join") + 1]); lst = tmp / "list.txt"; lst.write_text("".join(f"file '{ROOT / 'parts' / (spec['id'] + '_' + str(i) + '.mp4')}'\n" for i in range(n)))
     build(spec, lines, total / FPS, out / f"{spec['id']}_voice.wav", wav)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(mp4)], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{total / FPS:.4f}", "-movflags", "+faststart", str(mp4)], check=True)
     nf = int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(mp4)], capture_output=True, text=True).stdout.strip().strip(","))
     assert abs(nf - total) <= 3, f"{nf} frames, expected {total}"; print(mp4, f"{total / FPS:.1f}s", nf, "frames"); sys.exit()
 

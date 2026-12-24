@@ -12,7 +12,7 @@ export const V = [
   { els: [w('lakecity', 0, { t0: 7 }), st("CAUSEWAYS", 1, { px: 86, col: Y }), sub("CANOES + CANALS", 8, { px: 64, col: B })] },
   { els: [w('lakecity', 2, { t0: 5 }), st("CHINAMPAS", 4, { px: 86, col: G }), sub("FARMS ON WATER", 5, { px: 64, col: Y })] },
   { els: [w('lakecity', 3), { t: 'shade', a: 0.3 }, st("TRIBUTE", 3, { px: 86, col: O }), sub("INCLUDING HUMAN SACRIFICE", 13, { px: 56, col: R })] },
-  { els: [w('andes', 1, { wx: 'mist' }), st("THE ANDES", 6, { px: 86, col: B }), sub("AN EVEN BIGGER EMPIRE", 12, { px: 64, col: Y })] },
+  { els: [w('andes', 1), st("THE ANDES", 6, { px: 86, col: B }), sub("AN EVEN BIGGER EMPIRE", 12, { px: 64, col: Y })] },
   { els: [w('andes', 3), st("CUSCO", 3, { px: 86, col: Y }), sub("~10 MILLION PEOPLE", 7, { px: 64, col: G })] },
   { els: [w('andes', 2), st("NO IRON · NO CARTS", 3, { px: 78, col: R }), sub("NO ALPHABET", 11, { px: 64, col: O })] },
   { els: [w('andes', 0, { t0: 7 }), st("40,000 KM OF ROADS", 4, { px: 78, col: Y }), sub("ROPE BRIDGES", 10, { px: 64, col: O })] },

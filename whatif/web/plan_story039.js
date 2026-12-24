@@ -16,7 +16,7 @@ export const V = [
   { els: [w('scriptorium', 1, { scroll: 1 }), st('JULY = JULIUS', 1, { px: 74, col: '#ffc43d' })] },
   { els: [w('rome', 0, { t0: 16 }), st('KING?', 4, { px: 100, col: '#ff9f43' })] },
   { els: [w('rome', 3, { t0: 16 }), st('IDES OF MARCH', 1, { px: 70, col: '#ff3b3b' }), st('44 BC', 10, { y: 450, px: 74 })], red: 0.2 },
-  { els: [w('rome', 1, { wx: 'rain', t0: 20 }), st('MORE CIVIL WARS', 6, { px: 64, col: '#ff9f43' })] },
+  { els: [w('rome', 1, { t0: 20 }), st('MORE CIVIL WARS', 6, { px: 64, col: '#ff9f43' })] },
   { els: [w('scriptorium', 2), st('EPISODE 40', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'BC & AD', y: 560, px: 100, col: '#ffc43d' }] },
 ];
 export const CLK = ['49 BC', 'THE STORY OF US', '100 BC', '70 BC', '58–50 BC', '50 BC', '50 BC', '49 BC', '49 BC', 'NOW', '49–45 BC', '46 BC', '44 BC', '44 BC', '44 BC', '44–31 BC', 'COMING NEXT'];

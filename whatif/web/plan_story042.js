@@ -5,7 +5,7 @@ export const V = [
   { els: [w('judea', 1), st('EPISODE 42', 0, { col: '#ff3b3b' }), { t: 'text', s: 'HOW CHRISTIANITY SPREAD', y: 520, px: 58, col: '#ffc43d' }] },
   { els: [w('judea', 0, { t0: 6 }), st('JESUS OF NAZARETH', 0, { px: 62, col: '#ffc43d' }), st('JUDEA · ROMAN RULE', 9, { y: 450, px: 54 })] },
   { els: [w('judea', 2), st('LOVE · FORGIVENESS', 3, { px: 60, col: '#3ddc84' })] },
-  { els: [w('judea', 1, { wx: 'mist', t0: 7 }), { t: 'shade', a: 0.3 }, st('~AD 30', 1, { px: 90 })] },
+  { els: [w('judea', 1, { t0: 7 }), { t: 'shade', a: 0.3 }, st('~AD 30', 1, { px: 90 })] },
   { els: [w('judea', 2, { t0: 6 }), st('THE MESSAGE SPREADS', 10, { px: 60, col: '#ffc43d' })] },
   { els: [w('scriptorium', 0, { scroll: 1 }), st('PAUL', 4, { px: 100, col: '#ffc43d' }), st('LETTERS', 13, { y: 450, px: 70 })] },
   { els: [w('rome', 2), st('ROADS + GREEK', 2, { px: 66, col: '#3ddc84' })] },

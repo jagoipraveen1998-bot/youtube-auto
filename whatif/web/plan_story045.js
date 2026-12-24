@@ -14,11 +14,11 @@ export const V = [
   { els: [w('china', 1, { t0: 10 }), st('THE HUNS', 2, { px: 90, col: O }), sub('PUSHING OTHERS WEST', 8, { px: 52 })] },
   { els: [w('alps', 1, { plain: true }), st('GOTHS · VANDALS', 3, { px: 64, col: Y }), sub('ALLIES + ENEMIES', 9)] },
   { els: [w('rome', 3, { t0: 8 }), { t: 'shade', a: 0.3 }, st('AD 410', 1, { px: 100, col: R }), sub('FIRST TIME IN 800 YEARS', 13, { px: 50 })], red: 0.2 },
-  { els: [w('rome', 1, { wx: 'rain', t0: 16 }), { t: 'shade', a: 0.35 }, st('AD 455', 1, { px: 100, col: R }), sub('LOOTED AGAIN', 5)], red: 0.2 },
+  { els: [w('rome', 1, { t0: 16 }), { t: 'shade', a: 0.35 }, st('AD 455', 1, { px: 100, col: R }), sub('LOOTED AGAIN', 5)], red: 0.2 },
   { els: [w('alps', 0, { wx: 'snow', plain: true }), st('RELYING ON OUTSIDERS', 6, { px: 56, col: O })] },
   { els: [w('rome', 0, { t0: 12 }), st('AD 476', 2, { px: 100, col: Y }), sub('THE LAST WESTERN EMPEROR', 10, { px: 46, col: R })] },
   { els: [w('rome', 2, { t0: 8 }), st('NO REPLACEMENT', 3, { px: 64 })] },
-  { els: [w('rome', 1, { wx: 'mist', t0: 22 }), { t: 'shade', a: 0.3 }, st('THE WEST ENDS', 7, { px: 70, col: R })] },
+  { els: [w('rome', 1, { t0: 22 }), { t: 'shade', a: 0.3 }, st('THE WEST ENDS', 7, { px: 70, col: R })] },
   { els: [w('constantinople', 0), st('THE EAST CARRIED ON', 6, { px: 58, col: G }), sub('CONSTANTINOPLE', 14, { col: Y })] },
   { els: [w('constantinople', 3), st('~1,000 MORE YEARS', 5, { px: 62, col: Y })] },
   { els: [w('constantinople', 1), st('EPISODE 46', 0, { y: 380, px: 80, col: R }), ttl('THE BYZANTINE EMPIRE', 64, 560)] }

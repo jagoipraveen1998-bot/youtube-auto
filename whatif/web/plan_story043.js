@@ -9,7 +9,7 @@ export const V = [
   { els: [w('silkroad', 1), st('EPISODE 43', 0, { col: R }), ttl('THE SILK ROAD', 84)] },
   { els: [w('silkroad', 1, { t0: 6 }), st('NOT ONE ROAD', 1, { until: 8 }), st('A WEB OF ROUTES', 8, { px: 64, col: Y }), { t: 'mapdots', at: 12, pts: [[180, 640, 'ROME', 0], [400, 720, '', 0.3], [560, 660, 'SAMARKAND', 0.6], [720, 740, 'KASHGAR', 0.9], [900, 680, 'XI’AN', 1.2]] }] },
   { els: [w('silkroad', 3), st('NAMED IN 1877', 5, { px: 70, col: Y })] },
-  { els: [w('china', 1, { wx: 'mist' }), st('138 BC', 1, { px: 90 }), sub('ZHANG QIAN GOES WEST', 11, { px: 52, col: Y })] },
+  { els: [w('china', 1), st('138 BC', 1, { px: 90 }), sub('ZHANG QIAN GOES WEST', 11, { px: 52, col: Y })] },
   { els: [w('silkroad', 2), st('“AMAZING HORSES”', 9, { px: 60, col: Y }), sub('TRADE GROWS', 11, { col: G })] },
   { els: [w('silkroad', 0, { t0: 8 }), st('TAKLAMAKAN DESERT', 4, { px: 60, col: O }), sub('KASHGAR · SAMARKAND', 11, { px: 52 })] },
   { els: [w('silkroad', 2, { wx: 'wind', t0: 8 }), st('TRADER TO TRADER', 9, { px: 60 }), sub('PRICE UP EVERY STEP', 12, { px: 54, col: G })] },

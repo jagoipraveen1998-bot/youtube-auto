@@ -6,7 +6,7 @@ const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
 const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
   { els: [w('maya', 1), st('DEEP IN THE RAINFOREST', 0, { px: 54, col: G }), sub('PYRAMIDS + PLANETS', 10, { col: Y })] },
-  { els: [w('maya', 0, { wx: 'mist' }), st('EPISODE 49', 0, { col: R }), ttl('THE MAYA', 110)] },
+  { els: [w('maya', 0), st('EPISODE 49', 0, { col: R }), ttl('THE MAYA', 110)] },
   { els: [w('maya', 3), st('MEXICO · GUATEMALA · BELIZE', 8, { px: 44, col: Y })] },
   { els: [w('maya', 1, { t0: 8 }), st('CLASSIC PERIOD', 4, { px: 68 }), sub('AD 250–900', 9, { px: 70, col: Y })] },
   { els: [w('maya', 0, { t0: 6 }), st('TIKAL · PALENQUE', 2, { px: 64, col: Y })] },
@@ -16,7 +16,7 @@ export const V = [
   { els: [w('stars', 0), st('THEIR OWN ZERO', 4, { px: 68, col: Y }), sub('DRAWN AS A SHELL', 7), { t: 'text', s: '0', at: 6, y: 780, px: 420, col: '#ffffff' }] },
   { els: [w('stars', 0, { t0: 6 }), st('SUN · MOON · VENUS', 4, { px: 62, col: B })] },
   { els: [w('maya', 3, { t0: 8 }), st('THE LONG COUNT', 7, { px: 68, col: Y })] },
-  { els: [w('maya', 0, { wx: 'mist', t0: 12 }), st('KINGS + RIVAL CITIES', 4, { px: 56, col: O })] },
+  { els: [w('maya', 0, { t0: 12 }), st('KINGS + RIVAL CITIES', 4, { px: 56, col: O })] },
   { els: [w('maya', 1, { t0: 20 }), { t: 'shade', a: 0.3 }, st('AD 800–900', 1, { px: 74 }), sub('CITIES ABANDONED', 9, { col: R })] },
   { els: [w('jungle', 0), st('DROUGHT', 3, { px: 70, until: 4, col: O }), st('WARS', 4, { px: 80, until: 6, col: R }), st('OVERUSED LAND', 6, { px: 66, col: O })] },
   { els: [w('maya', 3, { t0: 16 }), st('THEY DIDN’T DISAPPEAR', 3, { px: 54, col: G }), sub('CHICHEN ITZA', 8, { col: Y })] },

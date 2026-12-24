@@ -3,7 +3,7 @@ const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
 export const V = [
   { els: [w('forge', 0), st('RARE TIN', 1, { until: 5, col: '#ff9f43' }), st('IRON: EVERYWHERE', 6, { px: 62, col: '#ffc43d' })] },
   { els: [w('forge', 2), st('EPISODE 30', 0, { col: '#ff3b3b' }), { t: 'text', s: 'THE IRON AGE', y: 520, px: 84, col: '#ffc43d' }] },
-  { els: [w('sea', 2, { wx: 'mist' }), { t: 'xmark', at: 4, s: 0.9, y: 760 }, st('TIN TRADE BROKEN', 4, { px: 62 })] },
+  { els: [w('sea', 2), { t: 'xmark', at: 4, s: 0.9, y: 760 }, st('TIN TRADE BROKEN', 4, { px: 62 })] },
   { els: [w('stars', 0), st('IRON FROM SPACE', 9, { px: 64, col: '#ffc43d' })] },
   { els: [w('tablet', 6), st("TUTANKHAMUN'S DAGGER", 0, { px: 54, until: 7 }), st('METEORITE IRON', 7, { px: 62, col: '#62c2ff' })] },
   { els: [w('forge', 2, { t0: 4 }), st('~1,200 °C', 13, { px: 90, col: '#ff3b3b' })], red: 0.15 },

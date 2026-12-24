@@ -11,7 +11,7 @@ export const V = [
   { els: [w('wheels', 0), st('SAME AXLE WIDTH', 3, { px: 64, col: '#ffc43d' })] },
   { els: [w('china', 1, { wx: 'wind', t0: 14 }), st('JOINED THE WALLS', 3, { px: 64 }), st('VS STEPPE RAIDERS', 12, { y: 450, px: 56, col: '#ff9f43' })] },
   { els: [w('china', 2, { t0: 12 }), st('AN EARLY GREAT WALL', 1, { px: 58, col: '#ffc43d' }), st('TODAY’S WALL: MING', 12, { y: 450, px: 54 })] },
-  { els: [w('china', 0, { wx: 'mist', t0: 14 }), st('100,000s OF WORKERS', 1, { px: 58, col: '#ff9f43' })] },
+  { els: [w('china', 0, { t0: 14 }), st('100,000s OF WORKERS', 1, { px: 58, col: '#ff9f43' })] },
   { els: [w('shang', 2), st('BOOKS BURNED', 3, { px: 74, col: '#ff3b3b' })], red: 0.2 },
   { els: [w('stars', 0), st('LIVE FOREVER?', 5, { px: 74, col: '#b07ae0' })] },
   { els: [w('terracotta', 1, { t0: 6 }), st('DIED 210 BC', 2, { px: 70 }), st('DYNASTY FELL', 7, { y: 450, px: 64, col: '#ff3b3b' })] },

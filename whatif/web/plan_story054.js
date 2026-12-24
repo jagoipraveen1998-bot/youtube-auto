@@ -13,7 +13,7 @@ export const V = [
   { els: [w('medtown', 1, { wx: 'rain', dark: true, t0: 6 }), st("EMPTY VILLAGES", 4, { px: 86, col: V2 })] },
   { els: [w('stars', 0), st("NOBODY KNEW ABOUT GERMS", 1, { px: 61, col: Y }), sub("BAD AIR? THE STARS?", 7, { px: 64, col: B })] },
   { els: [w('medtown', 3, { dark: true }), st("JEWISH PEOPLE BLAMED", 6, { px: 70, col: O }), sub("THEY WERE INNOCENT", 13, { px: 64, col: Y })] },
-  { els: [w('medtown', 2, { wx: 'mist' }), st("SOMETHING THAT HELPED", 4, { px: 67, col: G })] },
+  { els: [w('medtown', 2), st("SOMETHING THAT HELPED", 4, { px: 67, col: G })] },
   { els: [w('constantinople', 0), st("WAIT 30 DAYS", 12, { px: 86, col: Y })] },
   { els: [w('sea', 2), st("40 DAYS = QUARANTA", 3, { px: 78, col: Y }), sub("“QUARANTINE”", 13, { px: 64, col: G })] },
   { els: [w('medtown', 0), st("FEWER WORKERS", 6, { px: 86, col: O }), sub("BETTER PAY", 16, { px: 64, col: G })] },

@@ -13,8 +13,14 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: |
+          set +e
           pip install -q numpy scipy pillow playwright; nproc; lscpu | grep -i "model name\|flags" | cut -c1-900; free -g | head -2; google-chrome --version
           sed 's/^frames = tmp.*/import shutil as s; s.copytree(web, "\/tmp\/w6"); sys.exit()/' tools/whatif_render.py > tools/_x.py; python tools/_x.py whatif/story006.json
-          echo ONE; time python tools/story_kit/wtime.py /tmp/w6 400,401,402,403,404
-          echo THREE; time ( for k in 410,413,416 411,414,417 412,415,418; do python tools/story_kit/wtime.py /tmp/w6 $k & done; wait )
-          echo ONE-LATE; time python tools/story_kit/wtime.py /tmp/w6 500,501,502
+          T="python tools/story_kit/wtime.py /tmp/w6"
+          echo A 159 no-accel-2d; CP=/usr/bin/google-chrome XA=--disable-accelerated-2d-canvas $T 400,401,402
+          echo B 159 gl via software raster; CP=/usr/bin/google-chrome XA="--disable-gpu-rasterization --disable-gpu-compositing" $T 400,401,402
+          playwright install chromium > /dev/null 2>&1; ls ~/.cache/ms-playwright
+          echo C playwright; $T 400,401,402
+          npx -y @puppeteer/browsers install chrome@158.0.8127.107 --path /tmp/cft | tail -1; C=$(find /tmp/cft -name chrome -type f | head -1)
+          echo D cft158; CP=$C $T 400,401,402
+          echo D3; time ( for k in 410,413,416 411,414,417 412,415,418; do CP=$C $T $k & done; wait )

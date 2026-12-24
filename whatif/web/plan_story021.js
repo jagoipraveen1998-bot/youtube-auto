@@ -9,7 +9,7 @@ export const V = [
   { els: [w('globe', 0, { lon: 44, lat: 33, R: 36 }), st("TIGRIS + EUPHRATES", 4, { px: 78, col: B }), sub("MESOPOTAMIA", 10, { px: 64, col: Y })] },
   { els: [w('sumer', 2), st("HARDLY ANY RAIN", 1, { px: 86, col: O }), sub("BUT YEARLY FLOODS", 8, { px: 64, col: B })] },
   { els: [w('sumer', 4), st("CANALS", 3, { px: 86, col: B }), sub("DRY LAND TURNS GREEN", 16, { px: 64, col: G })] },
-  { els: [w('sumer', 2, { wx: 'mist', t0: 5 }), st("VILLAGE > TOWN > CITY", 3, { px: 67, col: Y })] },
+  { els: [w('sumer', 2, { t0: 5 }), st("VILLAGE > TOWN > CITY", 3, { px: 67, col: Y })] },
   { els: [w('sumer', 5), st("THE SUMERIANS", 8, { px: 86, col: Y })] },
   { els: [w('sumer', 0, { t0: 4 }), st("URUK", 3, { px: 86, col: Y }), sub("TENS OF THOUSANDS", 7, { px: 64, col: O })] },
   { els: [w('sumer', 1, { t0: 4 }), st("THE FIRST TRUE CITY", 4, { px: 74, col: Y })] },

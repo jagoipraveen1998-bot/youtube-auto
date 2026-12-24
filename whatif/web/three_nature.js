@@ -84,11 +84,11 @@ export function ground(mesh) { mesh.userData.ground = 1; return mesh; }
 export const groundGLSL = {
   pars: `uniform sampler2D uN; uniform vec4 uWx; uniform float uWy; varying vec3 vWp; float gH, gWet;`,
   col: `{ vec3 gw = normalize(inverseTransformDirection(normalize(vNormal), viewMatrix)); if (gw.y < 0.0) gw = -gw; vec2 p = vWp.xz; float ds = length(vViewPosition), n1 = 1.0 / (1.0 + ds * 0.03), n2 = 1.0 / (1.0 + ds * 0.1);
-      vec4 a = texture2D(uN, p * 0.0085), b = texture2D(uN, p * 0.043 + 0.31), c = texture2D(uN, p * 0.19 + 0.7), d = texture2D(uN, p * 0.71); vec3 bc = diffuseColor.rgb; float lum = dot(bc, vec3(0.3, 0.6, 0.1));
-      float dry = smoothstep(0.36, 0.64, a.r * 0.55 + b.r * 0.45); bc = mix(bc * vec3(0.74, 0.84, 0.68), bc * vec3(1.16, 1.06, 0.86), dry); bc *= 0.72 + 0.56 * b.r; bc *= 1.0 + (c.r - 0.5) * 0.7 * n1 + (d.a - 0.5) * 0.6 * n2;
+      vec4 a = texture2D(uN, p * 0.0085), b = texture2D(uN, p * 0.043 + 0.31), c = texture2D(uN, p * 0.19 + 0.7), d = texture2D(uN, p * 0.71), e = texture2D(uN, p * 3.1 + 0.13), f = texture2D(uN, p * 9.7 + 0.5); float n3 = 1.0 / (1.0 + ds * 0.35); vec3 bc = diffuseColor.rgb; float lum = dot(bc, vec3(0.3, 0.6, 0.1));
+      float dry = smoothstep(0.36, 0.64, a.r * 0.55 + b.r * 0.45); bc = mix(bc * vec3(0.74, 0.84, 0.68), bc * vec3(1.16, 1.06, 0.86), dry); bc *= 0.72 + 0.56 * b.r; bc *= 1.0 + (c.r - 0.5) * 0.7 * n1 + (d.a - 0.5) * 0.45 * n2 + (e.r - 0.5) * 0.5 * n2 + (f.a - 0.5) * 0.6 * n3;
       float sl = 1.0 - gw.y; float rk = smoothstep(0.13, 0.3, sl + (b.r - 0.5) * 0.16 + (c.r - 0.5) * 0.08); float st = texture2D(uN, vec2((p.x + p.y) * 0.02, vWp.y * 0.13 + a.r * 0.6)).r, cr = texture2D(uN, vec2((p.x - p.y) * 0.07, vWp.y * 0.09)).b; vec3 rc = mix(vec3(lum), bc, 0.35) * vec3(0.98, 0.94, 0.88) * (0.5 + 0.75 * st) * (0.72 + 0.5 * cr); bc = mix(bc, rc, rk);
       float pb = (1.0 - smoothstep(0.05, 0.2, c.g + (d.r - 0.5) * 0.22 + (b.r - 0.5) * 0.5)) * smoothstep(0.42, 0.62, b.b + (a.r - 0.5) * 0.6) * n1; bc = mix(bc, vec3(lum) * vec3(1.18, 1.12, 1.02) * (0.7 + 0.6 * d.r), pb * 0.75 * (1.0 - rk));
-      gH = (c.r * 0.9 + d.a * 0.35 * n2 + pb * 0.6 + rk * (st * 1.4 + cr * 0.9)) * (0.35 + 0.65 * n1);
+      gH = (c.r * 0.7 + d.r * 0.2 * n2 + e.r * 0.09 * n2 + f.r * 0.035 * n3 + pb * 0.6 + rk * (st * 1.4 + cr * 0.9)) * (0.35 + 0.65 * n1);
       gWet = max(smoothstep(0.42, 0.02, vWp.y - uWy + (b.r - 0.5) * 0.3), uWx.x * (0.45 + 0.55 * smoothstep(0.62, 0.42, b.r))); bc *= 1.0 - 0.45 * gWet; bc = mix(bc, vec3(0.86, 0.9, 0.95), uWx.y * smoothstep(0.35, 0.6, gw.y - 0.35 + (c.r - 0.5) * 0.5)); diffuseColor.rgb = bc; }`,
 };
 export function mountains(scene, r, nz, col, rad = 380, n = 26, h = 60) { // a real range: ridges, valleys, snow line, haze

@@ -14,7 +14,7 @@ function rng(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 10139
 function renderer() {
   if (R) return R;
   const cv = document.createElement('canvas'); cv.width = RW; cv.height = RH;
-  R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, preserveDrawingBuffer: true });
+  R = new THREE.WebGLRenderer({ canvas: cv, antialias: false, preserveDrawingBuffer: true });
   R.setPixelRatio(1); R.setSize(RW, RH, false);
   R.outputColorSpace = THREE.SRGBColorSpace;
   R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.05;
@@ -206,7 +206,7 @@ function trees(scene, r, n, area, hfn, kind, skip) {
     for (let j = 0; j < nl; j++) { const s = kind === 'palm' ? 4.2 : kind === 'olive' ? 1.8 + r() : 2.4 + r() * 2;
       _M.compose(_P.set(x + (kind === 'palm' ? 0 : (r() - 0.5) * 2), y + h + (kind === 'palm' ? 0 : r()), z + (kind === 'palm' ? 0 : (r() - 0.5) * 2)), _Q.setFromEuler(_E.set(kind === 'palm' ? Math.PI : 0, r() * 6, 0)), _S.set(s, kind === 'palm' ? s * 0.5 : s * 0.8, s)); lv.setMatrixAt(b, _M);
       lv.setColorAt(b++, C.setHSL(kind === 'olive' ? 0.2 : 0.26 + r() * 0.05, kind === 'olive' ? 0.25 : 0.5, kind === 'olive' ? 0.32 + r() * 0.08 : 0.2 + r() * 0.1)); } }
-  tr.count = a; lv.count = b; tr.castShadow = lv.castShadow = true; scene.add(tr, lv);
+  tr.count = a; lv.count = b; tr.userData.sort = lv.userData.sort = 1; tr.castShadow = lv.castShadow = true; scene.add(tr, lv);
 }
 function ship(sailCol = '#efe4cc', stripe = '#b8402c') {
   const g = new THREE.Group();
@@ -1093,6 +1093,26 @@ function crowd(scene, r, n, robes, area, hfn, o = {}) { return FM.crowd(...argum
 
 MAKERS.zoo = () => { const W = place({ seed: 5, sun: [-0.6, 0.4, 0.6], sky: ['#3f84cc', '#ffdcac', '#9a9460'], sunCol: '#ffe0b0', fog: ['#eeddb4', 0.003], sunPower: 3, span: 30, hemi: ['#d8e6ff', '#98885a', 0.85] }); const { scene, cam } = W, hfn = () => 0; terrain(scene, 300, 60, hfn, () => [0.45, 0.45, 0.2]); const A = [[elephant(), 0, 6.5, 2.6], [horse('#7a4a28', { robe: '#2a5aa0', hat: '#c0c4c8', helm: 1, lance: 1, flag: '#a83a2c' }), 20, 3.6, 1.7], [camel(), 40, 5.5, 2.3], [giraffe(), 60, 9, 4.4], [person('#a83a2c'), 80, 1.5, 1.2], [horse('#c8a070'), 100, 3.2, 1.4], [person('#2f6a8a', null, { skin: '#d4a484' }), 120, 0.7, 1.6]]; A.forEach(([o, x]) => { o.position.x = x; scene.add(o); }); trees(scene, rng(4), 20, [-60, 180, -60, -20], hfn, 'x'); return { scene, cam, ticks: [], move(t, e) { const [o, x, d, y] = A[e.cam]; if (o.userData.walk) o.userData.walk(t); if (o.userData.run) o.userData.run(t, e.g ?? 0); if (o.userData.tick) o.userData.tick(t); const a = e.a ?? 0.6; cam.position.set(x + Math.sin(a) * d * 1.5, y * 1.15, Math.cos(a) * d * 1.5); cam.lookAt(x, y, 0); } }; };
 
+// edge smoothing as one light pass over the finished picture (FXAA-style), much cheaper than multisampling
+let _fx = null;
+function smooth(R) {
+  if (!_fx) { const tx = new THREE.FramebufferTexture(RW, RH); tx.minFilter = tx.magFilter = THREE.LinearFilter; const m = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, toneMapped: false, uniforms: { T: { value: tx }, px: { value: new THREE.Vector2(1 / RW, 1 / RH) } }, vertexShader: 'varying vec2 v; void main(){ v = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }', fragmentShader: `varying vec2 v; uniform sampler2D T; uniform vec2 px; float L(vec3 c){ return dot(c, vec3(0.299, 0.587, 0.114)); }
+    void main(){ vec3 m = texture2D(T, v).rgb; float a = L(m), nw = L(texture2D(T, v + px * vec2(-1.0, 1.0)).rgb), ne = L(texture2D(T, v + px).rgb), sw = L(texture2D(T, v - px).rgb), se = L(texture2D(T, v + px * vec2(1.0, -1.0)).rgb); float lo = min(a, min(min(nw, ne), min(sw, se))), hi = max(a, max(max(nw, ne), max(sw, se)));
+      if (hi - lo < max(0.03, hi * 0.09)) { gl_FragColor = vec4(m, 1.0); return; }
+      vec2 d = vec2((nw + ne) - (sw + se), (nw + sw) - (ne + se)); float r = max((nw + ne + sw + se) * 0.03125, 0.0078), k = 1.0 / (min(abs(d.x), abs(d.y)) + r); d = clamp(d * k, -8.0, 8.0) * px;
+      vec3 A = 0.5 * (texture2D(T, v + d * (1.0 / 3.0 - 0.5)).rgb + texture2D(T, v + d * (2.0 / 3.0 - 0.5)).rgb), B = A * 0.5 + 0.25 * (texture2D(T, v - d * 0.5).rgb + texture2D(T, v + d * 0.5).rgb); float b = L(B); gl_FragColor = vec4(b < lo || b > hi ? A : B, 1.0); }` }); const sc = new THREE.Scene(), q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m); q.frustumCulled = false; sc.add(q); _fx = { tx, sc, cam: new THREE.Camera() }; }
+  R.copyFramebufferToTexture(new THREE.Vector2(0, 0), _fx.tx); const c = R.autoClear, i = R.info.autoReset; R.autoClear = false; R.render(_fx.sc, _fx.cam); R.autoClear = c;
+}
+// draw plants nearest first (hidden leaves behind them are then skipped cheaply) and leave out those far outside the view
+const _cd = new THREE.Vector3();
+function tidy(w) {
+  const c = w.cam; if (!c) return; c.updateMatrixWorld(); c.getWorldDirection(_cd); const p = c.position, L = w.tidy ||= (() => { const q = []; w.scene.traverse((o) => { if (o.userData.ground) o.renderOrder = 5; if (o.isInstancedMesh && o.userData.sort && o.count > 6) { const n = o.count; o.geometry.computeBoundingSphere(); const b = o.geometry.boundingSphere; o.frustumCulled = false; q.push({ o, n, M: Float32Array.from(o.instanceMatrix.array.subarray(0, n * 16)), C: o.instanceColor ? Float32Array.from(o.instanceColor.array.subarray(0, n * 3)) : null, R: b.radius + b.center.length() }); } }); return q; })();
+  const l = w.tidyAt; if (l && Math.hypot(l[0] - p.x, l[1] - p.y, l[2] - p.z) < 1 && l[3] * _cd.x + l[4] * _cd.y + l[5] * _cd.z > 0.9994) return; w.tidyAt = [p.x, p.y, p.z, _cd.x, _cd.y, _cd.z];
+  const hf = Math.atan(Math.tan(c.fov * Math.PI / 360) * Math.hypot(1, c.aspect)) + 0.06, ch = Math.cos(hf), sh = Math.sin(hf);
+  L.forEach(({ o, n, M, C, R }) => { const K = []; for (let i = 0; i < n; i++) { const k = i * 16, x = M[k + 12] - p.x, y = M[k + 13] - p.y, z = M[k + 14] - p.z, d = Math.hypot(x, y, z), r = R * Math.max(Math.hypot(M[k], M[k + 1], M[k + 2]), Math.hypot(M[k + 4], M[k + 5], M[k + 6])); const a = x * _cd.x + y * _cd.y + z * _cd.z, s2 = Math.sqrt(Math.max(0, d * d - a * a)); if (d > 70 + r && s2 * ch - a * sh > r + 4) continue; if (d > 1 + r && a < -r - 45) continue; K.push([d - r * 0.3, i]); } K.sort((a, b) => a[0] - b[0]);
+    const A = o.instanceMatrix.array, B = C && o.instanceColor.array; K.forEach(([, i], j) => { A.set(M.subarray(i * 16, i * 16 + 16), j * 16); if (B) B.set(C.subarray(i * 3, i * 3 + 3), j * 3); }); o.count = K.length; o.instanceMatrix.needsUpdate = true; if (B) o.instanceColor.needsUpdate = true; });
+}
+
 export function drawWorld(ctx, name, t, e = {}) {
   const w = worlds[name] || (worlds[name] = MAKERS[name]());
   if (!w.ready) { w.ready = 1; let sky = null; w.scene.traverse((o) => { if (o.material && o.material.uniforms && o.material.uniforms.cl) sky = o; }); w.sky = sky;
@@ -1100,6 +1120,8 @@ export function drawWorld(ctx, name, t, e = {}) {
   if (w.sky) w.sky.material.uniforms.ct.value = t;
   w.ticks.forEach((fn) => fn && fn(t));
   w.move(t, e);
+  tidy(w);
   drawNature(renderer(), w, t, e, RW, RH);
+  smooth(renderer());
   ctx.imageSmoothingQuality = 'high'; ctx.drawImage(R.domElement, 0, 0, 1080, 1920);
 }

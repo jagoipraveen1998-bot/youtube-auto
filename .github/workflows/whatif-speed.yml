@@ -1,0 +1,20 @@
+name: What-if speed test (never uploads)
+on:
+  push:
+    branches: [whatif-shorts]
+    paths: ["whatif/speed/*.txt"]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: { filter: "blob:none", sparse-checkout-cone-mode: false, sparse-checkout: "/*\n!/whatif/out/*.mp4\n!/data\n!/previews\n!/channel" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q numpy scipy pillow playwright; nproc; lscpu | grep -i "model name\|flags" | cut -c1-900; free -g | head -2; google-chrome --version
+          sed 's/^frames = tmp.*/import shutil as s; s.copytree(web, "\/tmp\/w6"); sys.exit()/' tools/whatif_render.py > tools/_x.py; python tools/_x.py whatif/story006.json
+          echo ONE; time python tools/story_kit/wtime.py /tmp/w6 400,401,402,403,404
+          echo THREE; time ( for k in 410,413,416 411,414,417 412,415,418; do python tools/story_kit/wtime.py /tmp/w6 $k & done; wait )
+          echo ONE-LATE; time python tools/story_kit/wtime.py /tmp/w6 500,501,502

@@ -14,7 +14,7 @@ export const V = [
   { els: [w('iceage', 11, { sap: 1 }), st("THEY SPREAD FAST", 2, { px: 86, col: Y })] },
   { els: [w('raft', 0, { wx: 'mist' }), st("AUSTRALIA", 10, { px: 86, col: Y }), sub("ACROSS OPEN SEA", 14, { px: 64, col: B })] },
   { els: [w('iceage', 12, { meet: 1 }), st("MET NEANDERTHALS", 7, { px: 86, col: Y }), sub("+ DENISOVANS", 16, { px: 64, col: O })] },
-  { els: [w('raft', 0, { wx: 'wind', t0: 5 }), st("DENISOVAN DNA LIVES ON", 8, { px: 64, col: G })] },
+  { els: [w('raft', 0, { t0: 5 }), st("DENISOVAN DNA LIVES ON", 8, { px: 64, col: G })] },
   { els: [w('cave', 1, { sap: 1, k: 2 }), st("WHY SO SUCCESSFUL?", 5, { px: 78, col: O })] },
   { els: [w('cave', 0, { sap: 1, t0: 4 }), st("LANGUAGE + BIG NETWORKS", 4, { px: 61, col: Y }), sub("SHARE · TRADE · LEARN", 11, { px: 64, col: G })] },
   { els: [w('iceage', 11, { sap: 1, t0: 3, snow: 1 }), st("CLOTHES · NEEDLES · TOOLS", 3, { px: 56, col: Y })] },

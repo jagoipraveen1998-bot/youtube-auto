@@ -14,11 +14,11 @@ export const V = [
   { els: [w('fireworks', 0, { t0: 9 }), st("BOMBS · ROCKETS · GUNS", 6, { px: 64, col: R })] },
   { els: [w('silkroad', 1), st("SPREADS WEST", 3, { px: 86, col: Y }), sub("TRADE + MONGOL WARS", 8, { px: 64, col: O })] },
   { els: [w('siege', 1, { t0: 6 }), st("CANNONS IN EUROPE", 4, { px: 82, col: R })] },
-  { els: [w('siege', 0), st("WALLS CAN BE BROKEN", 3, { px: 74, col: R }), sub("SAFE NO MORE", 10, { px: 64, col: O })] },
+  { els: [w('siege', 0, { wx: 'mist' }), st("WALLS CAN BE BROKEN", 3, { px: 74, col: R }), sub("SAFE NO MORE", 10, { px: 64, col: O })] },
   { els: [w('castle', 2), st("GUNS REPLACE BOWS", 2, { px: 82, col: Y }), sub("ARMOR NOT ENOUGH", 9, { px: 64, col: O })] },
-  { els: [w('siege', 2), st("KINGS GROW STRONGER", 5, { px: 74, col: Y })] },
+  { els: [w('siege', 2, { wx: 'rain' }), st("KINGS GROW STRONGER", 5, { px: 74, col: Y })] },
   { els: [w('siege', 0, { t0: 6 }), st("PANIPAT, 1526", 10, { px: 86, col: Y }), sub("BABUR'S CANNONS", 2, { px: 64, col: R })] },
-  { els: [w('alps', 0, { plain: true }), st("TUNNELS · MINES · ROADS", 8, { px: 61, col: G })] },
+  { els: [w('alps', 0, { wx: 'snow', plain: true }), st("TUNNELS · MINES · ROADS", 8, { px: 61, col: G })] },
   { els: [w('press', 0), st("FASTER THAN BULLETS", 13, { px: 74, col: Y })] },
   { els: [w('press', 1), st('EPISODE 61', 0, { y: 380, px: 80, col: R }), ttl("THE PRINTING PRESS", 78, 560)] }
 ];

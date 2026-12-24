@@ -8,7 +8,7 @@ export const V = [
   { els: [w('florence', 1), st('EPISODE 62', 0, { col: R }), ttl("THE RENAISSANCE", 93)] },
   { els: [w('florence', 2), st("RENAISSANCE = REBIRTH", 2, { px: 67, col: Y }), sub("IT BEGAN IN ITALY", 6, { px: 64, col: G })] },
   { els: [w('florence', 0, { t0: 8 }), st("FLORENCE + VENICE", 2, { px: 82, col: Y }), sub("TRADE + BANKING", 9, { px: 64, col: O })] },
-  { els: [w('florence', 2, { t0: 7 }), st("THE MEDICI", 4, { px: 86, col: Y }), sub("PAID THE ARTISTS", 5, { px: 64, col: G })] },
+  { els: [w('florence', 2, { wx: 'mist', t0: 7 }), st("THE MEDICI", 4, { px: 86, col: Y }), sub("PAID THE ARTISTS", 5, { px: 64, col: G })] },
   { els: [w('athens', 0), st("GREECE + ROME", 8, { px: 86, col: Y }), sub("REDISCOVERED", 1, { px: 64, col: G })] },
   { els: [w('florence', 1, { t0: 7 }), st("BRUNELLESCHI'S DOME", 2, { px: 74, col: Y }), sub("NO NORMAL WOODEN FRAME", 10, { px: 64, col: O })] },
   { els: [w('florence', 3), st("PERSPECTIVE", 2, { px: 86, col: Y }), sub("FLAT LOOKS DEEP", 10, { px: 64, col: B })] },
@@ -18,7 +18,7 @@ export const V = [
   { els: [w('stars', 0), st("COPERNICUS, 1543", 3, { px: 86, col: Y }), sub("EARTH GOES AROUND THE SUN", 9, { px: 56, col: B })] },
   { els: [w('library', 1), st("VESALIUS, 1543", 3, { px: 86, col: Y }), sub("MAPPING THE BODY", 9, { px: 64, col: G })] },
   { els: [w('press', 0), st("IDEAS SPREAD NORTH", 3, { px: 78, col: Y }), sub("THANKS TO PRINTING", 9, { px: 64, col: G })] },
-  { els: [w('castle', 3), st("MOST WERE STILL FARMERS", 2, { px: 61, col: O })] },
+  { els: [w('castle', 3, { wx: 'rain' }), st("MOST WERE STILL FARMERS", 2, { px: 61, col: O })] },
   { els: [w('caribbean', 0), st("BOLDER SAILORS", 4, { px: 86, col: B }), sub("A FAMOUS MISTAKE", 16, { px: 64, col: R })] },
   { els: [w('caribbean', 1), st('EPISODE 63', 0, { y: 380, px: 80, col: R }), ttl("COLUMBUS", 100, 560)] }
 ];

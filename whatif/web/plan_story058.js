@@ -12,13 +12,13 @@ export const V = [
   { els: [w('junks', 2, { t0: 8 }), st("1405", 6, { px: 86, col: Y }), sub("~27,000 MEN", 11, { px: 64, col: R })] },
   { els: [w('junks', 1, { t0: 7 }), st("TREASURE SHIPS", 5, { px: 86, col: Y }), sub("SIZE STILL DEBATED", 19, { px: 64, col: O })] },
   { els: [w('junks', 3), st("SILK · PORCELAIN · GOLD", 2, { px: 61, col: Y }), sub("GIFTS + TRADE", 8, { px: 64, col: G })] },
-  { els: [w('junks', 0, { t0: 8 }), st("7 VOYAGES", 5, { px: 86, col: Y }), sub("ALL THE WAY TO AFRICA", 13, { px: 64, col: G })] },
+  { els: [w('junks', 0, { wx: 'wind', t0: 8 }), st("7 VOYAGES", 5, { px: 86, col: Y }), sub("ALL THE WAY TO AFRICA", 13, { px: 64, col: G })] },
   { els: [w('junks', 3, { t0: 7 }), st("CALICUT, INDIA", 1, { px: 86, col: Y }), sub("THE SPICE PORT", 9, { px: 64, col: O })] },
   { els: [w('junks', 4), st("A GIRAFFE IN CHINA!", 4, { px: 74, col: Y }), sub("“IT'S A QILIN!”", 16, { px: 64, col: G })] },
-  { els: [w('junks', 2, { t0: 15 }), st("TRADE + PRESTIGE", 6, { px: 86, col: Y }), sub("BUT ALSO SOLDIERS", 12, { px: 64, col: R })] },
+  { els: [w('junks', 2, { wx: 'storm', t0: 15 }), st("TRADE + PRESTIGE", 6, { px: 86, col: Y }), sub("BUT ALSO SOLDIERS", 12, { px: 64, col: R })] },
   { els: [w('junks', 1, { t0: 14 }), st("1433: THE LAST VOYAGE", 1, { px: 67, col: R })] },
-  { els: [w('china', 1), st("CHINA STOPPED", 2, { px: 86, col: R }), sub("COSTS + BORDER THREATS", 6, { px: 64, col: O })] },
-  { els: [w('junks', 3, { t0: 14 }), st("LEFT TO ROT", 6, { px: 86, col: O }), sub("RECORDS LOST", 11, { px: 64, col: R })] },
+  { els: [w('china', 1, { wx: 'mist' }), st("CHINA STOPPED", 2, { px: 86, col: R }), sub("COSTS + BORDER THREATS", 6, { px: 64, col: O })] },
+  { els: [w('junks', 3, { wx: 'rain', t0: 14 }), st("LEFT TO ROT", 6, { px: 86, col: O }), sub("RECORDS LOST", 11, { px: 64, col: R })] },
   { els: [w('mali', 2), st("REAL WEALTH", 11, { px: 86, col: Y })] },
   { els: [w('mali', 0), st('EPISODE 59', 0, { y: 380, px: 80, col: R }), ttl("MANSA MUSA", 100, 560)] }
 ];

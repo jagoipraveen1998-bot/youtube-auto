@@ -1083,7 +1083,7 @@ function roughen(scene) {
           gH = (b * 0.55 + c * 0.45 * far) * far; diffuseColor.rgb *= 1.0 + ${amt.toFixed(2)} * ((a - 0.5) * 0.34 + (b - 0.5) * 0.34 * (0.4 + 0.6 * far) + (c - 0.5) * 0.3 * far); ${far ? '' : `diffuseColor.rgb *= 1.0 - 0.28 * uWx.x; diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.86, 0.9, 0.95), uWx.y * smoothstep(0.45, 0.8, inverseTransformDirection(vNg(), viewMatrix).y + (b - 0.5) * 0.5));`} }`)
         .replace('#include <roughnessmap_fragment>', gd ? 'float roughnessFactor = mix(roughness, mix(0.72, 0.34, uWx.x), gWet * 0.85);' : '#include <roughnessmap_fragment>\n roughnessFactor = mix(roughnessFactor, min(roughnessFactor, 0.42), uWx.x);')
         .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
-        { vec3 sx = dFdx(-vViewPosition), sy = dFdy(-vViewPosition); vec3 r1 = cross(sy, normal), r2 = cross(normal, sx); float dt = dot(sx, r1); float k = ${((gd ? 0.16 : 0.1) * amt / sc).toFixed(3)}; vec3 gr = sign(dt) * (dFdx(gH) * k * r1 + dFdy(gH) * k * r2); normal = normalize(abs(dt) * normal - gr); }`)
+        { vec3 sx = dFdx(-vViewPosition), sy = dFdy(-vViewPosition); vec3 r1 = cross(sy, normal), r2 = cross(normal, sx); float dt = dot(sx, r1); float k = ${((gd ? 0.11 : 0.1) * amt / sc).toFixed(3)}; vec3 gr = sign(dt) * (dFdx(gH) * k * r1 + dFdy(gH) * k * r2); normal = normalize(abs(dt) * normal - gr); }`)
         .replace('#include <fog_fragment>', `
         #ifdef USE_FOG
         { vec3 vd = normalize(vFw - cameraPosition); float sg = pow(max(dot(vd, normalize(uSd)), 0.0), 5.0); vec3 fc = fogColor * (1.0 + 0.12 * sg) + uSc * sg * 0.16;

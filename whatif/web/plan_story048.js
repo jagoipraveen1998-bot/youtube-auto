@@ -19,7 +19,7 @@ export const V = [
   { els: [w('baghdad', 2), st('HOSPITALS', 2, { px: 78, col: G }), sub('IBN SINA’S CANON', 4, { col: Y })] },
   { els: [w('library', 1, { t0: 5 }), st('THE ASTROLABE', 7, { px: 70, col: Y })] },
   { els: [w('baghdad', 3), st('SIDE BY SIDE', 7, { px: 76, col: G })] },
-  { els: [w('baghdad', 1, { t0: 14 }), { t: 'shade', a: 0.35 }, st('1258', 1, { px: 110, col: R }), sub('BUT THE KNOWLEDGE SPREAD', 7, { px: 48, col: G })], red: 0.12 },
+  { els: [w('baghdad', 1, { wx: 'wind', t0: 14 }), { t: 'shade', a: 0.35 }, st('1258', 1, { px: 110, col: R }), sub('BUT THE KNOWLEDGE SPREAD', 7, { px: 48, col: G })], red: 0.12 },
   { els: [w('stars', 0), st('ACROSS THE OCEAN…', 1, { px: 60, col: B })] },
   { els: [w('maya', 0), st('EPISODE 49', 0, { y: 380, px: 80, col: R }), ttl('THE MAYA', 100, 560)] }
 ];

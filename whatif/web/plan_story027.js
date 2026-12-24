@@ -8,7 +8,7 @@ export const V = [
   { els: [w('shang', 4), st('EPISODE 27', 0, { col: R }), ttl("EARLY CHINA", 104)] },
   { els: [w('globe', 0, { lon: 112, lat: 33, R: 38 }), st("YELLOW RIVER", 8, { px: 86, col: Y }), sub("YANGTZE", 15, { px: 64, col: B })] },
   { els: [w('farm', 4), st("MILLET IN THE NORTH", 3, { px: 74, col: Y }), sub("RICE IN THE SOUTH", 8, { px: 64, col: G })] },
-  { els: [w('shang', 5), st("THE SHANG DYNASTY", 9, { px: 82, col: Y })] },
+  { els: [w('shang', 5, { wx: 'mist' }), st("THE SHANG DYNASTY", 9, { px: 82, col: Y })] },
   { els: [w('shang', 4, { t0: 4 }), st("RULERS · GENERALS · PRIESTS", 4, { px: 52, col: Y })] },
   { els: [w('shang', 2), st("GOOD HARVEST?", 10, { px: 86, col: G }), sub("WIN THE BATTLE?", 15, { px: 64, col: R })] },
   { els: [w('shang', 0, { crack: 1, t0: 0.4 }), st("TURTLE SHELL + HOT METAL", 5, { px: 58, col: Y }), sub("CRACK!", 18, { px: 64, col: R })] },
@@ -17,7 +17,7 @@ export const V = [
   { els: [w('shang', 2, { t0: 5 }), st("3,000+ YEARS OF WRITING", 6, { px: 61, col: Y })] },
   { els: [w('shang', 1), st("MASTERS OF BRONZE", 5, { px: 82, col: O }), sub("ANIMAL FACES", 15, { px: 64, col: Y })] },
   { els: [w('shang', 3), st("SILK", 3, { px: 86, col: Y }), sub("A GUARDED SECRET", 21, { px: 64, col: R })] },
-  { els: [w('shang', 5, { t0: 4 }), st("THE ZHOU TAKE OVER", 8, { px: 78, col: R })] },
+  { els: [w('shang', 5, { wx: 'rain', t0: 4 }), st("THE ZHOU TAKE OVER", 8, { px: 78, col: R })] },
   { els: [w('shang', 4, { t0: 8 }), st("CHOSEN BY HEAVEN", 3, { px: 86, col: Y }), sub("USED FOR 3,000 YEARS", 18, { px: 64, col: O })] },
   { els: [w('collapse', 4), st("ABOUT TO COLLAPSE", 14, { px: 82, col: R })] },
   { els: [w('collapse', 0), st('EPISODE 28', 0, { y: 380, px: 80, col: R }), ttl("THE BRONZE AGE COLLAPSE", 61, 560)] }

@@ -4,7 +4,7 @@ const Y = '#ffc43d', G = '#3ddc84', R = '#ff3b3b', O = '#ff9f43', B = '#62c2ff',
 const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
 const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
-  { els: [w('savanna', 6), st("1974 · ETHIOPIA", 1, { px: 86, col: Y }), sub("A BONE STICKS OUT", 7, { px: 64, col: O })] },
+  { els: [w('savanna', 6, { wx: 'wind' }), st("1974 · ETHIOPIA", 1, { px: 86, col: Y }), sub("A BONE STICKS OUT", 7, { px: 64, col: O })] },
   { els: [w('savanna', 7), st("A FAMOUS SKELETON", 9, { px: 82, col: Y })] },
   { els: [w('savanna', 3, { who: 'luc' }), st('EPISODE 9', 0, { col: R }), ttl("LUCY", 104)] },
   { els: [w('savanna', 6, { t0: 3 }), st("DONALD JOHANSON", 3, { px: 86, col: Y }), sub("HUNDREDS OF PIECES", 12, { px: 64, col: O })] },

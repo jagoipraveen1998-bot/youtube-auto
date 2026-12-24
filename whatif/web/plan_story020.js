@@ -14,7 +14,7 @@ export const V = [
   { els: [w('catal', 2), st("BURIED UNDER THE FLOOR", 1, { px: 64, col: O })] },
   { els: [w('farm', 1), st("WHEAT + BARLEY", 2, { px: 86, col: Y }), sub("SHEEP + GOATS", 6, { px: 64, col: G })] },
   { els: [w('savanna', 12, { t0: 1 }), st("OBSIDIAN", 4, { px: 86, col: Y }), sub("VOLCANIC GLASS", 7, { px: 64, col: O })] },
-  { els: [w('catal', 1, { t0: 3 }), st("CROWDING · RUBBISH", 5, { px: 78, col: O }), sub("DISEASE", 8, { px: 64, col: R })] },
+  { els: [w('catal', 1, { wx: 'rain', t0: 3 }), st("CROWDING · RUBBISH", 5, { px: 78, col: O }), sub("DISEASE", 8, { px: 64, col: R })] },
   { els: [w('catal', 0, { t0: 7 }), st("BIGGER TOWN, MORE ILLNESS", 11, { px: 56, col: R })] },
   { els: [w('catal', 1, { t0: 6 }), st("SPECIALISTS · TRADE", 6, { px: 74, col: Y }), sub("SHARED BELIEFS", 9, { px: 64, col: G })] },
   { els: [w('catal', 3, { t0: 6 }), st("OVER 1,000 YEARS", 7, { px: 86, col: Y })] },

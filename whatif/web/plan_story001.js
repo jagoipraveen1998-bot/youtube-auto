@@ -9,7 +9,7 @@ export const V = [
   { els: [w('globe', 0, { pan: 1, lat: 6 }), st('EPISODE 1', 0, { col: R }), ttl("THE DINOSAURS ARRIVE", 70)] },
   { els: [w('fissure', 0), st("250 MILLION YEARS AGO", 0, { px: 67, col: Y }), sub("THE GREAT DYING", 8, { px: 64, col: R })] },
   { els: [w('globe', 0, { pan: 1, lon: -25, lat: 8, spin: 5, green: 0.35 }), st("ONE SUPERCONTINENT", 8, { px: 78, col: Y }), sub("PANGAEA", 11, { px: 64, col: G })] },
-  { els: [w('trias', 3), st("SCORCHING DESERT", 4, { px: 86, col: O }), sub("TOO HOT · TOO DRY", 6, { px: 64, col: R })] },
+  { els: [w('trias', 3, { wx: 'wind' }), st("SCORCHING DESERT", 4, { px: 86, col: O }), sub("TOO HOT · TOO DRY", 6, { px: 64, col: R })] },
   { els: [w('trias', 4), st("LEGS UNDER THE BODY", 13, { px: 74, col: G }), sub("NOT SPRAWLED OUT", 19, { px: 64, col: O })] },
   { els: [w('trias', 0, { t0: 2 }), st("RUN FAST", 4, { px: 86, col: Y }), sub("BREATHE WHILE RUNNING", 7, { px: 64, col: B })] },
   { els: [w('globe', 0, { pan: 0.92, lon: -14, lat: -30, R: 44, dR: -1, spin: 1 }), st("230 MILLION YEARS AGO", 1, { px: 67, col: Y }), sub("ARGENTINA", 12, { px: 64, col: G })] },

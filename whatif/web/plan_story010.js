@@ -18,7 +18,7 @@ export const V = [
   { els: [w('savanna', 3, { who: 'hab', zoom: 0.35, zy: 0.05 }), st("A BIGGER BRAIN", 3, { px: 86, col: Y })] },
   { els: [w('savanna', 11, { t0: 5 }), st("BETTER TOOLS > BETTER FOOD", 11, { px: 54, col: Y }), sub("BETTER FOOD > BIGGER BRAIN", 19, { px: 54, col: G })] },
   { els: [w('savanna', 11, { pair: 1, t0: 8 }), st("PLAN EACH STRIKE", 10, { px: 86, col: Y }), sub("LEARN BY WATCHING", 14, { px: 64, col: B })] },
-  { els: [w('savanna', 14, { who: 'hab' }), st("EVERY TOOL = A LESSON", 6, { px: 67, col: Y })] },
+  { els: [w('savanna', 14, { wx: 'mist', who: 'hab' }), st("EVERY TOOL = A LESSON", 6, { px: 67, col: Y })] },
   { els: [w('savanna', 11, { pair: 1, t0: 12 }), st("THE FIRST CULTURE", 5, { px: 82, col: G })] },
   { els: [w('savanna', 0, { who: 'ere', torch: 1 }), st("A REAL SPARK", 11, { px: 86, col: R })] },
   { els: [w('savanna', 13), st('EPISODE 11', 0, { y: 380, px: 80, col: R }), ttl("TAMING FIRE", 100, 560)] }

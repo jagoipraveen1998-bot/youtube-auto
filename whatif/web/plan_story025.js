@@ -16,9 +16,9 @@ export const V = [
   { els: [w('indus', 3), st("STONE SEALS", 4, { px: 86, col: Y })] },
   { els: [w('indus', 3, { t0: 2 }), st("NOBODY CAN READ IT", 6, { px: 78, col: R })] },
   { els: [w('indus', 1, { t0: 5 }), st("NO PALACES", 4, { px: 86, col: O }), sub("WHO WAS IN CHARGE?", 15, { px: 64, col: Y })] },
-  { els: [w('indus', 0, { empty: 1 }), st("THE CITIES EMPTY", 10, { px: 86, col: O })] },
+  { els: [w('indus', 0, { wx: 'wind', empty: 1 }), st("THE CITIES EMPTY", 10, { px: 86, col: O })] },
   { els: [w('collapse', 1), st("DRIER CLIMATE", 6, { px: 86, col: O }), sub("WEAKER MONSOON", 8, { px: 64, col: B })] },
-  { els: [w('farm', 2), st("SMALLER VILLAGES", 6, { px: 86, col: G }), sub("FORGOTTEN", 12, { px: 64, col: O })] },
+  { els: [w('farm', 2, { wx: 'rain' }), st("SMALLER VILLAGES", 6, { px: 86, col: G }), sub("FORGOTTEN", 12, { px: 64, col: O })] },
   { els: [w('indus', 2, { empty: 1 }), st("DUG UP AGAIN", 2, { px: 86, col: Y })] },
   { els: [w('bronze', 0), st('EPISODE 26', 0, { y: 380, px: 80, col: R }), ttl("THE BRONZE AGE", 100, 560)] }
 ];

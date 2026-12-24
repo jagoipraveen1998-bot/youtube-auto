@@ -16,7 +16,7 @@ export const V = [
   { els: [w('icecamp', 6, { t0: 5 }), st("BEFORE ANY OTHER ANIMAL", 12, { px: 61, col: O })] },
   { els: [w('globe', 0, { lon: 10, lat: 50, R: 36 }), st("GERMANY", 1, { px: 86, col: Y }), sub("BURIED WITH TWO PEOPLE", 10, { px: 64, col: O })] },
   { els: [w('icecamp', 4, { dog: 1, pup: 1 }), st("A SICK PUPPY", 3, { px: 86, col: Y })] },
-  { els: [w('icecamp', 6, { t0: 2, kid: 1 }), st("PEOPLE CARED FOR IT", 12, { px: 74, col: G })] },
+  { els: [w('icecamp', 6, { wx: 'snow', t0: 2, kid: 1 }), st("PEOPLE CARED FOR IT", 12, { px: 74, col: G })] },
   { els: [w('icecamp', 6, { t0: 7, kid: 1 }), st("A FAMILY MEMBER", 8, { px: 86, col: Y })] },
   { els: [w('icecamp', 6, { walk: 1 }), st("HERD · HUNT · GUARD", 4, { px: 74, col: Y })] },
   { els: [w('globe', 0, { lon: -160, lat: 62, ice: 1, shelf: 1, R: 40 }), st("A NEW CONTINENT", 6, { px: 86, col: B })] },

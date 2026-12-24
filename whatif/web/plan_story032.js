@@ -14,7 +14,7 @@ export const V = [
   { els: [w('athens', 3, { t0: 10 }), st('NOT FOR EVERYONE', 3, { px: 66, col: '#ff3b3b' })] },
   { els: [w('athens', 1, { t0: 12 }), { t: 'xmark', at: 0, x: 300, y: 820, s: 0.6 }, { t: 'xmark', at: 4, x: 540, y: 820, s: 0.6 }, { t: 'xmark', at: 9, x: 780, y: 820, s: 0.6 }, st('WOMEN · ENSLAVED · FOREIGNERS', 0, { px: 46 })] },
   { els: [w('athens', 5, { t0: 12 }), st('ADULT MALE CITIZENS ONLY', 0, { px: 52, col: '#ff9f43' })] },
-  { els: [w('army', 1, { kind: 'greek' }), st('MARATHON · 490 BC', 3, { px: 62, col: '#ffc43d' })] },
+  { els: [w('army', 1, { wx: 'wind', kind: 'greek' }), st('MARATHON · 490 BC', 3, { px: 62, col: '#ffc43d' })] },
   { els: [w('athens', 4, { t0: 12 }), st('THE IDEA SURVIVED', 3, { px: 64, col: '#3ddc84' })] },
   { els: [w('stars', 0), st('HOW DOES NATURE WORK?', 9, { px: 56, col: '#62c2ff' })] },
   { els: [w('egypt', 1), st('EPISODE 33', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'GREEK SCIENCE', y: 560, px: 80, col: '#ffc43d' }] },

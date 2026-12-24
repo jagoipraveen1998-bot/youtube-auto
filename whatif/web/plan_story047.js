@@ -7,7 +7,7 @@ const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
   { els: [w('stars', 0), { t: 'text', s: '0', at: 11, y: 780, px: 420, col: Y }, st('A NUMBER THAT MEANS NOTHING', 10, { px: 46 })] },
   { els: [w('india', 0), st('EPISODE 47', 0, { col: R }), ttl('INDIA & THE ZERO', 80)] },
-  { els: [w('india', 3), st('~AD 320', 2, { px: 90, col: Y }), sub('THE GUPTA DYNASTY', 5)] },
+  { els: [w('india', 3, { wx: 'mist' }), st('~AD 320', 2, { px: 90, col: Y }), sub('THE GUPTA DYNASTY', 5)] },
   { els: [w('india', 1), st('INDIA’S GOLDEN AGE', 3, { px: 60, col: Y }), sub('ART · SCIENCE · LEARNING', 9, { px: 48 })] },
   { els: [w('india', 2), st('KALIDASA', 2, { px: 86, col: Y }), sub('PLAYS + POEMS', 4)] },
   { els: [w('india', 2, { t0: 8 }), st('AJANTA MURALS', 7, { px: 70, col: O })] },

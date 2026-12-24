@@ -9,7 +9,7 @@ export const V = [
   { els: [w('nile', 3), { t: 'oxa', s: 1.15 }, st('1 PICTURE = 1 SOUND', 3, { px: 60, col: '#3ddc84' })] },
   { els: [w('farm', 1), { t: 'oxa', s: 1.15 }, st('ALEPH = OX', 6, { col: '#ffc43d' })] },
   { els: [w('tablet', 1), st('HUNDREDS → ABOUT 22', 3, { px: 60, col: '#3ddc84' })] },
-  { els: [w('sea', 0), st('THE PHOENICIANS', 5, { col: '#ffc43d' }), st('22 LETTERS', 15, { y: 450, px: 56 })] },
+  { els: [w('sea', 0, { wx: 'wind' }), st('THE PHOENICIANS', 5, { col: '#ffc43d' }), st('22 LETTERS', 15, { y: 450, px: 56 })] },
   { els: [w('scriptorium', 1, { scroll: 1 }), st('NO VOWELS', 3, { px: 80, col: '#ff3b3b' })] },
   { els: [w('athens', 0), { t: 'abc', rows: [['Α', 'Ε', 'Ι', 'Ο']], labs: ['VOWELS ADDED'] }, st('GREECE · 800 BC', 0, { px: 60 })] },
   { els: [w('rome', 0), { t: 'abc' }] },

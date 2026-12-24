@@ -7,7 +7,7 @@ export const V = [
   { els: [w('cret', 0), st("66 MILLION YEARS AGO", 0, { px: 70, col: Y }), sub("ONE ORDINARY DAY", 4, { px: 64, col: R })] },
   { els: [w('cret', 4, { mode: 'burn' }), st("A FEW HOURS", 9, { px: 86, col: R })] },
   { els: [w('globe', 0, { pan: 0.3, ast: 1, lon: -40 }), st('EPISODE 4', 0, { col: R }), ttl("THE DAY THE ASTEROID HIT", 58)] },
-  { els: [w('cret', 1), st("T. REX", 6, { px: 86, col: R }), sub("TRICERATOPS", 9, { px: 64, col: Y })] },
+  { els: [w('cret', 1, { wx: 'mist' }), st("T. REX", 6, { px: 86, col: R }), sub("TRICERATOPS", 9, { px: 64, col: Y })] },
   { els: [w('cret', 2), st("FLOWERS EVERYWHERE", 0, { px: 78, col: Y }), sub("SMALL MAMMALS HIDE", 3, { px: 64, col: G })] },
   { els: [w('cret', 3, { bol: 1 }), st("12 KM WIDE", 5, { px: 86, col: R })] },
   { els: [w('globe', 0, { pan: 0.3, ast: 1, lon: -60, lat: 18, t0: 4 }), st("20x FASTER THAN A BULLET", 3, { px: 58, col: R })] },

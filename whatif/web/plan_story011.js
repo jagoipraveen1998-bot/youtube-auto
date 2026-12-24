@@ -9,7 +9,7 @@ export const V = [
   { els: [w('savanna', 3, { who: 'ere' }), st("HOMO ERECTUS", 11, { px: 86, col: Y })] },
   { els: [w('savanna', 0, { who: 'ere', run: 1 }), st("LONG LEGS", 0, { px: 86, col: Y }), sub("BUILT TO RUN", 12, { px: 64, col: G })] },
   { els: [w('globe', 0, { path: 'er', lon: 45, lat: 22, spin: 3, pt: 6 }), st("FIRST TO LEAVE AFRICA", 5, { px: 67, col: Y })] },
-  { els: [w('savanna', 14, { who: 'ere' }), st("REACHED GEORGIA", 11, { px: 86, col: Y })] },
+  { els: [w('savanna', 14, { wx: 'wind', who: 'ere' }), st("REACHED GEORGIA", 11, { px: 86, col: Y })] },
   { els: [w('globe', 0, { path: 'er', lon: 92, lat: 16, spin: 2, t0: 5 }), st("CHINA + INDONESIA", 6, { px: 82, col: G })] },
   { els: [w('cave', 0, { sap: 1 }), st("WONDERWERK CAVE", 7, { px: 86, col: Y }), sub("ASH + BURNED BONES", 10, { px: 64, col: O })] },
   { els: [w('cave', 0, { sap: 1, t0: 5 }), st("2026: A NEW STUDY", 4, { px: 82, col: Y }), sub("UP TO ~1.8 MILLION YEARS", 16, { px: 58, col: R })] },

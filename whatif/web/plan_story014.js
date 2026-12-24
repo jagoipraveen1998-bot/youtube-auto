@@ -19,7 +19,7 @@ export const V = [
   { els: [w('cave', 0, { sap: 1 }), st("WHY MAKE ART?", 0, { px: 86, col: O }), sub("STORIES · TEACHING · SACRED", 12, { px: 52, col: Y })] },
   { els: [w('cave', 2, { wall: 'lasc', k: 1 }), st("THINKING BEYOND NOW", 2, { px: 74, col: B })] },
   { els: [w('cave', 2, { wall: 'lasc', paint: 0, t0: 4 }), st("IMAGINATION", 0, { px: 86, col: Y }), sub("CITIES · BOOKS · COMPUTERS", 9, { px: 54, col: G })] },
-  { els: [w('iceage', 11, { sap: 1, snow: 1 }), st("THE COLDEST PART", 7, { px: 86, col: B })] },
+  { els: [w('iceage', 11, { wx: 'snow', sap: 1, snow: 1 }), st("THE COLDEST PART", 7, { px: 86, col: B })] },
   { els: [w('iceage', 8, { snow: 1 }), st('EPISODE 15', 0, { y: 380, px: 80, col: R }), ttl("SURVIVING THE ICE AGE", 67, 560)] }
 ];
 export const CLK = ["INDONESIA", "INDONESIA", "THE STORY OF US", "73,000 YEARS AGO", "73,000 YEARS AGO", "SULAWESI", "NEW DATING, 2024", "51,200 YEARS AGO", "36,000 YEARS AGO", "36,000 YEARS AGO", "17,000 YEARS AGO", "40,000 YEARS AGO", "WHY?", "IMAGINATION", "IMAGINATION", "20,000 YEARS AGO", "COMING NEXT"];

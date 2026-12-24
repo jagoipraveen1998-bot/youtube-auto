@@ -14,7 +14,7 @@ export const V = [
   { els: [w('bronze', 2), st("AXES · SWORDS · HELMETS", 5, { px: 61, col: Y }), sub("JEWELRY + STATUES", 11, { px: 64, col: G })] },
   { els: [w('bronze', 1, { t0: 7 }), st("TIN IS RARE", 6, { px: 86, col: R })] },
   { els: [w('globe', 0, { lon: 35, lat: 38, spin: 5 }), st("GREAT TRADE NETWORKS", 8, { px: 70, col: Y }), sub("MINES · PORTS · CITIES", 11, { px: 64, col: G })] },
-  { els: [w('collapse', 2, { day: 1 }), st("COPPER · TIN · GLASS", 2, { px: 70, col: O }), sub("TIMBER · WINE", 6, { px: 64, col: G })] },
+  { els: [w('collapse', 2, { wx: 'wind', day: 1 }), st("COPPER · TIN · GLASS", 2, { px: 70, col: O }), sub("TIMBER · WINE", 6, { px: 64, col: G })] },
   { els: [w('tablet', 0), st("KINGS WROTE LETTERS", 2, { px: 74, col: Y }), sub("GIFTS + MARRIAGES", 7, { px: 64, col: G })] },
   { els: [w('globe', 0, { lon: 28, lat: 34, R: 40 }), st("A CONNECTED WORLD", 5, { px: 82, col: Y })] },
   { els: [w('globe', 0, { lon: 32, lat: 34, R: 35 }), st("EGYPT · HITTITES · BABYLON", 0, { px: 54, col: Y }), sub("MYCENAE · CRETE", 7, { px: 64, col: B })] },

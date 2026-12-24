@@ -6,7 +6,7 @@ const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
   { els: [w('farm', 4), st("NOBODY FARMED", 6, { px: 86, col: O }), sub("THEN, EVERYWHERE", 18, { px: 64, col: Y })] },
   { els: [w('farm', 0), st('EPISODE 18', 0, { col: R }), ttl("HOW FARMING BEGAN", 82)] },
-  { els: [w('farm', 4, { t0: 5 }), st("THE ICE AGE IS OVER", 9, { px: 74, col: B }), sub("WARM + STABLE", 17, { px: 64, col: G })] },
+  { els: [w('farm', 4, { wx: 'wind', t0: 5 }), st("THE ICE AGE IS OVER", 9, { px: 74, col: B }), sub("WARM + STABLE", 17, { px: 64, col: G })] },
   { els: [w('globe', 0, { lon: 40, lat: 35, R: 38 }), st("THE FERTILE CRESCENT", 9, { px: 70, col: Y }), sub("WILD WHEAT + BARLEY", 14, { px: 64, col: G })] },
   { els: [w('farm', 0, { sow: 1 }), st("REPLANT THE BEST", 7, { px: 86, col: G })] },
   { els: [w('farm', 5), st("SEEDS STAY ON", 6, { px: 86, col: Y }), sub("EASY TO HARVEST", 14, { px: 64, col: G })] },
@@ -14,7 +14,7 @@ export const V = [
   { els: [w('globe', 0, { lon: 60, lat: 25, spin: 14 }), st("NOT JUST ONE PLACE", 5, { px: 78, col: Y })] },
   { els: [w('farm', 3), st("RICE + MILLET", 4, { px: 86, col: G }), sub("TEOSINTE > CORN", 14, { px: 64, col: Y })] },
   { els: [w('farm', 3, { t0: 5 }), st("POTATOES", 3, { px: 86, col: Y }), sub("BANANAS + TARO", 7, { px: 64, col: G })] },
-  { els: [w('farm', 4, { t0: 2 }), st("ONE FIELD FEEDS MANY", 3, { px: 70, col: Y })] },
+  { els: [w('farm', 4, { wx: 'rain', t0: 2 }), st("ONE FIELD FEEDS MANY", 3, { px: 70, col: Y })] },
   { els: [w('farm', 2), st("POPULATIONS BOOM", 1, { px: 86, col: O }), sub("PEOPLE SETTLE", 3, { px: 64, col: G })] },
   { els: [w('farm', 0, { t0: 4 }), st("LONGER HOURS", 9, { px: 86, col: O }), sub("NEW DISEASES", 22, { px: 64, col: R })] },
   { els: [w('farm', 2, { t0: 4 }), st("NO GOING BACK", 3, { px: 86, col: R })] },

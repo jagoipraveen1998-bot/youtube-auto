@@ -17,7 +17,7 @@ export const V = [
   { els: [w('savanna', 1, { who: 'tou' }), st("CLIMBED TREES", 2, { px: 86, col: G }), sub("WALKED ON TWO LEGS", 9, { px: 64, col: Y })] },
   { els: [w('savanna', 0, { who: 'tou' }), st("WHY STAND UP?", 1, { px: 86, col: O })] },
   { els: [w('savanna', 0, { who: 'luc', carry: 1 }), st("LESS ENERGY", 3, { px: 86, col: G }), sub("FREE HANDS", 9, { px: 64, col: Y })] },
-  { els: [w('savanna', 14, { who: 'luc' }), st("SEE FURTHER", 6, { px: 86, col: B })] },
+  { els: [w('savanna', 14, { wx: 'wind', who: 'luc' }), st("SEE FURTHER", 6, { px: 86, col: B })] },
   { els: [w('savanna', 3, { who: 'luc' }), st("WALKING CAME FIRST", 7, { px: 78, col: Y }), sub("BIG BRAINS LATER", 10, { px: 64, col: O })] },
   { els: [w('savanna', 1, { t0: 9 }), st("OUR CLOSEST RELATIVES", 4, { px: 67, col: Y }), sub("WE SHARE MOST DNA", 8, { px: 64, col: G })] },
   { els: [w('savanna', 6), st("THE MOST FAMOUS FOSSIL", 15, { px: 64, col: Y })] },

@@ -7,7 +7,7 @@ export const V = [
   { els: [w('digital', 3), st("COMPUTER = A JOB", 7, { px: 86, col: Y })] },
   { els: [w('things', 6), st('EPISODE 91', 0, { col: R }), ttl("THE COMPUTER", 104)] },
   { els: [w('mill', 1), st("CHARLES BABBAGE", 4, { px: 86, col: Y }), sub("NEVER FINISHED", 12, { px: 64, col: R })] },
-  { els: [w('scriptorium', 0), st("ADA LOVELACE", 1, { px: 86, col: Y }), sub("FIRST PROGRAM", 12, { px: 64, col: G })] },
+  { els: [w('scriptorium', 1), st("ADA LOVELACE", 1, { px: 86, col: Y }), sub("FIRST PROGRAM", 12, { px: 64, col: G })] },
   { els: [w('digital', 2), st("ALAN TURING · 1936", 1, { px: 78, col: Y }), sub("ONE MACHINE, ANY PROBLEM", 6, { px: 58, col: B })] },
   { els: [w('things', 3), st("BREAKING SECRET CODES", 7, { px: 67, col: Y })] },
   { els: [w('digital', 3, { t0: 5 }), st("ENIAC", 7, { px: 86, col: Y }), sub("~30 TONS", 13, { px: 64, col: R })] },

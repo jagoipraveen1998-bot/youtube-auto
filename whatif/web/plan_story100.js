@@ -11,7 +11,7 @@ export const V = [
   { els: [w('cave', 0), st("FIRE", 2, { px: 86, col: O }), sub("STORIES + PAINTINGS", 5, { px: 64, col: Y })] },
   { els: [w('raft', 0), st("EVERY CORNER OF EARTH", 3, { px: 67, col: B })] },
   { els: [w('farm', 0), st("SEEDS → VILLAGES → CITIES", 2, { px: 56, col: G })] },
-  { els: [w('egypt', 0), st("WHEEL · WRITING · ZERO", 3, { px: 64, col: Y })] },
+  { els: [w('nile', 0), st("WHEEL · WRITING · ZERO", 3, { px: 64, col: Y })] },
   { els: [w('rome', 0), st("EMPIRES ROSE", 1, { px: 86, col: Y }), sub("EMPIRES FELL", 4, { px: 64, col: R })] },
   { els: [w('caribbean', 0), st("GOODS + IDEAS", 5, { px: 86, col: G }), sub("CHAINS + GUNS", 10, { px: 64, col: R })] },
   { els: [w('optics', 2), st("MOONS + GERMS", 6, { px: 86, col: B })] },

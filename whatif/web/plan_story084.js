@@ -16,10 +16,10 @@ export const V = [
   { els: [w('blast', 1, { t0: 11 }), st("\"NEVER AGAIN\"", 11, { px: 86, col: Y })] },
   { els: [w('lab', 2), st("USED FOR PEACE?", 8, { px: 86, col: G })] },
   { els: [w('blast', 2), st("NUCLEAR POWER", 6, { px: 86, col: Y })] },
-  { els: [w('lab', 1), st("FINDING + TREATING CANCER", 6, { px: 56, col: G })] },
+  { els: [w('lab', 3), st("FINDING + TREATING CANCER", 6, { px: 56, col: G })] },
   { els: [w('blast', 2, { t0: 6, wx: 'storm' }), st("CHERNOBYL · 1986", 2, { px: 86, col: R })] },
   { els: [w('space', 7), st("~12,000 NUCLEAR WEAPONS", 5, { px: 61, col: R })] },
-  { els: [w('india', 3), st("THE OLD EMPIRES WERE WEAK", 5, { px: 56, col: Y })] },
+  { els: [w('india', 3, { plain: 1 }), st("THE OLD EMPIRES WERE WEAK", 5, { px: 56, col: Y })] },
   { els: [w('india', 0), st('EPISODE 85', 0, { y: 380, px: 80, col: R }), ttl("INDIA'S FREEDOM", 93, 560)] }
 ];
 export const CLK = ["THE ATOM", "THE STORY OF US", "1938", "1939", "1942", "16 JULY 1945", "6 + 9 AUG 1945", "1945", "AUGUST 1945", "HIBAKUSHA", "AD 1950s", "AD 1950s", "TODAY", "1986", "TODAY", "1945", "COMING NEXT"];

@@ -11,7 +11,7 @@ export const V = [
   { els: [w('mill', 3), st("COAL · OIL · GAS", 2, { px: 86, col: R })] },
   { els: [w('icecamp', 0), st("MOST CO₂ IN 2 MILLION YEARS", 16, { px: 52, col: R })] },
   { els: [w('green', 2), st("11 WARMEST YEARS EVER", 10, { px: 67, col: R })] },
-  { els: [w('globe', 0, { lon: 20, lat: 20, spin: 14 }), st("~1.4°C WARMER", 5, { px: 86, col: R })] },
+  { els: [w('space', 7, { lon: 20 }), st("~1.4°C WARMER", 5, { px: 86, col: R })] },
   { els: [w('green', 1, { t0: 0.5 }), st("ICE MELTS · SEAS RISE", 0, { px: 67, col: B }), sub("HEAT · STORMS · FLOODS", 7, { px: 64, col: R })] },
   { els: [w('iceage', 0), st("VERY FAST", 17, { px: 86, col: R }), sub("WE ARE THE CAUSE", 25, { px: 64, col: O })] },
   { els: [w('stars', 0), st("WE FIXED ONE BEFORE", 3, { px: 74, col: G })] },

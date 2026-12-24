@@ -16,7 +16,7 @@ export const V = [
   { els: [w('sky', 0, { t0: 2.5 }), st("12 SECONDS", 0, { px: 86, col: Y }), sub("36 METERS", 2, { px: 64, col: G })] },
   { els: [w('sky', 1, { t0: 9 }), st("59 SECONDS", 10, { px: 86, col: Y })] },
   { els: [w('city', 1), st("HARDLY NOTICED", 2, { px: 86, col: O })] },
-  { els: [w('strait', 0), st("LOUIS BLÉRIOT · 1909", 4, { px: 70, col: Y }), sub("ACROSS THE CHANNEL", 7, { px: 64, col: B })] },
+  { els: [w('sky', 1, { t0: 3 }), st("LOUIS BLÉRIOT · 1909", 4, { px: 70, col: Y }), sub("ACROSS THE CHANNEL", 7, { px: 64, col: B })] },
   { els: [w('space', 2), st("66 YEARS LATER", 2, { px: 86, col: Y }), sub("THE MOON", 10, { px: 64, col: B })] },
   { els: [w('sky', 2, { t0: 6 }), st("MILLIONS IN THE AIR", 1, { px: 74, col: Y })] },
   { els: [w('front', 1), st("IT WAS WAR", 13, { px: 86, col: R })] },

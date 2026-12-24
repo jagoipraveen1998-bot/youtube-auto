@@ -17,8 +17,8 @@ export const V = [
   { els: [w('city', 1, { dark: 1 }), st("AC WON", 6, { px: 86, col: G })] },
   { els: [w('city', 0, { dark: 1, t0: 5 }), st("STREETS GLOWED", 1, { px: 86, col: Y }), sub("FACTORIES ALL NIGHT", 2, { px: 64, col: O })] },
   { els: [w('city', 2, { dark: 1, t0: 5 }), st("SLEEP · WORK · PLAY", 10, { px: 74, col: Y })] },
-  { els: [w('india', 3), st("100s OF MILLIONS WITHOUT IT", 2, { px: 52, col: R })] },
-  { els: [w('things', 3, { t0: 9 }), st("SOMETHING ELSE…", 4, { px: 86, col: B })] },
+  { els: [w('india', 3, { plain: 1 }), st("100s OF MILLIONS WITHOUT IT", 2, { px: 52, col: R })] },
+  { els: [w('things', 3, { t0: 4 }), st("SOMETHING ELSE…", 4, { px: 86, col: B })] },
   { els: [w('things', 1), st("A HUMAN VOICE", 4, { px: 86, col: Y })] },
   { els: [w('things', 1, { t0: 4 }), st('EPISODE 77', 0, { y: 380, px: 80, col: R }), ttl("THE TELEPHONE", 100, 560)] }
 ];

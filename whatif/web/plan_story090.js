@@ -18,7 +18,7 @@ export const V = [
   { els: [w('digital', 1, { t0: 2 }), st("100 BILLION+", 8, { px: 86, col: Y })] },
   { els: [w('lab', 3), st("A FEW DOZEN ATOMS WIDE", 8, { px: 64, col: B })] },
   { els: [w('digital', 5), st("ON OFF · 1 0", 2, { px: 86, col: Y }), sub("EVERY PHOTO · SONG · MESSAGE", 5, { px: 50, col: G })] },
-  { els: [w('india', 3), st("THE INDIAN ZERO", 3, { px: 86, col: Y })] },
+  { els: [w('india', 3, { plain: 1 }), st("THE INDIAN ZERO", 3, { px: 86, col: Y })] },
   { els: [w('digital', 0), st("IT CAN FOLLOW ORDERS", 11, { px: 70, col: G })] },
   { els: [w('things', 6), st('EPISODE 91', 0, { y: 380, px: 80, col: R }), ttl("THE COMPUTER", 100, 560)] }
 ];

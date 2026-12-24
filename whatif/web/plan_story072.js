@@ -16,7 +16,7 @@ export const V = [
   { els: [w('mill', 3, { t0: 5 }), st("SMOKE + DIRTY WATER", 8, { px: 74, col: R })] },
   { els: [w('jungle', 0), { t: 'shade', a: 0.2 }, st("COTTON PICKED BY ENSLAVED PEOPLE", 4, { px: 44, col: R })] },
   { els: [w('mill', 2, { t0: 12 }), st("\"WE NEED CHANGE\"", 7, { px: 86, col: Y })] },
-  { els: [w('paris', 1), st("1833", 1, { px: 86, col: Y }), sub("NO FACTORY WORK UNDER 9", 10, { px: 61, col: G })] },
+  { els: [w('mill', 2, { t0: 16 }), st("1833", 1, { px: 86, col: Y }), sub("NO FACTORY WORK UNDER 9", 10, { px: 61, col: G })] },
   { els: [w('medtown', 1), st("SHORTER HOURS", 6, { px: 86, col: G }), sub("HIGHER WAGES", 8, { px: 64, col: Y })] },
   { els: [w('mill', 3, { t0: 10 }), st("HALF OF BRITAIN IN TOWNS", 7, { px: 58, col: Y })] },
   { els: [w('rail', 2), st("DOWN THE TRACKS…", 11, { px: 86, col: O })] },

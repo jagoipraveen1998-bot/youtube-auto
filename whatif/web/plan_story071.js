@@ -15,7 +15,7 @@ export const V = [
   { els: [w('mill', 3), st("FAR LESS COAL", 3, { px: 86, col: G })] },
   { els: [w('mill', 1, { t0: 19 }), st("IT TURNS A WHEEL", 5, { px: 86, col: Y })] },
   { els: [w('mill', 0), st("ANY PLACE · ANY HOUR", 11, { px: 70, col: Y })] },
-  { els: [w('wheels', 5), st("1 HORSE = 1 HORSEPOWER", 8, { px: 64, col: Y }), sub("HIS WAY TO SELL ENGINES", 1, { px: 61, col: G })] },
+  { els: [w('steppe', 0), st("1 HORSE = 1 HORSEPOWER", 8, { px: 64, col: Y }), sub("HIS WAY TO SELL ENGINES", 1, { px: 61, col: G })] },
   { els: [w('things', 0, { t0: 2 }), st("60 WATTS?", 2, { px: 86, col: Y }), sub("NAMED AFTER JAMES WATT", 10, { px: 64, col: B })] },
   { els: [w('rail', 3), st("ENERGY THAT NEVER TIRES", 6, { px: 61, col: Y })] },
   { els: [w('mill', 3, { t0: 6 }), st("COAL HAD A COST", 4, { px: 86, col: R })] },

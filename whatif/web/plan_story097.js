@@ -5,7 +5,7 @@ const sub = (s, at, o = {}) => st(s, at, { y: 450, px: 58, ...o });
 const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
   { els: [w('digital', 6), st("TALKING WITH A MACHINE", 5, { px: 64, col: Y })] },
-  { els: [w('digital', 6, { t0: 5 }), st('EPISODE 97', 0, { col: R }), ttl("MACHINES THAT TALK", 78)] },
+  { els: [w('digital', 2, { t0: 9 }), st('EPISODE 97', 0, { col: R }), ttl("MACHINES THAT TALK", 78)] },
   { els: [w('library', 0), st("GUESS THE NEXT WORD", 16, { px: 74, col: Y })] },
   { els: [w('digital', 2), st("TRILLIONS OF TIMES", 5, { px: 78, col: Y })] },
   { els: [w('digital', 2, { t0: 5 }), st("GRAMMAR · FACTS · JOKES", 8, { px: 61, col: Y }), sub("+ SOME REASONING", 13, { px: 64, col: G })] },

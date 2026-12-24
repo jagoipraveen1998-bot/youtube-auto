@@ -7,7 +7,7 @@ export const V = [
   { els: [w('lab', 2), st("JUST WASH YOUR HANDS", 8, { px: 70, col: Y })] },
   { els: [w('lab', 1), st('EPISODE 75', 0, { col: R }), ttl("THE WAR ON GERMS", 88)] },
   { els: [w('lab', 5), st("3 OUT OF 10 DIED", 3, { px: 86, col: R })] },
-  { els: [w('india', 3), st("A RISKY TRICK", 9, { px: 86, col: Y }), sub("GIVE A MILD CASE", 14, { px: 64, col: O })] },
+  { els: [w('india', 3, { plain: 1 }), st("A RISKY TRICK", 9, { px: 86, col: Y }), sub("GIVE A MILD CASE", 14, { px: 64, col: O })] },
   { els: [w('farm', 0), st("EDWARD JENNER", 6, { px: 86, col: Y }), sub("USED COWPOX", 12, { px: 64, col: G })] },
   { els: [w('things', 4), st("VACCINATION", 5, { px: 86, col: Y }), sub("VACCA = COW", 7, { px: 64, col: G })] },
   { els: [w('medtown', 0, { dark: 1 }), st("\"BAD SMELLS\"?", 12, { px: 86, col: O })] },

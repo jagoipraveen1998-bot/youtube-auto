@@ -6,7 +6,7 @@ const ttl = (s, px, y = 520) => ({ t: 'text', s, y, px, col: Y });
 export const V = [
   { els: [w('space', 1), st("SIZE OF A BEACH BALL", 10, { px: 70, col: Y })] },
   { els: [w('space', 0, { t0: 2 }), st('EPISODE 87', 0, { col: R }), ttl("THE SPACE RACE", 100)] },
-  { els: [w('globe', 0, { lon: 100, lat: 55, spin: 30 }), st("USA", 12, { px: 86, col: B }), sub("SOVIET UNION", 16, { px: 64, col: R })] },
+  { els: [w('space', 7, { lon: 100 }), st("USA", 12, { px: 86, col: B }), sub("SOVIET UNION", 16, { px: 64, col: R })] },
   { els: [w('wall', 0), st("THE COLD WAR", 10, { px: 86, col: Y })] },
   { els: [w('space', 0, { still: 1 }), st("SAME ROCKETS…", 3, { px: 86, col: Y }), sub("REACH SPACE", 12, { px: 64, col: B })] },
   { els: [w('space', 0), st("SPUTNIK", 11, { px: 86, col: Y }), sub("4 OCTOBER 1957", 2, { px: 64, col: R })] },
@@ -15,7 +15,7 @@ export const V = [
   { els: [w('space', 0, { t0: 1 }), st("NASA IS BORN", 10, { px: 86, col: B })] },
   { els: [w('space', 0, { t0: 2.5 }), st("YURI GAGARIN", 13, { px: 86, col: Y }), sub("FIRST HUMAN IN SPACE", 17, { px: 64, col: G })] },
   { els: [w('space', 5), st("108 MINUTES", 7, { px: 86, col: Y })] },
-  { els: [w('space', 5, { t0: 6 }), st("VALENTINA TERESHKOVA", 3, { px: 70, col: Y }), sub("FIRST WOMAN IN SPACE", 7, { px: 64, col: G })] },
+  { els: [w('space', 5, { t0: 2 }), st("VALENTINA TERESHKOVA", 3, { px: 70, col: Y }), sub("FIRST WOMAN IN SPACE", 7, { px: 64, col: G })] },
   { els: [w('digital', 3), st("KATHERINE JOHNSON", 5, { px: 82, col: Y }), sub("PATHS BY HAND", 10, { px: 64, col: B })] },
   { els: [w('optics', 1), st("MAN ON THE MOON", 13, { px: 86, col: Y }), sub("THIS DECADE!", 16, { px: 64, col: R })] },
   { els: [w('space', 7), st("15 MINUTES IN SPACE", 2, { px: 74, col: O })] },

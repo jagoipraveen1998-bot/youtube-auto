@@ -12,7 +12,7 @@ export const V = [
   { els: [w('things', 6), st("RULES FOR EVERYTHING", 6, { px: 70, col: Y }), sub("TOO MESSY", 14, { px: 64, col: R })] },
   { els: [w('digital', 2, { t0: 3 }), st("COPY THE BRAIN", 4, { px: 86, col: Y }), sub("LAYERS", 10, { px: 64, col: B })] },
   { els: [w('digital', 2, { t0: 7 }), st("EXAMPLES, NOT RULES", 8, { px: 74, col: G })] },
-  { els: [w('fjord', 0, { wx: 'snow' }), st("THE AI WINTER", 13, { px: 86, col: B })] },
+  { els: [w('green', 1), st("THE AI WINTER", 13, { px: 86, col: B })] },
   { els: [w('castle', 0), st("1997 · CHESS CHAMPION BEATEN", 1, { px: 50, col: Y }), sub("ONLY CHESS", 13, { px: 64, col: O })] },
   { els: [w('digital', 1), st("IDEAS + DATA + CHIPS", 6, { px: 70, col: Y })] },
   { els: [w('digital', 5), st("2012", 1, { px: 86, col: Y }), sub("IT SEES PICTURES", 14, { px: 64, col: G })] },
@@ -20,6 +20,6 @@ export const V = [
   { els: [w('stars', 0), st("A MOVE NOBODY EXPECTED", 3, { px: 64, col: Y }), sub("\"BEAUTIFUL\"", 11, { px: 64, col: B })] },
   { els: [w('digital', 0, { t0: 5 }), st("SEE · LISTEN · PLAY", 3, { px: 74, col: G }), sub("BUT NOT TALK", 12, { px: 64, col: R })] },
   { els: [w('digital', 2, { t0: 1 }), st("THE TRANSFORMER · 2017", 2, { px: 64, col: Y })] },
-  { els: [w('digital', 6), st('EPISODE 97', 0, { y: 380, px: 80, col: R }), ttl("MACHINES THAT TALK", 78, 560)] }
+  { els: [w('digital', 2, { t0: 9 }), st('EPISODE 97', 0, { y: 380, px: 80, col: R }), ttl("MACHINES THAT TALK", 78, 560)] }
 ];
 export const CLK = ["1950", "THE STORY OF US", "1956", "1956", "1956 → 2012", "AD 1960s", "NEURAL NETWORKS", "HOW IT LEARNS", "AI WINTER", "1997", "AD 2010s", "2012", "2016", "2016", "2016", "2017", "COMING NEXT"];

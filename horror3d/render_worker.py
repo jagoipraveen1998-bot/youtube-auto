@@ -19,7 +19,7 @@ class H(http.server.SimpleHTTPRequestHandler):
 srv = socketserver.TCPServer(("127.0.0.1", 0), partial(H, directory=str(web)))
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 with sync_playwright() as p:
-    kw = {"args": ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]}
+    kw = {"args": [*os.environ.get("GL_ARGS", "--use-angle=swiftshader").split(), "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]}
     if os.environ.get("CHROME_PATH"):
         kw["executable_path"] = os.environ["CHROME_PATH"]
     br = p.chromium.launch(**kw)

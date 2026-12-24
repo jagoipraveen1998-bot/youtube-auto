@@ -44,9 +44,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: |
-          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core >/dev/null; fc-cache -f
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core mesa-vulkan-drivers libvulkan1 >/dev/null; fc-cache -f
           pip install -q numpy scipy pillow playwright
-      - run: python tools/whatif_render.py whatif/${{ matrix.p.ep }}.json --shard ${{ matrix.p.i }}/${{ matrix.p.n }}
+      - env:          # Mesa's software Vulkan draws these scenes about ten times faster than Chrome's own SwiftShader here
+          VK_ICD_FILENAMES: /usr/share/vulkan/icd.d/lvp_icd.json
+          GL_ARGS: "--use-gl=angle --use-angle=vulkan"
+        run: python tools/whatif_render.py whatif/${{ matrix.p.ep }}.json --shard ${{ matrix.p.i }}/${{ matrix.p.n }}
       - uses: actions/upload-artifact@v4
         with: { name: "part-${{ matrix.p.ep }}-${{ matrix.p.i }}", path: "parts/*.mp4", retention-days: 2, compression-level: 0 }
   join:

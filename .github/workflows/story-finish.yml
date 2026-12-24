@@ -1,0 +1,103 @@
+name: Story of Us - finish the prepared episodes
+
+on:
+  schedule:
+    - cron: "23 14 * * *"      # 19:53 India
+    - cron: "53 17 * * *"      # 23:23 India: whatever the first run left
+  workflow_dispatch:
+  push:
+    branches: [whatif-shorts]
+    paths: ["whatif/autopilot/finish-*.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: story-finish
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    outputs:
+      eps: ${{ steps.t.outputs.eps }}
+      parts: ${{ steps.t.outputs.parts }}
+    steps:
+      - &src
+        uses: actions/checkout@v4
+        with: { ref: whatif-shorts, filter: "blob:none", sparse-checkout-cone-mode: false, sparse-checkout: "/*\n!/whatif/out/*.mp4\n!/data\n!/previews\n!/channel" }
+      - &py
+        uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          git config user.name "whatif-bot"; git config user.email "bot@users.noreply.github.com"
+          (sudo apt-get update -qq; sudo timeout 300 apt-get install -y -qq ffmpeg) >/dev/null || true
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r requirements.txt; pip install -q faster-whisper soundfile
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python tools/story_finish.py voices
+      - id: t
+        if: always()
+        run: |
+          e=$(python tools/story_finish.py todo); echo "to render: $e"; echo "eps=$e" >> "$GITHUB_OUTPUT"
+          python -c "import json,sys; print('parts='+json.dumps([{'ep':e,'i':i} for e in json.loads(sys.argv[1]) for i in range(8)]))" "$e" >> "$GITHUB_OUTPUT"
+  part:
+    needs: voice
+    if: always() && needs.voice.outputs.eps != '' && needs.voice.outputs.eps != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        p: ${{ fromJSON(needs.voice.outputs.parts) }}
+    steps:
+      - *src
+      - *py
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core mesa-vulkan-drivers libvulkan1 >/dev/null; fc-cache -f
+          pip install -q numpy scipy pillow playwright
+      - env:
+          VK_ICD_FILENAMES: /usr/share/vulkan/icd.d/lvp_icd.json
+          GL_ARGS: "--use-gl=angle --use-angle=vulkan"
+        run: python tools/whatif_render.py whatif/${{ matrix.p.ep }}.json --shard ${{ matrix.p.i }}/8
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.p.ep }}-${{ matrix.p.i }}", path: "parts/*.mp4", retention-days: 2, compression-level: 0, overwrite: true }
+  join:
+    needs: [voice, part]
+    if: always() && needs.voice.outputs.eps != '' && needs.voice.outputs.eps != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        ep: ${{ fromJSON(needs.voice.outputs.eps) }}
+    steps:
+      - *src
+      - *py
+      - run: |
+          sudo apt-get update -qq; sudo timeout 400 apt-get install -y -qq ffmpeg >/dev/null; pip install -q numpy scipy pillow playwright
+      - uses: actions/download-artifact@v4
+        with: { pattern: "part-${{ matrix.ep }}-*", path: parts, merge-multiple: true }
+      - run: python tools/whatif_render.py whatif/${{ matrix.ep }}.json --join 8
+      - run: |
+          git config user.name "whatif-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -f --sparse whatif/out/${{ matrix.ep }}.mp4; git commit -qm "Rendered ${{ matrix.ep }} [skip ci]"
+          for k in 1 2 3 4 5 6 7 8; do git pull --rebase -q origin whatif-shorts && git push -q origin HEAD:whatif-shorts && exit 0; sleep $((RANDOM % 15 + 5)); done; exit 1
+  upload:
+    needs: [voice, part, join]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - *src
+      - *py
+      - run: |
+          git config user.name "whatif-bot"; git config user.email "bot@users.noreply.github.com"
+          (sudo apt-get update -qq; sudo timeout 400 apt-get install -y -qq ffmpeg) >/dev/null; pip install -q -r requirements.txt
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_HORROR_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}
+        run: python tools/story_finish.py upload

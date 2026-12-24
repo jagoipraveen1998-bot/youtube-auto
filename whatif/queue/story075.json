@@ -1,0 +1,36 @@
+{
+ "id": "story075",
+ "scenes": "space",
+ "title": "The War on Germs: How We Learned to Fight Disease 🦠",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'For most of history,', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "For most of history, doctors didn't know that washing their hands could save a life.",
+  "Episode seventy-five: the war on germs.",
+  "Smallpox killed about three out of every ten people who caught it.",
+  "People in Asia and Africa had long known a risky trick: give someone a mild case, to protect them.",
+  "In seventeen ninety-six, an English doctor, Edward Jenner, tried something safer, using cowpox.",
+  "It worked. He called it vaccination, from vacca, the Latin word for cow.",
+  "But the real cause of disease was still a mystery. Many blamed bad smells in the air.",
+  "In eighteen forty-seven, Ignaz Semmelweis told doctors in Vienna to wash their hands. Deaths fell sharply. Many still didn't believe him.",
+  "In eighteen fifty-four, John Snow traced an outbreak of cholera in London to a single water pump.",
+  "Then Louis Pasteur and Robert Koch proved it. Tiny living things, germs, cause disease.",
+  "Pasteur's team made a vaccine for rabies. Koch found the germs behind tuberculosis and cholera.",
+  "Cities built sewers, and cleaned their water. Surgeons began to clean their tools.",
+  "Those simple steps saved millions of lives.",
+  "In nineteen eighty, the world was declared free of smallpox. The first human disease ever wiped out.",
+  "We still fight germs today. But now we know the enemy.",
+  "At the same time, another invisible force was being tamed.",
+  "Next: electricity. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the real cause",
+  "no_whoosh": []
+ },
+ "slug": "the-war-on-germs"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "story087",
+ "scenes": "space",
+ "title": "The Space Race: The Beep That Shocked the World 🛰️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In nineteen fifty-seven, a', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In nineteen fifty-seven, a metal ball the size of a beach ball frightened a superpower.",
+  "Episode eighty-seven: the space race.",
+  "After the Second World War, two giants stood face to face: the United States and the Soviet Union.",
+  "They never fought each other directly. People called it the Cold War.",
+  "Both were building rockets that could carry bombs. The same rockets could reach space.",
+  "On the fourth of October, nineteen fifty-seven, the Soviet Union launched Sputnik.",
+  "Anyone with a radio could hear it. Beep. Beep. Beep.",
+  "A month later, a dog named Laika became the first animal to orbit the Earth. She did not survive the trip.",
+  "America answered with its own satellite, and a new agency: NASA.",
+  "But the Soviets were still ahead. On the twelfth of April, nineteen sixty-one, Yuri Gagarin became the first human in space.",
+  "He went around the Earth once, in one hundred and eight minutes.",
+  "Two years later, Valentina Tereshkova became the first woman in space.",
+  "Behind the scenes, mathematicians like Katherine Johnson worked out the paths by hand.",
+  "Then President Kennedy set a goal that sounded impossible: a man on the Moon, before the decade was over.",
+  "America had fifteen minutes of experience in space.",
+  "They had eight years left.",
+  "Next: the Moon landing. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the Soviets",
+  "no_whoosh": []
+ },
+ "slug": "the-space-race"
+}

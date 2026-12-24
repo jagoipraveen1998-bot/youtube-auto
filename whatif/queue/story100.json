@@ -1,0 +1,36 @@
+{
+ "id": "story100",
+ "scenes": "space",
+ "title": "The Story of Us: Everything, in 90 Seconds 🌍❤️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'One hundred episodes ago,', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "One hundred episodes ago, a small dinosaur ran through a forest. This is how it ends.",
+  "Episode one hundred: the story of us.",
+  "A rock fell from the sky, and gave tiny, furry mammals their chance.",
+  "Millions of years later, some of them stood up, and walked across the grass.",
+  "They tamed fire. They told stories in the dark, and painted animals on stone.",
+  "They walked to every corner of the Earth, through ice, desert and sea.",
+  "They planted seeds, and stayed. Villages became cities.",
+  "They invented the wheel, writing and zero. They built pyramids, temples and walls.",
+  "Empires rose, and empires fell. Every one of them thought it would last forever.",
+  "They crossed oceans. Sometimes with goods and ideas, sometimes with chains and guns.",
+  "They looked through glass, and saw moons around Jupiter, and germs in a drop of water.",
+  "They made steam, light, wings, and terrible weapons. And they learned, too slowly, to make peace.",
+  "They left footprints on the Moon. And they taught sand to think.",
+  "If the whole history of the Earth were a single day, we would arrive in the last few seconds.",
+  "But every one of your ancestors, for almost four billion years, survived long enough to lead to you.",
+  "You are not just watching this story. You are the part that's being written now.",
+  "Thank you for walking with us. What should we explore next? Tell us in the comments."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But every one",
+  "no_whoosh": []
+ },
+ "slug": "the-story-of-us"
+}

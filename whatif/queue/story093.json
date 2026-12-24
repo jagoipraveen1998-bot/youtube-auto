@@ -1,0 +1,36 @@
+{
+ "id": "story093",
+ "scenes": "space",
+ "title": "The Smartphone: The Machine You Can't Put Down 📱",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'The first mobile phone', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "The first mobile phone weighed over a kilogram. It took ten hours to charge.",
+  "Episode ninety-three: the smartphone.",
+  "In April nineteen seventy-three, Martin Cooper, an engineer in New York, made the first call from a handheld mobile phone.",
+  "He called his rival, to tell him about it.",
+  "For years, mobile phones were only for the rich. Then they got small, cheap, and everywhere.",
+  "In nineteen ninety-two, someone sent the first text message. It said: Merry Christmas.",
+  "In nineteen ninety-four, a phone called Simon had a touchscreen. It was ahead of its time.",
+  "But in two thousand and seven, Apple showed the iPhone. A phone, a music player and the internet, in one piece of glass.",
+  "A year later came the first Android phone. And then, app stores.",
+  "Suddenly, a camera, a map, a bank, a library and a television were all in one pocket.",
+  "In many countries, people skipped landlines and home computers completely, and went straight to mobile.",
+  "In India and Kenya, people began to pay for tea and vegetables with a phone.",
+  "Today, there are more mobile connections than people.",
+  "But we also learned that something so useful can steal our attention.",
+  "Maybe, after this video, look up for a minute.",
+  "Because the world outside has been changing too. And getting warmer.",
+  "Next: our changing planet. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But in two thousand",
+  "no_whoosh": []
+ },
+ "slug": "the-smartphone"
+}

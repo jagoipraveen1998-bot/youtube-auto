@@ -1,0 +1,36 @@
+{
+ "id": "story079",
+ "scenes": "space",
+ "title": "The First Flight: 12 Seconds That Changed the World ✈️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'The first flight was', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "The first flight was shorter than the wingspan of a modern jumbo jet.",
+  "Episode seventy-nine: the first flight.",
+  "People had dreamed of flying forever. In seventeen eighty-three, two people floated over Paris in a hot air balloon.",
+  "In the eighteen nineties, Otto Lilienthal made around two thousand flights with gliders, before a crash killed him.",
+  "But two brothers in Ohio, who ran a bicycle shop, were reading everything he wrote.",
+  "Orville and Wilbur Wright saw that the hardest part wasn't getting up. It was staying in control.",
+  "They built a wind tunnel out of a wooden box, and tested about two hundred little wings.",
+  "Then they built their own engine, and their own propellers.",
+  "On the seventeenth of December, nineteen oh three, on a cold beach in North Carolina, Orville took off.",
+  "Twelve seconds. Thirty-six meters.",
+  "They flew four times that day. The last flight lasted fifty-nine seconds.",
+  "Most newspapers hardly noticed.",
+  "Only six years later, Louis Blériot flew across the English Channel.",
+  "And only sixty-six years later, humans would stand on the Moon.",
+  "Today, millions of people are in the air every single day.",
+  "But the airplane's first big job was not to carry passengers. It was war.",
+  "Next: the First World War. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But two brothers",
+  "no_whoosh": []
+ },
+ "slug": "the-first-flight"
+}

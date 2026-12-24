@@ -1,0 +1,36 @@
+{
+ "id": "story091",
+ "scenes": "space",
+ "title": "The Computer: From Giant Rooms to Your Desk 💻",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'The word computer used', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "The word computer used to be a job. It meant a person who did sums.",
+  "Episode ninety-one: the computer.",
+  "In the eighteen thirties, Charles Babbage designed a mechanical computer. It was never finished.",
+  "But Ada Lovelace wrote instructions for it. Many people call it the first computer program.",
+  "In nineteen thirty-six, Alan Turing imagined one machine that could solve any problem you can write as steps.",
+  "In the Second World War, he helped break secret codes, at Bletchley Park in England.",
+  "But the first electronic computers were monsters. ENIAC, in nineteen forty-five, weighed about thirty tons.",
+  "Six women programmed it. For decades, almost nobody knew their names.",
+  "Another pioneer, Grace Hopper, helped people write programs using words, not just numbers.",
+  "Then the chip arrived, and everything shrank.",
+  "In the nineteen seventies, young people were building computers in garages and bedrooms.",
+  "Apple, Microsoft, IBM and many others turned them into something for every desk.",
+  "Windows, icons and the mouse meant that you didn't have to be an expert.",
+  "By the nineteen nineties, computers were in schools, shops, banks and homes.",
+  "Each one was powerful. But most of them were alone.",
+  "What would happen if they could all talk to each other?",
+  "Next: the internet. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the first",
+  "no_whoosh": []
+ },
+ "slug": "the-computer"
+}

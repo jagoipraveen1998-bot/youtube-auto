@@ -1,0 +1,36 @@
+{
+ "id": "story088",
+ "scenes": "space",
+ "title": "The Moon Landing: One Small Step 🌕",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In all of history,', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In all of history, only twelve people have walked on another world.",
+  "Episode eighty-eight: the Moon landing.",
+  "Around four hundred thousand people worked to make it possible.",
+  "It wasn't easy. In nineteen sixty-seven, three astronauts died in a fire, during a test on the ground.",
+  "On the sixteenth of July, nineteen sixty-nine, a rocket as tall as a thirty-six floor building lifted off.",
+  "On board were Neil Armstrong, Buzz Aldrin and Michael Collins.",
+  "Four days later, two of them began to go down to the surface.",
+  "But as they came close, alarms went off, and the landing place was full of boulders.",
+  "Armstrong took control, and flew on, looking for a safe spot. They landed with less than a minute of fuel left.",
+  "Around six hundred million people watched the first step.",
+  "They stayed outside for about two and a half hours, and brought home over twenty kilograms of rock.",
+  "Their computer was far weaker than the phone in your hand.",
+  "Five more missions landed. The last people left the Moon in December nineteen seventy-two.",
+  "Then, for more than fifty years, nobody went back.",
+  "In April twenty twenty-six, four astronauts finally flew around the Moon again, on Artemis Two.",
+  "Back on Earth, a city was still cut in two by a wall.",
+  "Next: the Berlin Wall. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But as they",
+  "no_whoosh": []
+ },
+ "slug": "the-moon-landing"
+}

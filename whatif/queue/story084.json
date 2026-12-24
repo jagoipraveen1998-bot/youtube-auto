@@ -1,0 +1,36 @@
+{
+ "id": "story084",
+ "scenes": "space",
+ "title": "The Atomic Age: The Power Inside the Atom ⚛️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'A lump of matter', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "A lump of matter you could hold in your hands can destroy a city, or light one up.",
+  "Episode eighty-four: the atomic age.",
+  "In nineteen thirty-eight, scientists in Germany split the nucleus of a uranium atom. Lise Meitner and Otto Frisch explained how.",
+  "Each split releases energy. And it can set off more splits. A chain reaction.",
+  "Scientists feared that Nazi Germany would build a bomb first. So America started a huge secret project.",
+  "In July nineteen forty-five, the first test lit up the desert in New Mexico.",
+  "On the sixth of August, an atomic bomb was dropped on Hiroshima. Three days later, another fell on Nagasaki.",
+  "By the end of that year, between one hundred and fifty thousand and two hundred and forty thousand people had died.",
+  "Japan surrendered. The war was over. People still debate whether the bombs were needed.",
+  "Survivors, called hibakusha, have spent their lives asking the world to never do it again.",
+  "But the atom could also be used for peace.",
+  "In the nineteen fifties, the first nuclear power stations began to make electricity.",
+  "Nuclear medicine now helps find and treat cancer.",
+  "Accidents, like Chernobyl in nineteen eighty-six, showed the risks.",
+  "Today, there are still around twelve thousand nuclear weapons in the world.",
+  "After the war, the old empires were too weak to hold on. The first big one to go was India.",
+  "Next: India's freedom. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the atom",
+  "no_whoosh": []
+ },
+ "slug": "the-atomic-age"
+}

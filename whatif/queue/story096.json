@@ -1,0 +1,36 @@
+{
+ "id": "story096",
+ "scenes": "space",
+ "title": "Machines That Learn: How AI Began 🤖",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In nineteen fifty, Alan', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In nineteen fifty, Alan Turing asked a strange question: can machines think?",
+  "Episode ninety-six: machines that learn.",
+  "In nineteen fifty-six, a small group of scientists met at Dartmouth College, and gave the dream a name: artificial intelligence.",
+  "They thought big progress might take one summer.",
+  "But they were wrong. It took more than half a century.",
+  "At first, people tried to write rules for everything. The real world was too messy for that.",
+  "Others tried copying the brain: many simple units, connected in layers. Neural networks.",
+  "You don't give them rules. You show them examples, and they slowly adjust.",
+  "For years, it hardly worked. Money dried up. People called it the AI winter.",
+  "In nineteen ninety-seven, a computer beat the world chess champion. But it could only play chess.",
+  "Then three things came together: better ideas, huge amounts of data from the internet, and very fast chips.",
+  "In twenty twelve, a neural network suddenly became much better than others at recognizing pictures.",
+  "In twenty sixteen, a program called AlphaGo beat one of the best players in the world at Go.",
+  "It made a move that no human expected. Experts called it beautiful.",
+  "AI could now see, listen and play. But it could not really talk.",
+  "Then, in twenty seventeen, came a new design, called the transformer.",
+  "Next: the machines that talk. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But they were",
+  "no_whoosh": []
+ },
+ "slug": "machines-that-learn"
+}

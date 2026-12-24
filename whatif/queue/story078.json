@@ -1,0 +1,36 @@
+{
+ "id": "story078",
+ "scenes": "space",
+ "title": "The Car: How Four Wheels Took Over the World 🚗",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In nineteen hundred, city', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In nineteen hundred, city streets were full of horses. Twenty years later, they were almost gone.",
+  "Episode seventy-eight: the car.",
+  "In eighteen eighty-six, in Germany, Karl Benz patented a three-wheeled carriage with a petrol engine.",
+  "Two years later, his wife, Bertha, took it on the first long road trip. About a hundred kilometers, with their sons.",
+  "On the way, she fixed problems herself, and bought fuel at a pharmacy.",
+  "Early cars were toys for the rich. Around nineteen hundred, many of them were electric.",
+  "But cars changed for good in nineteen oh eight, when Henry Ford launched the Model T.",
+  "In nineteen thirteen, he added a moving assembly line. The car came to the worker.",
+  "Building one went from around twelve hours to about ninety minutes.",
+  "The price fell and fell. Ordinary families could buy one.",
+  "Cities changed shape. Roads, suburbs, petrol stations and traffic lights appeared.",
+  "Oil became one of the most important things on Earth.",
+  "Cars gave people freedom. But they also brought crashes, and dirty air.",
+  "More than a million people still die on the world's roads every year.",
+  "Today, electric cars are back, more than a century later.",
+  "But some people didn't want to drive. They wanted to fly.",
+  "Next: the first flight. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But cars",
+  "no_whoosh": []
+ },
+ "slug": "the-car"
+}

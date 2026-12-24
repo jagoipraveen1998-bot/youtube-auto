@@ -1,0 +1,36 @@
+{
+ "id": "story076",
+ "scenes": "space",
+ "title": "Electricity: The Day We Beat the Night 💡",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Turn off every light', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Turn off every light in your city. That was every night, for almost all of human history.",
+  "Episode seventy-six: electricity.",
+  "People had seen it in lightning, and in sparks, for thousands of years. But nobody could use it.",
+  "In eighteen hundred, Alessandro Volta made the first true battery.",
+  "In eighteen thirty-one, Michael Faraday discovered that a moving magnet can push electricity through a wire.",
+  "That's still how most power stations work today.",
+  "Many inventors built electric lamps. In eighteen seventy-nine, Thomas Edison's team made one that lasted long enough to be useful.",
+  "In England, Joseph Swan had made one too.",
+  "But light bulbs need power. In eighteen eighty-two, Edison opened a power station in New York.",
+  "His system could only send power a short way. Nikola Tesla and George Westinghouse backed another kind: alternating current.",
+  "It could travel much further. It won, and most of the world still uses it.",
+  "Streets glowed. Factories ran all night. Homes got fans, irons, and later, fridges.",
+  "Electricity didn't just light the dark. It changed when we sleep, work and play.",
+  "Even now, hundreds of millions of people still live without it.",
+  "And wires could carry something else besides power.",
+  "They could carry a human voice.",
+  "Next: the telephone. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But light",
+  "no_whoosh": []
+ },
+ "slug": "electricity"
+}

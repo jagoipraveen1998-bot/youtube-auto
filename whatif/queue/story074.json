@@ -1,0 +1,36 @@
+{
+ "id": "story074",
+ "scenes": "space",
+ "title": "Darwin: The Idea That Changed Life Itself 🐢",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'He had an idea', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "He had an idea so big that he kept it mostly secret for twenty years.",
+  "Episode seventy-four: Charles Darwin.",
+  "In eighteen thirty-one, when he was twenty-two, he joined a survey ship called the Beagle.",
+  "The voyage lasted almost five years. He collected fossils, plants and animals from around the world.",
+  "In the Galápagos Islands, he saw that animals were slightly different from island to island.",
+  "There were birds with different beaks, and giant tortoises with different shells.",
+  "Back home, he asked: why?",
+  "His answer was natural selection. Every living thing is born a little different.",
+  "Those that fit their surroundings best are more likely to survive, and pass on their traits.",
+  "Over huge amounts of time, small changes add up. That's how new species appear.",
+  "But Darwin knew it would upset people. So he waited, and kept collecting evidence.",
+  "Then, in eighteen fifty-eight, a letter arrived. Alfred Russel Wallace had found the same idea.",
+  "Their work was presented together. A year later, Darwin published On the Origin of Species.",
+  "It meant that all life on Earth is one enormous family.",
+  "Remember episode one? The dinosaurs, the first mammals, and us. All on the same tree.",
+  "But some living things are too small to see. And they were killing millions.",
+  "Next: the war on germs. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But Darwin",
+  "no_whoosh": []
+ },
+ "slug": "charles-darwin"
+}

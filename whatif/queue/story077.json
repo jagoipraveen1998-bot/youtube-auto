@@ -1,0 +1,36 @@
+{
+ "id": "story077",
+ "scenes": "space",
+ "title": "The Telephone: When Voices Learned to Fly ☎️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Two hundred years ago,', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Two hundred years ago, a message to another continent could take months. Then it took minutes.",
+  "Episode seventy-seven: the telephone.",
+  "First came the telegraph. In eighteen forty-four, Samuel Morse sent a message in dots and dashes, from Washington to Baltimore.",
+  "Soon, wires crossed whole countries. In eighteen sixty-six, a cable that lasted was laid under the Atlantic.",
+  "News that used to take ten days by ship now crossed the ocean in minutes.",
+  "But the big leap was the human voice.",
+  "In eighteen seventy-six, Alexander Graham Bell spoke through a wire to his assistant in the next room.",
+  "Others, like Elisha Gray and Antonio Meucci, had worked on the same idea.",
+  "At first, operators connected every call by hand, plugging in wires.",
+  "Then the wires disappeared.",
+  "In Calcutta, in the eighteen nineties, Jagadish Chandra Bose sent signals through walls, using invisible radio waves.",
+  "In nineteen oh one, Guglielmo Marconi reported a radio signal across the Atlantic.",
+  "Ships could now call for help. In nineteen twelve, radio helped save hundreds of people from the Titanic.",
+  "By the nineteen twenties, families sat together around a radio, listening to voices from far away.",
+  "The world had become smaller. And louder.",
+  "On the ground, something else was starting to roar.",
+  "Next: the car. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the big leap",
+  "no_whoosh": []
+ },
+ "slug": "the-telephone"
+}

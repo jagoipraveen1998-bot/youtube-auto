@@ -1,0 +1,36 @@
+{
+ "id": "story073",
+ "scenes": "space",
+ "title": "The Railways: How Trains Shrank the World 🚆",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Before trains, no human', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Before trains, no human being had ever travelled faster than a galloping horse on land.",
+  "Episode seventy-three: the railways.",
+  "In eighteen oh four, in Wales, Richard Trevithick put a steam engine on wheels, and it pulled ten tons of iron.",
+  "In eighteen twenty-nine, a famous race was held to find the best locomotive. The winner was called the Rocket.",
+  "A year later, the line between Liverpool and Manchester opened, with trains running to a timetable.",
+  "Then the world went railway mad. Tracks crossed Britain, Europe and America.",
+  "In eighteen fifty-three, a train left Bombay for Thane. It was India's first passenger railway.",
+  "Fresh milk, fish and newspapers could now reach far away cities in a day.",
+  "Trains even changed time itself. Every town used to have its own local time.",
+  "Timetables needed one clock for everyone. That led to the time zones we use today.",
+  "But the railways had a dark side too.",
+  "In many colonies, they were built mainly to carry out raw materials, and to move soldiers.",
+  "In North America, they cut through the lands of Native peoples.",
+  "And building them was dangerous. Many thousands of workers died.",
+  "Still, for the first time, ordinary people could travel far from home.",
+  "One young man had already travelled much further, on a small ship, and came back with a dangerous idea.",
+  "Next: Charles Darwin. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the railways",
+  "no_whoosh": []
+ },
+ "slug": "the-railways"
+}

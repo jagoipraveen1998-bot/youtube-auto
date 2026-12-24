@@ -1,0 +1,36 @@
+{
+ "id": "story089",
+ "scenes": "space",
+ "title": "The Berlin Wall: The Night It Fell 🧱",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'A mistake at a', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "A mistake at a press conference helped bring down the most famous wall in the world.",
+  "Episode eighty-nine: the Berlin Wall.",
+  "After the Second World War, Germany was divided. The east was communist, and the west was capitalist.",
+  "Berlin was divided too, deep inside the east.",
+  "Millions of people left the east for the west. The government there wanted to stop them.",
+  "On the night of the thirteenth of August, nineteen sixty-one, soldiers rolled out barbed wire through the city.",
+  "Then came concrete. Families, friends and neighbors were cut apart, overnight.",
+  "The wall around West Berlin was about one hundred and fifty-five kilometers long, with watchtowers and guards.",
+  "Around five thousand people managed to escape. At least one hundred and forty died because of the wall.",
+  "But by the late nineteen eighties, people across eastern Europe were demanding change, and marching peacefully.",
+  "On the ninth of November, nineteen eighty-nine, an official was asked when people could travel. He looked at his notes, and said: immediately.",
+  "It wasn't meant to happen like that. But thousands rushed to the wall.",
+  "The guards didn't know what to do. Finally, they opened the gates.",
+  "Strangers hugged. People danced on top of the wall, and broke pieces off with hammers.",
+  "Within a year, Germany was one country again. In nineteen ninety-one, the Soviet Union came to an end.",
+  "The Cold War was over. But a quiet revolution had been growing the whole time.",
+  "Next: the tiny switch that runs the world. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But by the",
+  "no_whoosh": []
+ },
+ "slug": "the-berlin-wall"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "story090",
+ "scenes": "space",
+ "title": "The Transistor: The Tiny Switch That Runs Your Life 🔌",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'You are using billions', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "You are using billions of these right now. And you've probably never seen one.",
+  "Episode ninety: the transistor.",
+  "Early electronics used glass tubes. They were big, hot, and burned out like light bulbs.",
+  "In December nineteen forty-seven, at Bell Labs in America, three scientists made something better.",
+  "John Bardeen, Walter Brattain and William Shockley had built the first transistor.",
+  "It's just a tiny switch. A small signal can turn a bigger one on, or off.",
+  "It had no glass, and no moving parts. And it was small enough to fit in a pocket radio.",
+  "But the real magic came when people learned to put many of them on one piece of silicon.",
+  "In nineteen fifty-eight and fifty-nine, Jack Kilby and Robert Noyce created the integrated circuit. The chip.",
+  "In nineteen sixty-five, Gordon Moore noticed that the number on each chip was doubling, again and again.",
+  "The first microprocessor, in nineteen seventy-one, had about two thousand three hundred transistors.",
+  "A modern chip can have more than one hundred billion.",
+  "Some of their parts are only a few dozen atoms wide.",
+  "On, off. One, zero. Every photo, song and message is made of that.",
+  "Remember the Indian zero, from episode forty-seven? It's inside every machine.",
+  "Put enough switches together, and you get something that can follow orders.",
+  "Next: the computer. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the real magic",
+  "no_whoosh": []
+ },
+ "slug": "the-transistor"
+}

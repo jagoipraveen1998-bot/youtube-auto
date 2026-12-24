@@ -1,0 +1,36 @@
+{
+ "id": "story099",
+ "scenes": "space",
+ "title": "The Next Step: Where Do We Go From Here? 🚀",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Somewhere, a child is', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Somewhere, a child is watching this who may one day walk on another planet.",
+  "Episode ninety-nine: the next step.",
+  "In November twenty twenty-two, the human family reached eight billion people.",
+  "The United Nations thinks it will peak at around ten billion, later this century.",
+  "People are living longer than ever before. In nineteen hundred, the average life was only about thirty-two years. Today, it's over seventy.",
+  "Robots are driving on Mars right now, looking for signs of ancient life.",
+  "In twenty twenty-three, India became the first country to land near the south pole of the Moon.",
+  "Countries and companies are planning bases there, and maybe, one day, trips to Mars.",
+  "The James Webb telescope can see galaxies as they were more than thirteen billion years ago.",
+  "A small machine called Voyager One, launched in nineteen seventy-seven, is now the furthest human object from Earth.",
+  "It carries a golden record, with greetings in fifty-five languages, and music from around the world.",
+  "But the most important place is still this one.",
+  "We have found thousands of other planets. So far, not one of them is known to have life.",
+  "There is only one place with rain, whales, mango trees, and everyone you love.",
+  "The next step might be a rocket. Or it might be taking better care of home.",
+  "We have one more story to tell. The whole story.",
+  "Next: the story of us. Follow, so you don't miss the end."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the most",
+  "no_whoosh": []
+ },
+ "slug": "the-next-step"
+}

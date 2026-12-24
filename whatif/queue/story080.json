@@ -1,0 +1,36 @@
+{
+ "id": "story080",
+ "scenes": "space",
+ "title": "World War One: The War That Broke the Old World 🌍",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'One gunshot, on a', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "One gunshot, on a summer morning, helped pull half the world into war.",
+  "Episode eighty: the First World War.",
+  "By nineteen fourteen, Europe's great powers were tied together by alliances, and racing to build weapons.",
+  "On the twenty-eighth of June, the heir to the throne of Austria-Hungary was shot in Sarajevo.",
+  "Within weeks, one country after another joined in. Many thought it would be over by Christmas.",
+  "But the war got stuck. On the western front, soldiers dug trenches that stretched for hundreds of kilometers.",
+  "Between them lay a strip of mud and barbed wire, called no man's land.",
+  "New weapons made it terrible: machine guns, tanks, planes and poison gas.",
+  "In one battle, at the Somme, more than a million men were killed or wounded.",
+  "It was a world war. More than a million soldiers from India served, and over seventy thousand of them died.",
+  "Millions of women took over jobs in factories, farms and hospitals.",
+  "In nineteen seventeen, revolution ended the rule of the tsar in Russia. The same year, America joined the war.",
+  "The guns fell silent on the eleventh of November, nineteen eighteen.",
+  "Around ten million soldiers were dead, and millions of civilians too.",
+  "Four empires had collapsed, and the map was drawn again.",
+  "And even before the war ended, something deadlier had started to spread.",
+  "Next: the nineteen eighteen flu. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the war",
+  "no_whoosh": []
+ },
+ "slug": "world-war-one"
+}

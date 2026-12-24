@@ -1,0 +1,36 @@
+{
+ "id": "story081",
+ "scenes": "space",
+ "title": "The 1918 Flu: The Forgotten Pandemic 😷",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'It infected about one', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "It infected about one in three people on Earth. And then the world almost forgot it.",
+  "Episode eighty-one: the nineteen eighteen flu.",
+  "In the spring of nineteen eighteen, soldiers in crowded army camps began to fall ill.",
+  "Troops carried the virus from country to country, on trains and ships.",
+  "People called it the Spanish flu. But that's not where it began.",
+  "Spain wasn't in the war, so its newspapers were free to report it. Other countries kept quiet.",
+  "Nobody knows for certain where it started.",
+  "In the autumn, a second wave came. It was much more deadly.",
+  "Strangely, it killed many healthy young adults, not only the very young and the very old.",
+  "There was no vaccine, and no antibiotics. Doctors couldn't even see a virus.",
+  "Cities closed schools and theaters. People wore masks.",
+  "At least fifty million people died. More than in the war itself.",
+  "India was one of the places hit hardest. Millions died there.",
+  "By nineteen twenty, it had faded. Descendants of that virus still circulate today, as ordinary flu.",
+  "It taught us that a disease in one place can become everyone's problem.",
+  "A tired world now wanted to dance, spend and forget.",
+  "Next: the crash of nineteen twenty-nine. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But that's not",
+  "no_whoosh": []
+ },
+ "slug": "the-1918-flu"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "story098",
+ "scenes": "space",
+ "title": "Living With AI: What Happens to Us? 🤝",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Every great invention made', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Every great invention made people ask the same question: what will happen to us?",
+  "Episode ninety-eight: living with AI.",
+  "When weaving machines arrived, workers feared for their jobs. Some of them smashed the machines.",
+  "Some jobs did disappear. But new ones came too, that nobody had imagined.",
+  "But this time, machines are not only replacing muscles. They are helping with thinking.",
+  "Some experts expect big changes to office work. Others say that most jobs will change, more than disappear.",
+  "Honestly, nobody knows for sure.",
+  "AI is already helping doctors read scans, farmers find sick plants, and blind people hear what's around them.",
+  "It also needs a lot of electricity, water and chips. And a few companies control most of it.",
+  "Countries are starting to write rules. The European Union passed the first big AI law in twenty twenty-four.",
+  "People argue about how fast to go, and how to keep it safe.",
+  "Some scientists worry about losing control. Others think those fears are too big.",
+  "What can you do? Learn how it works. Use it, but keep thinking for yourself.",
+  "Be curious. Be kind. Those are still very human jobs.",
+  "Fire, writing, printing, electricity. We learned to live with all of them. It took time, and it took care.",
+  "And now, let's look ahead, to where we might go.",
+  "Next: the next step. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But this time",
+  "no_whoosh": []
+ },
+ "slug": "living-with-ai"
+}

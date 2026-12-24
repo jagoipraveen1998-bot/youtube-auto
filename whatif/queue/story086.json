@@ -1,0 +1,36 @@
+{
+ "id": "story086",
+ "scenes": "space",
+ "title": "DNA: The Code Inside You 🧬",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Inside almost every cell', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Inside almost every cell of your body, there are about two meters of code.",
+  "Episode eighty-six: DNA.",
+  "Everyone could see that children look like their parents. But nobody knew how.",
+  "In the eighteen fifties and sixties, a monk named Gregor Mendel grew thousands of pea plants, and found the rules of inheritance.",
+  "Hardly anyone noticed, for more than thirty years.",
+  "By the nineteen forties, scientists had shown that the message is carried by a molecule called DNA.",
+  "But what did it look like?",
+  "In London, Rosalind Franklin used X-rays to take the clearest pictures of it yet.",
+  "In Cambridge, James Watson and Francis Crick were building models, out of metal and cardboard.",
+  "But someone showed them one of Franklin's pictures, without her knowing. It was a vital clue.",
+  "In nineteen fifty-three, they had it. A double helix. Two twisted strands, like a spiral staircase.",
+  "The steps are made of only four chemical letters: A, T, G and C.",
+  "Their order is the recipe for a mushroom, a tiger, or you.",
+  "Franklin died in nineteen fifty-eight. Four years later, the others received the Nobel Prize.",
+  "You share about half of your genes with a banana. All life uses the same code.",
+  "And while some looked deep inside us, others were looking up.",
+  "Next: the space race. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But someone",
+  "no_whoosh": []
+ },
+ "slug": "dna"
+}

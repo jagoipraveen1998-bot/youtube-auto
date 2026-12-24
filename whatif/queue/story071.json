@@ -1,0 +1,36 @@
+{
+ "id": "story071",
+ "scenes": "space",
+ "title": "The Steam Engine: The Machine That Changed Everything 🚂",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Boiling water changed the', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Boiling water changed the world more than any king ever did.",
+  "Episode seventy-one: the steam engine.",
+  "For thousands of years, work meant muscles, wind or water. Nothing else.",
+  "In England, coal mines kept flooding. Teams of horses worked day and night to pump them dry.",
+  "In seventeen twelve, Thomas Newcomen built an engine that used steam to pump the water out.",
+  "It worked. But it wasted most of its heat, and burned mountains of coal.",
+  "But one man, James Watt, was asked to repair a small model of it, and saw the problem.",
+  "The engine heated up and cooled down again with every stroke. So he added a separate chamber to cool the steam.",
+  "Now it needed far less coal for the same work.",
+  "Then he made the engine turn a wheel. That changed everything.",
+  "Suddenly, a machine could spin thread, grind grain or hammer iron, anywhere, at any hour.",
+  "To sell his engines, Watt compared them to horses. We still measure engines in horsepower.",
+  "And the unit of power on every light bulb is named after him: the watt.",
+  "For the first time, people had energy that didn't get tired.",
+  "But burning all that coal had a cost, and nobody saw it yet.",
+  "Soon, whole towns would grow around these machines.",
+  "Next: the factory age. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But one man",
+  "no_whoosh": []
+ },
+ "slug": "the-steam-engine"
+}

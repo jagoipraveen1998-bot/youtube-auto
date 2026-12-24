@@ -1,0 +1,36 @@
+{
+ "id": "story082",
+ "scenes": "space",
+ "title": "The Great Depression: When Money Stopped Working 📉",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In nineteen thirty-three, about', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In nineteen thirty-three, about one in four American workers had no job.",
+  "Episode eighty-two: the Great Depression.",
+  "The nineteen twenties felt like a party. Jazz, cinema, cars and radios.",
+  "In America, share prices went up and up. Many people bought shares with borrowed money.",
+  "But a lot of that wealth was only on paper.",
+  "In October nineteen twenty-nine, prices crashed. In a few days, fortunes vanished.",
+  "People rushed to take their money out of the banks. Thousands of banks failed.",
+  "Companies stopped making things, because nobody could buy them. So more people lost their jobs.",
+  "Because the world was connected by trade and loans, the trouble spread everywhere.",
+  "Farmers from Brazil to India could no longer sell their crops for a fair price.",
+  "In America, drought turned farms to dust.",
+  "Governments tried new ideas. In the United States, the New Deal created jobs, and built roads and dams.",
+  "It taught countries to protect savings, and help people who lose their work.",
+  "But in some places, fear and anger grew faster than hope.",
+  "People looked for someone to blame. And some leaders promised simple answers.",
+  "In Germany, one of them took power in nineteen thirty-three.",
+  "Next: the Second World War. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But a lot",
+  "no_whoosh": []
+ },
+ "slug": "the-great-depression"
+}

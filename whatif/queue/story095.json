@@ -1,0 +1,36 @@
+{
+ "id": "story095",
+ "scenes": "space",
+ "title": "Rewriting Life: The Scissors That Edit DNA ✂️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'For the first time', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "For the first time in four billion years, a living thing can edit its own instructions.",
+  "Episode ninety-five: rewriting life.",
+  "In nineteen ninety, scientists from many countries began to read the entire human code. Three billion letters.",
+  "It took thirteen years, and almost three billion dollars.",
+  "The last missing pieces were only filled in in twenty twenty-two.",
+  "Today, reading a person's genome can take a day or so, and cost a few hundred dollars.",
+  "But reading is one thing. What about writing?",
+  "The answer came from bacteria. They have a defense against viruses, called CRISPR.",
+  "In twenty twelve, Emmanuelle Charpentier, Jennifer Doudna and their teams turned it into a tool.",
+  "It works like scissors, with a guide. It finds one exact place in the DNA, and cuts it.",
+  "In twenty twenty, they won the Nobel Prize.",
+  "In twenty twenty-three, the first CRISPR medicine was approved, for sickle cell disease.",
+  "People who had lived with terrible pain could live without it.",
+  "Scientists are testing it for many other diseases, and to make stronger crops.",
+  "But it raises hard questions. Which changes are healing? And which ones go too far?",
+  "And another human invention had started to learn by itself.",
+  "Next: machines that learn. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But reading",
+  "no_whoosh": []
+ },
+ "slug": "rewriting-life"
+}

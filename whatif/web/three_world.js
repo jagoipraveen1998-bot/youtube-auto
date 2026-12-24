@@ -2,6 +2,7 @@
 // and drawn into the 2D frame as one painter ("w3d"), so captions, HUD, grade and dissolves still apply.
 import * as THREE from './lib/three.module.js';
 import { beasts } from './three_beasts.js';
+import { modern } from './three_modern.js';
 import { late } from './three_late.js';
 import { forms, palm as palmGeo, cypress as cypressLeaf, leafMat } from './three_forms.js';
 import { water, mountains, skyDome, drawNature, groundGLSL, wxUniforms } from './three_nature.js';
@@ -1105,6 +1106,7 @@ function smooth(R) {
   R.copyFramebufferToTexture(new THREE.Vector2(0, 0), _fx.tx); const c = R.autoClear, i = R.info.autoReset; R.autoClear = false; R.render(_fx.sc, _fx.cam); R.autoClear = c;
 }
 Object.assign(MAKERS, late({ K: KIT, FM, rng, noiseTex, spriteTex, dust, std, terrain, mountains, water, envFromSky, shoot, place, box, shadeAll, houses, trees, dome, carrack, crenels, gable, vnoise, h01, RW, RH }));
+Object.assign(MAKERS, modern({ K: KIT, FM, rng, noiseTex, spriteTex, dust, std, terrain, mountains, water, envFromSky, shoot, place, box, shadeAll, houses, trees, dome, carrack, crenels, gable, vnoise, h01, RW, RH }));
 // draw plants nearest first (hidden leaves behind them are then skipped cheaply) and leave out those far outside the view
 const _cd = new THREE.Vector3();
 function tidy(w) {

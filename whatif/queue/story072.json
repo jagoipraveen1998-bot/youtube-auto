@@ -1,0 +1,36 @@
+{
+ "id": "story072",
+ "scenes": "space",
+ "title": "The Factory Age: When Work Changed Forever 🏭",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Two hundred and fifty', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Two hundred and fifty years ago, almost everyone lived in the countryside. Then the machines called them to town.",
+  "Episode seventy-two: the factory age.",
+  "Before factories, families spun thread and wove cloth at home, by hand.",
+  "In the seventeen hundreds, new machines could spin many threads at once.",
+  "They were too big for a cottage. So people went to the machines, in buildings called mills.",
+  "Manchester grew so fast that people called it Cottonopolis.",
+  "Cloth became cheap. Ordinary people could finally own more than one or two sets of clothes.",
+  "But life in the new towns was hard. Shifts of twelve hours or more were common.",
+  "Children worked too, some of them younger than ten.",
+  "Homes were crowded, the air was full of smoke, and diseases spread through dirty water.",
+  "And much of the cotton was picked by enslaved people in America.",
+  "Workers began to organize, and ask for change.",
+  "In eighteen thirty-three, Britain banned factory work for children under nine, and sent inspectors to check.",
+  "Slowly, over many years, hours became shorter, and wages rose.",
+  "In eighteen fifty-one, for the first time, half of Britain's people lived in towns.",
+  "Now all those goods had to travel. And something was coming down the tracks.",
+  "Next: the railways. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But life",
+  "no_whoosh": []
+ },
+ "slug": "the-factory-age"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "story085",
+ "scenes": "space",
+ "title": "India's Freedom: The Midnight That Changed Everything 🇮🇳",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'At midnight, one sixth', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "At midnight, one sixth of all the people on Earth became free.",
+  "Episode eighty-five: India's freedom.",
+  "For almost ninety years, the British crown had ruled India directly.",
+  "In eighteen eighty-five, the Indian National Congress was formed. More and more people began to ask for self-rule.",
+  "In nineteen nineteen, in Amritsar, soldiers fired on a peaceful crowd at Jallianwala Bagh. Hundreds were killed. Trust was broken.",
+  "Mahatma Gandhi led millions in protest, without violence.",
+  "In nineteen thirty, he walked for twenty-four days to the sea, and picked up salt, to break an unfair tax.",
+  "There were many paths to freedom. Bhagat Singh, Subhas Chandra Bose, Sarojini Naidu, B. R. Ambedkar, and countless people whose names we don't know.",
+  "After the Second World War, Britain was exhausted, and agreed to leave.",
+  "But freedom came with a terrible price. British India was divided into two countries: India and Pakistan.",
+  "Around fifteen million people had to leave their homes. Hundreds of thousands, perhaps a million or more, were killed.",
+  "On the fifteenth of August, nineteen forty-seven, India was independent.",
+  "In nineteen fifty, it became a republic, with one of the longest constitutions in the world.",
+  "Every adult could vote, rich or poor. It became the largest democracy on Earth.",
+  "Over the next thirty years, dozens of countries in Asia and Africa became free too.",
+  "Meanwhile, in a small laboratory, two scientists were looking for the secret of life.",
+  "Next: DNA. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But freedom",
+  "no_whoosh": []
+ },
+ "slug": "india-s-freedom"
+}

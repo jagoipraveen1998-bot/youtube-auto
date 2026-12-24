@@ -1,0 +1,36 @@
+{
+ "id": "story097",
+ "scenes": "space",
+ "title": "The Machines That Talk: The AI Boom 💬",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'You can now have', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "You can now have a conversation with a machine. Ten years ago, that was science fiction.",
+  "Episode ninety-seven: the machines that talk.",
+  "The trick sounds simple. Show a neural network an enormous amount of text, and let it guess the next word.",
+  "Again, and again, and again. Trillions of times.",
+  "To guess well, it has to pick up grammar, facts, jokes, and some reasoning too.",
+  "In November twenty twenty-two, a chatbot called ChatGPT was opened to the public.",
+  "Within about two months, it was estimated to have a hundred million users.",
+  "Others followed: Claude, Gemini, Llama, DeepSeek and many more.",
+  "Soon, AI could write, draw, compose music, make videos, and write computer programs.",
+  "In science, a system called AlphaFold predicted the shapes of around two hundred million proteins. Its makers shared a Nobel Prize.",
+  "But here's something important. These systems can sound sure, and still be wrong.",
+  "They can copy the unfairness in the data they learn from.",
+  "And fake pictures, voices and videos are getting harder to spot.",
+  "So check before you believe, and before you share. That's a skill everyone needs now.",
+  "This video was made with the help of AI, too. A person had the idea, and AI helped to build it.",
+  "So what does all this mean for us?",
+  "Next: living with AI. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But here's",
+  "no_whoosh": []
+ },
+ "slug": "machines-that-talk"
+}

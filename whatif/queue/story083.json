@@ -1,0 +1,36 @@
+{
+ "id": "story083",
+ "scenes": "space",
+ "title": "World War Two: The Deadliest War in History 🕯️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'No war in history', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "No war in history has killed more people. This is how it happened.",
+  "Episode eighty-three: the Second World War.",
+  "In Germany, Adolf Hitler and the Nazi party destroyed democracy, and prepared for war.",
+  "On the first of September, nineteen thirty-nine, Germany invaded Poland. Britain and France declared war.",
+  "Within a year, much of Europe was occupied.",
+  "In Asia, Japan had already invaded China, and then attacked across the Pacific.",
+  "In nineteen forty-one, Germany invaded the Soviet Union, and Japan bombed Pearl Harbor. Now the whole world was at war.",
+  "But the darkest part was not on the battlefield.",
+  "The Nazis murdered six million Jewish people. We call it the Holocaust.",
+  "They also killed Roma people, disabled people, prisoners of war, and many others.",
+  "More than two million Indians served, in the largest volunteer army in history.",
+  "In Bengal, in nineteen forty-three, a famine killed around three million people.",
+  "Slowly, the war turned. In June nineteen forty-four, the Allies landed in France.",
+  "In May nineteen forty-five, Germany surrendered.",
+  "Sixty million people or more had died, most of them civilians.",
+  "But in the Pacific, the war was about to end with a new kind of weapon.",
+  "Next: the atomic age. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the darkest",
+  "no_whoosh": []
+ },
+ "slug": "world-war-two"
+}

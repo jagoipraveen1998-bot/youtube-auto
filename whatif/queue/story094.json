@@ -1,0 +1,36 @@
+{
+ "id": "story094",
+ "scenes": "space",
+ "title": "Our Changing Planet: The Fever We Caused 🌡️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Remember the steam engine?', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Remember the steam engine? It came with a bill. And we are paying it now.",
+  "Episode ninety-four: our changing planet.",
+  "Some gases in the air trap heat, like a blanket. Without them, Earth would be frozen.",
+  "In eighteen fifty-six, Eunice Foote showed that carbon dioxide gas gets especially warm in sunlight.",
+  "But burning coal, oil and gas has added more and more of it.",
+  "There is now more carbon dioxide in the air than at any time in at least two million years.",
+  "The last eleven years, up to twenty twenty-five, are the eleven warmest ever measured.",
+  "The world is already about one point four degrees warmer than before the factories.",
+  "Ice is melting, seas are rising, and heat, storms and floods are getting worse in many places.",
+  "The climate has changed before, as we saw in the ice ages. But this time, it's very fast, and scientists agree that we are the cause.",
+  "And we have fixed something like this before.",
+  "In the nineteen eighties, chemicals were destroying the ozone layer. The world agreed to stop using them. Now it's healing.",
+  "Solar power now costs around ninety percent less than it did in twenty ten.",
+  "In many places, wind and sun are the cheapest ways to make new electricity.",
+  "It's not too late. Every bit of warming we avoid matters.",
+  "We changed the planet without meaning to. Now we are learning to change life itself.",
+  "Next: rewriting genes. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But burning",
+  "no_whoosh": []
+ },
+ "slug": "our-changing-planet"
+}

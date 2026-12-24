@@ -515,6 +515,16 @@
    "h": 540,
    "kind": "object",
    "prompt": "A retro neon jukebox emitting a eerie blue glow while vintage vinyl records spin inside on their own."
+  },
+  "creepy_meerkat": {
+   "h": 140,
+   "kind": "animal",
+   "prompt": "A scrawny meerkat standing stiffly on its hind legs with wide unblinking yellow eyes and an unnervingly polite tilt to its head."
+  },
+  "haunted_popcorn_cart": {
+   "h": 460,
+   "kind": "object",
+   "prompt": "A vintage red carnival popcorn cart with ornate gold lettering, glowing with an eerie amber interior light as kernels constantly burst against the glass unassisted."
   }
  }
 }

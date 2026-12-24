@@ -1,7 +1,7 @@
 const st = (s, at, o = {}) => ({ t: 'stamp', s, at, y: 330, px: 72, ...o });
 const w = (world, cam, o = {}) => ({ t: 'w3d', world, cam, ...o });
 export const V = [
-  { els: [w('stars', 0), st('WHY 2026?', 1, { px: 90, col: '#ffc43d' })] },
+  { els: [w('stars', 0), st('WHY 2027?', 1, { px: 90, col: '#ffc43d' })] },
   { els: [w('scriptorium', 0), st('EPISODE 40', 0, { col: '#ff3b3b' }), { t: 'text', s: 'BC & AD', y: 520, px: 110, col: '#ffc43d' }] },
   { els: [w('sumer', 0), st('EVERYONE COUNTED DIFFERENTLY', 3, { px: 48 })] },
   { els: [w('rome', 1), st('FROM ROME’S FOUNDING', 4, { px: 56, col: '#ffc43d' })] },
@@ -19,4 +19,4 @@ export const V = [
   { els: [w('sea', 2), st('ONE SHARED COUNT', 8, { px: 66, col: '#3ddc84' })] },
   { els: [w('rome', 1), st('EPISODE 41', 0, { y: 380, px: 80, col: '#ff3b3b' }), { t: 'text', s: 'AUGUSTUS', y: 560, px: 96, col: '#ffc43d' }] },
 ];
-export const CLK = ['AD 2026', 'THE STORY OF US', 'ANCIENT TIMES', 'ANCIENT ROME', 'ANCIENT TIMES', 'AD 525', 'AD 525', 'AD 731', 'AD 731', 'NO YEAR 0', '6–4 BC', 'NOW', 'NOW', 'AD 622', 'INDIA', 'NOW', 'COMING NEXT'];
+export const CLK = ['AD 2027', 'THE STORY OF US', 'ANCIENT TIMES', 'ANCIENT ROME', 'ANCIENT TIMES', 'AD 525', 'AD 525', 'AD 731', 'AD 731', 'NO YEAR 0', '6–4 BC', 'NOW', 'NOW', 'AD 622', 'INDIA', 'NOW', 'COMING NEXT'];

@@ -1,0 +1,36 @@
+{
+ "id": "story106",
+ "scenes": "space",
+ "title": "2035: The Last Petrol Car? 🚗⚡",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In twenty thirty-five, about', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In twenty thirty-five, about half of all new cars sold could be electric.",
+  "Episode six of the story of tomorrow: the road of twenty thirty-five.",
+  "That's what the International Energy Agency expects, if today's plans continue. We call it: likely.",
+  "It's already happening. In twenty twenty-six, more than one in four new cars was electric.",
+  "So imagine a big city, early in the morning. What's missing? The noise.",
+  "And the smell. Children walking to school breathe cleaner air.",
+  "But a car can last fifteen years or more. So petrol cars will still be everywhere.",
+  "Now look at the driver's seat. In some cities, it's already empty.",
+  "Taxis without drivers are carrying real passengers today, in parts of America and China.",
+  "A guess: by twenty thirty-five, they will be normal in many big cities. But not everywhere.",
+  "Busy streets, with cows, carts and scooters, are the hardest test in the world.",
+  "Why try? Because more than a million people die on the roads every year. And most crashes begin with a human mistake.",
+  "But what happens to millions of drivers? That question needs an answer, long before the cars arrive.",
+  "And electric cars need metals, power stations, and a plan for old batteries.",
+  "The best answer may not be a car at all. It may be a good train, a safe path and a short walk.",
+  "In the same year, scientists hope to light a very different kind of fire.",
+  "Next: a star on Earth. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But a car",
+  "no_whoosh": []
+ },
+ "slug": "the-road-of-2035"
+}

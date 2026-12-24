@@ -2,11 +2,11 @@
     python tools/story_finish.py voices      # record every missing voice the free daily limit allows
     python tools/story_finish.py todo        # print the episodes that have a voice but no video yet (JSON)
     python tools/story_finish.py upload      # check each finished video and schedule it on its own date
-Only episodes 71-100, whose scripts, titles and dates are already in the repo. To stop everything: add a file whatif/autopilot/STOP."""
+Only episodes 71-100 of The Story of Us and 101-120 (The Story of Tomorrow, episodes 1-20; approved by Praveen, 25 Dec 2026), whose scripts, titles and dates are already in the repo. To stop everything: add a file whatif/autopilot/STOP."""
 import datetime as dt, json, re, subprocess, sys, time
 from pathlib import Path
 
-W = Path("whatif"); OUT = W / "out"; EPS = [f"story{n:03d}" for n in range(71, 101)]; STOP = (W / "autopilot" / "STOP").exists()
+W = Path("whatif"); OUT = W / "out"; EPS = [f"story{n:03d}" for n in range(71, 121)]; STOP = (W / "autopilot" / "STOP").exists()
 
 
 def git(*a):

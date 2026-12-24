@@ -1,0 +1,36 @@
+{
+ "id": "story103",
+ "scenes": "space",
+ "title": "2029: The Asteroid That Will Almost Touch Us ☄️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'On Friday the thirteenth', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "On Friday the thirteenth of April, twenty twenty-nine, a giant rock will fly past the Earth. This one is almost sure.",
+  "Episode three of the story of tomorrow: the asteroid.",
+  "Its name is Apophis. It's about three hundred and seventy-five meters wide. Longer than three football fields.",
+  "When it was found, in two thousand and four, scientists were worried.",
+  "For a few days, it looked as if it had a small chance of hitting us.",
+  "But in two decades of careful measuring, they followed it, again and again.",
+  "And now they are certain. In twenty twenty-nine, it will miss.",
+  "But it will be close. Only about thirty-two thousand kilometers above the ground.",
+  "That's closer than many of the satellites that carry our television signals.",
+  "If the sky is clear, around two billion people could see it with their own eyes.",
+  "It won't look like a fireball. It will look like a star, moving slowly across the sky.",
+  "Spacecraft will be waiting. Europe and America plan to study it from close by.",
+  "Earth's gravity will pull on the rock, and may even shake it.",
+  "Why does that matter? Because one day, another asteroid might not miss.",
+  "The dinosaurs had no telescopes, and no warning. We have both.",
+  "So on that night, don't be afraid. Go outside, look up, and wave.",
+  "Next: your job in twenty thirty. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But in two",
+  "no_whoosh": []
+ },
+ "slug": "the-asteroid"
+}

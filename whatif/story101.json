@@ -1,0 +1,36 @@
+{
+ "id": "story101",
+ "scenes": "space",
+ "title": "2027: What Happens Next? 🔮",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'You know how the', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "You know how the story began. Now let's see where it goes.",
+  "Episode one of the story of tomorrow: twenty twenty-seven.",
+  "Nobody can see the future. But we can find patterns, and follow them forward.",
+  "We asked an AI to study what scientists expect, and to be honest about how sure it is.",
+  "So every prediction gets a label. Almost sure. Likely. Or just a guess.",
+  "Let's start with one that is almost sure, because it's only mathematics.",
+  "On the second of August, the Moon will cover the Sun. In Egypt, day will turn into night for more than six minutes.",
+  "No total eclipse seen from land will last that long again until the year twenty-one fourteen.",
+  "From many parts of India, the Sun will look as if someone took a bite out of it. Never look at it without eclipse glasses.",
+  "But this year holds bigger changes that are harder to see.",
+  "Likely: astronauts will practise docking with a new Moon lander, high above the Earth.",
+  "Likely: more of what you read, hear and watch will be made with AI, and it will be harder to tell.",
+  "A guess: the most useful skill of the year will be asking, is this real?",
+  "Every day, the world will have about two hundred thousand more people than the day before.",
+  "And each one of them will make small choices that change the plan.",
+  "That's the secret of the future. It isn't written. It's being decided.",
+  "Next: twenty twenty-eight. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But this year",
+  "no_whoosh": []
+ },
+ "slug": "2027"
+}

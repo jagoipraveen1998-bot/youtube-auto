@@ -1,0 +1,36 @@
+{
+ "id": "story111",
+ "scenes": "space",
+ "title": "2047: Will AI Become Smarter Than Us? 🧠",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'When will a machine', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "When will a machine do everything better than you? Thousands of experts were asked. Their answer is a coin flip.",
+  "Episode eleven of the story of tomorrow: smarter than us.",
+  "In twenty twenty-three, researchers asked more than two and a half thousand people who study AI.",
+  "They said there's a fifty percent chance that it happens by twenty forty-seven.",
+  "Only a year before, the answer was twenty sixty. The guess moved thirteen years closer.",
+  "But even the experts don't agree. Some said a few years. Others said much, much later.",
+  "And for replacing every single human job, the same people said: not before the next century.",
+  "So this is a real guess. An AI helped to write this video, and it doesn't know, either.",
+  "What could go right? New medicines. Cleaner energy. A patient teacher for every child.",
+  "What could go wrong? Lies that look real. Power in very few hands. Machines that follow the wrong goal.",
+  "Most of the experts thought that a good future is more likely than a bad one.",
+  "But many of them also saw a small chance of something terrible. Nobody should ignore that.",
+  "Think about aeroplanes. They aren't safe because we were lucky.",
+  "They're safe because people made rules, tested everything, and learned from each mistake.",
+  "We can do the same with AI. But we have to start before the crash, not after it.",
+  "The question isn't only how smart the machines will be. It's how wise we will be.",
+  "Next: dinner in twenty fifty. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But even",
+  "no_whoosh": []
+ },
+ "slug": "smarter-than-us"
+}

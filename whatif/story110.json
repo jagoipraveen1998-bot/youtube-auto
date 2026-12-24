@@ -1,0 +1,36 @@
+{
+ "id": "story110",
+ "scenes": "space",
+ "title": "2047: India at 100 🇮🇳",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'On the fifteenth of', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "On the fifteenth of August, twenty forty-seven, India will be one hundred years old.",
+  "Episode ten of the story of tomorrow: India at one hundred.",
+  "A child who starts school today will be about twenty-five or thirty on that morning.",
+  "India's goal is to become a developed country by that day. Can it happen?",
+  "Almost sure: it'll still have more people than any other country. About one point six billion.",
+  "Likely: it'll be one of the three biggest economies in the world.",
+  "But a big economy isn't the same as a good life for everyone.",
+  "India's greatest strength is its age. Today, half of all Indians are younger than about twenty-nine.",
+  "But none of this is automatic. Young people need good schools, and real jobs.",
+  "And there's a harder enemy: heat. Some cities already pass forty-five degrees in summer.",
+  "Likely: heatwaves will be longer and stronger. Water will be more precious than petrol.",
+  "So the India of twenty forty-seven may work earlier in the morning, plant more trees, and paint its roofs white.",
+  "A guess: a poor student in a small village will learn from an AI teacher, in her own language.",
+  "And maybe she'll be the one who solves the water problem.",
+  "In nineteen forty-seven, people who had almost nothing imagined a free country, and built it.",
+  "What will you imagine for the next hundred years?",
+  "Next: the day machines get smarter than us. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But none of",
+  "no_whoosh": []
+ },
+ "slug": "india-at-100"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "story104",
+ "scenes": "space",
+ "title": "2030: Will You Still Have a Job? 💼",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'By twenty thirty, ninety-two', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "By twenty thirty, ninety-two million jobs could disappear. But that's only half of the story.",
+  "Episode four of the story of tomorrow: your job in twenty thirty.",
+  "The World Economic Forum asked more than a thousand big companies what they expect.",
+  "Their answer: some jobs will shrink fast. Typing in data. Bank counters. Ticket sellers.",
+  "But at the same time, a hundred and seventy million new jobs could appear.",
+  "If they are right, that's seventy-eight million more jobs than before.",
+  "Which ones? Nurses and teachers. Farm workers and builders. Drivers who deliver.",
+  "And people who work with data, clean energy and AI.",
+  "Likely: four out of ten skills that you use at work will change.",
+  "So the danger isn't only that a machine takes your job.",
+  "It's that someone who learned to use the machine does it faster.",
+  "But remember, this is a forecast made by companies. They have been wrong before.",
+  "And the new jobs may not appear in the same city, or for the same people. That part is hard.",
+  "So what should you learn? Something with your hands. Something with people. And how to use AI.",
+  "A guess: in twenty thirty, being kind, clear and on time will be worth more than ever.",
+  "Machines are very good at answers. People are still better at caring.",
+  "Next: the space station that must fall. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But at the same",
+  "no_whoosh": []
+ },
+ "slug": "your-job-in-2030"
+}

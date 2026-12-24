@@ -1,0 +1,36 @@
+{
+ "id": "story107",
+ "scenes": "space",
+ "title": "2039: Building a Star on Earth ☀️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'What if we could', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "What if we could copy the Sun, and put it inside a machine?",
+  "Episode seven of the story of tomorrow: a star on Earth.",
+  "The Sun shines because it presses tiny atoms together, until they become one. This is called fusion.",
+  "It gives enormous energy. And its fuel can be made from water, and a metal called lithium.",
+  "But it's one of the hardest things that humans have ever tried.",
+  "The gas must be ten times hotter than the middle of the Sun.",
+  "Nothing can touch it. So it must float, held in place by giant magnets.",
+  "In France, thirty-three countries are building the biggest fusion machine on Earth. India is one of them.",
+  "It's called ITER. The first big experiments are planned for twenty thirty-four.",
+  "The real test, with the real fuel, is planned for twenty thirty-nine.",
+  "How sure are we? Not very. This machine is already many years late.",
+  "Private companies say that they'll be faster. Maybe. They've been promising for a long time, too.",
+  "A guess: fusion power will reach homes, but only after twenty fifty.",
+  "So we can't wait for it. The Sun in the sky already sends us more energy in two hours than the world uses in a year.",
+  "Solar panels are fusion power, too. The reactor is just far away.",
+  "But if it works, our grandchildren may have clean power, day and night, for thousands of years.",
+  "Next: medicine made only for you. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But it's one",
+  "no_whoosh": []
+ },
+ "slug": "a-star-on-earth"
+}

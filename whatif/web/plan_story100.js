@@ -20,6 +20,6 @@ export const V = [
   { els: [w('space', 7, { t0: 5 }), st("THE LAST FEW SECONDS", 16, { px: 70, col: Y })] },
   { els: [w('india', 0), st("EVERY ANCESTOR SURVIVED", 1, { px: 61, col: Y }), sub("~4 BILLION YEARS", 8, { px: 64, col: G })] },
   { els: [w('stars', 0), st("YOU ARE THE NEXT PART", 0, { px: 67, col: Y })] },
-  { els: [w('city', 3), st('THANK YOU', 0, { y: 380, px: 96, col: G }), ttl("THE STORY OF US", 93, 560)] }
+  { els: [w('futcity', 0), st('COMING NEXT', 6, { y: 380, px: 86, col: G }), ttl("THE STORY OF TOMORROW", 66, 560)] }
 ];
 export const CLK = ["EPISODE 1 → 100", "THE FINAL EPISODE", "66 MILLION YEARS AGO", "MILLIONS OF YEARS LATER", "THE FIRST STORIES", "OUT INTO THE WORLD", "10,000 BC", "3000 BC →", "EMPIRES", "AD 1492 →", "AD 1610 →", "AD 1712 →", "1969 → NOW", "EARTH IN ONE DAY", "YOUR FAMILY", "NOW", "100 OF 100"];

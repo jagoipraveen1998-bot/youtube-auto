@@ -1,0 +1,36 @@
+{
+ "id": "story108",
+ "scenes": "space",
+ "title": "2040: Medicine Made Only for You 💊",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In twenty twenty-five, doctors', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In twenty twenty-five, doctors made a medicine for just one person. He was a baby.",
+  "Episode eight of the story of tomorrow: medicine made only for you.",
+  "He was born with one wrong letter in his DNA. It could have killed him.",
+  "In about six months, scientists built a treatment to fix that single letter. And he went home.",
+  "Today, that's rare, and very expensive.",
+  "Likely: by twenty forty, it will help many more people with rare diseases.",
+  "Doctors are also testing cancer vaccines. Each one is made to match one patient's cancer.",
+  "And AI is getting better at finding illness in scans, sometimes earlier than people can.",
+  "A guess: your watch may warn you about some diseases, before you feel anything.",
+  "But there's a problem that could take us backwards.",
+  "Some germs no longer die when we use antibiotics. We used them too often, and in the wrong way.",
+  "Scientists fear that, by twenty fifty, these germs could kill almost two million people every year.",
+  "So finish the medicine that your doctor gives you. And never ask for antibiotics to treat a cold.",
+  "There's another hard question. Who will be able to pay?",
+  "A miracle that only rich people can buy isn't really a miracle.",
+  "The future of health isn't only in laboratories. It's in clean water, good food, sleep, and a doctor who listens.",
+  "Next: a home on the Moon. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But there's",
+  "no_whoosh": []
+ },
+ "slug": "medicine-for-you"
+}

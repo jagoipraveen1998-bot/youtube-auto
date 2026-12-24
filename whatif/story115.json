@@ -1,0 +1,36 @@
+{
+ "id": "story115",
+ "scenes": "space",
+ "title": "2100: Two Different Earths 🌍🔥",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In the year twenty-one', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In the year twenty-one hundred, there are two possible Earths. And we are choosing between them now.",
+  "Episode fifteen of the story of tomorrow: two Earths.",
+  "On the first Earth, we did almost nothing new. The world is about two point eight degrees warmer.",
+  "That sounds small. But remember, the last ice age was only about five or six degrees colder than today.",
+  "Summers are dangerous in many cities. Harvests fail more often. Most coral reefs are gone.",
+  "The sea is higher, perhaps by more than half a meter, and it's still rising.",
+  "Millions of families have had to move.",
+  "But there is a second Earth.",
+  "On that one, we cut pollution quickly. The world still gets hotter for a while. That part is almost sure.",
+  "But around twenty fifty, the heating slows down, and then stops.",
+  "By twenty-one hundred, it's cooling, back towards one and a half degrees.",
+  "The cities are quieter. The air is clean. Forests are growing back.",
+  "It isn't a perfect world. The sea still rises, more slowly. But children can play outside in summer.",
+  "Which one will it be? The United Nations says that, today, we're walking towards the first one.",
+  "But only a few years ago, that road looked even hotter. We've already turned the wheel a little.",
+  "A baby born today could live to see the answer. What will we tell that child we did?",
+  "Next: born on Mars. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But there is",
+  "no_whoosh": []
+ },
+ "slug": "two-earths"
+}

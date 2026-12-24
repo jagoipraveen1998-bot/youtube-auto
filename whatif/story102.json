@@ -1,0 +1,36 @@
+{
+ "id": "story102",
+ "scenes": "space",
+ "title": "2028: Back to the Moon? 🌕",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In twenty twenty-eight, someone', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In twenty twenty-eight, someone alive today may leave a new footprint on the Moon.",
+  "Episode two of the story of tomorrow: twenty twenty-eight.",
+  "The last person to walk there left in nineteen seventy-two.",
+  "NASA now plans to land astronauts again in twenty twenty-eight.",
+  "How sure are we? Not very. Space plans are often late. We call this one: maybe.",
+  "Here is something much more certain. In July, the Olympic Games come to Los Angeles.",
+  "And cricket will be back at the Olympics, for the first time since nineteen hundred.",
+  "Almost sure: hundreds of millions of people in India will be watching.",
+  "But the biggest change may happen quietly, on your phone.",
+  "Today, you ask an AI a question, and it answers.",
+  "Likely: by twenty twenty-eight, many people will give it a whole job. Book the ticket. Fill the form. Compare the prices.",
+  "And you'll check the result, the way a manager checks a new worker.",
+  "It will save hours. It will also make mistakes, sometimes with a very confident voice.",
+  "So never give it your passwords or your money without looking twice.",
+  "A guess: families will agree on a secret word, to know that a phone call is really from each other.",
+  "A small idea. But it could protect the people you love, and you can start today.",
+  "Next: the day an asteroid says hello. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the biggest",
+  "no_whoosh": []
+ },
+ "slug": "2028"
+}

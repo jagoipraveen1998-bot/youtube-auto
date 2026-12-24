@@ -1,0 +1,36 @@
+{
+ "id": "story105",
+ "scenes": "space",
+ "title": "2031: The Space Station Will Fall From the Sky 🛰️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Right now, people are', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Right now, people are living above your head. In about four years, their home will be pushed into the sea.",
+  "Episode five of the story of tomorrow: the falling station.",
+  "The International Space Station is as big as a football field. It weighs more than four hundred tons.",
+  "Since November two thousand, it has never been empty. Not for a single day.",
+  "Astronauts from more than twenty countries have lived there. They learned how to grow food, fix bones and share a small home.",
+  "But everything gets old. Metal gets tired, and small leaks appear.",
+  "So the plan is to bring it down, around the end of twenty thirty, or early in twenty thirty-one.",
+  "A special spacecraft will hold on to it, and slowly push it lower.",
+  "Then it will hit the air at enormous speed, and most of it will burn, like a shooting star.",
+  "The biggest pieces should fall near Point Nemo, in the South Pacific. It's the loneliest place in all the oceans.",
+  "How sure are we? Likely. But the date may move.",
+  "What comes after? China already has its own space station.",
+  "Private companies want to build new ones. And India plans to finish its own by twenty thirty-five.",
+  "A guess: one day, you'll be able to buy a ticket. But it won't be cheap.",
+  "The station was built by countries that didn't always agree on the ground.",
+  "Maybe that was its greatest discovery. Up there, they had to work together.",
+  "Next: the road of twenty thirty-five. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But everything",
+  "no_whoosh": []
+ },
+ "slug": "the-falling-station"
+}

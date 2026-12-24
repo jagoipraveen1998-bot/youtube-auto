@@ -1,0 +1,36 @@
+{
+ "id": "story119",
+ "scenes": "space",
+ "title": "250 Million Years: One Giant Continent 🌋",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'One day, you could', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "One day, you could walk from India to America, and never get your feet wet.",
+  "Episode nineteen of the story of tomorrow: one giant continent.",
+  "Remember the first episodes of the story of us? All the land was one piece. It was called Pangaea.",
+  "Then it broke apart, and the dinosaurs drifted away from each other.",
+  "But the ground never stopped moving. It moves about as fast as your fingernails grow.",
+  "Right now, the Atlantic Ocean is getting wider. India is still pushing up the Himalayas.",
+  "Likely: in about two hundred and fifty million years, the land will come together again.",
+  "One model has a name for it already. Pangaea Ultima. The last one.",
+  "It won't be a nice place. The middle would be too far from the sea for rain.",
+  "Volcanoes would fill the air with gas. And the Sun will be a little brighter than today.",
+  "In summer, it could reach fifty degrees or more, across large parts of the land.",
+  "Scientists think that only a small part, maybe eight to sixteen percent, would be fit for mammals.",
+  "Mammals like us. The ones who won when the dinosaurs lost.",
+  "Will humans still be there? Most kinds of animals last only a few million years.",
+  "But no animal before us could see it coming. And none could build a ship.",
+  "Two hundred and fifty million years is a long time to get ready.",
+  "Next: the end of the Sun. Follow, so you don't miss the end."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the ground",
+  "no_whoosh": []
+ },
+ "slug": "one-giant-continent"
+}

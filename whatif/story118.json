@@ -1,0 +1,36 @@
+{
+ "id": "story118",
+ "scenes": "space",
+ "title": "100,000 Years From Now: The Sky Explodes 💥",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'One night, a new', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "One night, a new light will appear in the sky, almost as bright as the Moon. You'll be able to see it at noon.",
+  "Episode eighteen of the story of tomorrow: one hundred thousand years.",
+  "Look at Orion on a winter evening. The orange star on his shoulder is called Betelgeuse.",
+  "It's old, enormous, and near the end of its life.",
+  "Likely: within about a hundred thousand years, it will explode. A supernova.",
+  "It's too far away to hurt us. It'll just be the greatest show in human history.",
+  "By then, our own planet will have changed, too.",
+  "Ice ages come and go. The next one should be on its way. But the gas that we put in the air may delay it.",
+  "Niagara Falls will have worn away most of its rock, and almost disappeared.",
+  "And people? A guess: they'll look a little different. Evolution doesn't stop.",
+  "Or perhaps they'll have changed themselves, on purpose.",
+  "But on the Moon, twelve people's footprints will still be there. No wind, no rain. Only slow, tiny dust.",
+  "And far away, in the dark, a small machine will still be flying.",
+  "In about forty thousand years, Voyager will pass near another star.",
+  "It carries our music, our voices, and the sound of a kiss.",
+  "Even if everything else is forgotten, that little message will still say: we were here.",
+  "Next: one giant continent. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But on the Moon",
+  "no_whoosh": []
+ },
+ "slug": "100-000-years"
+}

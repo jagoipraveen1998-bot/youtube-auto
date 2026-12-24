@@ -1,0 +1,36 @@
+{
+ "id": "story117",
+ "scenes": "space",
+ "title": "Year 14,000: What Will Be Left of Us? 🏛️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Twelve thousand years ago,', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Twelve thousand years ago, people were planting the first seeds. Now let's jump just as far, into the future.",
+  "Episode seventeen of the story of tomorrow: twelve thousand years from now.",
+  "Almost sure: the North Star will be a different star. The Earth slowly wobbles, like a spinning top.",
+  "In about twelve thousand years, a bright star called Vega will be close to the north of the sky.",
+  "Almost sure: nobody will speak the way we do now.",
+  "Even English from one thousand years ago looks like a foreign language to us.",
+  "Our books? Paper turns to dust. Our phones and computers? They'll be silent after a few decades.",
+  "It's strange. We write more than anyone in history, and we might leave the least behind.",
+  "But some things will last. The pyramids may still be standing, worn down by the wind.",
+  "Bricks, glass, and gold rings. And, sadly, some of our plastic, and our nuclear waste.",
+  "In Finland, people are burying that waste deep inside the rock. It has to stay there for a hundred thousand years.",
+  "But how do you warn someone, when you don't share a single word?",
+  "Some scientists suggested scary pictures. Others said: leave no sign at all, and let it be forgotten.",
+  "A guess: there will still be people. We've already survived ice, hunger and plagues.",
+  "And they'll still tell stories around some kind of fire, about the ones who came before.",
+  "That's you. You're the ancient people now.",
+  "Next: one hundred thousand years. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But some things",
+  "no_whoosh": []
+ },
+ "slug": "12-000-years-from-now"
+}

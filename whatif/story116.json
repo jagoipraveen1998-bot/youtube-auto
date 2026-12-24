@@ -1,0 +1,36 @@
+{
+ "id": "story116",
+ "scenes": "space",
+ "title": "2200: Born on Mars? 🔴",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Will there ever be', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Will there ever be a child who looks up at the sky, and says: that small blue star is where grandma came from?",
+  "Episode sixteen of the story of tomorrow: born on Mars.",
+  "From here on, we leave the forecasts behind. This is a guess.",
+  "The first people could reach Mars in the twenty forties, or later. It has been promised many times.",
+  "The journey takes about seven months. In one direction.",
+  "But Mars is a hard place to love. The air is thin, and you can't breathe it.",
+  "It's usually colder than Antarctica. And there's dangerous radiation from space.",
+  "If you say hello to Earth, you'll wait between six and forty-four minutes for the answer.",
+  "So by twenty-two hundred, there might be a small town. Domes, tunnels, and farms under pink lights.",
+  "A child born there would weigh only about a third of what they'd weigh here.",
+  "Nobody knows if a baby could grow up healthy like that. It has never been tried.",
+  "They might be tall and thin. And perhaps too weak to ever visit the Earth.",
+  "Would they still feel like one of us? Or would they call themselves Martians?",
+  "Some people say we must go, in case something happens to our planet.",
+  "But even on its worst day, Earth is kinder than Mars on its best.",
+  "Mars can't be our plan B. But it can be our next adventure.",
+  "Next: twelve thousand years from now. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But Mars",
+  "no_whoosh": []
+ },
+ "slug": "born-on-mars"
+}

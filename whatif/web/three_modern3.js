@@ -1,6 +1,7 @@
 // Modern places, part 3: city streets, the sky, the front line, space, the wall, chips and data, India 1947, desert light, lanterns, clean power.
 import * as THREE from './lib/three.module.js';
 import { more4 } from './three_modern4.js';
+import { more5 } from './three_future.js';
 export function more3(H) {
   const { K, FM, rng, noiseTex, spriteTex, dust, std, terrain, mountains, water, envFromSky, shoot, place, box, shadeAll, houses, carrack, dome, crenels, gable, vnoise, h01, RW, RH, car, cyl, rodX, discZ, link, glow, smoke, wheelS, brickT, worker, V3, col3, sph, tor, tex, scr, guy, cheer, stand, folk, earth, starfield } = H;
   const { tunic, crowdB, scat, grassGeo, broad, loftGeo, skinM, lathe, NZ, rocks } = K; const FL = () => 0;
@@ -105,5 +106,5 @@ export function more3(H) {
     const shots = [{ p: [-2, 5.2, 24], l: [0, 13, -50], d: [0.3, 0.05, -0.6] }, { p: [IX + 6, 6, 30], l: [IX, 9.5, -40], d: [-0.2, 0, -0.2] }, { p: [DX + 2.4, 2.6, 8.2], l: [DX - 0.3, 1.4, -6], d: [-0.05, 0.03, -0.25] }, { p: [-14, 26, 34], l: [6, 8, -50], d: [1.0, 0.1, -0.5] }];
     return { scene, cam, ticks: [sw.userData.tick], move(t, e) { const c = e.cam ?? 0, f = c === 0 || c === 3; fld.forEach((o) => { o.visible = f; }); ice.forEach((o) => { o.visible = c === 1; }); dry.forEach((o) => { o.visible = c === 2; }); hz.visible = c === 2; RT.forEach((h) => { h.rotation.z = -t * 1.3 + h.userData.p; }); const X = f ? 0 : c === 1 ? IX : DX; W.sky.position.x = X; W.sun.position.copy(s0).add(V3(X, 0, 0)); W.sun.target.position.set(X, 0, c === 1 ? -30 : 0); W.sun.target.updateMatrixWorld(); scene.fog.color.copy(dF); if (c === 1) scene.fog.color.set('#d4e4ee'); if (c === 2) scene.fog.color.set('#f0d4a8'); scene.fog.density = c === 2 ? 0.009 : 0.003; if (c === 1) { const q = Math.max(0, t - 1.0); fa.position.set(IX + 1, 10 - Math.min(24, q * q * 1.9), -44 + q * 0.6); fa.rotation.x = Math.min(0.7, q * q * 0.045); if (q > 0.5) sp(q - 0.5, (k) => [IX + 1 + (h01(k) - 0.5) * 17, 0.5, -38], [0, 3.4, 1.0], 3.2, 1.5, 10, 0.7); else sp(t, [0, -900, 0], [0, 0, 0]); } else sp(t, [0, -900, 0], [0, 0, 0]); shoot(cam, shots, t, e); } };
   }
-  return Object.assign({ city, sky, front, space, wall, digital, india, blast, green }, more4(H));
+  return Object.assign({ city, sky, front, space, wall, digital, india, blast, green }, more4(H), more5(H));
 }

@@ -38,5 +38,5 @@ for n in only:
     nx=S[n+1][0][4] if n<100 else 'THE STORY OF US'
     ep(n,name,nx,rows,scene(R[16].split(None,1)[1]))
     if n==100:
-        p='whatif/web/plan_story100.js'; s=open(p).read(); s=s.replace("st('EPISODE 101', 0, { y: 380, px: 80, col: R }), ttl(\"THE STORY OF US\"","st('THANK YOU', 0, { y: 380, px: 96, col: G }), ttl(\"THE STORY OF US\"").replace('"COMING NEXT"','"100 OF 100"'); open(p,'w').write(s)
+        p='whatif/web/plan_story100.js'; s=open(p).read(); s=s.replace("st('EPISODE 101', 0, { y: 380, px: 80, col: R }), ttl(\"THE STORY OF US\"","st('COMING NEXT', 6, { y: 380, px: 86, col: G }), ttl(\"THE STORY OF TOMORROW\"").replace('"COMING NEXT"','"100 OF 100"').replace('THE STORY OF TOMORROW", 93','THE STORY OF TOMORROW", 66'); open(p,'w').write(s)
 print('done')

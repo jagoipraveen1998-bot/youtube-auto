@@ -1,0 +1,36 @@
+{
+ "id": "story120",
+ "scenes": "space",
+ "title": "The End of the Sun, and What It Means for You ☀️❤️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Everything ends. Even the', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Everything ends. Even the Sun. But this is not a sad story.",
+  "Episode twenty of the story of tomorrow: the end of the Sun.",
+  "The Sun is about four and a half billion years old. It's in the middle of its life.",
+  "Almost sure: it's slowly getting brighter. In about one billion years, our oceans may be gone.",
+  "In about five billion years, its fuel runs out. It will swell up, huge and red.",
+  "It'll swallow Mercury and Venus. And maybe the Earth.",
+  "Then it will shrink, into a small, white, quiet star.",
+  "Around the same time, our galaxy might meet another one, called Andromeda.",
+  "Scientists used to be certain that they'd crash. Now they say: fifty-fifty.",
+  "But don't be afraid. All of human history is only a tiny part of the time that we still have.",
+  "If the Sun's whole life were one day, it would be about eleven in the morning.",
+  "We are not at the end of the story. We're closer to the beginning.",
+  "In these twenty episodes, some guesses will be wrong. That's a good thing.",
+  "Because the future isn't a place that we travel to. It's something that we make.",
+  "One hundred and twenty episodes ago, a small dinosaur ran through a forest.",
+  "Today, you can ask what will happen in five billion years. Isn't that wonderful?",
+  "Thank you for walking with us. Which prediction do you believe? Tell us in the comments."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But don't be",
+  "no_whoosh": []
+ },
+ "slug": "the-end-of-the-sun"
+}

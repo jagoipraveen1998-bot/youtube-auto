@@ -1,0 +1,36 @@
+{
+ "id": "story112",
+ "scenes": "space",
+ "title": "2050: What Will We Eat? 🍛",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In twenty fifty, almost', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In twenty fifty, almost ten billion people will ask the same question. What's for dinner?",
+  "Episode twelve of the story of tomorrow: dinner in twenty fifty.",
+  "Almost sure: there will be well over a billion more people to feed than today.",
+  "Likely: two out of three people will live in cities and towns, far away from the fields.",
+  "But the farms will have a harder job. More heat. Less water. Storms at the wrong time.",
+  "So what will be on your plate? Mostly, the same food that you love.",
+  "Rice, wheat and vegetables. But new kinds, that can survive heat, salt and floods.",
+  "Likely: small robots and drones will look after single plants, and use far less water and poison.",
+  "Millets will come back. Our great-grandparents already knew that they hardly need any water.",
+  "Some meat may be grown from cells, without killing an animal. Today, it's still expensive.",
+  "And insects? Around two billion people already eat them. Maybe you'll try one, too. That's a guess.",
+  "But the quickest answer is already in your kitchen.",
+  "Every day, the world throws away more than one billion meals.",
+  "And at the same time, hundreds of millions of people go to bed hungry.",
+  "So we don't only need to grow more food. We need to share it, and stop wasting it.",
+  "The future of food begins with an empty plate. Yours, tonight.",
+  "Next: the visitor of twenty sixty-one. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the farms",
+  "no_whoosh": []
+ },
+ "slug": "dinner-in-2050"
+}

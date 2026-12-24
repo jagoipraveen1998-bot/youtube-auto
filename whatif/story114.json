@@ -1,0 +1,36 @@
+{
+ "id": "story114",
+ "scenes": "space",
+ "title": "2084: The Most Crowded Day in History 👥",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Some day in the', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Some day in the twenty eighties, there will be more people on Earth than ever before, or perhaps ever again.",
+  "Episode fourteen of the story of tomorrow: the most crowded day.",
+  "For all of history, one thing was almost always true. There were more people every year.",
+  "One billion, around eighteen hundred. Eight billion in twenty twenty-two.",
+  "The United Nations expects a peak in the middle of the twenty eighties. About ten point three billion.",
+  "But then something new begins. The number starts to go down.",
+  "Not because of war, or hunger. Because families are having fewer children, almost everywhere.",
+  "When girls go to school, and babies stay healthy, parents choose smaller families.",
+  "In more than sixty countries, the population has already passed its peak. Japan and Italy. China, too.",
+  "Likely: by the end of the twenty seventies, there'll be more people over sixty-five than children under eighteen.",
+  "Imagine more walking sticks than school bags.",
+  "Who will work? Who will care for the old? Robots may help. But nobody wants to be hugged by a robot.",
+  "Fewer people could mean more space for forests and animals. It could also mean empty villages, and closed schools.",
+  "How sure are we? The peak is likely. The exact year is a guess.",
+  "A small change in how many children people have would change everything.",
+  "So the biggest number in history will be decided quietly, at home, by families like yours.",
+  "Next: two Earths. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But then",
+  "no_whoosh": []
+ },
+ "slug": "the-most-crowded-day"
+}

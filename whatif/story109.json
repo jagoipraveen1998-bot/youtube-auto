@@ -1,0 +1,36 @@
+{
+ "id": "story109",
+ "scenes": "space",
+ "title": "The 2040s: A Home on the Moon 🌙",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'Imagine waking up, looking', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "Imagine waking up, looking out of the window, and seeing the whole Earth in a black sky.",
+  "Episode nine of the story of tomorrow: a home on the Moon.",
+  "America and China both want to land people there again, around the end of this decade.",
+  "And India wants to land its own astronauts on the Moon by twenty forty.",
+  "Likely: by the twenty forties, small teams will stay there for weeks, or months.",
+  "But the Moon doesn't want us. There's no air, and no weather.",
+  "One day lasts about two weeks. Then comes a night that's just as long, and colder than anywhere on Earth.",
+  "Tiny rocks fall like bullets, because there's no air to stop them.",
+  "So the first homes may be buried under Moon dust, to keep people safe.",
+  "Why go to the south pole? Because there, in dark holes that never see the Sun, scientists have found signs of ice.",
+  "Ice is water to drink. It's also air to breathe, and fuel for rockets.",
+  "And you would weigh only one sixth of what you weigh here. You could jump like a superhero.",
+  "A guess: the first baby born on the Moon won't come in this century. It's simply too dangerous.",
+  "And who owns the Moon? Nobody. A treaty from nineteen sixty-seven says so.",
+  "Let's hope that everyone remembers it, when they get there.",
+  "Because from the Moon, you can't see any borders. Only one small, blue home.",
+  "Next: India at one hundred. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But the Moon",
+  "no_whoosh": []
+ },
+ "slug": "a-home-on-the-moon"
+}

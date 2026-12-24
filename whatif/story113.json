@@ -1,0 +1,36 @@
+{
+ "id": "story113",
+ "scenes": "space",
+ "title": "2061: The Visitor Who Always Comes Back ☄️",
+ "voice": {
+  "gemini_voice": "Charon",
+  "max_pause": 0.35,
+  "persona": "a warm, awe-filled documentary narrator, deep and calm, like a top history and science explainer channel",
+  "style": "Start with the very first line, 'In the summer of', and read every line in order, exactly once. Confident, clear documentary pace with a sense of wonder; every number lands; slow down slightly on reveals. Leave a short silent pause of about half a second after every line"
+ },
+ "lines": [
+  "In the summer of twenty sixty-one, an old friend will come back to our sky. This one is almost sure.",
+  "Episode thirteen of the story of tomorrow: the visitor of twenty sixty-one.",
+  "It's called Halley's Comet. It's a mountain of ice and dust, about fifteen kilometers long.",
+  "It comes close to the Sun only once in about seventy-six years.",
+  "People have written about it for more than two thousand years.",
+  "In ten sixty-six, it was seen before a great battle in England. People thought it was a sign from the gods.",
+  "Then Edmond Halley did the mathematics, and said: it'll come back.",
+  "It did. Sixteen years after he died.",
+  "The last time was in nineteen eighty-six. It was far away, and hard to see.",
+  "But this time, it should be much brighter, and on the same side of the Sun as we are.",
+  "How old will you be in twenty sixty-one? Do the sum. It feels strange, doesn't it?",
+  "What kind of world will the comet see? Likely: around ten billion people.",
+  "And around that time, India's population should reach its peak, at about one point seven billion. Then it will slowly begin to fall.",
+  "A guess: some people will watch the comet from the Moon.",
+  "And somewhere, an old woman will hold a child's hand, and say: I saw a video about this, when I was young.",
+  "Maybe that old woman is you.",
+  "Next: the most crowded day in history. Follow, so you don't miss it."
+ ],
+ "sound": {
+  "hits": {},
+  "turn": "But this time",
+  "no_whoosh": []
+ },
+ "slug": "the-visitor-of-2061"
+}

@@ -1,0 +1,51 @@
+name: Story of Us - daily autopilot
+
+on:
+  schedule:
+    - cron: "41 12 * * *"      # 18:11 India: the day's video went live at 17:30, post its Reel
+    - cron: "11 15 * * *"      # 20:41 India: second try
+    - cron: "17 3 * * *"       # 08:47 India: swap any episode that is still in the old look
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: story-daily
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: whatif-shorts, fetch-depth: 0, filter: "blob:none" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q requests pyyaml
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          git config user.name "whatif-bot"; git config user.email "bot@users.noreply.github.com"
+      - env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/story_autopilot.py reel
+  swap:
+    if: github.event.schedule == '17 3 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    concurrency:
+      group: whatif-replace
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: whatif-shorts, fetch-depth: 0, filter: "blob:none" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q -r requirements.txt
+          git config user.name "whatif-bot"; git config user.email "bot@users.noreply.github.com"
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_HORROR_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}
+        run: python tools/story_autopilot.py swap 5

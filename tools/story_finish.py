@@ -14,7 +14,7 @@ def git(*a):
 
 
 def save(msg, *paths):
-    git("add", "-f", "--sparse", *map(str, paths)); git("commit", "-qm", msg + " [skip ci]")
+    paths and git("add", "-f", "--sparse", *map(str, paths)); git("commit", "-qm", msg + " [skip ci]")
     for _ in range(12):
         if subprocess.run("git pull --rebase -q origin whatif-shorts && git push -q origin HEAD:whatif-shorts", shell=True).returncode == 0: return
         time.sleep(7)
@@ -64,8 +64,11 @@ def upload():
         if bad := check(e): failed.append(f"{e}: " + ", ".join(bad)); continue
         claim.write_text(dt.datetime.now(dt.timezone.utc).isoformat()); save(f"Uploading {e}", claim)      # the claim is saved first, so a crash can never lead to a second upload
         up.write_text(meta.read_text(encoding="utf-8"), encoding="utf-8")
-        r = subprocess.run([sys.executable, "tools/whatif_upload.py", str(up)])
-        if r.returncode or not done.exists(): failed.append(f"{e}: upload failed"); break
+        r = subprocess.run([sys.executable, "tools/whatif_upload.py", str(up)], capture_output=True, text=True); log = r.stdout + r.stderr; print(log[-1500:], flush=True)
+        if r.returncode or not done.exists():
+            if re.search("quotaExceeded|uploadLimitExceeded|exceeded your|invalid_grant", log):            # YouTube refused it before anything was uploaded: the next run may try again
+                claim.unlink(); git("rm", "-q", "--cached", "--sparse", str(claim)); git("commit", "-qm", f"Release {e} [skip ci]"); save(f"Release {e}")
+            failed.append(f"{e}: upload failed"); break
         claim.unlink(); git("rm", "-q", "--cached", "--sparse", str(claim)); save(f"Scheduled {e}", done, up); print("scheduled", e, done.read_text())
     if failed: sys.exit("NOT scheduled:\n" + "\n".join(failed))                                         # a red run makes GitHub e-mail Praveen
 

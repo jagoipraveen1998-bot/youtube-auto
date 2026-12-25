@@ -525,6 +525,16 @@
    "h": 460,
    "kind": "object",
    "prompt": "A vintage red carnival popcorn cart with ornate gold lettering, glowing with an eerie amber interior light as kernels constantly burst against the glass unassisted."
+  },
+  "haunted_pogo_stick": {
+   "h": 420,
+   "kind": "object",
+   "prompt": "A vintage bright yellow pogo stick with chipped paint and glowing red springs that bounces around entirely on its own."
+  },
+  "creepy_sugar_glider": {
+   "h": 140,
+   "kind": "animal",
+   "prompt": "A tiny nocturnal sugar glider with unnaturally massive glossy black eyes, wide stretched gliding membranes, and a mischievous toothy grin."
   }
  }
 }

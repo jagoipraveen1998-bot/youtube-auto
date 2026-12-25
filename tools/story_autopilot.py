@@ -53,6 +53,8 @@ def reel():
         if done.exists() or not at <= now() < at + dt.timedelta(days=3): continue
         j = next((q for q in (W / f"ig_{x}.json", W / "pending" / f"ig_{x}.json") if q.exists()), None)
         if not j: continue
+        v = Path(json.loads(j.read_text(encoding="utf-8"))["video"])                                                    # the daily job downloads only this one video, not all of them
+        if not v.exists(): v.parent.mkdir(parents=True, exist_ok=True); v.write_bytes(subprocess.run(["git", "show", f"HEAD:{v.as_posix()}"], check=True, capture_output=True).stdout)
         subprocess.run([sys.executable, "tools/whatif_instagram.py", str(j)], check=True); made = j.with_suffix(".done")
         if made != done: made.rename(done)
         save(f"Reel posted: {x}", W / f"ig_{x}.done"); return print("posted", x)

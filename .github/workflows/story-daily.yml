@@ -3,7 +3,10 @@ name: Story of Us - daily autopilot
 on:
   schedule:
     - cron: "41 12 * * *"      # 18:11 India: the day's video went live at 17:30, post its Reel
-    - cron: "11 15 * * *"      # 20:41 India: second try
+    - cron: "11 13 * * *"      # GitHub often starts hours late or skips a time, so several tries; each Reel is still posted only once
+    - cron: "11 15 * * *"      # 20:41 India
+    - cron: "41 17 * * *"      # 23:11 India
+    - cron: "41 1 * * *"       # 07:11 India: anything missed
     - cron: "17 3 * * *"       # 08:47 India: swap any episode that is still in the old look
   workflow_dispatch:
 

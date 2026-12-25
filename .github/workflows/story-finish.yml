@@ -2,6 +2,8 @@ name: Story of Us - finish the prepared episodes
 
 on:
   schedule:
+    - cron: "23 8 * * *"       # 13:53 India: just after the free voice limit resets
+    - cron: "23 11 * * *"      # 16:53 India (GitHub often starts hours late or skips a time)
     - cron: "23 14 * * *"      # 19:53 India
     - cron: "53 17 * * *"      # 23:23 India: whatever the first run left
   workflow_dispatch:

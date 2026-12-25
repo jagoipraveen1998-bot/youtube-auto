@@ -1,0 +1,25 @@
+name: Login expiry check (reads dates only, posts nothing)
+on:
+  push:
+    branches: [whatif-shorts]
+    paths: [".github/workflows/token-expiry.yml"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          T: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          python3 - <<'P'
+          import os, json, urllib.request, urllib.parse, datetime
+          t = os.environ["T"]
+          u = "https://graph.facebook.com/v22.0/debug_token?" + urllib.parse.urlencode({"input_token": t, "access_token": t})
+          try:
+              d = json.load(urllib.request.urlopen(u, timeout=30))["data"]
+          except Exception as e:
+              print("IG check failed:", type(e).__name__, getattr(e, "code", "")); raise SystemExit(0)
+          f = lambda s: "never" if s == 0 else ("unknown" if s is None else datetime.datetime.fromtimestamp(s, datetime.timezone.utc).isoformat())
+          print("IG valid:", d.get("is_valid"), "| type:", d.get("type"), "| expires:", f(d.get("expires_at")), "| data access until:", f(d.get("data_access_expires_at")))
+          P

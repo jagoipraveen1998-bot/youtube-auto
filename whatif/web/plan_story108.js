@@ -15,7 +15,7 @@ export const V = [
   { els: [w('things', 7), st("A GUESS", 1, { px: 86, col: O }), sub("YOUR WATCH WARNS YOU", 3, { px: 64, col: Y })] },
   { els: [w('lab', 1), st("A STEP BACKWARDS", 8, { px: 86, col: R })] },
   { els: [w('lab', 1, { t0: 4 }), st("GERMS THAT DON'T DIE", 1, { px: 70, col: R })] },
-  { els: [w('lab', 5), st("~2 MILLION DEATHS A YEAR", 11, { px: 58, col: R })] },
+  { els: [w('lab', 1, { t0: 9 }), st("~2 MILLION DEATHS A YEAR", 11, { px: 58, col: R })] },
   { els: [w('things', 4, { plain: 1, t0: 4 }), st("FINISH YOUR MEDICINE", 1, { px: 70, col: G }), sub("NO ANTIBIOTICS FOR A COLD", 13, { px: 56, col: Y })] },
   { els: [w('city', 2), st("WHO CAN PAY?", 9, { px: 86, col: R })] },
   { els: [w('futcity', 1), st("FOR EVERYONE?", 1, { px: 86, col: Y })] },

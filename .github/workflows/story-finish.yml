@@ -89,7 +89,7 @@ jobs:
     needs: [voice, part, join]
     if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 350
     steps:
       - *src
       - *py
@@ -97,6 +97,7 @@ jobs:
           git config user.name "whatif-bot"; git config user.email "bot@users.noreply.github.com"
           (sudo apt-get update -qq; sudo timeout 400 apt-get install -y -qq ffmpeg) >/dev/null; pip install -q -r requirements.txt
       - env:
+          RECUT_MIN: "325"
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_HORROR_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}

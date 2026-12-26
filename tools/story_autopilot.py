@@ -55,8 +55,14 @@ def reel():
         if not j: continue
         v = Path(json.loads(j.read_text(encoding="utf-8"))["video"])                                                    # the daily job downloads only this one video, not all of them
         if not v.exists(): v.parent.mkdir(parents=True, exist_ok=True); v.write_bytes(subprocess.run(["git", "show", f"HEAD:{v.as_posix()}"], check=True, capture_output=True).stdout)
+        if (W / "recut" / f"{x}.done").exists():                                                                          # the YouTube version has the faster opening: post the same one
+            try:
+                from story_recut import cut
+                t = Path("/tmp") / v.name; cut(x, v, t); v.write_bytes(t.read_bytes())
+            except Exception as err: print("faster opening not made, posting the original:", str(err)[:200])
         subprocess.run([sys.executable, "tools/whatif_instagram.py", str(j)], check=True); made = j.with_suffix(".done")
         if made != done: made.rename(done)
+        sh("git", "checkout", "--ignore-skip-worktree-bits", "--", v.as_posix(), check=False)
         save(f"Reel posted: {x}", W / f"ig_{x}.done"); return print("posted", x)
     print("no Reel due")
 

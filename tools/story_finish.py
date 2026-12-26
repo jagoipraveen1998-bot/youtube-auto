@@ -75,3 +75,5 @@ def upload():
 
 if __name__ == "__main__":
     a = sys.argv[1]; print(json.dumps(todo())) if a == "todo" else {"voices": voices, "upload": upload}[a]()
+    if a == "upload":
+        import os; from story_recut import run; run(int(os.environ.get("RECUT_MIN", "68")))      # faster openings (26 Dec 2026)

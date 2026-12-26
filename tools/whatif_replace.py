@@ -26,12 +26,12 @@ def scheduled(v, what):
 
 
 old = job["old"]; assert old in mark.read_text(), f"{old} is not the recorded upload of {job['id']}"
-o = scheduled(old, "old"); assert o["snippet"]["title"][:30] == meta["title"].strip()[:30], f"old title differs: {o['snippet']['title']}"
+o = scheduled(old, "old"); assert o["snippet"]["title"][:30] == job.get("old_title", meta["title"]).strip()[:30], f"old title differs: {o['snippet']['title']}"
 if state.exists():
     new = state.read_text().strip()
 else:
     ycfg = {"youtube": {**hcfg["youtube"], "category_id": meta.get("category_id", "27")}, "channel": {"language": "en"}}
-    new = upload(Path(meta["video"]), None, meta["title"], meta["description"], meta["tags"], ycfg, token_env="YT_HORROR_REFRESH_TOKEN", publish_at=meta["publish_at"]); state.write_text(new)
+    new = upload(Path(job.get("video", meta["video"])), None, meta["title"], meta["description"], meta["tags"], ycfg, token_env="YT_HORROR_REFRESH_TOKEN", publish_at=meta["publish_at"]); state.write_text(new)
 assert new != old
 for k in range(40):                       # wait until YouTube has processed the new file
     x = scheduled(new, "new"); s = x["status"]["uploadStatus"]

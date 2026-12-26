@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { L, TOTAL } from './timing.js';
+const c = document.getElementById('c'), g = c.getContext('2d'); let F = null;
+const COL = { N: '#ffffff', T: '#ffd23e', F: '#7fe3ff' };
+// captions: up to three words at a time, popping in; colour tells who speaks
+function caps(T) { const l = L.find((q) => T >= q.a - 0.02 && T < q.b + 0.12); if (!l) return; const G = []; let cur = []; l.words.forEach((w) => { cur.push(w); if (cur.length === 3 || /[.!?,]$/.test(w[0]) || cur.map((q) => q[0]).join(' ').length > 13) { G.push(cur); cur = []; } }); if (cur.length) G.push(cur); let i = G.findIndex((q, k) => T < (G[k + 1] ? G[k + 1][0][1] - 0.02 : 1e9)); const q = G[Math.max(0, i)], t = T - (q[0][1] - 0.02); if (t < 0) return; const s = q.map((w) => w[0]).join(' ').toUpperCase(); const k = t < 0.12 ? 0.75 + 0.33 * (t / 0.12) : 1 + 0.08 * Math.max(0, 1 - (t - 0.12) / 0.08); g.save(); let px = l.who === 'N' ? 88 : 104; g.font = `900 ${px}px Inter, "DejaVu Sans", sans-serif`; const w = g.measureText(s).width; if (w > 940) px *= 940 / w; g.font = `900 ${px}px Inter, "DejaVu Sans", sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.translate(540, l.y || 1395); if (l.who !== 'N') g.rotate(-0.045); g.scale(k, k); g.lineJoin = 'round'; g.lineWidth = px * 0.27; g.strokeStyle = '#1b0f0c'; g.strokeText(s, 0, 5); g.fillStyle = COL[l.who]; g.fillText(s, 0, 0); g.restore(); }
+const B = [];
+window.renderFrame = (f) => { try { const T = f / 30; const s = F(g, T); 
+  const v = g.createRadialGradient(540, 900, 700, 540, 960, 1300); v.addColorStop(0, 'rgba(10,4,8,0)'); v.addColorStop(1, 'rgba(10,4,8,.38)'); g.fillStyle = v; g.fillRect(0, 0, 1080, 1920);
+  if (s.shot === 0 && s.t < 0.1) { g.fillStyle = `rgba(230,240,255,${0.55 * (1 - s.t / 0.1)})`; g.fillRect(0, 0, 1080, 1920); } if (s.shot === 9 && s.t < 0.12) { g.fillStyle = `rgba(230,240,255,${0.55 * (1 - s.t / 0.12)})`; g.fillRect(0, 0, 1080, 1920); }
+  window.info = s; if (!window.nocap) caps(T); } catch (e) { window.err = String(e.stack || e); throw e; } };
+import('./film01.js').then((m) => { F = m.drawFilm; return document.fonts.load('900 80px Inter').catch(() => 0); }).then(() => { window.ready = true; }).catch((e) => { window.err = String(e.stack || e); });
+</script></body></html>

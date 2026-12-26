@@ -1,0 +1,26 @@
+{"id": "film01", "title": "He Stole Fire From the Sky",
+ "cast": {
+  "N": {"voice": "Charon", "direction": "Voice: a warm, deep, dry-humoured nature-documentary narrator telling a funny cartoon. Confident and quick, with a small smile in the voice. Deadpan on the jokes."},
+  "T": {"voice": "Fenrir", "direction": "Voice: Tuk, a clumsy, lovable grown-up caveman in a fast, funny family cartoon. Gravelly, goofy, huge emotions, simple words, like a big excited bear. Every line is a big cartoon reaction: shout the shouts, whine the whines."},
+  "F": {"voice": "Leda", "direction": "Voice: a cheerful cave family member seeing fire for the first time in a funny family cartoon. Amazed and delighted."}
+ },
+ "lines": [
+  ["N", "This man is about to steal fire from the sky."],
+  ["T", "Ooooh! Hot light! Mine!", "amazed, then greedy"],
+  ["N", "One problem. Nobody knew how to make it yet."],
+  ["N", "So he had to carry it home."],
+  ["T", "Go, go, go, go!", "running, out of breath, thrilled"],
+  ["N", "Then came the wind."],
+  ["T", "Nooooo!", "long, heartbroken, fading away"],
+  ["N", "He tried again. Then came the rain."],
+  ["T", "Oh, come on!", "furious at the sky"],
+  ["T", "Oh! Thank you!", "suddenly surprised and very polite"],
+  ["N", "This time, he walked slowly. Very slowly."],
+  ["T", "Shhh. Sleep, little fire.", "whispering tenderly, like to a baby"],
+  ["N", "And his whole family saw it."],
+  ["F", "Wooooow!", "long and amazed"],
+  ["T", "I made fire!", "bursting with pride"],
+  ["N", "No, Tuk. You borrowed it."],
+  ["N", "Our ancestors used fire long before they could make it."],
+  ["T", "Uh oh. I go get more.", "in the dark, small, guilty voice"]
+ ]}

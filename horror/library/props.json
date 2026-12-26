@@ -545,6 +545,16 @@
    "h": 450,
    "kind": "object",
    "prompt": "A retro metal treadmill whose rubber belt continuously spins on its own while red digital numbers flicker ominous messages."
+  },
+  "creepy_fennec_fox": {
+   "h": 140,
+   "kind": "animal",
+   "prompt": "A tiny pale desert fox with unnervingly giant satellite-dish ears that twitch in unison and glossy pitch-black eyes fixed in an unblinking stare."
+  },
+  "haunted_metal_detector": {
+   "h": 360,
+   "kind": "object",
+   "prompt": "A scuffed yellow treasure-hunting metal detector that hovers slightly off the ground, panning back and forth on its own while emitting frantic erratic beeps."
   }
  }
 }

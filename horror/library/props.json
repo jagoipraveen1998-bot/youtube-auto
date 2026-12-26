@@ -535,6 +535,16 @@
    "h": 140,
    "kind": "animal",
    "prompt": "A tiny nocturnal sugar glider with unnaturally massive glossy black eyes, wide stretched gliding membranes, and a mischievous toothy grin."
+  },
+  "creepy_armadillo": {
+   "h": 220,
+   "kind": "animal",
+   "prompt": "A slightly unnerving armadillo with oversized, unblinking yellow eyes and shiny silver armor plates."
+  },
+  "haunted_treadmill": {
+   "h": 450,
+   "kind": "object",
+   "prompt": "A retro metal treadmill whose rubber belt continuously spins on its own while red digital numbers flicker ominous messages."
   }
  }
 }

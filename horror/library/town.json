@@ -109,6 +109,8 @@
   "subway_platform_night": "A tiled underground train platform with flickering green exit signs, empty benches, and dark tunnel entrances swallowed by cool dim light and an eerie quiet.",
   "hydroelectric_dam_fog_day": "A massive concrete dam wall towering over mist-covered churning waters, fitted with rusted iron catwalks and flickering warning beacons under pale foggy daylight.",
   "pool_hall_night": "Several green-felt billiard tables sit beneath low-hanging cone lamps that throw bright circles onto the wood floor, surrounded by cue racks and drifting chalk dust in the dim ambient gloom.",
-  "lumberyard_fog_day": "Towering stacks of freshly cut timber and massive weathered pine logs fade into thick morning mist, with a silent rusty forklift parked beside damp piles of sawdust under a pale sky."
+  "lumberyard_fog_day": "Towering stacks of freshly cut timber and massive weathered pine logs fade into thick morning mist, with a silent rusty forklift parked beside damp piles of sawdust under a pale sky.",
+  "bunker_shelter_night": "An underground concrete storm shelter illuminated by a single flickering yellow bulb, packed with rusted food cans and humming ham radio equipment.",
+  "cat_cafe_fog_day": "A cozy pastel coffee shop filled with towering scratching posts and misty floor-to-ceiling windows casting uncanny feline silhouettes."
  }
 }

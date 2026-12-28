@@ -555,6 +555,16 @@
    "h": 360,
    "kind": "object",
    "prompt": "A scuffed yellow treasure-hunting metal detector that hovers slightly off the ground, panning back and forth on its own while emitting frantic erratic beeps."
+  },
+  "haunted_space_heater": {
+   "h": 280,
+   "kind": "object",
+   "prompt": "A retro orange electric space heater with glowing red coils that cast eerie flickering shadows."
+  },
+  "creepy_praying_mantis": {
+   "h": 220,
+   "kind": "animal",
+   "prompt": "An oversized emerald praying mantis standing upright with giant glassy eyes and unnervingly poised claws."
   }
  }
 }

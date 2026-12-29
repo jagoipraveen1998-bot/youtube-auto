@@ -565,6 +565,16 @@
    "h": 220,
    "kind": "animal",
    "prompt": "An oversized emerald praying mantis standing upright with giant glassy eyes and unnervingly poised claws."
+  },
+  "creepy_ring_tailed_lemur": {
+   "h": 190,
+   "kind": "animal",
+   "prompt": "A scrawny ring-tailed lemur with wild saucer-like amber eyes, twitching whiskers, and a striped tail raised stiffly in perpetual suspense."
+  },
+  "haunted_cotton_candy_machine": {
+   "h": 440,
+   "kind": "object",
+   "prompt": "A vintage carnival cotton candy cart with a motorized spinning drum that autonomously spools glowing eerie-pink fibrous webs into the air."
   }
  }
 }

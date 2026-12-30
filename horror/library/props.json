@@ -575,6 +575,16 @@
    "h": 440,
    "kind": "object",
    "prompt": "A vintage carnival cotton candy cart with a motorized spinning drum that autonomously spools glowing eerie-pink fibrous webs into the air."
+  },
+  "creepy_bush_baby": {
+   "h": 120,
+   "kind": "animal",
+   "prompt": "A tiny nocturnal primate with disproportionately massive glowing amber eyes and oversized ears, perched rigidly on tiny hind legs with an unnervingly intense, unblinking stare."
+  },
+  "haunted_leaf_blower": {
+   "h": 170,
+   "kind": "object",
+   "prompt": "A battered two-stroke orange leaf blower with an unsettling scowling dent on its motor housing, sputtering glowing purple embers from its exhaust and revving erratically on its own."
   }
  }
 }

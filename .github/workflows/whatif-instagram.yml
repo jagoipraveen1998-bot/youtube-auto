@@ -8,16 +8,38 @@ on:
 permissions:
   contents: write
 
+# one at a time: a second request waits, then sees what the first one posted
+concurrency:
+  group: whatif-instagram
+
 jobs:
   reel:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
+        with: { ref: whatif-shorts, filter: "blob:none", sparse-checkout-cone-mode: false, sparse-checkout: "/*\n!/whatif/out/*\n!/data\n!/previews\n!/channel" }
+      - name: Fetch only the videos that still need posting
+        run: |
+          for f in whatif/ig_*.json; do
+            [ -f "${f%.json}.done" ] && continue
+            v=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1], encoding='utf-8'))['video'])" "$f")
+            [ -f "$v" ] || git sparse-checkout add "$v"
+            ls -l "$v"
+          done
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests pyyaml
       - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Wait for its time (publish_at), if it has one
+        run: |
+          python3 - <<'PY'
+          import datetime as d, glob, json, os, time
+          t = [json.load(open(f, encoding="utf-8")).get("publish_at") for f in glob.glob("whatif/ig_*.json") if not os.path.exists(f[:-5] + ".done")]
+          left = max([(d.datetime.fromisoformat(x.replace("Z", "+00:00")) - d.datetime.now(d.timezone.utc)).total_seconds() for x in t if x] or [0])
+          if left > 5.3 * 3600: raise SystemExit("Too early: ask again within 5 hours of publish_at")
+          print("waiting", round(max(0, left)), "seconds", flush=True); time.sleep(max(0, left))
+          PY
       - name: Post
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}

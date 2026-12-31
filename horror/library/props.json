@@ -585,6 +585,16 @@
    "h": 170,
    "kind": "object",
    "prompt": "A battered two-stroke orange leaf blower with an unsettling scowling dent on its motor housing, sputtering glowing purple embers from its exhaust and revving erratically on its own."
+  },
+  "creepy_jerboa": {
+   "h": 140,
+   "kind": "animal",
+   "prompt": "A bizarre, spindly-legged jumping rodent with oversized bat-like ears, a long tufted tail, and unnerving, unblinking black eyes that twitch abruptly."
+  },
+  "haunted_floor_buffer": {
+   "h": 330,
+   "kind": "object",
+   "prompt": "A heavy vintage industrial floor polisher with glowing yellow headlamps and spinning scrub pads that hums aggressively and drifts around on its own."
   }
  }
 }

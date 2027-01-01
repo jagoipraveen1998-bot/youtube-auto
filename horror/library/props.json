@@ -595,6 +595,16 @@
    "h": 330,
    "kind": "object",
    "prompt": "A heavy vintage industrial floor polisher with glowing yellow headlamps and spinning scrub pads that hums aggressively and drifts around on its own."
+  },
+  "haunted_fog_machine": {
+   "h": 180,
+   "kind": "object",
+   "prompt": "A vintage heavy metal fog machine with pulsing green dials that spews eerie purple haze all by itself."
+  },
+  "creepy_wombat": {
+   "h": 240,
+   "kind": "animal",
+   "prompt": "A pudgy wombat with unnervingly wide unblinking eyes and an oddly intense grin."
   }
  }
 }

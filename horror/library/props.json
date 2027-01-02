@@ -605,6 +605,16 @@
    "h": 240,
    "kind": "animal",
    "prompt": "A pudgy wombat with unnervingly wide unblinking eyes and an oddly intense grin."
+  },
+  "haunted_massage_chair": {
+   "h": 420,
+   "kind": "object",
+   "prompt": "A bulky black faux-leather recliner with mechanical rollers visibly bulging through the seams and a glowing blue remote pulsing on its armrest."
+  },
+  "creepy_tasmanian_devil": {
+   "h": 220,
+   "kind": "animal",
+   "prompt": "A stocky, bristly black marsupial with comically wide red-rimmed eyes, exposed jagged teeth, and an intensely unhinged cartoon sneer."
   }
  }
 }
